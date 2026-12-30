@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Practice Quiz</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<script>
+window.MathJax = {
+  tex: {inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]},
+  svg: {fontCache: 'global'}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#182235;background:#f3f6fb}
+*{box-sizing:border-box}body{margin:0}header{background:#172b4d;color:white;padding:22px max(20px,calc((100vw - 1100px)/2))}
+header h1{margin:0;font-size:1.45rem}header p{margin:5px 0 0;color:#d7e2f4}
+main{max-width:1100px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:260px 1fr;gap:20px}
+.panel,.quiz{background:white;border:1px solid #e1e7f0;border-radius:14px;padding:18px;box-shadow:0 4px 16px #1a31500a}
+h2{font-size:1.05rem;margin:0 0 14px}.field{margin:12px 0}.field label{display:block;font-size:.83rem;font-weight:650;margin-bottom:5px;color:#43516a}
+select,button{font:inherit}select{width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;background:white}
+button{border:0;border-radius:9px;padding:10px 15px;background:#2459a6;color:white;font-weight:650;cursor:pointer}
+button.secondary{background:#e9eff8;color:#23436d}button:disabled{opacity:.45;cursor:not-allowed}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.muted{color:#66758c;font-size:.9rem}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}.chip{font-size:.76rem;background:#edf3fb;color:#35547f;border-radius:20px;padding:5px 9px}
+.question{font-size:1.15rem;line-height:1.6;margin:12px 0 18px}.qimage,.answer-image{max-width:100%;max-height:380px;object-fit:contain;display:block;margin:12px auto;border-radius:8px}
+.option{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid #dce3ed;border-radius:10px;margin:9px 0;cursor:pointer}
+.option:hover{background:#f7faff}.option input{margin-top:5px}.option.correct{border-color:#278653;background:#effaf3}.option.wrong{border-color:#c64d4d;background:#fff3f3}
+.feedback{padding:13px;border-radius:10px;margin-top:14px;background:#f1f5fb;line-height:1.5}.feedback.good{background:#effaf3}.feedback.bad{background:#fff3f3}
+.topline{display:flex;justify-content:space-between;gap:10px;align-items:center}.progress{height:7px;background:#e8edf4;border-radius:8px;overflow:hidden;margin:12px 0 18px}.progress span{display:block;height:100%;background:#3978c9}
+.status{font-size:.82rem;color:#64748b}.empty{padding:40px 10px;text-align:center}.footer{max-width:1100px;margin:0 auto;padding:0 18px 28px;color:#6b7890;font-size:.82rem}
+@media(max-width:760px){main{grid-template-columns:1fr}.panel{order:0}.quiz{order:1}}
+</style>
+</head>
+<body>
+<header><h1>Paper Practice Quiz</h1><p>Revise by subject, lesson, year and sub-topic.</p></header>
+<main>
+<aside class="panel">
+<h2>Choose your practice</h2>
+<div class="field"><label for="subject">Subject</label><select id="subject"><option value="">All subjects</option></select></div>
+<div class="field"><label for="lesson">Lesson</label><select id="lesson"><option value="">All lessons</option></select></div>
+<div class="field"><label for="year">Year</label><select id="year"><option value="">All years</option></select></div>
+<div class="field"><label for="subtopic">Sub-topic</label><select id="subtopic"><option value="">All sub-topics</option></select></div>
+<div class="field"><label for="mode">Question order</label><select id="mode"><option value="sequential">In file order</option><option value="random">Random order</option></select></div>
+<div class="actions"><button id="start">Start quiz</button><button class="secondary" id="resetFilters">Clear</button></div>
+<p class="muted" id="available">Loading question files…</p>
+</aside>
+<section class="quiz">
+<div id="quizContent" class="empty"><h2>Welcome</h2><p class="muted">Choose filters and select <b>Start quiz</b> to begin.</p></div>
+</section>
+</main>
+<div class="footer">Question files are loaded from the <code>questions/</code> folder. Images can be stored in <code>images/</code>.</div>
+<script>
+const $ = id => document.getElementById(id);
+let allQuestions=[], active=[], index=0, answered=false, score=0;
+const unique = arr => [...new Set(arr.filter(v=>v!==undefined && v!==null && String(v).trim()!=="").map(String))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+function fillSelect(id, values, first) {
+  const el=$(id), old=el.value; el.innerHTML='';
+  const opt=document.createElement('option'); opt.value=''; opt.textContent=first; el.append(opt);
+  values.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o)});
+  if(values.includes(old)) el.value=old;
+}
+function refreshFilters(){
+  const s=$('subject').value, l=$('lesson').value, y=$('year').value;
+  const bySubject=allQuestions.filter(q=>!s||q.subject===s);
+  fillSelect('lesson',unique(bySubject.map(q=>q.lesson)),'All lessons');
+  const byLesson=bySubject.filter(q=>!l||q.lesson===l);
+  fillSelect('year',unique(byLesson.map(q=>q.year)),'All years');
+  const byYear=byLesson.filter(q=>!y||String(q.year)===y);
+  fillSelect('subtopic',unique(byYear.map(q=>q.subtopic)),'All sub-topics');
+}
+['subject','lesson','year'].forEach(id=>$(id).addEventListener('change',refreshFilters));
+async function loadQuestions(){
+ try{
+  const manifest=await fetch('/api/question-files').then(r=>{if(!r.ok)throw Error('Could not read question file list');return r.json()});
+  const loaded=await Promise.all(manifest.files.map(async file=>{
+    const data=await fetch('/questions/'+encodeURIComponent(file)).then(r=>{if(!r.ok)throw Error('Could not load '+file);return r.json()});
+    return Array.isArray(data)?data:(data.questions||[]);
+  }));
+  allQuestions=loaded.flat();
+  fillSelect('subject',unique(allQuestions.map(q=>q.subject)),'All subjects');refreshFilters();
+  $('available').textContent=`${allQuestions.length} question(s) loaded from ${manifest.files.length} file(s).`;
+ }catch(e){$('available').textContent=e.message+'. Run start.bat or start.sh; do not open index.html directly.';$('quizContent').innerHTML='<div class="empty"><h2>Could not load questions</h2><p class="muted">Start the local server using the included launcher, then open the address it prints.</p></div>'}
+}
+function startQuiz(){
+ active=allQuestions.filter(q=>(!$('subject').value||q.subject===$('subject').value)&&(! $('lesson').value||q.lesson===$('lesson').value)&&(! $('year').value||String(q.year)===$('year').value)&&(! $('subtopic').value||q.subtopic===$('subtopic').value));
+ if($('mode').value==='random') active.sort(()=>Math.random()-.5);
+ index=0;score=0;answered=false;render();
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function media(path,cls){return path?`<img class="${cls}" src="${esc(path)}" alt="Question illustration" onerror="this.style.display='none'">`:''}
+function render(){
+ const root=$('quizContent');
+ if(!active.length){root.innerHTML='<div class="empty"><h2>No matching questions</h2><p class="muted">Try clearing or changing the filters.</p></div>';return}
+ if(index>=active.length){root.innerHTML=`<div class="empty"><h2>Quiz complete</h2><p>You scored <b>${score} / ${active.length}</b>.</p><p class="muted">${Math.round(score/active.length*100)}% correct</p><button id="again">Try again</button></div>`;$('again').onclick=startQuiz;return}
+ const q=active[index], options=q.options||[];
+ root.innerHTML=`<div class="topline"><span class="status">Question ${index+1} of ${active.length}</span><span class="status">Score: ${score}</span></div>
+ <div class="progress"><span style="width:${index/active.length*100}%"></span></div>
+ <div class="meta">${[q.subject,q.lesson,q.year,q.subtopic].filter(Boolean).map(v=>`<span class="chip">${esc(v)}</span>`).join('')}</div>
+ <div class="question">${q.question||''}</div>${media(q.image,'qimage')}
+ <div id="options">${options.map((o,i)=>`<label class="option" data-i="${i}"><input type="radio" name="answer" value="${i}"><span>${o.text??o}</span></label>`).join('')}</div>
+ <div class="actions"><button id="check" ${options.length?'':'disabled'}>Check answer</button><button id="next" class="secondary" disabled>${index===active.length-1?'Finish':'Next question'}</button></div>
+ <div id="feedback"></div>`;
+ if(window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
+ $('check').onclick=checkAnswer;$('next').onclick=()=>{index++;answered=false;render()};
+}
+function checkAnswer(){
+ if(answered)return;
+ const chosen=document.querySelector('input[name="answer"]:checked');if(!chosen){$('feedback').textContent='Please select an answer first.';return}
+ const q=active[index], picked=Number(chosen.value), correct=Number(q.correctAnswer);
+ answered=true;if(picked===correct)score++;
+ document.querySelectorAll('.option').forEach((el,i)=>{if(i===correct)el.classList.add('correct');else if(i===picked)el.classList.add('wrong');el.querySelector('input').disabled=true});
+ const fb=$('feedback');fb.className='feedback '+(picked===correct?'good':'bad');
+ const ans=q.options?.[correct];fb.innerHTML=`<b>${picked===correct?'Correct!':'Not quite.'}</b> Correct answer: ${ans?.text??ans??'See explanation'}${ans?.image?media(ans.image,'answer-image'):''}${q.answerImage?media(q.answerImage,'answer-image'):''}<div style="margin-top:9px"><b>Explanation:</b> ${q.explanation||'No explanation supplied.'}</div>`;
+ $('check').disabled=true;$('next').disabled=false;
+ if(window.MathJax?.typesetPromise)MathJax.typesetPromise([fb]);
+}
+$('start').onclick=startQuiz;
+$('resetFilters').onclick=()=>{['subject','lesson','year','subtopic'].forEach(id=>$(id).value='');refreshFilters()};
+loadQuestions();
+</script>
+</body></html>

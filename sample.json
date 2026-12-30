@@ -1,0 +1,55 @@
+{
+  "questions": [
+    {
+      "id": "math-001",
+      "subject": "Mathematics",
+      "lesson": "Algebra",
+      "year": 2025,
+      "subtopic": "Expanding brackets",
+      "question": "Expand and simplify $3(x+4)-2x$.",
+      "image": "",
+      "options": [
+        {
+          "text": "$x+12$"
+        },
+        {
+          "text": "$5x+12$"
+        },
+        {
+          "text": "$x+4$"
+        },
+        {
+          "text": "$3x+2$"
+        }
+      ],
+      "correctAnswer": 0,
+      "answerImage": "",
+      "explanation": "Distribute 3: $3x+12-2x$. Combine like terms to get $x+12$."
+    },
+    {
+      "id": "science-001",
+      "subject": "Science",
+      "lesson": "Forces",
+      "year": 2024,
+      "subtopic": "Balanced forces",
+      "question": "A book rests on a table. Which statement best describes the vertical forces on the book?",
+      "image": "images/book_on_table.svg",
+      "options": [
+        {
+          "text": "The weight is greater than the support force."
+        },
+        {
+          "text": "The support force is greater than the weight."
+        },
+        {
+          "text": "The forces are equal and opposite."
+        },
+        {
+          "text": "There are no forces acting."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The book is stationary, so the resultant vertical force is zero. The upward support force balances the downward weight."
+    }
+  ]
+}
