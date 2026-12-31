@@ -38,6 +38,40 @@ details.advanced summary{cursor:pointer;font-size:.86rem;font-weight:650;color:#
 details.advanced summary::-webkit-details-marker{display:none}
 details.advanced summary::after{content:"+";font-size:1rem;color:#64748b}
 details.advanced[open] summary::after{content:"−"}
+  .timer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 650;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #edf3fb;
+  color: #172b4d;
+  border: 1px solid #d5e1f2;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.timer-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3978c9;
+}
+.timer-badge.low {
+  background: #fff1f1;
+  color: #b42318;
+  border-color: #f4c7c3;
+}
+.timer-badge.low::before {
+  background: #d92d20;
+  animation: pulse 1s ease-in-out infinite;
+}
+@keyframes pulse {
+  50% { opacity: 0.35; }
+}
 </style>
 </head>
 <body>
