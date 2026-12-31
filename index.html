@@ -56,6 +56,9 @@ details.advanced summary::-webkit-details-marker{display:none}
 details.advanced summary::after{content:"+";font-size:1rem;color:#64748b}
 details.advanced[open] summary::after{content:"−"}
 @media(max-width:760px){main{grid-template-columns:1fr}.panel{order:0}.quiz{order:1}}
+  .footer-links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.footer-links a{color:#23436d;text-decoration:none;font-weight:600}
+.footer-links a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -317,12 +320,13 @@ $('start').onclick=startQuiz;
 $('resetFilters').onclick=()=>{['qType','subject','lesson','year','subtopic'].forEach(id=>$(id).value='');refreshFilters()};
 loadQuestions();
 </script>
-  <footer>
-  <nav aria-label="Footer">
-    <a href="/">Quiz</a>
-    <a href="/about.html">About</a>
-    <a href="/contact.html">Contact</a>
-    <a href="/privacy.html">Privacy Policy</a>
+<footer class="footer">
+  <nav class="footer-links" aria-label="Footer">
+    <a href="./">Quiz</a>
+    <a href="./about.html">About</a>
+    <a href="./contact.html">Contact</a>
+    <a href="./privacy.html">Privacy Policy</a>
   </nav>
+  <div>Question files are loaded from <code>questions/manifest.json</code> when hosted, or picked locally. Images can be stored in <code>images/</code>.</div>
 </footer>
 </body></html>
