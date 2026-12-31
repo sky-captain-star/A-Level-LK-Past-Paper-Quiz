@@ -1,13 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- temporary favicon -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172b4d'/%3E%3Cpath d='M16 18h24a4 4 0 0 1 4 4v24H20a4 4 0 0 1-4-4V18z' fill='%233978c9'/%3E%3Cpath d='M22 26h16M22 34h12' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Paper Practice Quiz</title>
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link id="favicon" rel="icon" type="image/svg+xml">
 <script>
+(() => {
+  const glyphs = ['Q', 'π', '∑', '⚡', '📘', '✓'];
+  const colors = ['#172b4d', '#2459a6', '#278653', '#8a4b08', '#5b3c88'];
+  const g = glyphs[Math.floor(Math.random() * glyphs.length)];
+  const bg = colors[Math.floor(Math.random() * colors.length)];
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='${bg}'/><text x='32' y='43' font-size='34' text-anchor='middle' fill='#fff' font-family='sans-serif'>${g}</text></svg>`;
+  document.getElementById('favicon').href = 'data:image/svg+xml,' + encodeURIComponent(svg);
+})();
 window.MathJax = {
   tex: {inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]},
   svg: {fontCache: 'global'}
@@ -21,7 +27,8 @@ header h1{margin:0;font-size:1.45rem}header p{margin:5px 0 0;color:#d7e2f4}
 main{max-width:1100px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:260px 1fr;gap:20px}
 .panel,.quiz{background:white;border:1px solid #e1e7f0;border-radius:14px;padding:18px;box-shadow:0 4px 16px #1a31500a}
 h2{font-size:1.05rem;margin:0 0 14px}.field{margin:12px 0}.field label{display:block;font-size:.83rem;font-weight:650;margin-bottom:5px;color:#43516a}
-select,button{font:inherit}select{width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;background:white}
+select,button,input[type=number],input[type=password]{font:inherit}
+select,input[type=number],input[type=password]{width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;background:white}
 button{border:0;border-radius:9px;padding:10px 15px;background:#2459a6;color:white;font-weight:650;cursor:pointer}
 button.secondary{background:#e9eff8;color:#23436d}button:disabled{opacity:.45;cursor:not-allowed}
 .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.muted{color:#66758c;font-size:.9rem}
@@ -30,123 +37,95 @@ button.secondary{background:#e9eff8;color:#23436d}button:disabled{opacity:.45;cu
 .option{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid #dce3ed;border-radius:10px;margin:9px 0;cursor:pointer}
 .option:hover{background:#f7faff}.option input{margin-top:5px}.option.correct{border-color:#278653;background:#effaf3}.option.wrong{border-color:#c64d4d;background:#fff3f3}
 .feedback{padding:13px;border-radius:10px;margin-top:14px;background:#f1f5fb;line-height:1.5}.feedback.good{background:#effaf3}.feedback.bad{background:#fff3f3}
-.topline{display:flex;justify-content:space-between;gap:10px;align-items:center}.progress{height:7px;background:#e8edf4;border-radius:8px;overflow:hidden;margin:12px 0 18px}.progress span{display:block;height:100%;background:#3978c9}
+.topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.progress{height:7px;background:#e8edf4;border-radius:8px;overflow:hidden;margin:12px 0 18px}.progress span{display:block;height:100%;background:#3978c9}
 .status{font-size:.82rem;color:#64748b}.empty{padding:40px 10px;text-align:center}.footer{max-width:1100px;margin:0 auto;padding:0 18px 28px;color:#6b7890;font-size:.82rem}
-@media(max-width:760px){main{grid-template-columns:1fr}.panel{order:0}.quiz{order:1}}
+.timer-badge{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;font-weight:650;padding:5px 12px;border-radius:999px;background:#edf3fb;color:#172b4d;border:1px solid #d5e1f2;font-variant-numeric:tabular-nums;letter-spacing:.02em;transition:background .2s,color .2s,border-color .2s}
+.timer-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#3978c9}
+.timer-badge.low{background:#fff1f1;color:#b42318;border-color:#f4c7c3}
+.timer-badge.low::before{background:#d92d20;animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.written-wrap{border:1px solid #ccd5e2;border-radius:12px;background:#f9fbfe;overflow:hidden;margin-top:8px;transition:border-color .15s,box-shadow .15s}
+.written-wrap:focus-within{border-color:#2459a6;box-shadow:0 0 0 3px #2459a61f;background:#fff}
+.written-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 12px;background:#edf3fb;border-bottom:1px solid #dce3ed;font-size:.8rem;color:#35547f}
+.written-tools{display:flex;gap:6px;flex-wrap:wrap}
+.written-tools button{padding:4px 8px;font-size:.76rem;border-radius:6px;background:#fff;color:#23436d;border:1px solid #c7d4e6;font-weight:600}
+.written-box{width:100%;min-height:170px;padding:14px;border:0;background:transparent;font:inherit;line-height:1.6;resize:vertical;display:block;outline:none}
 details.advanced{margin-top:14px;border-top:1px solid #e1e7f0;padding-top:12px}
 details.advanced summary{cursor:pointer;font-size:.86rem;font-weight:650;color:#23436d;list-style:none;display:flex;justify-content:space-between;align-items:center}
 details.advanced summary::-webkit-details-marker{display:none}
 details.advanced summary::after{content:"+";font-size:1rem;color:#64748b}
 details.advanced[open] summary::after{content:"−"}
-  .timer-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.85rem;
-  font-weight: 650;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: #edf3fb;
-  color: #172b4d;
-  border: 1px solid #d5e1f2;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.02em;
-  transition: background 0.2s, color 0.2s, border-color 0.2s;
-}
-.timer-badge::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #3978c9;
-}
-.timer-badge.low {
-  background: #fff1f1;
-  color: #b42318;
-  border-color: #f4c7c3;
-}
-.timer-badge.low::before {
-  background: #d92d20;
-  animation: pulse 1s ease-in-out infinite;
-}
-@keyframes pulse {
-  50% { opacity: 0.35; }
-}
+@media(max-width:760px){main{grid-template-columns:1fr}.panel{order:0}.quiz{order:1}}
 </style>
 </head>
 <body>
 <header><h1>Paper Practice Quiz</h1><p>Revise by subject, lesson, year and sub-topic.</p></header>
 <main>
 <aside class="panel">
- <details class="advanced">
-  <summary>Timer, API &amp; files</summary>
-  <div class="field">
-    <label for="minsPerQuestion">Minutes per question (total quiz)</label>
-    <input type="number" id="minsPerQuestion" value="2.4" min="0.1" step="0.1" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px">
-  </div>
-  <div class="field">
-    <label for="geminiKey">Gemini API key (BYOK)</label>
-    <input type="password" id="geminiKey" placeholder="Paste API key" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px">
-  </div>
-  <div class="field">
-    <label for="localFiles">Load JSON files (no server)</label>
-    <input type="file" id="localFiles" accept=".json" multiple style="width:100%;font-size:.85rem">
-  </div>
-</details>
 <h2>Choose your practice</h2>
+<div class="field"><label for="qType">Question type</label><select id="qType"><option value="">All types</option><option value="mcq">Multiple choice</option><option value="written">Written answer</option></select></div>
 <div class="field"><label for="subject">Subject</label><select id="subject"><option value="">All subjects</option></select></div>
 <div class="field"><label for="lesson">Lesson</label><select id="lesson"><option value="">All lessons</option></select></div>
 <div class="field"><label for="year">Year</label><select id="year"><option value="">All years</option></select></div>
 <div class="field"><label for="subtopic">Sub-topic</label><select id="subtopic"><option value="">All sub-topics</option></select></div>
-<div class="field">
-  <label for="qType">Question type</label>
-  <select id="qType">
-    <option value="">All types</option>
-    <option value="mcq">Multiple choice</option>
-    <option value="written">Written answer</option>
-  </select>
-</div>
 <div class="field"><label for="mode">Question order</label><select id="mode"><option value="sequential">In file order</option><option value="random">Random order</option></select></div>
 <div class="actions"><button id="start">Start quiz</button><button class="secondary" id="resetFilters">Clear</button></div>
 <p class="muted" id="available">Loading question files…</p>
+<details class="advanced">
+  <summary>Timer, API &amp; files</summary>
+  <div class="field"><label for="minsPerQuestion">Minutes per question (total quiz)</label><input type="number" id="minsPerQuestion" value="2.4" min="0.1" step="0.1"></div>
+  <div class="field"><label for="geminiKey">Gemini API key (BYOK)</label><input type="password" id="geminiKey" placeholder="Paste API key"></div>
+  <div class="field"><label for="localFiles">Load JSON files (no server)</label><input type="file" id="localFiles" accept=".json" multiple style="width:100%;font-size:.85rem"></div>
+</details>
 </aside>
 <section class="quiz">
 <div id="quizContent" class="empty"><h2>Welcome</h2><p class="muted">Choose filters and select <b>Start quiz</b> to begin.</p></div>
 </section>
 </main>
-<div class="footer">Question files are loaded from the <code>questions/</code> folder. Images can be stored in <code>images/</code>.</div>
+<div class="footer">Question files are loaded from <code>questions/manifest.json</code> when hosted, or picked locally. Images can be stored in <code>images/</code>.</div>
 <script>
 const $ = id => document.getElementById(id);
-let allQuestions=[], active=[], index=0, answered=false, score=0;
+let allQuestions=[], active=[], index=0, answered=false, score=0, timerId=null, secondsLeft=0;
 const unique = arr => [...new Set(arr.filter(v=>v!==undefined && v!==null && String(v).trim()!=="").map(String))].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+const isWrittenQuestion = q => q.type === 'written' || !Array.isArray(q.options) || q.options.length === 0;
+
 function fillSelect(id, values, first) {
   const el=$(id), old=el.value; el.innerHTML='';
   const opt=document.createElement('option'); opt.value=''; opt.textContent=first; el.append(opt);
   values.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o)});
   if(values.includes(old)) el.value=old;
 }
-function refreshFilters() {
-  const t = $('qType').value;
-  const byType = allQuestions.filter(q =>
-    !t || (t === 'written' ? isWrittenQuestion(q) : !isWrittenQuestion(q))
-  );
-  const s = $('subject').value;
-  fillSelect('subject', unique(byType.map(q => q.subject)), 'All subjects');
-  const bySubject = byType.filter(q => !s || q.subject === s);
-  const l = $('lesson').value;
-  fillSelect('lesson', unique(bySubject.map(q => q.lesson)), 'All lessons');
-  const byLesson = bySubject.filter(q => !l || q.lesson === l);
-  const y = $('year').value;
-  fillSelect('year', unique(byLesson.map(q => q.year)), 'All years');
-  const byYear = byLesson.filter(q => !y || String(q.year) === y);
-  fillSelect('subtopic', unique(byYear.map(q => q.subtopic)), 'All sub-topics');
+function refreshFilters(){
+  const t=$('qType').value;
+  const byType=allQuestions.filter(q=>!t||(t==='written'?isWrittenQuestion(q):!isWrittenQuestion(q)));
+  const s=$('subject').value;
+  fillSelect('subject',unique(byType.map(q=>q.subject)),'All subjects');
+  const bySubject=byType.filter(q=>!s||q.subject===s);
+  const l=$('lesson').value;
+  fillSelect('lesson',unique(bySubject.map(q=>q.lesson)),'All lessons');
+  const byLesson=bySubject.filter(q=>!l||q.lesson===l);
+  const y=$('year').value;
+  fillSelect('year',unique(byLesson.map(q=>q.year)),'All years');
+  const byYear=byLesson.filter(q=>!y||String(q.year)===y);
+  fillSelect('subtopic',unique(byYear.map(q=>q.subtopic)),'All sub-topics');
 }
-['qType', 'subject', 'lesson', 'year'].forEach(id => $(id).addEventListener('change', refreshFilters));
+['qType','subject','lesson','year'].forEach(id=>$(id).addEventListener('change',refreshFilters));
+
 function toImageSrc(path) {
   if (!path) return '';
   const clean = String(path).trim().replace(/^\/+/, '');
   if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
   return clean.startsWith('images/') ? `./${clean}` : `./images/${encodeURIComponent(clean)}`;
+}
+function normalizeQuestions(list) {
+  return (Array.isArray(list) ? list : []).map(q => ({
+    ...q,
+    image: toImageSrc(q.image),
+    answerImage: toImageSrc(q.answerImage),
+    options: Array.isArray(q.options)
+      ? q.options.map(o => (o && typeof o === 'object' && o.image ? { ...o, image: toImageSrc(o.image) } : o))
+      : []
+  }));
 }
 async function loadQuestions() {
   try {
@@ -160,25 +139,33 @@ async function loadQuestions() {
         if (!r.ok) throw Error('Could not load ' + file);
         return r.json();
       });
-      const list = Array.isArray(data) ? data : (data.questions || []);
-      return list.map(q => ({
-        ...q,
-        image: toImageSrc(q.image),
-        answerImage: toImageSrc(q.answerImage),
-        options: Array.isArray(q.options)
-          ? q.options.map(o => (o && typeof o === 'object' && o.image ? { ...o, image: toImageSrc(o.image) } : o))
-          : []
-      }));
+      return normalizeQuestions(Array.isArray(data) ? data : (data.questions || []));
     }));
     allQuestions = loaded.flat();
-    fillSelect('subject', unique(allQuestions.map(q => q.subject)), 'All subjects');
     refreshFilters();
     $('available').textContent = `${allQuestions.length} question(s) loaded from ${files.length} file(s).`;
   } catch (e) {
-    $('available').textContent = e.message + '. Check that questions/manifest.json exists and is valid JSON.';
-    $('quizContent').innerHTML = '<div class="empty"><h2>Could not load questions</h2><p class="muted">Verify <code>questions/manifest.json</code> and your question files are published.</p></div>';
+    $('available').textContent = e.message + '. Use "Load JSON files (no server)" if opening locally.';
+    $('quizContent').innerHTML = '<div class="empty"><h2>No questions loaded yet</h2><p class="muted">Publish <code>questions/manifest.json</code> or pick local JSON files in the sidebar.</p></div>';
   }
 }
+$('localFiles').addEventListener('change', async e => {
+  const files = [...e.target.files];
+  if (!files.length) return;
+  try {
+    const loaded = await Promise.all(files.map(async f => {
+      const data = JSON.parse(await f.text());
+      return normalizeQuestions(Array.isArray(data) ? data : (data.questions || []));
+    }));
+    allQuestions = loaded.flat();
+    refreshFilters();
+    $('available').textContent = `${allQuestions.length} question(s) loaded from ${files.length} local file(s).`;
+    $('quizContent').innerHTML = '<div class="empty"><h2>Questions loaded</h2><p class="muted">Choose filters and select <b>Start quiz</b> to begin.</p></div>';
+  } catch (err) {
+    $('available').textContent = 'Error reading JSON file(s): ' + err.message;
+  }
+});
+
 function shuffle(arr) {
   for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -186,41 +173,19 @@ function shuffle(arr) {
   }
   return arr;
 }
-// Load saved settings
-$('geminiKey').value = localStorage.getItem('gemini_api_key') || '';
-$('geminiKey').addEventListener('input', e => {
-  localStorage.setItem('gemini_api_key', e.target.value.trim());
-});
-
-const savedMins = localStorage.getItem('mins_per_question');
-if (savedMins !== null) $('minsPerQuestion').value = savedMins;
-$('minsPerQuestion').addEventListener('input', e => {
-  localStorage.setItem('mins_per_question', e.target.value);
-});
-let timerId = null;
-let secondsLeft = 0;
-
 function formatTime(sec) {
   const safe = Math.max(0, Math.floor(Number(sec) || 0));
-  const m = Math.floor(safe / 60);
-  const s = safe % 60;
-  return `${m}:${String(s).padStart(2, '0')}`;
+  return `${Math.floor(safe / 60)}:${String(safe % 60).padStart(2, '0')}`;
 }
-
 function paintTimer() {
   const el = $('timer');
   if (!el) return;
-  el.textContent = `Time left: ${formatTime(secondsLeft)}`;
+  el.textContent = formatTime(secondsLeft);
   el.classList.toggle('low', secondsLeft <= 60);
 }
-
 function stopTimer() {
-  if (timerId !== null) {
-    clearInterval(timerId);
-    timerId = null;
-  }
+  if (timerId !== null) { clearInterval(timerId); timerId = null; }
 }
-
 function startTimer(totalSeconds) {
   stopTimer();
   secondsLeft = Math.max(1, Math.round(Number(totalSeconds) || 0));
@@ -238,135 +203,118 @@ function startTimer(totalSeconds) {
   }, 1000);
 }
 
-function startQuiz() {
-  active = allQuestions.filter(q =>
-    (! $('subject').value || q.subject === $('subject').value) &&
-    (! $('lesson').value || q.lesson === $('lesson').value) &&
-    (! $('year').value || String(q.year) === $('year').value) &&
-    (! $('subtopic').value || q.subtopic === $('subtopic').value)
+function startQuiz(){
+  const t=$('qType').value;
+  active=allQuestions.filter(q=>
+    (!t||(t==='written'?isWrittenQuestion(q):!isWrittenQuestion(q))) &&
+    (!$('subject').value||q.subject===$('subject').value) &&
+    (!$('lesson').value||q.lesson===$('lesson').value) &&
+    (!$('year').value||String(q.year)===$('year').value) &&
+    (!$('subtopic').value||q.subtopic===$('subtopic').value)
   );
-  if ($('mode').value === 'random') shuffle(active);
-  const t = $('qType').value;
-active = allQuestions.filter(q =>
-  (!t || (t === 'written' ? isWrittenQuestion(q) : !isWrittenQuestion(q))) &&
-  (!$('subject').value || q.subject === $('subject').value) &&
-  (!$('lesson').value || q.lesson === $('lesson').value) &&
-  (!$('year').value || String(q.year) === $('year').value) &&
-  (!$('subtopic').value || q.subtopic === $('subtopic').value)
-);
-  index = 0;
-  score = 0;
-  answered = false;
-
-if (active.length) {
-  const raw = parseFloat($('minsPerQuestion')?.value);
-  const mins = Number.isFinite(raw) && raw > 0 ? raw : 2.4;
-  startTimer(active.length * mins * 60);
-} else {
-  stopTimer();
-}
+  if($('mode').value==='random') shuffle(active);
+  index=0;score=0;answered=false;
+  if(active.length){
+    const raw=parseFloat($('minsPerQuestion').value);
+    const mins=Number.isFinite(raw)&&raw>0?raw:2.4;
+    startTimer(active.length*mins*60);
+  } else {
+    stopTimer();
+  }
   render();
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function media(path,cls){return path?`<img class="${cls}" src="${esc(path)}" alt="Question illustration" onerror="this.style.display='none'">`:''}
-function isWrittenQuestion(q) {
-  const opts = Array.isArray(q.options) ? q.options : [];
-  return q.type === 'written' || opts.length === 0;
-}
 
-function render(timedOut = false) {
-  const root = $('quizContent');
-  if (!active.length) {
-    root.innerHTML = '<div class="empty"><h2>No matching questions</h2><p class="muted">Try clearing or changing the filters.</p></div>';
-    return;
-  }
-  if (index >= active.length) {
-    stopTimer();
-    root.innerHTML = `<div class="empty"><h2>${timedOut ? 'Time is up!' : 'Quiz complete'}</h2><p>You scored <b>${score} / ${active.length}</b>.</p><p class="muted">${Math.round(score / active.length * 100)}% correct</p><button id="again">Try again</button></div>`;
-    $('again').onclick = startQuiz;
-    return;
-  }
-
-  const q = active[index];
-  const options = Array.isArray(q.options) ? q.options : [];
-  const isWritten = isWrittenQuestion(q);
-
-  root.innerHTML = `
-    <div class="topline">
-      <span class="status">Question ${index + 1} of ${active.length}</span>
-      <span id="timer" class="timer-badge ${secondsLeft <= 60 ? 'low' : ''}">Time left: ${formatTime(secondsLeft)}</span>
-      <span class="status">Score: ${score}</span>
-    </div>
-    <div class="progress"><span style="width:${index / active.length * 100}%"></span></div>
-    <div class="meta">${[q.subject, q.lesson, q.year, q.subtopic].filter(Boolean).map(v => `<span class="chip">${esc(v)}</span>`).join('')}</div>
-    <div class="question">${q.question || ''}</div>
-    ${media(q.image, 'qimage')}
+function render(timedOut=false){
+  const root=$('quizContent');
+  if(!active.length){root.innerHTML='<div class="empty"><h2>No matching questions</h2><p class="muted">Try clearing or changing the filters.</p></div>';return}
+  if(index>=active.length){stopTimer();root.innerHTML=`<div class="empty"><h2>${timedOut?'Time is up!':'Quiz complete'}</h2><p>You scored <b>${score} / ${active.length}</b>.</p><p class="muted">${Math.round(score/active.length*100)}% correct</p><button id="again">Try again</button></div>`;$('again').onclick=startQuiz;return}
+  const q=active[index], options=q.options||[], isWritten=isWrittenQuestion(q);
+  root.innerHTML=`<div class="topline"><span class="status">Question ${index+1} of ${active.length}</span><span id="timer" class="timer-badge ${secondsLeft<=60?'low':''}">${formatTime(secondsLeft)}</span><span class="status">Score: ${score}</span></div>
+    <div class="progress"><span style="width:${index/active.length*100}%"></span></div>
+    <div class="meta">${[q.subject,q.lesson,q.year,q.subtopic].filter(Boolean).map(v=>`<span class="chip">${esc(v)}</span>`).join('')}</div>
+    <div class="question">${q.question||''}</div>${media(q.image,'qimage')}
     ${isWritten
-      ? '<textarea id="writtenInput" class="written-box" placeholder="Type your written answer here..."></textarea>'
-      : `<div id="options">${options.map((o, i) => `<label class="option" data-i="${i}"><input type="radio" name="answer" value="${i}"><span>${o?.text ?? o}</span></label>`).join('')}</div>`
+      ? `<div class="written-wrap"><div class="written-bar"><div class="written-tools"><button type="button" data-ins="$...$">Inline $</button><button type="button" data-ins="$$...$$">Block $$</button><button type="button" data-ins="\\frac{}{}">Fraction</button></div><span id="writtenCount" class="status">0 words</span></div><textarea id="writtenInput" class="written-box" placeholder="Write your derivation, steps, or explanation here..."></textarea></div>`
+      : `<div id="options">${options.map((o,i)=>`<label class="option" data-i="${i}"><input type="radio" name="answer" value="${i}"><span>${o?.text??o}</span></label>`).join('')}</div>`
     }
-    <div class="actions">
-      <button id="check">${isWritten ? 'Mark with Gemini' : 'Check answer'}</button>
-      <button id="next" class="secondary" disabled>${index === active.length - 1 ? 'Finish' : 'Next question'}</button>
-    </div>
-    <div id="feedback"></div>
-  `;
-
+    <div class="actions"><button id="check">${isWritten?'Mark with Gemini':'Check answer'}</button><button id="next" class="secondary" disabled>${index===active.length-1?'Finish':'Next question'}</button></div>
+    <div id="feedback"></div>`;
   paintTimer();
-  if (window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
-  $('check').onclick = isWritten ? checkWrittenAnswer : checkAnswer;
-  $('next').onclick = () => { index++; answered = false; render(); };
-}
-function checkAnswer(){
- if(answered)return;
- const chosen=document.querySelector('input[name="answer"]:checked');if(!chosen){$('feedback').textContent='Please select an answer first.';return}
- const q=active[index], picked=Number(chosen.value), correct=Number(q.correctAnswer);
- answered=true;if(picked===correct)score++;
- document.querySelectorAll('.option').forEach((el,i)=>{if(i===correct)el.classList.add('correct');else if(i===picked)el.classList.add('wrong');el.querySelector('input').disabled=true});
- const fb=$('feedback');fb.className='feedback '+(picked===correct?'good':'bad');
- const ans=q.options?.[correct];fb.innerHTML=`<b>${picked===correct?'Correct!':'Not quite.'}</b> Correct answer: ${ans?.text??ans??'See explanation'}${ans?.image?media(ans.image,'answer-image'):''}${q.answerImage?media(q.answerImage,'answer-image'):''}<div style="margin-top:9px"><b>Explanation:</b> ${q.explanation||'No explanation supplied.'}</div>`;
- $('check').disabled=true;$('next').disabled=false;
- if(window.MathJax?.typesetPromise)MathJax.typesetPromise([fb]);
-}
-$('start').onclick=startQuiz;
-$('resetFilters').onclick = () => {
-  ['qType', 'subject', 'lesson', 'year', 'subtopic'].forEach(id => $(id).value = '');
-  refreshFilters();
-};
-loadQuestions();
-$('localFiles').addEventListener('change', async e => {
-  const files = [...e.target.files];
-  if (!files.length) return;
-  try {
-    const loaded = await Promise.all(files.map(async file => {
-      const data = JSON.parse(await file.text());
-      const list = Array.isArray(data) ? data : (data.questions || []);
-      return list.map(q => ({
-        ...q,
-        image: toImageSrc(q.image),
-        answerImage: toImageSrc(q.answerImage),
-        options: Array.isArray(q.options)
-          ? q.options.map(o => (o && typeof o === 'object' && o.image ? { ...o, image: toImageSrc(o.image) } : o))
-          : []
-      }));
+  if(isWritten){
+    const ta=$('writtenInput'), cnt=$('writtenCount');
+    const sync=()=>{const w=ta.value.trim()?ta.value.trim().split(/\s+/).length:0;cnt.textContent=`${w} ${w===1?'word':'words'}`;};
+    ta.addEventListener('input',sync);
+    root.querySelectorAll('[data-ins]').forEach(btn=>btn.addEventListener('click',()=>{
+      const tpl=btn.dataset.ins, s=ta.selectionStart, e=ta.selectionEnd;
+      const val=tpl.includes('...')?tpl.replace('...',ta.value.slice(s,e)):tpl;
+      ta.setRangeText(val,s,e,'end'); ta.focus(); sync();
     }));
-    allQuestions = loaded.flat();
-    fillSelect('subject', unique(allQuestions.map(q => q.subject)), 'All subjects');
-    refreshFilters();
-    $('available').textContent = `${allQuestions.length} question(s) loaded from ${files.length} local file(s).`;
-    $('quizContent').innerHTML = '<div class="empty"><h2>Questions loaded</h2><p class="muted">Choose filters and select <b>Start quiz</b> to begin.</p></div>';
-  } catch (err) {
-    $('available').textContent = 'Error reading JSON file(s): ' + err.message;
   }
-});
-const adv = document.querySelector('details.advanced');
-if (adv) {
-  adv.open = localStorage.getItem('advanced_open') === '1';
-  adv.addEventListener('toggle', () => localStorage.setItem('advanced_open', adv.open ? '1' : '0'));
+  if(window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
+  $('check').onclick=isWritten?checkWrittenAnswer:checkAnswer;
+  $('next').onclick=()=>{index++;answered=false;render()};
 }
-function isWrittenQuestion(q) {
-  const opts = q.options || [];
-  return q.type === 'written' || opts.length === 0;
+
+function checkAnswer(){
+  if(answered)return;
+  const chosen=document.querySelector('input[name="answer"]:checked');if(!chosen){$('feedback').textContent='Please select an answer first.';return}
+  const q=active[index], picked=Number(chosen.value), correct=Number(q.correctAnswer);
+  answered=true;if(picked===correct)score++;
+  document.querySelectorAll('.option').forEach((el,i)=>{if(i===correct)el.classList.add('correct');else if(i===picked)el.classList.add('wrong');el.querySelector('input').disabled=true});
+  const fb=$('feedback');fb.className='feedback '+(picked===correct?'good':'bad');
+  const ans=q.options?.[correct];fb.innerHTML=`<b>${picked===correct?'Correct!':'Not quite.'}</b> Correct answer: ${ans?.text??ans??'See explanation'}${ans?.image?media(ans.image,'answer-image'):''}${q.answerImage?media(q.answerImage,'answer-image'):''}<div style="margin-top:9px"><b>Explanation:</b> ${q.explanation||'No explanation supplied.'}</div>`;
+  $('check').disabled=true;$('next').disabled=false;
+  if(window.MathJax?.typesetPromise)MathJax.typesetPromise([fb]);
 }
+
+async function checkWrittenAnswer(){
+  if(answered)return;
+  const ta=$('writtenInput'), fb=$('feedback'), studentAnswer=ta?.value.trim()||'';
+  if(!studentAnswer){fb.className='feedback bad';fb.textContent='Write an answer first.';return;}
+  const apiKey=$('geminiKey')?.value.trim()||'';
+  if(!apiKey){fb.className='feedback bad';fb.textContent='Open "Timer, API & files" and paste your Gemini API key.';return;}
+  const q=active[index], maxMarks=Number(q.maxMarks)||10;
+  $('check').disabled=true; fb.className='feedback'; fb.textContent='Marking with Gemini...';
+  const prompt=[
+    `Grade this answer out of ${maxMarks}. Reply ONLY with JSON: {"marks":number,"pass":boolean,"feedback":string}`,
+    `Question: ${q.question||''}`,
+    `Rubric/Explanation: ${q.rubric||q.explanation||'Standard marking'}`,
+    `Student answer: ${studentAnswer}`
+  ].join('\n');
+  try{
+    const model='gemini-3.5-flash-lite';
+    const res=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{
+      method:'POST',
+      headers:{'Content-Type':'application/json','x-goog-api-key':apiKey},
+      body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json'}})
+    });
+    const data=await res.json().catch(()=>({}));
+    if(!res.ok)throw new Error(data.error?.message||`HTTP ${res.status}`);
+    const raw=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('').trim();
+    const r=JSON.parse(raw.replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/i,'')||'{}');
+    const marks=Number(r.marks??0), passed=Boolean(r.pass??marks>=maxMarks*0.5);
+    answered=true; ta.disabled=true; if(passed)score++;
+    fb.className='feedback '+(passed?'good':'bad');
+    fb.innerHTML=`<b>${passed?'Pass':'Needs work'}</b> (${esc(marks)}/${maxMarks})<div style="margin-top:8px">${esc(r.feedback||'')}</div>${media(q.answerImage,'answer-image')}<div style="margin-top:8px"><b>Explanation:</b> ${q.explanation||'No explanation supplied.'}</div>`;
+    $('next').disabled=false;
+    if(window.MathJax?.typesetPromise)MathJax.typesetPromise([fb]);
+  }catch(err){
+    $('check').disabled=false; fb.className='feedback bad'; fb.textContent=`Marking failed: ${err.message}`;
+  }
+}
+
+$('geminiKey').value=localStorage.getItem('gemini_api_key')||'';
+$('geminiKey').addEventListener('input',e=>localStorage.setItem('gemini_api_key',e.target.value.trim()));
+const savedMins=localStorage.getItem('mins_per_question');
+if(savedMins!==null)$('minsPerQuestion').value=savedMins;
+$('minsPerQuestion').addEventListener('input',e=>localStorage.setItem('mins_per_question',e.target.value));
+const adv=document.querySelector('details.advanced');
+if(adv){adv.open=localStorage.getItem('advanced_open')==='1';adv.addEventListener('toggle',()=>localStorage.setItem('advanced_open',adv.open?'1':'0'));}
+
+$('start').onclick=startQuiz;
+$('resetFilters').onclick=()=>{['qType','subject','lesson','year','subtopic'].forEach(id=>$(id).value='');refreshFilters()};
+loadQuestions();
 </script>
 </body></html>
