@@ -83,3 +83,23 @@ Each option can be a simple string, or an object with `text` and optional `image
 
 ## Notes / possible next additions
 This starter is a multiple-choice quiz. It can be extended for written answers, timed exams, marks per question, negative marking, paper sections, printable question sheets, or teacher/admin editing.
+## Written questions, quiz timer & BYOK Gemini grading
+
+### JSON structure for written questions
+Keep the same top-level `{"questions": [...]}` file shape as multiple-choice questions, and set `"type": "written"` with `options` omitted or set to `[]`:
+
+```json
+{
+  "id": "physics-2025-w01",
+  "subject": "Physics",
+  "lesson": "Electricity",
+  "year": 2025,
+  "subtopic": "Ohm's Law",
+  "type": "written",
+  "question": "State Ohm's Law and one condition for it to hold.",
+  "image": "images/circuit.png",
+  "maxMarks": 5,
+  "rubric": "2 marks for correct statement; 1 mark for constant temperature; 2 marks for clear explanation.",
+  "explanation": "Current is directly proportional to potential difference at constant temperature.",
+  "answerImage": "images/working.png"
+}
