@@ -37,6 +37,21 @@ button.secondary{background:#e9eff8;color:#23436d}button:disabled{opacity:.45;cu
 <header><h1>Paper Practice Quiz</h1><p>Revise by subject, lesson, year and sub-topic.</p></header>
 <main>
 <aside class="panel">
+  <div class="field">
+  <label for="localFiles">Load JSON files manually (no server needed)</label>
+  <input type="file" id="localFiles" accept=".json" multiple style="width:100%;font-size:0.85rem;">
+</div>
+  <div class="field">
+  <label for="minsPerQuestion">Minutes per question</label>
+  <input type="number" id="minsPerQuestion" value="2.4" min="0.1" step="0.1" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;">
+  <span class="muted" style="font-size:0.75rem;">Total time = this × number of questions.</span>
+</div>
+
+<div class="field">
+  <label for="geminiKey">Gemini API Key (for written answers)</label>
+  <input type="password" id="geminiKey" placeholder="Paste your API key" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;">
+  <span class="muted" style="font-size:0.75rem;">Stored only in your browser.</span>
+</div>
 <h2>Choose your practice</h2>
 <div class="field"><label for="subject">Subject</label><select id="subject"><option value="">All subjects</option></select></div>
 <div class="field"><label for="lesson">Lesson</label><select id="lesson"><option value="">All lessons</option></select></div>
@@ -115,10 +130,39 @@ function shuffle(arr) {
   }
   return arr;
 }
-function startQuiz(){
- active=allQuestions.filter(q=>(!$('subject').value||q.subject===$('subject').value)&&(! $('lesson').value||q.lesson===$('lesson').value)&&(! $('year').value||String(q.year)===$('year').value)&&(! $('subtopic').value||q.subtopic===$('subtopic').value));
- if($('mode').value==='random') shuffle(active);
- index=0;score=0;answered=false;render();
+// Load saved settings
+$('geminiKey').value = localStorage.getItem('gemini_api_key') || '';
+$('geminiKey').addEventListener('input', e => {
+  localStorage.setItem('gemini_api_key', e.target.value.trim());
+});
+
+const savedMins = localStorage.getItem('mins_per_question');
+if (savedMins !== null) $('minsPerQuestion').value = savedMins;
+$('minsPerQuestion').addEventListener('input', e => {
+  localStorage.setItem('mins_per_question', e.target.value);
+});
+
+function startQuiz() {
+  active = allQuestions.filter(q =>
+    (! $('subject').value || q.subject === $('subject').value) &&
+    (! $('lesson').value || q.lesson === $('lesson').value) &&
+    (! $('year').value || String(q.year) === $('year').value) &&
+    (! $('subtopic').value || q.subtopic === $('subtopic').value)
+  );
+  if ($('mode').value === 'random') shuffle(active);
+  index = 0;
+  score = 0;
+  answered = false;
+
+  if (active.length) {
+    const mins = parseFloat($('minsPerQuestion').value);
+    const validMins = Number.isFinite(mins) && mins > 0 ? mins : 2.4;
+    const totalSeconds = Math.round(active.length * validMins * 60);
+    startTimer(totalSeconds);
+  } else {
+    stopTimer();
+  }
+  render();
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function media(path,cls){return path?`<img class="${cls}" src="${esc(path)}" alt="Question illustration" onerror="this.style.display='none'">`:''}
@@ -151,5 +195,30 @@ function checkAnswer(){
 $('start').onclick=startQuiz;
 $('resetFilters').onclick=()=>{['subject','lesson','year','subtopic'].forEach(id=>$(id).value='');refreshFilters()};
 loadQuestions();
+$('localFiles').addEventListener('change', async e => {
+  const files = [...e.target.files];
+  if (!files.length) return;
+  try {
+    const loaded = await Promise.all(files.map(async file => {
+      const data = JSON.parse(await file.text());
+      const list = Array.isArray(data) ? data : (data.questions || []);
+      return list.map(q => ({
+        ...q,
+        image: toImageSrc(q.image),
+        answerImage: toImageSrc(q.answerImage),
+        options: Array.isArray(q.options)
+          ? q.options.map(o => (o && typeof o === 'object' && o.image ? { ...o, image: toImageSrc(o.image) } : o))
+          : []
+      }));
+    }));
+    allQuestions = loaded.flat();
+    fillSelect('subject', unique(allQuestions.map(q => q.subject)), 'All subjects');
+    refreshFilters();
+    $('available').textContent = `${allQuestions.length} question(s) loaded from ${files.length} local file(s).`;
+    $('quizContent').innerHTML = '<div class="empty"><h2>Questions loaded</h2><p class="muted">Choose filters and select <b>Start quiz</b> to begin.</p></div>';
+  } catch (err) {
+    $('available').textContent = 'Error reading JSON file(s): ' + err.message;
+  }
+});
 </script>
 </body></html>
