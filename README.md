@@ -1,13 +1,8 @@
 # Paper Practice Quiz — setup and question-writing guide
 
-## Run the website
-1. Extract the whole `paper_quiz_site` folder.
-2. Make sure Python 3 is installed.
-3. Windows: double-click `start.bat`. macOS/Linux: run `./start.sh` in a terminal (or `python3 server.py`).
-4. Open **http://127.0.0.1:8000** in a browser.
-5. Keep the terminal window open while using the site.
 
-The site automatically loads every `.json` file in the `questions/` folder. Add a new JSON file there and refresh the browser. Do not open `index.html` directly: browsers block the local file-reading request. The small Python server is what safely lists the question files.
+
+The site automatically loads every `.json` file in the `questions/` folder. Add a new JSON file there and refresh the browser. Do not open `index.html` directly: browsers block the local file-reading request.
 
 ## Question file format
 
