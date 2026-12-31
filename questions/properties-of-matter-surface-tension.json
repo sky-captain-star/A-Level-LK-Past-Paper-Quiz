@@ -1,0 +1,777 @@
+{
+  "questions": [
+    {
+      "id": "physics-st-q01",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1992,
+      "subtopic": "Surface Tension",
+      "question": "On Earth a liquid rises to height $h$ in a capillary tube. The arrangement is taken to a planet where $g$ is two thirds and atmospheric pressure is half of the value on Earth. The expected height of the liquid column is",
+      "options": [
+        {
+          "text": "$\\dfrac h3$"
+        },
+        {
+          "text": "$\\dfrac h2$"
+        },
+        {
+          "text": "$\\dfrac32h$"
+        },
+        {
+          "text": "$h$"
+        },
+        {
+          "text": "$3h$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$h=\\dfrac{2\\gamma\\cos\\theta}{r\\rho g}\\propto\\dfrac1g$; atmospheric pressure has no effect."
+    },
+    {
+      "id": "physics-st-q02",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1993,
+      "subtopic": "Surface Tension",
+      "question": "In which of these vessels can the liquid surface be seen flat right up to the wall when filled with any liquid to a suitable height (the height depends on the liquid)?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q02-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q02-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q02-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q02-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q02-opt5.png"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The surface is flat where the wall makes the contact angle with the horizontal. A spherical flask offers every angle."
+    },
+    {
+      "id": "physics-st-q03",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1994,
+      "subtopic": "Surface Tension",
+      "question": "A soap bubble is formed at one end of a vertical capillary tube containing a column of liquid, as shown. Which graph best shows the pressure $P$ from O to A?",
+      "image": "images/physics/st-q03.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q03-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q03-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q03-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q03-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q03-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pressure drops at the top meniscus, rises with depth, then jumps up at the lower meniscus and ends above atmospheric."
+    },
+    {
+      "id": "physics-st-q04",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1995,
+      "subtopic": "Surface Tension",
+      "question": "In $V^2=\\dfrac{gA}{2\\pi}+\\dfrac{2\\pi\\gamma}{\\rho A}$, $V$ is velocity, $\\gamma$ surface tension and $\\rho$ density. The dimensions of $A$ are",
+      "options": [
+        {
+          "text": "$L$"
+        },
+        {
+          "text": "$LT$"
+        },
+        {
+          "text": "$LT^{-4}$"
+        },
+        {
+          "text": "$LT^{-2}$"
+        },
+        {
+          "text": "$L^3$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$gA$ has the dimensions of $V^2$, so $A$ is a length."
+    },
+    {
+      "id": "physics-st-q05",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1995,
+      "subtopic": "Surface Tension",
+      "question": "A vertical U-tube with limbs of internal radii $r_1$ and $r_2$ ($r_1>r_2$) contains water of density $\\rho$ and surface tension $\\gamma$. The difference in water levels $h$ is",
+      "image": "images/physics/st-q05.png",
+      "options": [
+        {
+          "text": "$\\dfrac{2\\gamma}{\\rho g}(r_1-r_2)$"
+        },
+        {
+          "text": "$\\dfrac{2\\gamma}{\\rho g}\\left(\\dfrac1{r_1}-\\dfrac1{r_2}\\right)$"
+        },
+        {
+          "text": "$\\dfrac{2\\gamma}{\\rho g}\\left(\\dfrac1{r_2}-\\dfrac1{r_1}\\right)$"
+        },
+        {
+          "text": "$\\dfrac{2\\gamma}{\\rho g}\\left(\\dfrac{1}{r_1-r_2}\\right)$"
+        },
+        {
+          "text": "$\\dfrac{2\\gamma}{\\rho g}\\left(\\dfrac{r_1-r_2}{r_1+r_2}\\right)$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Subtract the two capillary rises $\\dfrac{2\\gamma}{r\\rho g}$."
+    },
+    {
+      "id": "physics-st-q06",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1996,
+      "subtopic": "Surface Tension",
+      "question": "A soap bubble has radius 3 cm and the surface tension of the soap solution is $1.5\\times10^{-2}$ N m$^{-1}$. The excess pressure inside is",
+      "options": [
+        {
+          "text": "$10^{-2}$ N m$^{-2}$"
+        },
+        {
+          "text": "$2\\times10^{-2}$ N m$^{-2}$"
+        },
+        {
+          "text": "$1$ N m$^{-2}$"
+        },
+        {
+          "text": "$2$ N m$^{-2}$"
+        },
+        {
+          "text": "$4$ N m$^{-2}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$\\Delta P=\\dfrac{4T}{r}=2$ N m$^{-2}$."
+    },
+    {
+      "id": "physics-st-q07",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1997,
+      "subtopic": "Surface Tension",
+      "question": "The capillary rise of water in a metal tube of internal radius $R$ equals that in a glass tube of internal radius $r$. The contact angle of water with glass is zero. The contact angle with the metal is",
+      "options": [
+        {
+          "text": "zero"
+        },
+        {
+          "text": "$\\cos^{-1}\\left(\\dfrac rR\\right)$"
+        },
+        {
+          "text": "$\\cos^{-1}\\left(\\dfrac Rr\\right)$"
+        },
+        {
+          "text": "$\\cos^{-1}\\left(\\dfrac r{2R}\\right)$"
+        },
+        {
+          "text": "$\\cos^{-1}\\left(\\dfrac{2R}r\\right)$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\dfrac{\\cos\\theta}{R}=\\dfrac1r$."
+    },
+    {
+      "id": "physics-st-q08",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1998,
+      "subtopic": "Surface Tension",
+      "question": "A capillary tube is gently dipped vertically into a liquid, with length $H$ above the surface. Which graph best shows $\\cos\\theta$ (contact angle $\\theta$) against $H$?",
+      "image": "images/physics/st-q08.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q08-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q08-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q08-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q08-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q08-opt5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "While the tube is shorter than the full rise, $\\cos\\theta\\propto H$; beyond that it is constant."
+    },
+    {
+      "id": "physics-st-q09",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1999,
+      "subtopic": "Surface Tension",
+      "question": "Two soap bubbles of radii 3 cm and 4 cm coalesce in vacuum under isothermal conditions. The radius of the new bubble is",
+      "options": [
+        {
+          "text": "1 cm"
+        },
+        {
+          "text": "2 cm"
+        },
+        {
+          "text": "5 cm"
+        },
+        {
+          "text": "6 cm"
+        },
+        {
+          "text": "8 cm"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$r^2=3^2+4^2$."
+    },
+    {
+      "id": "physics-st-q10",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1999,
+      "subtopic": "Surface Tension",
+      "question": "A vertical capillary tube has its lower end a depth $h$ below a water surface, and air is gradually pumped into it. Which graph shows how the maximum pressure $p$ that can exist inside the tube varies with $h$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q10-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q10-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q10-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q10-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q10-opt5.png"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$p=p_0+h\\rho g+\\dfrac{2T}{r}$: a straight line with a positive intercept."
+    },
+    {
+      "id": "physics-st-q11",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2000,
+      "subtopic": "Surface Tension",
+      "question": "One limb of a glass U-tube is a capillary and the other is a wider tube. Water is poured in. The equilibrium heights above level OO′ are $h$ in the capillary and $H$ in the wider tube. Which graph best shows $h$ against $H$?",
+      "image": "images/physics/st-q11.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q11-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q11-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q11-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q11-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q11-opt5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$h-H$ is a constant capillary difference."
+    },
+    {
+      "id": "physics-st-q12",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2001,
+      "subtopic": "Surface Tension",
+      "question": "A steel razor blade can be made to stay on the surface of water.\n(A) This contradicts Archimedes’ principle because no upthrust acts on the blade.\n(B) The blade is kept on the surface by forces due to surface tension.\n(C) Adding soap would make the blade sink because soap lowers the surface tension.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (B)"
+        },
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "(B) and (C) are correct; it does not contradict Archimedes’ principle."
+    },
+    {
+      "id": "physics-st-q13",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2002,
+      "subtopic": "Surface Tension",
+      "question": "Two soap bubbles of radii $a$ and $b$ ($a>b$) join together. The radius of curvature of the interface between them is",
+      "options": [
+        {
+          "text": "$b-a$"
+        },
+        {
+          "text": "$b+a$"
+        },
+        {
+          "text": "$\\dfrac{b^2}{a}-\\dfrac{a^2}{b}$"
+        },
+        {
+          "text": "$\\dfrac{ab}{a-b}$"
+        },
+        {
+          "text": "$\\dfrac{a^2b}{(a-b)^2}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$\\dfrac1R=\\dfrac1b-\\dfrac1a$."
+    },
+    {
+      "id": "physics-st-q14",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2003,
+      "subtopic": "Surface Tension",
+      "question": "A six-legged insect stands on water. Each flat circular foot has radius $2\\times10^{-4}$ m, and the surface tension of water is $7\\times10^{-2}$ N m$^{-1}$. The maximum weight the surface can support is",
+      "options": [
+        {
+          "text": "$8.80\\times10^{-5}$ N"
+        },
+        {
+          "text": "$5.28\\times10^{-4}$ N"
+        },
+        {
+          "text": "$5.28\\times10^{-8}$ N"
+        },
+        {
+          "text": "$8.80\\times10^{-9}$ N"
+        },
+        {
+          "text": "$2.00\\times10^{-4}$ N"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$W=6\\times2\\pi rT=5.28\\times10^{-4}$ N."
+    },
+    {
+      "id": "physics-st-q15",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2004,
+      "subtopic": "Surface Tension",
+      "question": "A loop of string of length $l$ lies on a soap film. When the film inside the loop is broken, the string tension is $T$. For a string of length $2l$ the tension would be",
+      "options": [
+        {
+          "text": "$\\dfrac T4$"
+        },
+        {
+          "text": "$\\dfrac T2$"
+        },
+        {
+          "text": "$T$"
+        },
+        {
+          "text": "$2T$"
+        },
+        {
+          "text": "$4T$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "String tension $=2\\sigma R$, and doubling the length doubles $R$."
+    },
+    {
+      "id": "physics-st-q16",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2005,
+      "subtopic": "Surface Tension",
+      "question": "Water rises a height $h$ in a glass capillary tube (contact angle zero). A tube of the same dimensions is made of a material with contact angle 90°. The rise in the second tube is",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$\\dfrac h4$"
+        },
+        {
+          "text": "$\\dfrac h2$"
+        },
+        {
+          "text": "$h$"
+        },
+        {
+          "text": "$2h$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$h\\propto\\cos\\theta$ and $\\cos90^\\circ=0$."
+    },
+    {
+      "id": "physics-st-q17",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2006,
+      "subtopic": "Surface Tension",
+      "question": "A soap bubble is formed at the end of a glass tube by slowly blowing air from $t=0$. Which graph best shows the excess pressure $\\Delta p$ inside the bubble against $t$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q17-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q17-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q17-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q17-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q17-opt5.png"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The radius of curvature falls until the film is a hemisphere, then rises."
+    },
+    {
+      "id": "physics-st-q18",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2007,
+      "subtopic": "Surface Tension",
+      "question": "The SI unit of surface tension is",
+      "options": [
+        {
+          "text": "N"
+        },
+        {
+          "text": "N m$^{-1}$"
+        },
+        {
+          "text": "N m"
+        },
+        {
+          "text": "N m$^{-2}$"
+        },
+        {
+          "text": "N m$^2$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Surface tension is force per unit length."
+    },
+    {
+      "id": "physics-st-q19",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2008,
+      "subtopic": "Surface Tension",
+      "question": "A glass plate A is dipped in a liquid and makes an angle $\\theta$ with the horizontal, as shown. The contact angle of the liquid with glass is",
+      "image": "images/physics/st-q19.png",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$\\theta$"
+        },
+        {
+          "text": "$90^\\circ-\\theta$"
+        },
+        {
+          "text": "$180^\\circ-\\theta$"
+        },
+        {
+          "text": "$90^\\circ+\\theta$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Measured through the liquid, the angle between the flat surface and the plate is $180^\\circ-\\theta$."
+    },
+    {
+      "id": "physics-st-q20",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2009,
+      "subtopic": "Surface Tension",
+      "question": "A cylindrical metal vessel 5 cm high has a small circular hole of radius 0.2 mm in its base. It is lowered base first into a liquid of density 800 kg m$^{-3}$. The minimum surface tension so that it can be lowered to the brim without liquid entering is",
+      "options": [
+        {
+          "text": "0.02 N m$^{-1}$"
+        },
+        {
+          "text": "0.03 N m$^{-1}$"
+        },
+        {
+          "text": "0.04 N m$^{-1}$"
+        },
+        {
+          "text": "0.05 N m$^{-1}$"
+        },
+        {
+          "text": "0.06 N m$^{-1}$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\dfrac{2T}{r}=\\rho gH$ gives $T=0.04$ N m$^{-1}$."
+    },
+    {
+      "id": "physics-st-q21",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2010,
+      "subtopic": "Surface Tension",
+      "question": "Water rises to height $h$ in a glass capillary tube of internal diameter $d$. Which graph best shows $h$ against $d$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/st-q21-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/st-q21-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/st-q21-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/st-q21-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/st-q21-opt5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$h\\propto1/d$."
+    },
+    {
+      "id": "physics-st-q22",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2011,
+      "subtopic": "Surface Tension",
+      "question": "The spaces between the nylon fibres of an umbrella cloth are roughly circular with diameter $\\ell$. The density of water is $d$ and the contact angle is zero. The minimum surface tension needed to stop water seeping through is",
+      "image": "images/physics/st-q22.png",
+      "options": [
+        {
+          "text": "$\\ell^2dg$"
+        },
+        {
+          "text": "$\\dfrac12\\ell^2dg$"
+        },
+        {
+          "text": "$\\dfrac14\\ell^2dg$"
+        },
+        {
+          "text": "$\\dfrac1{12}\\ell^2dg$"
+        },
+        {
+          "text": "$\\dfrac1{16}\\ell^2dg$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$\\pi\\ell T$ balances the weight of a hemisphere of water of diameter $\\ell$."
+    },
+    {
+      "id": "physics-st-q23",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2012,
+      "subtopic": "Surface Tension",
+      "question": "A water layer lies between the bottom of a cylindrical bottle (radius $r$) and a glass plate. As the bottle is slowly raised, the contact angle with the bottle becomes $\\theta$. The force on the bottom of the bottle due to surface tension $T$ is",
+      "image": "images/physics/st-q23.png",
+      "options": [
+        {
+          "text": "$2\\pi rT\\sin\\theta$"
+        },
+        {
+          "text": "$2\\pi rT\\cos\\theta$"
+        },
+        {
+          "text": "$\\pi r^2T\\sin\\theta$"
+        },
+        {
+          "text": "$\\pi r^2T\\cos\\theta$"
+        },
+        {
+          "text": "$4\\pi rT\\sin\\theta$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Take the vertical component of $T$ around the circumference."
+    },
+    {
+      "id": "physics-st-q24",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2013,
+      "subtopic": "Surface Tension",
+      "question": "Pepper powder is sprinkled on water. The surface is touched with a clean dry fingertip, then again after rubbing a little soap on it. What is likely to be seen?",
+      "options": [
+        {
+          "text": "Clean finger: pepper moves away. Soapy finger: pepper gathers around the finger."
+        },
+        {
+          "text": "Clean finger: pepper moves away. Soapy finger: pepper moves away."
+        },
+        {
+          "text": "Clean finger: nothing happens. Soapy finger: pepper gathers around the finger."
+        },
+        {
+          "text": "Clean finger: nothing happens. Soapy finger: pepper moves away."
+        },
+        {
+          "text": "Clean finger: pepper gathers around the finger. Soapy finger: pepper gathers around the finger."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Soap lowers the surface tension locally, and the stronger tension outside pulls the pepper away."
+    },
+    {
+      "id": "physics-st-q25",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2014,
+      "subtopic": "Surface Tension",
+      "question": "Three spherical liquid films with surface tensions $T_1$, $T_2$, $T_3$ are in equilibrium as shown, with radii $R_1=r$, $R_2=2r$, $R_3=3r$. Then",
+      "image": "images/physics/st-q25.png",
+      "options": [
+        {
+          "text": "$T_1=T_2=T_3$"
+        },
+        {
+          "text": "$\\dfrac{T_1}{3}=\\dfrac{T_2}{2}=T_3$"
+        },
+        {
+          "text": "$\\dfrac{T_1}{6}=\\dfrac{T_2}{4}=T_3$"
+        },
+        {
+          "text": "$T_1=\\dfrac{T_2}{2}=\\dfrac{T_3}{4}$"
+        },
+        {
+          "text": "$T_1=\\dfrac{T_2}{2}=\\dfrac{T_3}{3}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Equal excess pressure $4T/R$ means $T\\propto R$."
+    },
+    {
+      "id": "physics-st-q26",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2015,
+      "subtopic": "Surface Tension",
+      "question": "Some small insects walk on water (surface tension 0.07 N m$^{-1}$). Each foot is roughly spherical, with a circular cross-section of radius $r=2.5\\times10^{-5}$ m at water level. The insect’s mass is $5.0\\times10^{-6}$ kg and its weight is supported by 6 legs. Taking $\\pi=3$, $\\cos\\theta$ is approximately",
+      "image": "images/physics/st-q26.png",
+      "options": [
+        {
+          "text": "0.1"
+        },
+        {
+          "text": "0.2"
+        },
+        {
+          "text": "0.4"
+        },
+        {
+          "text": "0.6"
+        },
+        {
+          "text": "0.8"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$6\\times2\\pi rT\\cos\\theta=mg$ gives $\\cos\\theta\\approx0.8$."
+    },
+    {
+      "id": "physics-st-q27",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2016,
+      "subtopic": "Surface Tension",
+      "question": "Which of the following is NOT a result of surface tension?",
+      "options": [
+        {
+          "text": "Formation of spherical water droplets"
+        },
+        {
+          "text": "Capillary rise of water"
+        },
+        {
+          "text": "Insects walking on water without sinking"
+        },
+        {
+          "text": "Excess pressure inside a soap bubble"
+        },
+        {
+          "text": "Escape of water molecules from a water surface"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Escape of molecules is evaporation."
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "questions": [
+    {
+      "id": "physics-el-q01",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1992,
+      "subtopic": "Elasticity",
+      "question": "A rod AB of length $l_1$ is connected to another rod BC of length $l_2$, and the combined rod is stretched by a fixed force $F$ as shown. Both rods have the same cross-sectional area and $\\dfrac{Y_{AB}}{Y_{BC}}=\\dfrac{2}{3}$. The extensions of AB and BC are equal when",
+      "image": "images/physics/el-q01.png",
+      "options": [
+        {
+          "text": "$l_1=\\dfrac{Fl_2}{3}$"
+        },
+        {
+          "text": "$l_1=\\dfrac{2}{3}l_2$"
+        },
+        {
+          "text": "$l_1=\\dfrac{3}{2}Fl_2$"
+        },
+        {
+          "text": "$l_1=\\dfrac{5}{2}l_2$"
+        },
+        {
+          "text": "$l_1=\\dfrac{3}{5}l_2$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$e=\\dfrac{Fl}{AY}$, so equal extensions need $\\dfrac{l_1}{Y_{AB}}=\\dfrac{l_2}{Y_{BC}}$, giving $l_1=\\dfrac{2}{3}l_2$."
+    },
+    {
+      "id": "physics-el-q02",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1993,
+      "subtopic": "Elasticity",
+      "question": "The dotted line in each graph shows extension $l$ against load $W$ for one light spring hung from a ceiling. When the load is hung from two such springs as shown, which graph (solid line) shows the corresponding curve?",
+      "image": "images/physics/el-q02.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/el-q02-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/el-q02-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/el-q02-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/el-q02-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/el-q02-opt5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Two springs in parallel share the load, so the extension is halved and the change of slope occurs at twice the load."
+    },
+    {
+      "id": "physics-el-q03",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1994,
+      "subtopic": "Elasticity",
+      "question": "Mercury contracts in volume by 0.01% under a net pressure of $2.6\\times10^{6}$ Pa. The bulk modulus of mercury is",
+      "options": [
+        {
+          "text": "$2.6\\times10^{7}$ Pa"
+        },
+        {
+          "text": "$2.6\\times10^{4}$ Pa"
+        },
+        {
+          "text": "$2.6\\times10^{6}$ Pa"
+        },
+        {
+          "text": "$2.6\\times10^{8}$ Pa"
+        },
+        {
+          "text": "$2.6\\times10^{10}$ Pa"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$B=\\dfrac{\\Delta P}{\\Delta V/V}=\\dfrac{2.6\\times10^{6}}{10^{-4}}=2.6\\times10^{10}$ Pa."
+    },
+    {
+      "id": "physics-el-q04",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1995,
+      "subtopic": "Elasticity",
+      "question": "The figure shows how the extensions $e$ of two wires X and Y vary with the applied force $F$. If X and Y are joined end to end to form one long wire, which graph best shows $e$ against $F$ for the composite wire?",
+      "image": "images/physics/el-q04.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/el-q04-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/el-q04-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/el-q04-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/el-q04-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/el-q04-opt5.png"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The extensions add. The sum is a straight line up to $F_A$ and then curves upwards."
+    },
+    {
+      "id": "physics-el-q05",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1996,
+      "subtopic": "Elasticity",
+      "question": "A wire of initial length $l$ and cross-sectional area $A$ hangs from a ceiling carrying a weight $W$. When the weight is reduced to half, the extension decreases by $\\dfrac{l}{10}$. The Young’s modulus of the wire is",
+      "image": "images/physics/el-q05.png",
+      "options": [
+        {
+          "text": "$\\dfrac{Wl}{A^2}$"
+        },
+        {
+          "text": "$\\dfrac{W}{2A}$"
+        },
+        {
+          "text": "$\\dfrac{5W}{A}$"
+        },
+        {
+          "text": "$\\dfrac{10Wl}{A^2}$"
+        },
+        {
+          "text": "$\\dfrac{9W}{10A}$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Halving $W$ halves the extension, so the total extension is $l/5$. $Y=\\dfrac{W/A}{1/5}=\\dfrac{5W}{A}$."
+    },
+    {
+      "id": "physics-el-q06",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1998,
+      "subtopic": "Elasticity",
+      "question": "Human bone has a Young’s modulus of $10^{10}$ N m$^{-2}$ and fractures when the compressive strain exceeds 1%. The maximum load a bone of cross-sectional area $3\\times10^{-4}$ m$^2$ can sustain is",
+      "options": [
+        {
+          "text": "$3\\times10^{2}$ N"
+        },
+        {
+          "text": "$3\\times10^{4}$ N"
+        },
+        {
+          "text": "$3\\times10^{6}$ N"
+        },
+        {
+          "text": "$3\\times10^{8}$ N"
+        },
+        {
+          "text": "$3\\times10^{10}$ N"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$F=Y\\varepsilon A=10^{10}\\times0.01\\times3\\times10^{-4}=3\\times10^{4}$ N."
+    },
+    {
+      "id": "physics-el-q07",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1999,
+      "subtopic": "Elasticity",
+      "question": "An elastic string is 30 cm long when the tension is 3 N and 32 cm long when the tension is 4 N. If the tension is increased to 7 N, its length will be",
+      "options": [
+        {
+          "text": "34 cm"
+        },
+        {
+          "text": "38 cm"
+        },
+        {
+          "text": "40 cm"
+        },
+        {
+          "text": "42 cm"
+        },
+        {
+          "text": "64 cm"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each extra newton adds 2 cm, so at 7 N the length is $32+3\\times2=38$ cm."
+    },
+    {
+      "id": "physics-el-q08",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1999,
+      "subtopic": "Elasticity",
+      "question": "A metal wire of length $L$, cross-sectional area $A$ and Young’s modulus $Y$ is tied to a ceiling. Its lower end is joined to a light spring of spring constant $k$, and a mass $m$ hangs from the free end of the spring. The total extension of the system is",
+      "options": [
+        {
+          "text": "$\\dfrac{mgL}{YA}$"
+        },
+        {
+          "text": "$\\dfrac{mg}{k}$"
+        },
+        {
+          "text": "$mg\\left(\\dfrac{L}{YA}+\\dfrac{1}{k}\\right)$"
+        },
+        {
+          "text": "$mg\\left(\\dfrac{1}{YA}+\\dfrac{2}{k}\\right)$"
+        },
+        {
+          "text": "$mg\\left(\\dfrac{1}{k}+\\dfrac{1}{YA}\\right)$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The extensions add: $\\dfrac{mgL}{YA}+\\dfrac{mg}{k}$."
+    },
+    {
+      "id": "physics-el-q09",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2000,
+      "subtopic": "Elasticity",
+      "question": "A uniform wire of length $L$ fixed at one end reaches its proportional limit when a mass $m$ hangs from the other end. For a length $\\dfrac{L}{2}$ of the same wire, the proportional limit is reached when the hung mass is",
+      "options": [
+        {
+          "text": "$\\dfrac{m}{4}$"
+        },
+        {
+          "text": "$\\dfrac{m}{2}$"
+        },
+        {
+          "text": "$m$"
+        },
+        {
+          "text": "$2m$"
+        },
+        {
+          "text": "$4m$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The limit depends on stress $mg/A$, which does not depend on length."
+    },
+    {
+      "id": "physics-el-q10",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2000,
+      "subtopic": "Elasticity",
+      "question": "An aluminium cylinder A (Young’s modulus $7.0\\times10^{10}$ N m$^{-2}$, linear expansivity $2.5\\times10^{-5}$ K$^{-1}$) of length 10 cm and cross-sectional area 20 cm$^2$ is used as a spacer between two rigid walls. At 30 °C it just slips in between them. At 34 °C the force it exerts on each wall is",
+      "image": "images/physics/el-q10.png",
+      "options": [
+        {
+          "text": "$1.4\\times10^{3}$ N"
+        },
+        {
+          "text": "$3.5\\times10^{3}$ N"
+        },
+        {
+          "text": "$1.4\\times10^{4}$ N"
+        },
+        {
+          "text": "$1.4\\times10^{5}$ N"
+        },
+        {
+          "text": "$7.5\\times10^{6}$ N"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$F=YA\\alpha\\Delta\\theta=7\\times10^{10}\\times2\\times10^{-3}\\times2.5\\times10^{-5}\\times4=1.4\\times10^{4}$ N."
+    },
+    {
+      "id": "physics-el-q11",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2001,
+      "subtopic": "Elasticity",
+      "question": "A uniform elastic wire hangs from a ceiling with a mass at its lower end. The proportional limit is not exceeded.\n(A) If the length of the wire is doubled, the strain doubles.\n(B) If the cross-sectional area is doubled, the strain doubles.\n(C) If the hung mass is doubled, the strain doubles.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (B)"
+        },
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Strain $=\\dfrac{mg}{AY}$: proportional to $m$, inversely proportional to $A$, independent of length."
+    },
+    {
+      "id": "physics-el-q12",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2001,
+      "subtopic": "Elasticity",
+      "question": "A mass hangs from a vertical elastic string fixed at the top. The mass is then moved down at constant velocity by applying a force $F$. Which graph best shows $F$ against time $t$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/el-q12-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/el-q12-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/el-q12-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/el-q12-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/el-q12-opt5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Extension grows uniformly with time, so the applied force rises linearly."
+    },
+    {
+      "id": "physics-el-q13",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2002,
+      "subtopic": "Elasticity",
+      "question": "The material of wire X has a higher Young’s modulus than that of wire Y, yet under the same tension X extends more than Y.\n(A) This happens only if the diameter of X is smaller than that of Y.\n(B) This happens only if the ratio $\\dfrac{\\text{original length}}{\\text{diameter}^2}$ is higher for X than for Y.\n(C) This never happens if X is shorter than Y.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (B)"
+        },
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$e\\propto\\dfrac{l}{d^2Y}$. With $Y_X>Y_Y$, $e_X>e_Y$ requires $l/d^2$ to be larger for X."
+    },
+    {
+      "id": "physics-el-q14",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2003,
+      "subtopic": "Elasticity",
+      "question": "Equal weights $w$ are placed on vertical rods of radii $r$, $2r$, $3r$ and $4r$ made of the same material and of equal length. The proportional limit is not reached. Which graph best shows the compression $\\Delta l$ against radius?",
+      "image": "images/physics/el-q14.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/el-q14-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/el-q14-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/el-q14-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/el-q14-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/el-q14-opt5.png"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\Delta l\\propto 1/r^2$, so all four points lie on a falling inverse-square curve."
+    },
+    {
+      "id": "physics-el-q15",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2004,
+      "subtopic": "Elasticity",
+      "question": "The force needed to increase the length of an elastic string by unit length is $k$.\n(A) $k$ can be increased by increasing the Young’s modulus of the material.\n(B) $k$ can be increased by increasing the cross-sectional area.\n(C) $k$ can be increased by decreasing the length.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$k=\\dfrac{YA}{l}$."
+    },
+    {
+      "id": "physics-el-q16",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2005,
+      "subtopic": "Elasticity",
+      "question": "The figure shows the force–extension graph of a rubber band.\n(A) The rubber band does not return to its original length after stretching.\n(B) The work done while stretching is less than the work done while the length decreases.\n(C) Heat can be generated in this process.\nWhich of these statements is/are true?",
+      "image": "images/physics/el-q16.png",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The unloading curve ends at a non-zero extension, so (A) is true. Loading needs more work than is returned, so (B) is false and the difference appears as heat."
+    },
+    {
+      "id": "physics-el-q17",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2006,
+      "subtopic": "Elasticity",
+      "question": "A heavy metal box is supported by $n$ identical legs that share its weight equally. Which graph best shows the contraction $\\Delta l$ of each leg against $n$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/el-q17-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/el-q17-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/el-q17-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/el-q17-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/el-q17-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each leg carries $W/n$, so $\\Delta l\\propto 1/n$."
+    },
+    {
+      "id": "physics-el-q18",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2007,
+      "subtopic": "Elasticity",
+      "question": "A device measures a force by applying it to a uniform metal rod of length $l$, area $A$ and Young’s modulus $E$, and measuring the compression $\\Delta l$. If the smallest measurable compression is $\\Delta l_0$, then to measure forces down to $F_0$ the length must satisfy",
+      "image": "images/physics/el-q18.png",
+      "options": [
+        {
+          "text": "$l\\ge\\dfrac{EA}{F_0}\\Delta l_0$"
+        },
+        {
+          "text": "$l\\ge\\dfrac{F_0}{EA}\\Delta l_0$"
+        },
+        {
+          "text": "$l\\le\\dfrac{EA}{EA\\Delta l_0}$"
+        },
+        {
+          "text": "$l\\ge\\dfrac{F_0A}{E\\Delta l_0}$"
+        },
+        {
+          "text": "$l\\le\\dfrac{EA}{F_0}\\Delta l_0$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$\\Delta l=\\dfrac{F_0 l}{EA}\\ge\\Delta l_0$."
+    },
+    {
+      "id": "physics-el-q19",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2007,
+      "subtopic": "Elasticity",
+      "question": "A metal block hangs from a support by a string P. An identical string Q is attached underneath the block.\n(A) If Q is taut, the tension in P is greater than that in Q.\n(B) If Q is pulled with slowly increasing tension, P tends to break before Q.\n(C) If Q is pulled with a jerk, Q tends to break before P.\nWhich of these statements is/are true?",
+      "image": "images/physics/el-q19.png",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "P also carries the block’s weight. In a jerk, the block’s inertia delays the rise of tension in P."
+    },
+    {
+      "id": "physics-el-q20",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2008,
+      "subtopic": "Elasticity",
+      "question": "A steel beam (Young’s modulus $E$, linear expansivity $\\alpha$, cross-sectional area $A$) is clamped between two concrete supports. Its temperature rises by $\\Delta T$. The force each support must exert to stop it expanding is",
+      "image": "images/physics/el-q20.png",
+      "options": [
+        {
+          "text": "$AE\\alpha\\Delta T$"
+        },
+        {
+          "text": "$\\dfrac{AE}{\\alpha\\Delta T}$"
+        },
+        {
+          "text": "$\\dfrac{AE\\alpha}{\\Delta T}$"
+        },
+        {
+          "text": "$\\dfrac{AE\\Delta T}{\\alpha}$"
+        },
+        {
+          "text": "$E\\alpha\\Delta T$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Thermal strain $\\alpha\\Delta T$ must be cancelled: $F=EA\\alpha\\Delta T$."
+    },
+    {
+      "id": "physics-el-q21",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2008,
+      "subtopic": "Elasticity",
+      "question": "A water tank stands on a steel pillar of original length $l_0$ and is filled to a height $h$. Which graph best shows the compression $\\Delta l$ of the pillar against $h$?",
+      "image": "images/physics/el-q21.png",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/el-q21-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/el-q21-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/el-q21-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/el-q21-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/el-q21-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The empty tank already compresses the pillar, and the water adds compression proportional to $h$."
+    },
+    {
+      "id": "physics-el-q22",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2009,
+      "subtopic": "Elasticity",
+      "question": "A and B are iron columns of equal length. A has a square cross-section of side $a$; B has a circular cross-section of diameter $a$. A non-uniform concrete beam rests on them and its lower face stays horizontal. With column separation $l$ ($a\\ll l$), the distance $x$ of the beam’s centre of gravity from the axis of A is",
+      "image": "images/physics/el-q22.png",
+      "options": [
+        {
+          "text": "$\\dfrac{4l}{\\pi+4}$"
+        },
+        {
+          "text": "$\\dfrac{2l}{\\pi+1}$"
+        },
+        {
+          "text": "$\\dfrac{l}{\\pi+1}$"
+        },
+        {
+          "text": "$\\dfrac{\\pi l}{\\pi+1}$"
+        },
+        {
+          "text": "$\\dfrac{\\pi l}{\\pi+4}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Equal compression means load $\\propto$ area, so $\\dfrac{F_B}{F_A}=\\dfrac{\\pi}{4}=\\dfrac{x}{l-x}$."
+    },
+    {
+      "id": "physics-el-q23",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2010,
+      "subtopic": "Elasticity",
+      "question": "Two light rods of initial lengths $l_1$, $l_2$ and Young’s moduli $E_1$, $E_2$, with equal cross-sectional areas, are joined end to end and compressed by a force $F$. They contract by the same amount when",
+      "image": "images/physics/el-q23.png",
+      "options": [
+        {
+          "text": "$E_2l_1=E_1l_2$"
+        },
+        {
+          "text": "$E_2l_2=E_1l_1$"
+        },
+        {
+          "text": "$E_1^2l_2=E_2^2l_1$"
+        },
+        {
+          "text": "$E_1l_2^2=E_2l_1^2$"
+        },
+        {
+          "text": "$E_1^2l_1=E_2^2l_2$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$\\dfrac{l_1}{E_1}=\\dfrac{l_2}{E_2}$."
+    },
+    {
+      "id": "physics-el-q24",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2011,
+      "subtopic": "Elasticity",
+      "question": "An iron wire is fixed across a brass frame. At room temperature it is neither slack nor stressed. The linear expansivities of brass and iron are $18\\times10^{-6}$ K$^{-1}$ and $10\\times10^{-6}$ K$^{-1}$, and the Young’s modulus of iron is $30\\times10^{9}$ N m$^{-2}$. When the whole system is heated by 1 °C, the stress in the wire becomes",
+      "image": "images/physics/el-q24.png",
+      "options": [
+        {
+          "text": "$2.4\\times10^{5}$ N m$^{-2}$"
+        },
+        {
+          "text": "$3\\times10^{5}$ N m$^{-2}$"
+        },
+        {
+          "text": "$5.4\\times10^{5}$ N m$^{-2}$"
+        },
+        {
+          "text": "$8.4\\times10^{5}$ N m$^{-2}$"
+        },
+        {
+          "text": "$3\\times10^{6}$ N m$^{-2}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Strain $=(18-10)\\times10^{-6}$; stress $=30\\times10^{9}\\times8\\times10^{-6}=2.4\\times10^{5}$ N m$^{-2}$."
+    },
+    {
+      "id": "physics-el-q25",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2012,
+      "subtopic": "Elasticity",
+      "question": "The minimum work needed to fix a light elastic string of natural length $l_0$ between two parallel walls a distance $d$ apart ($d>l_0$) with a tension $T$ is",
+      "options": [
+        {
+          "text": "$\\dfrac12T(d-l_0)$"
+        },
+        {
+          "text": "$\\dfrac{Td}{l_0}$"
+        },
+        {
+          "text": "$T(d-l_0)$"
+        },
+        {
+          "text": "$\\dfrac12\\dfrac{T}{(d-l_0)}$"
+        },
+        {
+          "text": "$\\dfrac12\\dfrac{(d-l_0)^2}{T}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Elastic energy $=\\tfrac12\\times$ tension $\\times$ extension."
+    },
+    {
+      "id": "physics-el-q26",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2013,
+      "subtopic": "Elasticity",
+      "question": "The graph shows applied force $F$ against extension $\\Delta l$ for a metal wire.\n(A) For a wire of smaller cross-sectional area, other things unchanged, the line would lie above this one.\n(B) For an identical wire with a larger Young’s modulus, the line would lie below this one.\n(C) For a longer wire, other things unchanged, the line would lie below this one.\nWhich of these statements is/are true?",
+      "image": "images/physics/el-q26.png",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Slope $=YA/l$. Only increasing $l$ lowers it."
+    },
+    {
+      "id": "physics-el-q27",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2014,
+      "subtopic": "Elasticity",
+      "question": "The graph shows the extensions $\\Delta l$ of three metal rods A, B and C against tensile force. $E_A$, $E_B$, $E_C$ are the energies stored in them when each is under the same force $F$. Then",
+      "image": "images/physics/el-q27.png",
+      "options": [
+        {
+          "text": "$E_A>E_B=E_C$"
+        },
+        {
+          "text": "$E_A=E_B>E_C$"
+        },
+        {
+          "text": "$E_A=E_B=E_C$"
+        },
+        {
+          "text": "$E_A>E_B>E_C$"
+        },
+        {
+          "text": "$E_A<E_B<E_C$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$E=\\tfrac12F\\Delta l$. At the same $F$, $\\Delta l_A>\\Delta l_B>\\Delta l_C$."
+    },
+    {
+      "id": "physics-el-q28",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2015,
+      "subtopic": "Elasticity",
+      "question": "$n$ rods of identical dimensions but Young’s moduli $Y_1,Y_2,\\dots,Y_n$ are joined end to end. The equivalent Young’s modulus of the composite rod is",
+      "options": [
+        {
+          "text": "$\\dfrac{Y_1+Y_2+\\dots+Y_n}{n}$"
+        },
+        {
+          "text": "$(Y_1+Y_2+\\dots+Y_n)\\,n$"
+        },
+        {
+          "text": "$\\dfrac{1}{\\frac1{Y_1}+\\frac1{Y_2}+\\dots+\\frac1{Y_n}}$"
+        },
+        {
+          "text": "$\\dfrac{n}{\\frac1{Y_1}+\\frac1{Y_2}+\\dots+\\frac1{Y_n}}$"
+        },
+        {
+          "text": "$(Y_1Y_2\\dots Y_n)^{1/n}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Add the extensions: $\\dfrac{nl}{Y}=\\sum\\dfrac{l}{Y_i}$."
+    },
+    {
+      "id": "physics-el-q29",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2016,
+      "subtopic": "Elasticity",
+      "question": "A heavy rectangular metal block of mass $M$, cross-sectional area $A$ and Young’s modulus $Y$ has height $L$ when resting on a horizontal surface (figure a). Four identical blocks are stacked (figure b). The total height of the stack is",
+      "image": "images/physics/el-q29.png",
+      "options": [
+        {
+          "text": "$L\\left(4-\\dfrac{2Mg}{YA}\\right)$"
+        },
+        {
+          "text": "$L\\left(4-\\dfrac{8Mg}{YA}\\right)$"
+        },
+        {
+          "text": "$L\\left(4-\\dfrac{7Mg}{YA}\\right)$"
+        },
+        {
+          "text": "$L\\left(4-\\dfrac{6Mg}{YA}\\right)$"
+        },
+        {
+          "text": "$L\\left(4-\\dfrac{4Mg}{YA}\\right)$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$L$ already includes compression under half the block’s own weight. The extra loads of 0, 1, 2 and 3 blocks give $6MgL/YA$ more compression."
+    },
+    {
+      "id": "physics-el-q30",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2016,
+      "subtopic": "Elasticity",
+      "question": "A particle of mass $m$ is attached to a light elastic string (force constant $k$, natural length $l_0$) whose other end is fixed to a smooth vertical wall at $y=0$. It is projected vertically downwards from $y=0$ with speed $v_0<\\sqrt{2gl_0}$. After passing its lowest point, it next comes momentarily to rest at $y=$",
+      "image": "images/physics/el-q30.png",
+      "options": [
+        {
+          "text": "$-\\dfrac{m(v_0^2+2gl_0)-kl_0^2}{2gm}$"
+        },
+        {
+          "text": "$-\\dfrac{v_0^2+2gl_0}{2g}$"
+        },
+        {
+          "text": "$\\dfrac{v_0^2+2gl_0}{2g}$"
+        },
+        {
+          "text": "$\\dfrac{mv_0^2+kl_0^2}{gm}$"
+        },
+        {
+          "text": "$\\dfrac{v_0^2}{2g}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Energy is conserved. Above the start the string stays slack because $v_0^2/2g<l_0$."
+    }
+  ]
+}

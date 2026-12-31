@@ -1,0 +1,740 @@
+{
+  "questions": [
+    {
+      "id": "physics-vi-q01",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1992,
+      "subtopic": "Viscosity",
+      "question": "Which pair of physical quantities has the same dimensions?",
+      "options": [
+        {
+          "text": "Work and power"
+        },
+        {
+          "text": "Stress and strain"
+        },
+        {
+          "text": "Young’s modulus and pressure"
+        },
+        {
+          "text": "Coefficient of viscosity and surface tension"
+        },
+        {
+          "text": "Force and momentum"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Both are force per unit area."
+    },
+    {
+      "id": "physics-vi-q02",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1992,
+      "subtopic": "Viscosity",
+      "question": "Water flows at the same rate through two narrow tubes of lengths $\\ell$ and $2\\ell$ and radii $a$ and $\\dfrac a2$, at depths $h_1$ and $h_2$ below the water surface. The ratio $h_1/h_2$ is",
+      "image": "images/physics/vi-q02.png",
+      "options": [
+        {
+          "text": "$\\dfrac12$"
+        },
+        {
+          "text": "$\\dfrac14$"
+        },
+        {
+          "text": "$\\dfrac18$"
+        },
+        {
+          "text": "$\\dfrac1{16}$"
+        },
+        {
+          "text": "$\\dfrac1{32}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$h\\propto l/r^4$."
+    },
+    {
+      "id": "physics-vi-q03",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1994,
+      "subtopic": "Viscosity",
+      "question": "An air bubble released from the bed of a deep sea moves upwards. Which graph best shows its speed $v$ against time $t$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/vi-q03-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/vi-q03-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/vi-q03-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/vi-q03-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/vi-q03-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The bubble expands as it rises, so its terminal speed keeps increasing."
+    },
+    {
+      "id": "physics-vi-q04",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1995,
+      "subtopic": "Viscosity",
+      "question": "Which statement about the rate of steady flow of a viscous liquid through a narrow tube is NOT correct?",
+      "options": [
+        {
+          "text": "It is directly proportional to the pressure difference between the ends."
+        },
+        {
+          "text": "It is directly proportional to the fourth power of the diameter."
+        },
+        {
+          "text": "It is inversely proportional to the coefficient of viscosity."
+        },
+        {
+          "text": "It is inversely proportional to the length of the tube."
+        },
+        {
+          "text": "It is independent of the pressure gradient along the tube."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Poiseuille: $Q=\\dfrac{\\pi r^4\\Delta P}{8\\eta l}$."
+    },
+    {
+      "id": "physics-vi-q05",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1996,
+      "subtopic": "Viscosity",
+      "question": "A sphere of radius $a$ has terminal velocity $v_0$ when falling in a fluid of viscosity $\\eta_1$ and density $d_1$. It has the same terminal speed when rising in a fluid of viscosity $\\eta_2$ and density $d_2$. Then $(d_2-d_1)$ is proportional to",
+      "options": [
+        {
+          "text": "$\\dfrac{(\\eta_2+\\eta_1)v_0}{a^2}$"
+        },
+        {
+          "text": "$\\dfrac{(\\eta_2-\\eta_1)v_0}{a^2}$"
+        },
+        {
+          "text": "$\\dfrac{(\\eta_2+\\eta_1)v_0}{a^3}$"
+        },
+        {
+          "text": "$\\dfrac{(\\eta_2-\\eta_1)v_0}{a^3}$"
+        },
+        {
+          "text": "$\\dfrac{(\\eta_2-\\eta_1)a^2}{v_0}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Add the force equations for the two motions."
+    },
+    {
+      "id": "physics-vi-q06",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1997,
+      "subtopic": "Viscosity",
+      "question": "A tank has a horizontal narrow tube at the bottom. Water must be supplied at rate $Q$ to keep the level at height $h$. To keep it at $2h$, the supply rate should be",
+      "image": "images/physics/vi-q06.png",
+      "options": [
+        {
+          "text": "$Q/2$"
+        },
+        {
+          "text": "$Q$"
+        },
+        {
+          "text": "$2Q$"
+        },
+        {
+          "text": "$3Q$"
+        },
+        {
+          "text": "$4Q$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Flow rate is proportional to the pressure head."
+    },
+    {
+      "id": "physics-vi-q07",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1998,
+      "subtopic": "Viscosity",
+      "question": "Two small metal spheres of equal radius and densities $\\rho_1$, $\\rho_2$ are released in a tall vessel of liquid of density $\\rho$. Their terminal velocities are $v_1$, $v_2$. Then $v_1/v_2$ equals",
+      "options": [
+        {
+          "text": "$1$"
+        },
+        {
+          "text": "$\\dfrac{\\rho_1}{\\rho_2}$"
+        },
+        {
+          "text": "$\\dfrac{\\rho_2}{\\rho_1}$"
+        },
+        {
+          "text": "$\\dfrac{\\rho_1-\\rho}{\\rho_2-\\rho}$"
+        },
+        {
+          "text": "$\\dfrac{\\rho_1+\\rho}{\\rho_2+\\rho}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$v\\propto(\\rho_s-\\rho)$."
+    },
+    {
+      "id": "physics-vi-q08",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 1999,
+      "subtopic": "Viscosity",
+      "question": "A liquid flows through two separate capillary tubes under the same pressure difference. Their internal diameters are in the ratio 2:1 and lengths 1:2. The ratio of the flow rates is",
+      "options": [
+        {
+          "text": "32 : 1"
+        },
+        {
+          "text": "16 : 1"
+        },
+        {
+          "text": "8 : 1"
+        },
+        {
+          "text": "4 : 1"
+        },
+        {
+          "text": "2 : 1"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$Q\\propto d^4/l=16\\times2$."
+    },
+    {
+      "id": "physics-vi-q09",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2000,
+      "subtopic": "Viscosity",
+      "question": "A viscous liquid flows through a narrow tube.\n(A) The speed is maximum along the axis of the tube.\n(B) The rate of flow is proportional to the internal cross-sectional area.\n(C) The rate of flow does not depend on the temperature of the liquid.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$Q\\propto r^4$, and viscosity depends on temperature."
+    },
+    {
+      "id": "physics-vi-q10",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2001,
+      "subtopic": "Viscosity",
+      "question": "The viscous force on a sphere moving in a fluid is\n(A) directly proportional to its velocity.\n(B) directly proportional to its mass.\n(C) inversely proportional to its radius.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (B)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Stokes: $F=6\\pi\\eta rv$."
+    },
+    {
+      "id": "physics-vi-q11",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2002,
+      "subtopic": "Viscosity",
+      "question": "Bodies A (mass $m$) and B (mass $2m$) of the same volume are released from rest at the surface of a deep pond. Which graph best shows their speeds until they reach the bottom?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/vi-q11-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/vi-q11-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/vi-q11-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/vi-q11-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/vi-q11-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "For equal spheres, B has the larger initial acceleration and terminal speed, and takes longer to approach it. (The printed answer key says “All”.)"
+    },
+    {
+      "id": "physics-vi-q12",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2003,
+      "subtopic": "Viscosity",
+      "question": "A small raindrop is released from a cloud at height $H$. Which graph best shows its speed $v$ against height $h$ above the ground?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/vi-q12-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/vi-q12-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/vi-q12-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/vi-q12-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/vi-q12-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$v=0$ at $h=H$ and soon reaches a constant terminal value as $h$ decreases."
+    },
+    {
+      "id": "physics-vi-q13",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2004,
+      "subtopic": "Viscosity",
+      "question": "Two spheres of radius $a$ and masses $m_1>m_2$ fall at terminal velocity in a liquid of viscosity $\\eta$, with $m_1$ above $m_2$. Their separation $x$ is",
+      "image": "images/physics/vi-q13.png",
+      "options": [
+        {
+          "text": "increasing at a rate of $\\dfrac{m_1m_2}{6\\pi a\\eta}g$"
+        },
+        {
+          "text": "decreasing at a rate of $\\dfrac{6\\pi a\\eta}{m_1-m_2}g$"
+        },
+        {
+          "text": "increasing at a rate of $\\dfrac{m_1-m_2}{6\\pi a\\eta}g$"
+        },
+        {
+          "text": "decreasing at a rate of $\\dfrac{m_1+m_2}{6\\pi a\\eta}g$"
+        },
+        {
+          "text": "decreasing at a rate of $\\dfrac{m_1-m_2}{6\\pi a\\eta}g$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The heavier upper sphere is faster; upthrust cancels in the difference."
+    },
+    {
+      "id": "physics-vi-q14",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2005,
+      "subtopic": "Viscosity",
+      "question": "A small ball starting from rest rises through a viscous liquid and reaches terminal velocity.\n(A) The upthrust on the ball is greater than its weight.\n(B) At the initial moment the viscous force is zero.\n(C) The acceleration stays constant until terminal velocity is reached.\nWhich of these statements is/are true?",
+      "options": [
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "The acceleration falls as viscous drag grows."
+    },
+    {
+      "id": "physics-vi-q15",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2006,
+      "subtopic": "Viscosity",
+      "question": "Two small plastic spheres of the same material and external radius, A hollow and B solid, are released from a tall building. Both reach terminal velocity before hitting the ground. When they reach the ground",
+      "options": [
+        {
+          "text": "the speed of A is greater than that of B"
+        },
+        {
+          "text": "the viscous force on A is less than that on B"
+        },
+        {
+          "text": "the viscous force on B is less than that on A"
+        },
+        {
+          "text": "A has taken a shorter time than B"
+        },
+        {
+          "text": "both have the same speed"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "At terminal velocity drag balances weight minus upthrust, which is smaller for A."
+    },
+    {
+      "id": "physics-vi-q16",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2007,
+      "subtopic": "Viscosity",
+      "question": "A tiny sphere with charge $+q$ starts falling through air at $t=0$. After it reaches terminal velocity, a constant upward electric field $E$ is applied. A short time after the sphere reverses direction, the field is removed. Which graph best shows velocity $v$ against $t$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/vi-q16-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/vi-q16-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/vi-q16-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/vi-q16-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/vi-q16-opt5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The velocity rises to terminal, changes sign while the field acts, then returns to terminal."
+    },
+    {
+      "id": "physics-vi-q17",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2008,
+      "subtopic": "Viscosity",
+      "question": "Blood of viscosity $3.0\\times10^{-3}$ Pa s flows at $1.0\\times10^{-7}$ m$^3$ s$^{-1}$ through a vessel of length 0.1 m and radius $1\\times10^{-3}$ m. Taking $\\pi=3$, the pressure difference between the ends is",
+      "options": [
+        {
+          "text": "80 Pa"
+        },
+        {
+          "text": "8 Pa"
+        },
+        {
+          "text": "0.8 Pa"
+        },
+        {
+          "text": "0.5 Pa"
+        },
+        {
+          "text": "0.1 Pa"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$\\Delta P=\\dfrac{8\\eta lQ}{\\pi r^4}=80$ Pa."
+    },
+    {
+      "id": "physics-vi-q18",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2009,
+      "subtopic": "Viscosity",
+      "question": "A metal sphere of mass 40 g is released in a viscous medium. When its velocity is 0.03 m s$^{-1}$ the viscous force is 0.1 N. Neglecting buoyancy, its terminal velocity is",
+      "options": [
+        {
+          "text": "0.06 m s$^{-1}$"
+        },
+        {
+          "text": "0.09 m s$^{-1}$"
+        },
+        {
+          "text": "0.12 m s$^{-1}$"
+        },
+        {
+          "text": "0.15 m s$^{-1}$"
+        },
+        {
+          "text": "0.18 m s$^{-1}$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Weight 0.4 N is four times 0.1 N, so the speed is four times 0.03."
+    },
+    {
+      "id": "physics-vi-q19",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2010,
+      "subtopic": "Viscosity",
+      "question": "A small sphere falls through two immiscible liquid columns. $\\eta_1$, $\\eta_2$ are their viscosities and $v_1$, $v_2$ the terminal velocities. Then",
+      "image": "images/physics/vi-q19.png",
+      "options": [
+        {
+          "text": "$\\eta_1v_1=\\eta_2v_2$"
+        },
+        {
+          "text": "$\\eta_1v_1>\\eta_2v_2$"
+        },
+        {
+          "text": "$\\eta_1v_1<\\eta_2v_2$"
+        },
+        {
+          "text": "$\\eta_1v_2>\\eta_2v_1$"
+        },
+        {
+          "text": "$\\eta_1v_2=\\eta_2v_1$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\eta v\\propto(\\rho_s-\\rho_{liquid})$, and the upper liquid is less dense."
+    },
+    {
+      "id": "physics-vi-q20",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2011,
+      "subtopic": "Viscosity",
+      "question": "How much more thumb pressure must a nurse apply with a needle of inside diameter 0.2 mm than with one of 0.4 mm, for the same length and volume flow rate?",
+      "options": [
+        {
+          "text": "2 times"
+        },
+        {
+          "text": "4 times"
+        },
+        {
+          "text": "8 times"
+        },
+        {
+          "text": "10 times"
+        },
+        {
+          "text": "16 times"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$\\Delta P\\propto1/d^4$."
+    },
+    {
+      "id": "physics-vi-q21",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2012,
+      "subtopic": "Viscosity",
+      "question": "A lead ball of radius $a$ is fired from a toy gun under water in a large pool. The densities of water and lead are $\\rho_w$ and $\\rho_{Pb}$, and the viscosity of water is $\\eta$. When the velocity components are $v_x$ and $v_y$, the magnitudes of the horizontal (X) and vertical (Y) acceleration components are",
+      "image": "images/physics/vi-q21.png",
+      "options": [
+        {
+          "text": "X: $\\dfrac{9\\eta v_x}{2a^2\\rho_{Pb}}$; Y: $\\left(1-\\dfrac{\\rho_w}{\\rho_{Pb}}\\right)g-\\dfrac{9\\eta v_y}{2a^2\\rho_{Pb}}$"
+        },
+        {
+          "text": "X: $0$; Y: $\\left(1-\\dfrac{\\rho_w}{\\rho_{Pb}}\\right)g-\\dfrac{9\\eta v_y}{2a^2\\rho_{Pb}}$"
+        },
+        {
+          "text": "X: $\\dfrac{9\\eta v_x}{2a^2\\rho_{Pb}}$; Y: $\\left(1-\\dfrac{\\rho_w}{\\rho_{Pb}}\\right)g$"
+        },
+        {
+          "text": "X: $\\dfrac{9\\eta v_x}{2a^2\\rho_{Pb}}$; Y: $g$"
+        },
+        {
+          "text": "X: $0$; Y: $\\left(1-\\dfrac{\\rho_w}{\\rho_{Pb}}\\right)g$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Stokes drag acts on both components; weight and upthrust act vertically."
+    },
+    {
+      "id": "physics-vi-q22",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2013,
+      "subtopic": "Viscosity",
+      "question": "A box rests on an oil layer of viscosity $\\eta$ and thickness $d$, with contact area $A$. The horizontal force $F$ needed to move it at constant velocity $v$ is",
+      "image": "images/physics/vi-q22.png",
+      "options": [
+        {
+          "text": "$F=\\dfrac{\\eta Ad}{v}$"
+        },
+        {
+          "text": "$F=\\dfrac{\\eta Av}{d}$"
+        },
+        {
+          "text": "$F=\\dfrac{\\eta v}{dA}$"
+        },
+        {
+          "text": "$F=6\\pi\\eta Avd$"
+        },
+        {
+          "text": "$F=6\\pi vA\\eta$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$F=\\eta A\\times$ velocity gradient."
+    },
+    {
+      "id": "physics-vi-q23",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2014,
+      "subtopic": "Viscosity",
+      "question": "A long horizontal rectangular tube 0.016 m high is filled with oil of viscosity 0.072 Pa s. The force needed to drag a very thin plate of area 0.4 m$^2$ at 0.02 m s$^{-1}$ along the middle plane is",
+      "image": "images/physics/vi-q23.png",
+      "options": [
+        {
+          "text": "$3.5\\pi\\times10^{-3}$ N"
+        },
+        {
+          "text": "$7.0\\pi\\times10^{-3}$ N"
+        },
+        {
+          "text": "$3.6\\times10^{-2}$ N"
+        },
+        {
+          "text": "$7.2\\times10^{-2}$ N"
+        },
+        {
+          "text": "$1.44\\times10^{-1}$ N"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Both faces feel drag: $F=2\\eta A v/0.008=0.144$ N."
+    },
+    {
+      "id": "physics-vi-q24",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2015,
+      "subtopic": "Viscosity",
+      "question": "Seven identical metal spheres (radius $R$, mass $m$) are packed in a hollow spherical container of mass $20m$ and radius $3R$, which is released at the surface of a deep sea. After it reaches terminal velocity $v_0$ it is opened and the spheres continue independently. Which graph best shows the velocity $v$ of a sphere against time $t$?",
+      "options": [
+        {
+          "text": "Figure 1",
+          "image": "images/physics/vi-q24-opt1.png"
+        },
+        {
+          "text": "Figure 2",
+          "image": "images/physics/vi-q24-opt2.png"
+        },
+        {
+          "text": "Figure 3",
+          "image": "images/physics/vi-q24-opt3.png"
+        },
+        {
+          "text": "Figure 4",
+          "image": "images/physics/vi-q24-opt4.png"
+        },
+        {
+          "text": "Figure 5",
+          "image": "images/physics/vi-q24-opt5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Total weight is $27mg$ and the container displaces 27 sphere volumes, so $18\\pi\\eta Rv_0=27\\times6\\pi\\eta Rv_s$, giving $v_s=v_0/9$. The sphere slows from $v_0$ to $v_0/9$."
+    },
+    {
+      "id": "physics-vi-q25",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2016,
+      "subtopic": "Viscosity",
+      "question": "Wind blowing over a still lake moves a bunch of floating water hyacinth with velocity $v$.\n(A) The magnitude of $v$ depends on the rate of momentum transfer from air molecules to the bunch.\n(B) The magnitude of $v$ depends on the viscosity of water.\n(C) The magnitude of $v$ depends on the mass of the bunch.\nWhich of these statements is/are true?",
+      "image": "images/physics/vi-q25.png",
+      "options": [
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Wind force and water drag set the speed; the mass affects how deep the roots and body sit."
+    },
+    {
+      "id": "physics-vi-q26",
+      "subject": "Physics",
+      "lesson": "Properties of Matter",
+      "year": 2016,
+      "subtopic": "Viscosity",
+      "question": "Two narrow tubes of equal length but different radii are joined end to end and water flows through them. $v_1$, $v_2$ are the average velocities and $\\Delta P_1$, $\\Delta P_2$ the pressure differences across the tubes. Then $\\Delta P_1/\\Delta P_2$ equals",
+      "image": "images/physics/vi-q26.png",
+      "options": [
+        {
+          "text": "$\\left(\\dfrac{v_1}{v_2}\\right)^{1/4}$"
+        },
+        {
+          "text": "$\\dfrac{v_1}{v_2}$"
+        },
+        {
+          "text": "$\\left(\\dfrac{v_1}{v_2}\\right)^2$"
+        },
+        {
+          "text": "$\\left(\\dfrac{v_1}{v_2}\\right)^3$"
+        },
+        {
+          "text": "$\\left(\\dfrac{v_1}{v_2}\\right)^4$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\Delta P\\propto1/r^4$ and $v\\propto1/r^2$."
+    }
+  ]
+}
