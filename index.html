@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <!-- temporary favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172b4d'/%3E%3Cpath d='M16 18h24a4 4 0 0 1 4 4v24H20a4 4 0 0 1-4-4V18z' fill='%233978c9'/%3E%3Cpath d='M22 26h16M22 34h12' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Paper Practice Quiz</title>
@@ -31,32 +33,45 @@ button.secondary{background:#e9eff8;color:#23436d}button:disabled{opacity:.45;cu
 .topline{display:flex;justify-content:space-between;gap:10px;align-items:center}.progress{height:7px;background:#e8edf4;border-radius:8px;overflow:hidden;margin:12px 0 18px}.progress span{display:block;height:100%;background:#3978c9}
 .status{font-size:.82rem;color:#64748b}.empty{padding:40px 10px;text-align:center}.footer{max-width:1100px;margin:0 auto;padding:0 18px 28px;color:#6b7890;font-size:.82rem}
 @media(max-width:760px){main{grid-template-columns:1fr}.panel{order:0}.quiz{order:1}}
+details.advanced{margin-top:14px;border-top:1px solid #e1e7f0;padding-top:12px}
+details.advanced summary{cursor:pointer;font-size:.86rem;font-weight:650;color:#23436d;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.advanced summary::-webkit-details-marker{display:none}
+details.advanced summary::after{content:"+";font-size:1rem;color:#64748b}
+details.advanced[open] summary::after{content:"−"}
 </style>
 </head>
 <body>
 <header><h1>Paper Practice Quiz</h1><p>Revise by subject, lesson, year and sub-topic.</p></header>
 <main>
 <aside class="panel">
+ <details class="advanced">
+  <summary>Timer, API &amp; files</summary>
   <div class="field">
-  <label for="localFiles">Load JSON files manually (no server needed)</label>
-  <input type="file" id="localFiles" accept=".json" multiple style="width:100%;font-size:0.85rem;">
-</div>
+    <label for="minsPerQuestion">Minutes per question (total quiz)</label>
+    <input type="number" id="minsPerQuestion" value="2.4" min="0.1" step="0.1" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px">
+  </div>
   <div class="field">
-  <label for="minsPerQuestion">Minutes per question</label>
-  <input type="number" id="minsPerQuestion" value="2.4" min="0.1" step="0.1" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;">
-  <span class="muted" style="font-size:0.75rem;">Total time = this × number of questions.</span>
-</div>
-
-<div class="field">
-  <label for="geminiKey">Gemini API Key (for written answers)</label>
-  <input type="password" id="geminiKey" placeholder="Paste your API key" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;">
-  <span class="muted" style="font-size:0.75rem;">Stored only in your browser.</span>
-</div>
+    <label for="geminiKey">Gemini API key (BYOK)</label>
+    <input type="password" id="geminiKey" placeholder="Paste API key" style="width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px">
+  </div>
+  <div class="field">
+    <label for="localFiles">Load JSON files (no server)</label>
+    <input type="file" id="localFiles" accept=".json" multiple style="width:100%;font-size:.85rem">
+  </div>
+</details>
 <h2>Choose your practice</h2>
 <div class="field"><label for="subject">Subject</label><select id="subject"><option value="">All subjects</option></select></div>
 <div class="field"><label for="lesson">Lesson</label><select id="lesson"><option value="">All lessons</option></select></div>
 <div class="field"><label for="year">Year</label><select id="year"><option value="">All years</option></select></div>
 <div class="field"><label for="subtopic">Sub-topic</label><select id="subtopic"><option value="">All sub-topics</option></select></div>
+<div class="field">
+  <label for="qType">Question type</label>
+  <select id="qType">
+    <option value="">All types</option>
+    <option value="mcq">Multiple choice</option>
+    <option value="written">Written answer</option>
+  </select>
+</div>
 <div class="field"><label for="mode">Question order</label><select id="mode"><option value="sequential">In file order</option><option value="random">Random order</option></select></div>
 <div class="actions"><button id="start">Start quiz</button><button class="secondary" id="resetFilters">Clear</button></div>
 <p class="muted" id="available">Loading question files…</p>
@@ -76,16 +91,23 @@ function fillSelect(id, values, first) {
   values.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o)});
   if(values.includes(old)) el.value=old;
 }
-function refreshFilters(){
-  const s=$('subject').value, l=$('lesson').value, y=$('year').value;
-  const bySubject=allQuestions.filter(q=>!s||q.subject===s);
-  fillSelect('lesson',unique(bySubject.map(q=>q.lesson)),'All lessons');
-  const byLesson=bySubject.filter(q=>!l||q.lesson===l);
-  fillSelect('year',unique(byLesson.map(q=>q.year)),'All years');
-  const byYear=byLesson.filter(q=>!y||String(q.year)===y);
-  fillSelect('subtopic',unique(byYear.map(q=>q.subtopic)),'All sub-topics');
+function refreshFilters() {
+  const t = $('qType').value;
+  const byType = allQuestions.filter(q =>
+    !t || (t === 'written' ? isWrittenQuestion(q) : !isWrittenQuestion(q))
+  );
+  const s = $('subject').value;
+  fillSelect('subject', unique(byType.map(q => q.subject)), 'All subjects');
+  const bySubject = byType.filter(q => !s || q.subject === s);
+  const l = $('lesson').value;
+  fillSelect('lesson', unique(bySubject.map(q => q.lesson)), 'All lessons');
+  const byLesson = bySubject.filter(q => !l || q.lesson === l);
+  const y = $('year').value;
+  fillSelect('year', unique(byLesson.map(q => q.year)), 'All years');
+  const byYear = byLesson.filter(q => !y || String(q.year) === y);
+  fillSelect('subtopic', unique(byYear.map(q => q.subtopic)), 'All sub-topics');
 }
-['subject','lesson','year'].forEach(id=>$(id).addEventListener('change',refreshFilters));
+['qType', 'subject', 'lesson', 'year'].forEach(id => $(id).addEventListener('change', refreshFilters));
 function toImageSrc(path) {
   if (!path) return '';
   const clean = String(path).trim().replace(/^\/+/, '');
@@ -141,6 +163,43 @@ if (savedMins !== null) $('minsPerQuestion').value = savedMins;
 $('minsPerQuestion').addEventListener('input', e => {
   localStorage.setItem('mins_per_question', e.target.value);
 });
+let timerId = null, secondsLeft = 0;
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function stopTimer() {
+  if (timerId) {
+    clearInterval(timerId);
+    timerId = null;
+  }
+}
+
+function startTimer(totalSeconds) {
+  stopTimer();
+  secondsLeft = totalSeconds;
+  const paint = () => {
+    const el = $('timer');
+    if (!el) return;
+    el.textContent = `Time left: ${formatTime(secondsLeft)}`;
+    el.classList.toggle('low', secondsLeft <= 60);
+  };
+  paint();
+  timerId = setInterval(() => {
+    secondsLeft--;
+    if (secondsLeft <= 0) {
+      secondsLeft = 0;
+      stopTimer();
+      index = active.length;
+      render(true);
+      return;
+    }
+    paint();
+  }, 1000);
+}
 
 function startQuiz() {
   active = allQuestions.filter(q =>
@@ -150,6 +209,14 @@ function startQuiz() {
     (! $('subtopic').value || q.subtopic === $('subtopic').value)
   );
   if ($('mode').value === 'random') shuffle(active);
+  const t = $('qType').value;
+active = allQuestions.filter(q =>
+  (!t || (t === 'written' ? isWrittenQuestion(q) : !isWrittenQuestion(q))) &&
+  (!$('subject').value || q.subject === $('subject').value) &&
+  (!$('lesson').value || q.lesson === $('lesson').value) &&
+  (!$('year').value || String(q.year) === $('year').value) &&
+  (!$('subtopic').value || q.subtopic === $('subtopic').value)
+);
   index = 0;
   score = 0;
   answered = false;
@@ -193,7 +260,10 @@ function checkAnswer(){
  if(window.MathJax?.typesetPromise)MathJax.typesetPromise([fb]);
 }
 $('start').onclick=startQuiz;
-$('resetFilters').onclick=()=>{['subject','lesson','year','subtopic'].forEach(id=>$(id).value='');refreshFilters()};
+$('resetFilters').onclick = () => {
+  ['qType', 'subject', 'lesson', 'year', 'subtopic'].forEach(id => $(id).value = '');
+  refreshFilters();
+};
 loadQuestions();
 $('localFiles').addEventListener('change', async e => {
   const files = [...e.target.files];
@@ -220,5 +290,14 @@ $('localFiles').addEventListener('change', async e => {
     $('available').textContent = 'Error reading JSON file(s): ' + err.message;
   }
 });
+const adv = document.querySelector('details.advanced');
+if (adv) {
+  adv.open = localStorage.getItem('advanced_open') === '1';
+  adv.addEventListener('toggle', () => localStorage.setItem('advanced_open', adv.open ? '1' : '0'));
+}
+function isWrittenQuestion(q) {
+  const opts = q.options || [];
+  return q.type === 'written' || opts.length === 0;
+}
 </script>
 </body></html>
