@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Past Paper MCQ Presets — Paper Practice Quiz</title>
+<meta name="description" content="Browse auto-generated past paper MCQ practice sets by year, subject, lesson, and sub-topic. Launch timed quizzes with instant explanations and optional Gemini-graded written answers.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="./presets.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Past Paper MCQ Presets — Paper Practice Quiz">
+<meta property="og:description" content="Auto-generated past paper MCQ boxes by year, subject, lesson, and sub-topic.">
+<meta property="og:url" content="./presets.html">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Past Paper MCQ Presets — Paper Practice Quiz">
+<meta name="twitter:description" content="Auto-generated past paper MCQ boxes by year, subject, lesson, and sub-topic.">
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Past Paper MCQ Presets",
+  "description": "Auto-generated past paper multiple-choice practice sets organized by year, subject, lesson, and sub-topic.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Paper Practice Quiz"
+  }
+}
+</script>
+
+<link id="favicon" rel="icon" type="image/svg+xml">
+<script>
+(() => {
+  const glyphs = ['Q', 'π', '∑', '⚡', '📘', '✓'];
+  const colors = ['#172b4d', '#2459a6', '#278653', '#8a4b08', '#5b3c88'];
+  const g = glyphs[Math.floor(Math.random() * glyphs.length)];
+  const bg = colors[Math.floor(Math.random() * colors.length)];
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='${bg}'/><text x='32' y='43' font-size='34' text-anchor='middle' fill='#fff' font-family='sans-serif'>${g}</text></svg>`;
+  document.getElementById('favicon').href = 'data:image/svg+xml,' + encodeURIComponent(svg);
+})();
+</script>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#182235;background:#f3f6fb}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#172b4d;color:#fff;padding:22px max(20px,calc((100vw - 1100px)/2))}
+header h1{margin:0;font-size:1.45rem}
+header p{margin:5px 0 0;color:#d7e2f4}
+.nav{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+.nav a{color:#fff;text-decoration:none;font-size:.86rem;font-weight:600;padding:6px 12px;border-radius:8px;background:#274473}
+.nav a:hover{background:#345996}
+main{max-width:1100px;margin:24px auto;padding:0 18px}
+.panel{background:#fff;border:1px solid #e1e7f0;border-radius:14px;padding:18px;box-shadow:0 4px 16px #1a31500a}
+.toolbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
+.field label{display:block;font-size:.8rem;font-weight:650;color:#43516a;margin-bottom:5px}
+select,input[type=number],input[type=file],button{font:inherit}
+select,input[type=number]{width:100%;padding:9px;border:1px solid #ccd5e2;border-radius:8px;background:#fff}
+button{border:0;border-radius:9px;padding:9px 14px;background:#2459a6;color:#fff;font-weight:650;cursor:pointer}
+button.secondary{background:#e9eff8;color:#23436d}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.status{font-size:.85rem;color:#64748b}
+.preset-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:12px}
+.preset-card{display:flex;flex-direction:column;gap:5px;text-decoration:none;color:#182235;background:#f9fbfe;border:1px solid #dce3ed;border-radius:12px;padding:14px;transition:border-color .15s,background .15s}
+.preset-card:hover{border-color:#2459a6;background:#eff5ff}
+.preset-title{font-weight:700;font-size:.98rem;color:#172b4d}
+.preset-sub{font-size:.82rem;color:#43516a}
+.preset-meta{font-size:.76rem;color:#64748b;margin-top:auto}
+.muted{color:#66758c;font-size:.9rem}
+.footer{max-width:1100px;margin:18px auto 28px;padding:0 18px;color:#6b7890;font-size:.82rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Past Paper MCQ Presets</h1>
+  <p>Auto-generated practice boxes from your loaded question sets.</p>
+  <nav class="nav" aria-label="Primary">
+    <a href="./index.html">Open Quiz</a>
+    <a href="./presets.html">All Presets</a>
+  </nav>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="topline">
+      <h2 style="margin:0;font-size:1.08rem;">Filter presets</h2>
+      <span class="status" id="status">Loading question files…</span>
+    </div>
+
+    <div class="toolbar">
+      <div class="field">
+        <label for="groupBy">Group boxes by</label>
+        <select id="groupBy">
+          <option value="paper">Year + Subject (Paper)</option>
+          <option value="lesson">Year + Subject + Lesson</option>
+          <option value="subtopic">Year + Subject + Lesson + Sub-topic</option>
+          <option value="file">Source JSON file</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="subjectFilter">Subject</label>
+        <select id="subjectFilter"><option value="">All subjects</option></select>
+      </div>
+      <div class="field">
+        <label for="yearFilter">Year</label>
+        <select id="yearFilter"><option value="">All years</option></select>
+      </div>
+      <div class="field">
+        <label for="mins">Minutes / question</label>
+        <input type="number" id="mins" value="2.4" min="0.1" step="0.1">
+      </div>
+      <div class="field">
+        <label for="localFiles">Load JSON (no server)</label>
+        <input type="file" id="localFiles" accept=".json" multiple style="width:100%;font-size:.82rem">
+      </div>
+      <div class="field">
+        <button type="button" class="secondary" id="clearBtn">Reset</button>
+      </div>
+    </div>
+
+    <div id="presetGrid" class="preset-grid"></div>
+  </section>
+
+  <!-- SEO_PRESETS_START -->
+  <!-- SEO_PRESETS_END -->
+</main>
+
+<div class="footer">
+  Tip: replace <code>./presets.html</code> and <code>./index.html</code> canonical/OG URLs with your full GitHub Pages URL before publishing.
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let allQuestions = [];
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[c]));
+
+const isWritten = q => q.type === 'written' || !Array.isArray(q.options) || q.options.length === 0;
+const unique = arr => [...new Set(arr.filter(v => v !== undefined && v !== null && String(v).trim() !== '').map(String))]
+  .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+
+function titleFromFilename(file) {
+  return String(file || '')
+    .replace(/\.json$/i, '')
+    .replace(/[-_]+/g, ' ')
+    .replace(/\b\w/g, c => c.toUpperCase());
+}
+
+function fillSelect(id, values, first) {
+  const el = $(id), prev = el.value;
+  el.innerHTML = '';
+  const opt = document.createElement('option');
+  opt.value = '';
+  opt.textContent = first;
+  el.append(opt);
+  values.forEach(v => {
+    const o = document.createElement('option');
+    o.value = v;
+    o.textContent = v;
+    el.append(o);
+  });
+  if (values.includes(prev)) el.value = prev;
+}
+
+function normalizeList(list, file = '') {
+  return (Array.isArray(list) ? list : [])
+    .filter(q => !isWritten(q))
+    .map(q => ({
+      ...q,
+      _file: file,
+      subject: q.subject || (file ? titleFromFilename(file) : 'General')
+    }));
+}
+
+function renderPresets() {
+  const grid = $('presetGrid');
+  const groupBy = $('groupBy').value;
+  const subj = $('subjectFilter').value;
+  const yr = $('yearFilter').value;
+  const minsRaw = parseFloat($('mins').value);
+  const mins = Number.isFinite(minsRaw) && minsRaw > 0 ? minsRaw : 2.4;
+  localStorage.setItem('mins_per_question', String(mins));
+
+  const filtered = allQuestions.filter(q =>
+    (!subj || String(q.subject) === subj) &&
+    (!yr || String(q.year) === yr)
+  );
+
+  const map = new Map();
+  for (const q of filtered) {
+    const year = String(q.year ?? 'Unknown');
+    const subject = String(q.subject ?? 'General');
+    const lesson = String(q.lesson ?? '');
+    const subtopic = String(q.subtopic ?? '');
+    const file = String(q._file ?? '');
+
+    const key =
+      groupBy === 'file' ? `file::${file || subject}` :
+      groupBy === 'subtopic' ? [year, subject, lesson, subtopic].join('||') :
+      groupBy === 'lesson' ? [year, subject, lesson].join('||') :
+      [year, subject].join('||');
+
+    if (!map.has(key)) {
+      map.set(key, { year, subject, lesson, subtopic, file, count: 0 });
+    }
+    map.get(key).count++;
+  }
+
+  const cards = [...map.values()].sort((a, b) =>
+    b.year.localeCompare(a.year, undefined, { numeric: true }) ||
+    a.subject.localeCompare(b.subject) ||
+    a.lesson.localeCompare(b.lesson) ||
+    a.subtopic.localeCompare(b.subtopic)
+  );
+
+  $('status').textContent = `${cards.length} preset box(es) from ${filtered.length} MCQ(s).`;
+
+  if (!cards.length) {
+    grid.innerHTML = '<p class="muted">No matching MCQ presets found.</p>';
+    return;
+  }
+
+  grid.innerHTML = cards.map(c => {
+    const params = new URLSearchParams({
+      type: 'mcq',
+      mins: String(mins),
+      autostart: '1'
+    });
+
+    let title = `Do ${c.year} ${c.subject} MCQs`;
+    let detail = 'Full paper MCQs';
+
+    if (groupBy === 'file' && c.file) {
+      params.set('file', c.file);
+      title = `Do ${titleFromFilename(c.file)} MCQs`;
+      detail = `File: ${c.file}`;
+    } else {
+      if (c.year && c.year !== 'Unknown') params.set('year', c.year);
+      if (c.subject) params.set('subject', c.subject);
+      if ((groupBy === 'lesson' || groupBy === 'subtopic') && c.lesson) {
+        params.set('lesson', c.lesson);
+      }
+      if (groupBy === 'subtopic' && c.subtopic) {
+        params.set('subtopic', c.subtopic);
+      }
+      detail =
+        groupBy === 'subtopic' ? `${c.lesson || 'All lessons'} · ${c.subtopic || 'All sub-topics'}` :
+        groupBy === 'lesson' ? (c.lesson || 'All lessons') :
+        'Full paper MCQs';
+    }
+
+    return `
+      <a class="preset-card" href="./index.html?${params.toString()}">
+        <span class="preset-title">${esc(title)}</span>
+        <span class="preset-sub">${esc(detail)}</span>
+        <span class="preset-meta">${c.count} question(s) · ${Math.round(c.count * mins * 10) / 10} min total</span>
+      </a>
+    `;
+  }).join('');
+}
+
+async function loadFromManifest() {
+  try {
+    const manifest = await fetch('./questions/manifest.json').then(r => {
+      if (!r.ok) throw new Error('Could not read questions/manifest.json');
+      return r.json();
+    });
+    const files = Array.isArray(manifest) ? manifest : (manifest.files || []);
+    const loaded = await Promise.all(files.map(async file => {
+      const res = await fetch('./questions/' + encodeURIComponent(file));
+      if (!res.ok) throw new Error('Failed to load ' + file);
+      const data = await res.json();
+      return normalizeList(Array.isArray(data) ? data : (data.questions || []), file);
+    }));
+    allQuestions = loaded.flat();
+    fillSelect('subjectFilter', unique(allQuestions.map(q => q.subject)), 'All subjects');
+    fillSelect('yearFilter', unique(allQuestions.map(q => q.year)), 'All years');
+    renderPresets();
+  } catch (err) {
+    $('status').textContent = `${err.message}. Pick JSON files manually if running locally.`;
+    $('presetGrid').innerHTML = '<p class="muted">No manifest loaded yet.</p>';
+  }
+}
+
+$('localFiles').addEventListener('change', async e => {
+  const files = [...e.target.files];
+  if (!files.length) return;
+  try {
+    const loaded = await Promise.all(files.map(async f => {
+      const data = JSON.parse(await f.text());
+      return normalizeList(Array.isArray(data) ? data : (data.questions || []), f.name);
+    }));
+    allQuestions = loaded.flat();
+    fillSelect('subjectFilter', unique(allQuestions.map(q => q.subject)), 'All subjects');
+    fillSelect('yearFilter', unique(allQuestions.map(q => q.year)), 'All years');
+    renderPresets();
+  } catch (err) {
+    $('status').textContent = 'JSON error: ' + err.message;
+  }
+});
+
+const savedMins = localStorage.getItem('mins_per_question');
+if (savedMins) $('mins').value = savedMins;
+
+['groupBy', 'subjectFilter', 'yearFilter', 'mins'].forEach(id => {
+  $(id).addEventListener('change', renderPresets);
+  $(id).addEventListener('input', renderPresets);
+});
+
+$('clearBtn').addEventListener('click', () => {
+  $('subjectFilter').value = '';
+  $('yearFilter').value = '';
+  $('groupBy').value = 'paper';
+  renderPresets();
+});
+
+loadFromManifest();
+</script>
+</body>
+</html>
