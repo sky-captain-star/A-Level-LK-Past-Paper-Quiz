@@ -1,0 +1,646 @@
+{
+  "questions": [
+    {
+      "id": "physics-ef-s2-q01",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1991",
+      "subtopic": "Gauss Theorem",
+      "question": "In which of the figures (A) to (D) is the total electric flux leaving the closed surface S zero?",
+      "image": "images/electric_field/s2_q01.png",
+      "options": [
+        {
+          "text": "(A) and (B) only"
+        },
+        {
+          "text": "(C) and (D) only"
+        },
+        {
+          "text": "(B) and (D) only"
+        },
+        {
+          "text": "(B), (C) and (D) only"
+        },
+        {
+          "text": "All four"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "B, C and D enclose zero net charge; A encloses only $-q$."
+    },
+    {
+      "id": "physics-ef-s2-q02",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Gauss Theorem",
+      "question": "A conducting sphere with charge $+q$ and two uncharged conducting spheres A and B are in an earthed metal box, with no electrical contact. Which diagram correctly represents the electric field?",
+      "image": "images/electric_field/s2_q02.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Lines go from $+q$ to the walls and to the near sides of A and B, and leave their far sides for the earthed box."
+    },
+    {
+      "id": "physics-ef-s2-q03",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Gauss Theorem",
+      "question": "If the flux entering a closed surface is greater than the flux leaving it, then",
+      "options": [
+        {
+          "text": "there cannot be any charge inside"
+        },
+        {
+          "text": "there can be equal positive and negative charge inside"
+        },
+        {
+          "text": "there can be more negative than positive charge inside"
+        },
+        {
+          "text": "there can be only positive charge inside"
+        },
+        {
+          "text": "there can be only negative charge inside"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "A net inward flux means the net enclosed charge is negative."
+    },
+    {
+      "id": "physics-ef-s2-q04",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1993",
+      "subtopic": "Gauss Theorem",
+      "question": "$+$ and $-$ represent charges $+q$ and $-q$. The total outward flux is maximum for which of the closed surfaces $S_1$ to $S_5$?",
+      "image": "images/electric_field/s2_q04.png",
+      "options": [
+        {
+          "text": "$S_1$"
+        },
+        {
+          "text": "$S_2$"
+        },
+        {
+          "text": "$S_3$"
+        },
+        {
+          "text": "$S_4$"
+        },
+        {
+          "text": "$S_5$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$S_3$ encloses the largest net positive charge."
+    },
+    {
+      "id": "physics-ef-s2-q05",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Gauss Theorem",
+      "question": "A metal sphere is placed between two oppositely charged parallel plates. Which diagram best represents the field?",
+      "image": "images/electric_field/s2_q05.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Lines meet the conductor at right angles and none pass through it."
+    },
+    {
+      "id": "physics-ef-s2-q06",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Gauss Theorem",
+      "question": "Field lines in and around three regions A, B and C are shown. Which combination correctly describes the regions (A; B; C)?",
+      "image": "images/electric_field/s2_q06.png",
+      "options": [
+        {
+          "text": "Uncharged conductor; Charged conductor; Dielectric"
+        },
+        {
+          "text": "Free space with zero net charge; Dielectric; Charged conductor"
+        },
+        {
+          "text": "Dielectric; Free space with positive charge; Free space with zero net charge"
+        },
+        {
+          "text": "Free space with zero net charge; Dielectric; Uncharged conductor"
+        },
+        {
+          "text": "Uncharged conductor; Free space with negative charge; Dielectric"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "A: lines unaffected. B: lines crowd inside (dielectric). C: no field inside, equal flux in and out (uncharged conductor)."
+    },
+    {
+      "id": "physics-ef-s2-q07",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1998",
+      "subtopic": "Gauss Theorem",
+      "question": "A positively charged metal sphere A and an uncharged metal sphere B are close together. Which diagram correctly represents the field?",
+      "image": "images/electric_field/s2_q07.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lines leave A; some end on the near side of B (induced negative) and others leave its far side."
+    },
+    {
+      "id": "physics-ef-s2-q08",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1998",
+      "subtopic": "Gauss Theorem",
+      "question": "$S_1$ and $S_2$ are spherical surfaces of radii $2r$ and $r$. The ratio (net flux through $S_1$)/(net flux through $S_2$) is",
+      "image": "images/electric_field/s2_q08.png",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "16"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$S_1$ encloses $+2q$ and $S_2$ encloses $+q$."
+    },
+    {
+      "id": "physics-ef-s2-q09",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2000",
+      "subtopic": "Gauss Theorem",
+      "question": "A large thick conducting sheet carries surface charge density $\\sigma$ on each face. The field intensities in regions A, B and C are respectively",
+      "image": "images/electric_field/s2_q09.png",
+      "options": [
+        {
+          "text": "$\\frac{\\sigma}{2\\varepsilon_0},\\ \\frac{\\sigma}{\\varepsilon_0},\\ \\frac{\\sigma}{2\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\frac{\\sigma}{\\varepsilon_0},\\ 0,\\ \\frac{\\sigma}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\frac{2\\sigma}{\\varepsilon_0},\\ 0,\\ \\frac{2\\sigma}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$0,\\ \\frac{\\sigma}{2\\varepsilon_0},\\ 0$"
+        },
+        {
+          "text": "$\\frac{\\sigma}{2\\varepsilon_0},\\ 0,\\ \\frac{\\sigma}{2\\varepsilon_0}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each face gives $\\sigma/\\varepsilon_0$ outside; inside a conductor $E=0$."
+    },
+    {
+      "id": "physics-ef-s2-q10",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2000",
+      "subtopic": "Gauss Theorem",
+      "question": "A and B are identical uniformly charged non-conducting spheres with equal charges, far apart compared with their radius. Which graph best represents $E$ along $xy$ from $x$ to $y$?",
+      "image": "images/electric_field/s2_q10.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$E$ is zero at each centre and midway, and reverses direction past the midpoint."
+    },
+    {
+      "id": "physics-ef-s2-q11",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2001",
+      "subtopic": "Gauss Theorem",
+      "question": "$S_1,S_2,S_3,S_4$ are Gaussian surfaces near charges $+q$ and $-q$, with fluxes $\\phi_1$ to $\\phi_4$. Which is correct?",
+      "image": "images/electric_field/s2_q11.png",
+      "options": [
+        {
+          "text": "$\\phi_1=0,\\phi_2=0,\\phi_3=0,\\phi_4=0$"
+        },
+        {
+          "text": "$\\phi_1=0,\\phi_2>0,\\phi_3<0,\\phi_4=0$"
+        },
+        {
+          "text": "$\\phi_1>0,\\phi_2>0,\\phi_3<0,\\phi_4>0$"
+        },
+        {
+          "text": "$\\phi_1>0,\\phi_2>0,\\phi_3<0,\\phi_4=0$"
+        },
+        {
+          "text": "$\\phi_1<0,\\phi_2>0,\\phi_3<0,\\phi_4>0$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Flux depends only on the net enclosed charge."
+    },
+    {
+      "id": "physics-ef-s2-q12",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2002",
+      "subtopic": "Gauss Theorem",
+      "question": "Across which of the closed surfaces is the net electric flux positive?",
+      "image": "images/electric_field/s2_q12.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Only surface (5) encloses a net positive charge."
+    },
+    {
+      "id": "physics-ef-s2-q13",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2003",
+      "subtopic": "Gauss Theorem",
+      "question": "Three conducting spheres of radii $R_1<R_2<R_3$ each carry charge $Q$. The fields at A, B, C, each a distance $R$ from the centres, are $E_A,E_B,E_C$. Then",
+      "image": "images/electric_field/s2_q13.png",
+      "options": [
+        {
+          "text": "$E_A>E_B>E_C$"
+        },
+        {
+          "text": "$E_A=E_B=E_C$"
+        },
+        {
+          "text": "$E_A<E_B<E_C$"
+        },
+        {
+          "text": "$\\frac{E_A}{R_1}=\\frac{E_B}{R_2}=\\frac{E_C}{R_3}$"
+        },
+        {
+          "text": "$\\frac{E_A}{R_1^2}=\\frac{E_B}{R_2^2}=\\frac{E_C}{R_3^2}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Outside each sphere $E=Q/4\\pi\\varepsilon_0R^2$."
+    },
+    {
+      "id": "physics-ef-s2-q14",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2003",
+      "subtopic": "Gauss Theorem",
+      "question": "The net flux through the closed surface S can be reversed by",
+      "image": "images/electric_field/s2_q14.png",
+      "options": [
+        {
+          "text": "changing the $+3q$ to $+4q$"
+        },
+        {
+          "text": "changing the $+4q$ to $+3q$"
+        },
+        {
+          "text": "changing the $-5q$ to $-7q$"
+        },
+        {
+          "text": "changing the $+3q$ to $+1q$"
+        },
+        {
+          "text": "changing the $+4q$ to $+1q$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Net charge changes from $+2q$ to $-q$."
+    },
+    {
+      "id": "physics-ef-s2-q15",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2004",
+      "subtopic": "Gauss Theorem",
+      "question": "For the charge distribution shown: (A) no field lines cross surface $S_1$; (B) the flux due to $+3q$ does not depend on the other charges; (C) the net flux through $S_2$ is not zero. Which are true?",
+      "image": "images/electric_field/s2_q15.png",
+      "options": [
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "All of (A), (B), (C)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Zero net flux through $S_1$ does not stop lines crossing it, so (A) is false."
+    },
+    {
+      "id": "physics-ef-s2-q16",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2006",
+      "subtopic": "Gauss Theorem",
+      "question": "$q$ is inside a Gaussian surface S with net flux $\\Phi$. (A) $\\Phi$ increases if the enclosed volume increases. (B) $\\Phi$ increases if $q$ moves closer to the surface. (C) $\\Phi$ is unchanged if the shape of S is changed. Which are true?",
+      "image": "images/electric_field/s2_q16.png",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (B)"
+        },
+        {
+          "text": "Only (C)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\Phi=q/\\varepsilon_0$."
+    },
+    {
+      "id": "physics-ef-s2-q17",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2008",
+      "subtopic": "Gauss Theorem",
+      "question": "A point charge $+Q$ is at a corner of a cube. The flux through the face ABCD is",
+      "image": "images/electric_field/s2_q17.png",
+      "options": [
+        {
+          "text": "$\\dfrac{Q}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{4\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{6\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{24\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{36\\varepsilon_0}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The flux $Q/8\\varepsilon_0$ into the cube is shared by the three far faces."
+    },
+    {
+      "id": "physics-ef-s2-q18",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2009",
+      "subtopic": "Gauss Theorem",
+      "question": "Eight charges $+q$ are at the vertices of a cube. The flux through face ABCD due to the charges is",
+      "image": "images/electric_field/s2_q18.png",
+      "options": [
+        {
+          "text": "$\\dfrac{q}{3\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{q}{4\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{q}{6\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{q}{24\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{q}{48\\varepsilon_0}$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The four charges off the face each give $q/24\\varepsilon_0$."
+    },
+    {
+      "id": "physics-ef-s2-q19",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2010",
+      "subtopic": "Gauss Theorem",
+      "question": "For the four point charges and Gaussian surface S: (A) net flux through S depends only on the fields of $q_1,q_2$; (B) the field at P depends only on $q_1,q_2$; (C) the field at P depends on the locations of all four charges. Which are true?",
+      "image": "images/electric_field/s2_q19.png",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "Only (A) and (C)"
+        },
+        {
+          "text": "All of (A), (B), (C)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Outside charges give no net flux but do contribute to the field at P."
+    },
+    {
+      "id": "physics-ef-s2-q20",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2012 N",
+      "subtopic": "Gauss Theorem",
+      "question": "A spherical Gaussian surface surrounds a point charge $q$. (A) The charge is tripled. (B) The radius is doubled. (C) The surface is changed to a cube. (D) The charge is moved elsewhere inside. The net flux is changed only in",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "A and B"
+        },
+        {
+          "text": "C and D"
+        },
+        {
+          "text": "A, B and D"
+        },
+        {
+          "text": "A, B, C and D"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Flux depends only on the enclosed charge."
+    },
+    {
+      "id": "physics-ef-s2-q21",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2013",
+      "subtopic": "Gauss Theorem",
+      "question": "Two large parallel non-conducting sheets each have surface charge density $+\\sigma$. The field intensity at P is",
+      "image": "images/electric_field/s2_q21.png",
+      "options": [
+        {
+          "text": "$\\dfrac{2\\sigma}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{\\sigma}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{\\sigma}{2\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{\\sigma}{4\\varepsilon_0}$"
+        },
+        {
+          "text": "$0$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\sigma/2\\varepsilon_0+\\sigma/2\\varepsilon_0=\\sigma/\\varepsilon_0$."
+    },
+    {
+      "id": "physics-ef-s2-q22",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2014",
+      "subtopic": "Gauss Theorem",
+      "question": "S encloses a metal sphere of charge $+q$, three n-type semiconductor pieces each with free-electron charge $-q$, and one p-type piece with hole charge $+q$. The total flux can be made zero by: (A) removing one n-type piece; (B) adding one more p-type piece of the same hole concentration; (C) bringing in a metal sphere of charge $-q$. Which work?",
+      "image": "images/electric_field/s2_q22.png",
+      "options": [
+        {
+          "text": "Only A"
+        },
+        {
+          "text": "Only C"
+        },
+        {
+          "text": "Only A and B"
+        },
+        {
+          "text": "Only B and C"
+        },
+        {
+          "text": "A, B and C"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Semiconductor pieces are electrically neutral, so only C changes the net charge to zero."
+    },
+    {
+      "id": "physics-ef-s2-q23",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2015",
+      "subtopic": "Gauss Theorem",
+      "question": "A charge $+q$ is inside a spherical Gaussian surface in three positions (A), (B), (C). $\\psi_L$ and $\\psi_R$ are the fluxes through the left and right hemispheres. Which row of the table is correct?",
+      "image": "images/electric_field/s2_q23.png",
+      "options": [
+        {
+          "text": "Row (1)"
+        },
+        {
+          "text": "Row (2)"
+        },
+        {
+          "text": "Row (3)"
+        },
+        {
+          "text": "Row (4)"
+        },
+        {
+          "text": "Row (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The hemisphere nearer the charge gets more than $q/2\\varepsilon_0$."
+    }
+  ]
+}

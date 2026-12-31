@@ -1,0 +1,502 @@
+{
+  "questions": [
+    {
+      "id": "physics-ef-s1-q01",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1991",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Two equal point charges $+q$ are placed on the x-axis a distance $d$ apart, the left one at $x=0$. Which graph best represents the variation of the electric field intensity $E$ with $x$?",
+      "image": "images/electric_field/s1_q01.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$E$ is very large next to each charge, is zero midway between them, and changes direction there. Beyond $d$ it falls off with distance."
+    },
+    {
+      "id": "physics-ef-s1-q02",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "A body is charged to $-32\\,C$. If the electronic charge is $-1.6\\times10^{-19}\\,C$, the number of excess electrons on the body is",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$10^{19}$"
+        },
+        {
+          "text": "$2\\times10^{19}$"
+        },
+        {
+          "text": "$10^{20}$"
+        },
+        {
+          "text": "$2\\times10^{20}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$n=32/(1.6\\times10^{-19})=2\\times10^{20}$."
+    },
+    {
+      "id": "physics-ef-s1-q03",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Two identical bodies of mass $m$, carrying opposite charges as shown, are released from rest a distance $R$ apart on the x-axis. Other influences are negligible. Which graph best represents the velocity $v$ of the bodies against their separation $r$?",
+      "image": "images/electric_field/s1_q03.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The bodies attract. Speed is zero at $r=R$ and rises ever faster as $r$ decreases."
+    },
+    {
+      "id": "physics-ef-s1-q04",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "In the previous question (two bodies of mass $m$), the minimum charge to be placed on each body to counterbalance their gravitational attraction is",
+      "options": [
+        {
+          "text": "$\\dfrac{Gm}{R}$"
+        },
+        {
+          "text": "$\\sqrt{Gm}$"
+        },
+        {
+          "text": "$m\\sqrt{\\pi G}$"
+        },
+        {
+          "text": "$2m\\sqrt{\\pi G\\varepsilon_0}$"
+        },
+        {
+          "text": "$2mR\\pi\\varepsilon_0$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$\\dfrac{q^2}{4\\pi\\varepsilon_0r^2}=\\dfrac{Gm^2}{r^2}\\Rightarrow q=2m\\sqrt{\\pi G\\varepsilon_0}$."
+    },
+    {
+      "id": "physics-ef-s1-q05",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1994",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Two small spheres of equal mass hang from identical light strings attached to a common point. One has charge $+Q$ and the other $+2Q$. If the string holding $Q$ makes angle $\\theta$ with the vertical, the angle the other string makes is",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$\\theta/4$"
+        },
+        {
+          "text": "$\\theta/2$"
+        },
+        {
+          "text": "$\\theta$"
+        },
+        {
+          "text": "$2\\theta$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The electric forces on the two spheres are equal and opposite, and the weights are equal, so the angles are equal."
+    },
+    {
+      "id": "physics-ef-s1-q06",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Charges $+q$, $+q$ and $-2q$ are at the corners of an equilateral triangle as shown. At which point on the line $XX'$ is the field intensity most likely to be zero?",
+      "image": "images/electric_field/s1_q06.png",
+      "options": [
+        {
+          "text": "P"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Only to the right of the $+q$ pair can their field oppose and cancel that of $-2q$."
+    },
+    {
+      "id": "physics-ef-s1-q07",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1999",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "A conducting sphere and a concentric conducting shell carry charges $+Q$ and $-Q$ as shown. Which graph best represents the field intensity $E$ against radial distance $r$ from the centre O?",
+      "image": "images/electric_field/s1_q07.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$E=0$ inside the sphere, $\\propto1/r^2$ for $a<r<b$, and $0$ in the shell and outside (net charge zero)."
+    },
+    {
+      "id": "physics-ef-s1-q08",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2002",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "A water molecule is placed in the electric field shown. Which orientation would it take to minimise its energy?",
+      "image": "images/electric_field/s1_q08.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The dipole moment (from O towards the H side) aligns with $E$, so both H atoms are above O."
+    },
+    {
+      "id": "physics-ef-s1-q09",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2006",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Identical conducting spheres $A$ and $B$ carry equal charges and are far apart compared with their size; the force between them is $F$. A third identical uncharged sphere touches $A$, then $B$, and is removed. The new force is",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$F/16$"
+        },
+        {
+          "text": "$F/4$"
+        },
+        {
+          "text": "$3F/8$"
+        },
+        {
+          "text": "$F/2$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$q_A=q/2$ and $q_B=3q/4$, so $F'=\\tfrac38F$."
+    },
+    {
+      "id": "physics-ef-s1-q10",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2007",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "A point charge $+Q$ is at the centre of a spherical conducting shell and a charge $-Q$ is given to the shell. Finally the shell will have",
+      "image": "images/electric_field/s1_q10.png",
+      "options": [
+        {
+          "text": "zero charge on the inner surface, $-q$ on the outer surface"
+        },
+        {
+          "text": "$-Q$ on the inner surface, $-q$ on the surface"
+        },
+        {
+          "text": "$-Q$ on the inner surface, $+Q$ on the outer surface"
+        },
+        {
+          "text": "$+Q$ on the inner surface, $-Q$ on the outer surface"
+        },
+        {
+          "text": "$-Q-\\frac{q}{2}$ on the inner surface, $+Q-\\frac{q}{2}$ on the outer surface"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is the printed key. Note: by Gauss's law the inner surface has $-Q$ and, with total shell charge $-Q$, the outer surface should have zero. The scanned options appear garbled, so please check this question."
+    },
+    {
+      "id": "physics-ef-s1-q11",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2007",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Point charges $+q_1$ and $-q_2$ are placed as shown. The resultant field intensity could be zero at a point",
+      "image": "images/electric_field/s1_q11.png",
+      "options": [
+        {
+          "text": "A, if $q_1=q_2$"
+        },
+        {
+          "text": "A, if $q_1>q_2$"
+        },
+        {
+          "text": "A, if $q_1<q_2$"
+        },
+        {
+          "text": "B, if $q_1=q_2$"
+        },
+        {
+          "text": "B, if $q_1>q_2$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The null point lies outside the charges, nearer the smaller one, so it is at A if $q_1>q_2$."
+    },
+    {
+      "id": "physics-ef-s1-q12",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2009",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Charge $+q$ is uniformly spread on a thin non-conducting ring of radius $R$, with $-Q$ at the centre. A small part carrying $\\Delta q$ is removed as shown. The force on $-Q$ is",
+      "image": "images/electric_field/s1_q12.png",
+      "options": [
+        {
+          "text": "zero"
+        },
+        {
+          "text": "$\\dfrac{Q(q-\\Delta q)}{4\\pi\\varepsilon_0R^2}$ along $+y$"
+        },
+        {
+          "text": "$\\dfrac{Q(q-\\Delta q)}{4\\pi\\varepsilon_0R^2}$ along $-y$"
+        },
+        {
+          "text": "$\\dfrac{Q\\,\\Delta q}{4\\pi\\varepsilon_0R^2}$ along $+y$"
+        },
+        {
+          "text": "$\\dfrac{Q\\,\\Delta q}{4\\pi\\varepsilon_0R^2}$ along $-y$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Treat the gap as a charge $-\\Delta q$ added to a full ring: $-Q$ is pulled towards the side opposite the gap ($+y$)."
+    },
+    {
+      "id": "physics-ef-s1-q13",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2009",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Three isolated systems A, B and C each have a point charge $+q$ and a conducting shell of charge $+Q$, as shown. If the forces between charge and shell are $F_A,F_B,F_C$, then",
+      "image": "images/electric_field/s1_q13.png",
+      "options": [
+        {
+          "text": "$F_A=0,\\ F_B>F_C$"
+        },
+        {
+          "text": "$F_A=0,\\ F_B=F_C$"
+        },
+        {
+          "text": "$F_A=0,\\ F_C>F_B$"
+        },
+        {
+          "text": "$F_A<F_B<F_C$"
+        },
+        {
+          "text": "$F_A=F_B=F_C$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The charge is inside shell A ($F_A=0$) and at the same distance outside B and C."
+    },
+    {
+      "id": "physics-ef-s1-q14",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2010",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "A small conducting sphere of mass $m$ and charge $+Q$ hangs on an insulating thread of length $l$ in a downward electric field $E$. The period $T$ of small oscillations is",
+      "options": [
+        {
+          "text": "$2\\pi\\sqrt{\\dfrac{l}{g}}$"
+        },
+        {
+          "text": "$2\\pi\\sqrt{\\dfrac{l}{g+E}}$"
+        },
+        {
+          "text": "$2\\pi\\sqrt{\\dfrac{l}{g+QE}}$"
+        },
+        {
+          "text": "$2\\pi\\sqrt{\\dfrac{l}{g-QE/m}}$"
+        },
+        {
+          "text": "$2\\pi\\sqrt{\\dfrac{l}{g+QE/m}}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Effective $g'=g+QE/m$."
+    },
+    {
+      "id": "physics-ef-s1-q15",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2011 N",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "A positive point charge moves along a straight path midway between two fixed equal negative charges. Which graph best represents the magnitude $F$ of the net force against $x$?",
+      "image": "images/electric_field/s1_q15.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$F=0$ at $x=0$, rises to a maximum on each side, then tends to zero."
+    },
+    {
+      "id": "physics-ef-s1-q16",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2012 N",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Which of the following statements about electric field lines is FALSE?",
+      "options": [
+        {
+          "text": "Field lines can be straight or curved"
+        },
+        {
+          "text": "Field lines can be parallel to one another"
+        },
+        {
+          "text": "Field lines can form closed loops"
+        },
+        {
+          "text": "Field lines begin on positive charges and end on negative charges"
+        },
+        {
+          "text": "Field lines never intersect one another"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Electrostatic field lines do not form closed loops. (The printed key lists both 3 and 4.)"
+    },
+    {
+      "id": "physics-ef-s1-q17",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2014",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Four charges $+q$ sit on four vertices of a regular pentagon; the centre-to-vertex distance is $a$. The field intensity at the centre O is",
+      "image": "images/electric_field/s1_q17.png",
+      "options": [
+        {
+          "text": "$\\dfrac{q}{4\\pi\\varepsilon_0a^2}$ along OE"
+        },
+        {
+          "text": "$\\dfrac{q}{4\\pi\\varepsilon_0a^2}$ along EO"
+        },
+        {
+          "text": "$\\dfrac{q}{\\pi\\varepsilon_0a^2}$ along OE"
+        },
+        {
+          "text": "$\\dfrac{q}{\\pi\\varepsilon_0a^2}$ along EO"
+        },
+        {
+          "text": "zero"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Five equal charges would give zero, so four give minus the field of the missing charge at E: towards E."
+    },
+    {
+      "id": "physics-ef-s1-q18",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2016",
+      "subtopic": "Electric Field Intensity and Coulomb's Law",
+      "question": "Charges $+q$ are at vertices B and C of an equilateral triangle of side $a$, and another $+q$ is at P as shown. The force on a unit positive charge at A is zero when AP equals",
+      "image": "images/electric_field/s1_q18.png",
+      "options": [
+        {
+          "text": "$\\sqrt2\\,a$"
+        },
+        {
+          "text": "$a/2$"
+        },
+        {
+          "text": "$\\dfrac{a}{\\sqrt{\\sqrt3}}$"
+        },
+        {
+          "text": "$a/4$"
+        },
+        {
+          "text": "$a$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\dfrac{q}{4\\pi\\varepsilon_0x^2}=\\dfrac{\\sqrt3\\,q}{4\\pi\\varepsilon_0a^2}\\Rightarrow x=a/\\sqrt{\\sqrt3}$."
+    }
+  ]
+}

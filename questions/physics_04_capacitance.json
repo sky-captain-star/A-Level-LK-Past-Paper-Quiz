@@ -1,0 +1,1166 @@
+{
+  "questions": [
+    {
+      "id": "physics-ef-s4-q01",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1991",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A potential difference of $300\\,V$ is applied across AB. The energy stored in the system is",
+      "image": "images/electric_field/s4_q01.png",
+      "options": [
+        {
+          "text": "$6\\times10^{-2}\\,J$"
+        },
+        {
+          "text": "$9\\times10^{-2}\\,J$"
+        },
+        {
+          "text": "$1.8\\times10^{-1}\\,J$"
+        },
+        {
+          "text": "$2.7\\times10^{-1}\\,J$"
+        },
+        {
+          "text": "$5.4\\times10^{-1}\\,J$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$U=\\tfrac12(6\\,\\mu F)(300)^2=0.27\\,J$."
+    },
+    {
+      "id": "physics-ef-s4-q02",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1991",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A spherical mercury droplet of radius $R$ has capacitance",
+      "options": [
+        {
+          "text": "$4\\pi\\varepsilon_0R$"
+        },
+        {
+          "text": "$4\\pi R$"
+        },
+        {
+          "text": "$1/R$"
+        },
+        {
+          "text": "$1/4\\pi R$"
+        },
+        {
+          "text": "$1/4\\pi\\varepsilon_0R$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$C=4\\pi\\varepsilon_0R$."
+    },
+    {
+      "id": "physics-ef-s4-q03",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Capacitors $2C$ and $C/2$ are charged to $2V$ and $V$, isolated, and connected in parallel as shown. The resulting potential difference is",
+      "image": "images/electric_field/s4_q03.png",
+      "options": [
+        {
+          "text": "$V$"
+        },
+        {
+          "text": "$\\tfrac32V$"
+        },
+        {
+          "text": "$\\tfrac95V$"
+        },
+        {
+          "text": "$2V$"
+        },
+        {
+          "text": "$\\tfrac52V$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$(4CV+\\tfrac12CV)/(\\tfrac52C)=\\tfrac95V$."
+    },
+    {
+      "id": "physics-ef-s4-q04",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A dielectric slab is inserted to fill a parallel plate capacitor while the battery stays connected. With $Q_0,V_0,E_0,U_0$ before and $Q,V,E,U$ after,",
+      "options": [
+        {
+          "text": "$Q=Q_0,V>V_0,E>E_0,U>U_0$"
+        },
+        {
+          "text": "$Q=Q_0,V=V_0,E<E_0,U<U_0$"
+        },
+        {
+          "text": "$Q>Q_0,V=V_0,E=E_0,U>U_0$"
+        },
+        {
+          "text": "$Q<Q_0,V<V_0,E=E_0,U>U_0$"
+        },
+        {
+          "text": "$Q>Q_0,V=V_0,E<E_0,U>U_0$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$V$ and $E=V/d$ are fixed while $C$ increases."
+    },
+    {
+      "id": "physics-ef-s4-q05",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1993",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "E is a cell with internal resistance and G a sensitive gold leaf electroscope. The capacitors are equal. Which is true about the deflection of G?",
+      "image": "images/electric_field/s4_q05.png",
+      "options": [
+        {
+          "text": "Non-zero, unchanged on opening or closing S"
+        },
+        {
+          "text": "Zero whether S is open or closed"
+        },
+        {
+          "text": "Non-zero when S is open, zero when closed"
+        },
+        {
+          "text": "Non-zero when S is open, reduces to a lower value when closed"
+        },
+        {
+          "text": "Zero when S is open, non-zero when closed"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Closing S draws current, so the terminal voltage falls."
+    },
+    {
+      "id": "physics-ef-s4-q06",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1994",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Which statement about the capacitance of a parallel plate capacitor is true?",
+      "options": [
+        {
+          "text": "It does not depend on the plate separation"
+        },
+        {
+          "text": "It decreases when a dielectric is inserted"
+        },
+        {
+          "text": "Its unit is $J\\,C^{-1}$"
+        },
+        {
+          "text": "It is independent of the charge"
+        },
+        {
+          "text": "It is the energy needed to move unit charge from one plate to the other"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$C=\\varepsilon A/d$."
+    },
+    {
+      "id": "physics-ef-s4-q07",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A battery is connected to three capacitors and a resistor as shown. If the voltage across the $2\\,\\mu F$ capacitor is $3\\,V$, the e.m.f. is",
+      "image": "images/electric_field/s4_q07.png",
+      "options": [
+        {
+          "text": "$11\\,V$"
+        },
+        {
+          "text": "$9\\,V$"
+        },
+        {
+          "text": "$6\\,V$"
+        },
+        {
+          "text": "$4.5\\,V$"
+        },
+        {
+          "text": "$3\\,V$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "No steady current, so the $3\\,\\mu F$ has $0\\,V$; the $1\\,\\mu F$ has $6\\,V$."
+    },
+    {
+      "id": "physics-ef-s4-q08",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Capacitors A ($1\\,\\mu F$) and B ($2\\,\\mu F$) are charged to $10\\,V$ and $5\\,V$ respectively. The oppositely charged plates are then connected as shown. The potential difference between X and Y is",
+      "image": "images/electric_field/s4_q08.png",
+      "options": [
+        {
+          "text": "$15\\,V$"
+        },
+        {
+          "text": "$\\tfrac{20}{3}\\,V$"
+        },
+        {
+          "text": "$5\\,V$"
+        },
+        {
+          "text": "$\\tfrac{10}{3}\\,V$"
+        },
+        {
+          "text": "$0$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Both carry $10\\,\\mu C$, which cancel. (The scan omits 'and 5 V'; it was restored to match the printed key.)"
+    },
+    {
+      "id": "physics-ef-s4-q09",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1996",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Which graph best represents the potential $V$ along OX for the charged parallel plate capacitor shown?",
+      "image": "images/electric_field/s4_q09.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$V$ falls linearly to zero at the earthed plate and stays zero."
+    },
+    {
+      "id": "physics-ef-s4-q10",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1996",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Metal spheres A and B of radii $a$ and $2a$ each carry $+Q$. If they are connected by a wire,",
+      "options": [
+        {
+          "text": "charge $+1/Q$ flows from A to B"
+        },
+        {
+          "text": "charge $+Q/3$ flows from B to A"
+        },
+        {
+          "text": "charge $+Q/3$ flows from A to B"
+        },
+        {
+          "text": "charge $+Q/2$ flows from B to A"
+        },
+        {
+          "text": "no charge flows"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Final charges are $2Q/3$ and $4Q/3$, so $Q/3$ flows from A to B. (The printed key says 1, which is wrong.)"
+    },
+    {
+      "id": "physics-ef-s4-q11",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1996",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Identical conducting spheres X and Y carry $+97e$ and $-100e$. After touching, the charge on Y is",
+      "options": [
+        {
+          "text": "$-1.5e$ or $0$"
+        },
+        {
+          "text": "$-1.5e$"
+        },
+        {
+          "text": "$-3e$ or $0$"
+        },
+        {
+          "text": "$-3e$"
+        },
+        {
+          "text": "$-1e$ or $-2e$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$-3e$ cannot split into half electrons."
+    },
+    {
+      "id": "physics-ef-s4-q12",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1996",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A charged capacitor is connected to a gold leaf electroscope. A dielectric slab is inserted from one side and removed from the other. Which graph best represents the deflection $\\theta$ against time?",
+      "image": "images/electric_field/s4_q12.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$V$ drops while the slab is inside, then recovers."
+    },
+    {
+      "id": "physics-ef-s4-q13",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1996",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A positively charged simple pendulum is between horizontal capacitor plates as shown. Which graph best represents $T^{-2}$ against the applied p.d. $V$?",
+      "image": "images/electric_field/s4_q13.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$T^{-2}\\propto g+qV/md$."
+    },
+    {
+      "id": "physics-ef-s4-q14",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1997",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "An isolated air capacitor charged to $V$ is filled with a medium of dielectric constant 2. The p.d. becomes",
+      "options": [
+        {
+          "text": "$V/2$"
+        },
+        {
+          "text": "$V/\\sqrt2$"
+        },
+        {
+          "text": "$V$"
+        },
+        {
+          "text": "$\\sqrt2V$"
+        },
+        {
+          "text": "$2V$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$Q$ is fixed and $C$ doubles."
+    },
+    {
+      "id": "physics-ef-s4-q15",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1997",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Capacitors of $1,2,3\\,\\mu F$ carry $2,6,6\\,\\mu C$. If the positive plates are joined together, the potentials (in volts) of A, B, C relative to the positive plates are",
+      "image": "images/electric_field/s4_q15.png",
+      "options": [
+        {
+          "text": "$-2,-3,-2$"
+        },
+        {
+          "text": "$2,3,2$"
+        },
+        {
+          "text": "$\\frac73,\\frac73,\\frac73$"
+        },
+        {
+          "text": "$-\\frac73,-\\frac73,-\\frac73$"
+        },
+        {
+          "text": "$\\frac{77}{3},\\frac{77}{3},\\frac{77}{3}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "No charge can flow, so each p.d. stays $Q/C$."
+    },
+    {
+      "id": "physics-ef-s4-q16",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1998",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Four identical capacitors have equivalent capacitance $0.1\\,\\mu F$ across PQ. If R and S are joined by a wire, it becomes",
+      "image": "images/electric_field/s4_q16.png",
+      "options": [
+        {
+          "text": "$0.05\\,\\mu F$"
+        },
+        {
+          "text": "$0.1\\,\\mu F$"
+        },
+        {
+          "text": "$0.2\\,\\mu F$"
+        },
+        {
+          "text": "$0.3\\,\\mu F$"
+        },
+        {
+          "text": "$0.4\\,\\mu F$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Two capacitors are shorted out, leaving two in series."
+    },
+    {
+      "id": "physics-ef-s4-q17",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1998",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A charge $q$ is given to the first of three identical insulated spheres. The first touches the second, the second touches the third, then the third touches the first. The final charges are",
+      "options": [
+        {
+          "text": "$\\frac q4,\\frac q4,\\frac q8$"
+        },
+        {
+          "text": "$\\frac{3q}8,\\frac q4,\\frac{3q}8$"
+        },
+        {
+          "text": "$\\frac q4,\\frac q2,\\frac q4$"
+        },
+        {
+          "text": "$\\frac q4,0,\\frac q2$"
+        },
+        {
+          "text": "$\\frac q8,\\frac{3q}4,\\frac q8$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Each contact shares the total charge equally."
+    },
+    {
+      "id": "physics-ef-s4-q18",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1999",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Spherical conductors of radii $R_1,R_2$, very far apart, are joined by a thin wire. The capacitance of the system is",
+      "options": [
+        {
+          "text": "$4\\pi\\varepsilon_0(R_1+R_2)$"
+        },
+        {
+          "text": "$4\\pi\\varepsilon_0\\frac{R_1R_2}{R_1+R_2}$"
+        },
+        {
+          "text": "$4\\pi\\varepsilon_0\\frac{R_1^2}{R_2}$"
+        },
+        {
+          "text": "$4\\pi\\varepsilon_0(R_1-R_2)$"
+        },
+        {
+          "text": "$\\frac{4\\pi\\varepsilon_0R_1R_2}{R_1-R_2}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "The capacitances add."
+    },
+    {
+      "id": "physics-ef-s4-q19",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2000",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A variable capacitor has parallel plates 0.5 cm apart with effective overlap area $15\\,cm^2$. With $\\varepsilon_0=9\\times10^{-12}\\,F\\,m^{-1}$, its capacitance is",
+      "image": "images/electric_field/s4_q19.png",
+      "options": [
+        {
+          "text": "$0.15\\,pF$"
+        },
+        {
+          "text": "$0.3\\,pF$"
+        },
+        {
+          "text": "$0.9\\,pF$"
+        },
+        {
+          "text": "$2.7\\,pF$"
+        },
+        {
+          "text": "$5.4\\,pF$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "One gap is $2.7\\,pF$. The printed key is $5.4\\,pF$ (two gaps), but the figure appears to show six gaps, giving $16.2\\,pF$, which is not listed. Please check this question."
+    },
+    {
+      "id": "physics-ef-s4-q20",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2000",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A small dielectric slab passes through an isolated charged parallel plate capacitor. Which graph best represents the p.d. $V$ against time?",
+      "image": "images/electric_field/s4_q20.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$C$ rises while the slab is inside, so $V$ dips and then recovers."
+    },
+    {
+      "id": "physics-ef-s4-q21",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2001",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "$n$ equally spaced sheets of area $A$, spacing $d$, are connected alternately. The capacitance is",
+      "image": "images/electric_field/s4_q21.png",
+      "options": [
+        {
+          "text": "$\\frac{\\varepsilon_0A}{(n-1)d}$"
+        },
+        {
+          "text": "$\\frac{2\\varepsilon_0A}{nd}$"
+        },
+        {
+          "text": "$(n-1)\\frac{\\varepsilon_0A}{d}$"
+        },
+        {
+          "text": "$\\frac{n\\varepsilon_0A}{d}$"
+        },
+        {
+          "text": "$\\frac{\\varepsilon_0A}{nd}$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are $n-1$ capacitors in parallel."
+    },
+    {
+      "id": "physics-ef-s4-q22",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2002",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Point P is kept at $1100\\,V$. The p.d. across AB is",
+      "image": "images/electric_field/s4_q22.png",
+      "options": [
+        {
+          "text": "$\\frac{1100}{6}\\,V$"
+        },
+        {
+          "text": "$200\\,V$"
+        },
+        {
+          "text": "$300\\,V$"
+        },
+        {
+          "text": "$\\frac{1100}{3}\\,V$"
+        },
+        {
+          "text": "$600\\,V$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$C_{eq}=\\tfrac6{11}\\,\\mu F$, $Q=600\\,\\mu C$, so $V_{AB}=600\\,V$."
+    },
+    {
+      "id": "physics-ef-s4-q23",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2003",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "In the circuit shown, the charges on the $1\\,\\mu F$ and $5\\,\\mu F$ capacitors are respectively",
+      "image": "images/electric_field/s4_q23.png",
+      "options": [
+        {
+          "text": "$15\\,\\mu C,75\\,\\mu C$"
+        },
+        {
+          "text": "$15\\,\\mu C,50\\,\\mu C$"
+        },
+        {
+          "text": "$5\\,\\mu C,25\\,\\mu C$"
+        },
+        {
+          "text": "$5\\,\\mu C,50\\,\\mu C$"
+        },
+        {
+          "text": "$5\\,\\mu C,10\\,\\mu C$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The p.d.s are $15\\,V$ and $10\\,V$."
+    },
+    {
+      "id": "physics-ef-s4-q24",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2004",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A thin metal plate PQ, of the same area as the plates, is inserted parallel to them in a capacitor of capacitance $C$. The new capacitance is",
+      "image": "images/electric_field/s4_q24.png",
+      "options": [
+        {
+          "text": "$C/4$"
+        },
+        {
+          "text": "$C/2$"
+        },
+        {
+          "text": "$C$"
+        },
+        {
+          "text": "$3C/2$"
+        },
+        {
+          "text": "$2C$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "A thin plate does not change the total gap."
+    },
+    {
+      "id": "physics-ef-s4-q25",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2004",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "The equivalent capacitance between A and B is",
+      "image": "images/electric_field/s4_q25.png",
+      "options": [
+        {
+          "text": "$8C$"
+        },
+        {
+          "text": "$2C$"
+        },
+        {
+          "text": "$\\frac73C$"
+        },
+        {
+          "text": "$\\frac32C$"
+        },
+        {
+          "text": "$\\frac47C$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The bridge capacitor carries no charge: $C$ in series with $\\tfrac43C$."
+    },
+    {
+      "id": "physics-ef-s4-q26",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2004",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A metal sphere of radius $r$ with charge $+q$ is wired to one of radius $2r$ with charge $+q$. The charge then on the sphere of radius $r$ is",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$+q/3$"
+        },
+        {
+          "text": "$+q/2$"
+        },
+        {
+          "text": "$+\\tfrac23q$"
+        },
+        {
+          "text": "$+\\tfrac32q$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$2q$ is shared in the ratio $1:2$."
+    },
+    {
+      "id": "physics-ef-s4-q27",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2005",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A parallel plate capacitor is connected to a battery. When the e.m.f. is doubled, the field between the plates",
+      "options": [
+        {
+          "text": "is unchanged"
+        },
+        {
+          "text": "is halved"
+        },
+        {
+          "text": "is doubled"
+        },
+        {
+          "text": "is quadrupled"
+        },
+        {
+          "text": "is tripled"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$E=V/d$."
+    },
+    {
+      "id": "physics-ef-s4-q28",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2005",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A $100\\,\\mu F$ capacitor in series with a $10\\,k\\Omega$ resistor is connected to a $5\\,V$ battery. The steady-state charge is",
+      "image": "images/electric_field/s4_q28.png",
+      "options": [
+        {
+          "text": "$5\\times10^{-5}\\,C$"
+        },
+        {
+          "text": "$5\\times10^{-4}\\,C$"
+        },
+        {
+          "text": "$5\\times10^{-3}\\,C$"
+        },
+        {
+          "text": "$5\\times10^{-2}\\,C$"
+        },
+        {
+          "text": "$5\\times10^{-1}\\,C$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$Q=CV=5\\times10^{-4}\\,C$."
+    },
+    {
+      "id": "physics-ef-s4-q29",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2006",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "The charges on capacitors A and B are respectively",
+      "image": "images/electric_field/s4_q29.png",
+      "options": [
+        {
+          "text": "$2\\,\\mu C,2\\,\\mu C$"
+        },
+        {
+          "text": "$1\\,\\mu C,2\\,\\mu C$"
+        },
+        {
+          "text": "$1\\,\\mu C,1\\,\\mu C$"
+        },
+        {
+          "text": "$0,2\\,\\mu C$"
+        },
+        {
+          "text": "$0,4\\,\\mu C$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "A has no p.d. across it; B has $2\\,V$."
+    },
+    {
+      "id": "physics-ef-s4-q30",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2006",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A dielectric sheet with manufacturing defects moves at constant velocity between two parallel plates. As section AB passes, which graph best represents the capacitance against time?",
+      "image": "images/electric_field/s4_q30.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Each notch reduces the dielectric between the plates, lowering $C$ for a while."
+    },
+    {
+      "id": "physics-ef-s4-q31",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2007",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A capacitor is made by rolling two metal foils ($1\\,m\\times10^{-2}\\,m$) alternately with two paper sheets of dielectric constant 4 and thickness $10^{-4}\\,m$. ($\\varepsilon_0=9\\times10^{-12}\\,F\\,m^{-1}$.) Its capacitance is",
+      "image": "images/electric_field/s4_q31.png",
+      "options": [
+        {
+          "text": "$3600\\,pF$"
+        },
+        {
+          "text": "$360\\,pF$"
+        },
+        {
+          "text": "$36\\,pF$"
+        },
+        {
+          "text": "$18\\,pF$"
+        },
+        {
+          "text": "$3.6\\,pF$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$k\\varepsilon_0A/d=3600\\,pF$ (printed key). Note: rolling uses both faces, which would give about $7200\\,pF$, not listed."
+    },
+    {
+      "id": "physics-ef-s4-q32",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2008",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Spherical drops of capacitance $C_1$ and $C_2$ coalesce into one spherical drop. Its capacitance is",
+      "options": [
+        {
+          "text": "$C_1+C_2$"
+        },
+        {
+          "text": "$\\frac{C_1C_2}{C_1+C_2}$"
+        },
+        {
+          "text": "$(C_1^3+C_2^3)^{1/3}$"
+        },
+        {
+          "text": "$(C_1^2+C_2^2)^{1/2}$"
+        },
+        {
+          "text": "$(C_1C_2)^{1/2}$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$C\\propto r$ and volumes add."
+    },
+    {
+      "id": "physics-ef-s4-q33",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2009",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "The magnitudes of charge on capacitors A and B are respectively",
+      "image": "images/electric_field/s4_q33.png",
+      "options": [
+        {
+          "text": "$0,0$"
+        },
+        {
+          "text": "$0,6\\,\\mu C$"
+        },
+        {
+          "text": "$4\\,\\mu C,0$"
+        },
+        {
+          "text": "$4\\,\\mu C,4\\,\\mu C$"
+        },
+        {
+          "text": "$4\\,\\mu C,6\\,\\mu C$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Each has $2\\,V$ across it."
+    },
+    {
+      "id": "physics-ef-s4-q34",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2010",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "P, Q, R, S are parallel plates of area $A$; P and S are fixed, and Q and R are rigidly connected. The equivalent capacitance is",
+      "image": "images/electric_field/s4_q34.png",
+      "options": [
+        {
+          "text": "$\\frac{\\varepsilon_0A}{a}$"
+        },
+        {
+          "text": "$\\frac{\\varepsilon_0A}{a-x}$"
+        },
+        {
+          "text": "$\\frac{\\varepsilon_0A}{a+b-x}$"
+        },
+        {
+          "text": "$\\frac{\\varepsilon_0A}{a+b+x}$"
+        },
+        {
+          "text": "$\\frac{\\varepsilon_0A}{a-b}$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The two gaps in series total $a-b$."
+    },
+    {
+      "id": "physics-ef-s4-q35",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2011 N",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Arrangements (a), (b), (c) use identical capacitors. In ascending order of equivalent capacitance they are",
+      "image": "images/electric_field/s4_q35.png",
+      "options": [
+        {
+          "text": "(a), (b), (c)"
+        },
+        {
+          "text": "(b), (c), (a)"
+        },
+        {
+          "text": "(c), (a), (b)"
+        },
+        {
+          "text": "(a), (c), (b)"
+        },
+        {
+          "text": "(c), (b), (a)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "(a) $3C$, (b) $\\tfrac23C$, (c) $\\tfrac32C$."
+    },
+    {
+      "id": "physics-ef-s4-q36",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2012 N",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A fuel gauge uses plates of width $w$ and height $l$, separation $d$; fuel of dielectric constant $k$ reaches height $h$. The effective capacitance is",
+      "image": "images/electric_field/s4_q36.png",
+      "options": [
+        {
+          "text": "$\\frac{w\\varepsilon_0}{d}[l+h(k-1)]$"
+        },
+        {
+          "text": "$\\frac{(l-h)kh\\varepsilon_0w}{d[l+h(k-1)]}$"
+        },
+        {
+          "text": "$\\frac{w\\varepsilon_0}{2d}[l+h(k-1)]$"
+        },
+        {
+          "text": "$\\frac{(l-h)kh\\varepsilon_0w}{2d[l+h(k-1)]}$"
+        },
+        {
+          "text": "$\\frac{k\\varepsilon_0lw}{d}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Air and fuel parts are in parallel."
+    },
+    {
+      "id": "physics-ef-s4-q37",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2013",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Two identical semicircular plates form a variable capacitor. One rotates at constant angular speed relative to the other. Which graph best represents $C$ against time?",
+      "image": "images/electric_field/s4_q37.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The overlap area rises and falls linearly."
+    },
+    {
+      "id": "physics-ef-s4-q38",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2013",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Four identical plates P, Q, R, S of area $A$ are parallel with spacing $d$. Q and S are joined by a wire. The capacitance between P and R is",
+      "image": "images/electric_field/s4_q38.png",
+      "options": [
+        {
+          "text": "$\\frac{\\varepsilon_0A}{3d}$"
+        },
+        {
+          "text": "$\\frac{2\\varepsilon_0A}{3d}$"
+        },
+        {
+          "text": "$\\frac{3\\varepsilon_0A}{2d}$"
+        },
+        {
+          "text": "$\\frac{2\\varepsilon_0A}{d}$"
+        },
+        {
+          "text": "$\\frac{3\\varepsilon_0A}{d}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$C_0$ in series with $2C_0$."
+    },
+    {
+      "id": "physics-ef-s4-q39",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2015",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A $1\\,F$ air capacitor has plate separation 0.9 cm. With $\\varepsilon_0=9\\times10^{-12}\\,F\\,m^{-1}$, the plate area is",
+      "options": [
+        {
+          "text": "$1\\,cm^2$"
+        },
+        {
+          "text": "$100\\,cm^2$"
+        },
+        {
+          "text": "$1000\\,m^2$"
+        },
+        {
+          "text": "$100\\,km^2$"
+        },
+        {
+          "text": "$1000\\,km^2$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$A=Cd/\\varepsilon_0=10^9\\,m^2$."
+    },
+    {
+      "id": "physics-ef-s4-q40",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2015",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "An air capacitor of separation $d$, charged by a battery $V_0$, is disconnected and filled with dielectric constant $k$. If $U_0$ was the energy with air, the new field $E$ and energy $U$ are",
+      "options": [
+        {
+          "text": "$E=\\frac{V_0}{d},U=kU_0$"
+        },
+        {
+          "text": "$E=\\frac{V_0}{kd},U=\\frac{U_0}{k}$"
+        },
+        {
+          "text": "$E=\\frac{V_0}{kd},U=U_0$"
+        },
+        {
+          "text": "$E=\\frac{V_0}{kd},U=kU_0$"
+        },
+        {
+          "text": "$E=\\frac{V_0}{d},U=\\frac{U_0}{k}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$Q$ is fixed, so $V$ and $U$ fall by the factor $k$."
+    },
+    {
+      "id": "physics-ef-s4-q41",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2016",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "Five identical capacitors are connected to a cell of voltage $V$. The net flux through the closed surface S is",
+      "image": "images/electric_field/s4_q41.png",
+      "options": [
+        {
+          "text": "$\\frac{CV}{2\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\frac{3CV}{5\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\frac{CV}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\frac{3CV}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$0$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "S encloses an isolated set of plates with zero net charge."
+    },
+    {
+      "id": "physics-ef-s4-q42",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2016",
+      "subtopic": "Capacitance and Capacitors",
+      "question": "A $2\\,\\mu F$ and a $1\\,\\mu F$ capacitor in series, charged by a battery, store $E_1$ and $E_2$. Charged separately by the same battery they store $E_3$ and $E_4$. Then",
+      "options": [
+        {
+          "text": "$E_3>E_1>E_4>E_2$"
+        },
+        {
+          "text": "$E_1>E_2>E_3>E_4$"
+        },
+        {
+          "text": "$E_3>E_1>E_2>E_4$"
+        },
+        {
+          "text": "$E_1>E_3>E_4>E_2$"
+        },
+        {
+          "text": "$E_3>E_4>E_2>E_1$"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$E_1:E_2:E_3:E_4=2:4:18:9$."
+    }
+  ]
+}

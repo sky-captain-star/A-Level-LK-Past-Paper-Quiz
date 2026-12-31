@@ -1,0 +1,751 @@
+{
+  "questions": [
+    {
+      "id": "physics-ef-s3-q01",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1992",
+      "subtopic": "Electrostatic Potential",
+      "question": "An electron (charge $-1.6\\times10^{-19}\\,C$) is accelerated through $10^5\\,V$. The energy acquired is",
+      "options": [
+        {
+          "text": "$0.5\\times10^{-24}\\,J$"
+        },
+        {
+          "text": "$1.6\\times10^{-24}\\,J$"
+        },
+        {
+          "text": "$3.2\\times10^{-24}\\,J$"
+        },
+        {
+          "text": "$1.6\\times10^{-14}\\,J$"
+        },
+        {
+          "text": "$3.2\\times10^{-14}\\,J$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$W=eV=1.6\\times10^{-14}\\,J$."
+    },
+    {
+      "id": "physics-ef-s3-q02",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1993",
+      "subtopic": "Electrostatic Potential",
+      "question": "Concentric metal shells of radii $R$ and $2R$ carry charges $4Q$ and $3Q$. When connected by a wire, the charge that passes from one to the other is",
+      "options": [
+        {
+          "text": "$4Q$"
+        },
+        {
+          "text": "$2Q$"
+        },
+        {
+          "text": "$Q$"
+        },
+        {
+          "text": "$Q/2$"
+        },
+        {
+          "text": "zero"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "All charge on the inner shell moves to the outer."
+    },
+    {
+      "id": "physics-ef-s3-q03",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1994",
+      "subtopic": "Electrostatic Potential",
+      "question": "A charged particle is between parallel plates kept at constant potential difference in an evacuated tube. As the separation $d$ is varied, the force on the particle is proportional to",
+      "options": [
+        {
+          "text": "$d^{-2}$"
+        },
+        {
+          "text": "$d$"
+        },
+        {
+          "text": "$d^{1/2}$"
+        },
+        {
+          "text": "$d^{-1}$"
+        },
+        {
+          "text": "$d^{2}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$F=qV/d$."
+    },
+    {
+      "id": "physics-ef-s3-q04",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1994",
+      "subtopic": "Electrostatic Potential",
+      "question": "The first figure shows potential $V$ against $x$. Which curve best represents the field intensity $E$ along the same direction? (The option axes are printed as V but represent E.)",
+      "image": "images/electric_field/s3_q04.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$E=-dV/dx$ is a positive constant."
+    },
+    {
+      "id": "physics-ef-s3-q05",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1994",
+      "subtopic": "Electrostatic Potential",
+      "question": "Charges $+Q$ and $-Q$ are at $x=0$ and $x=R$. Which graph best represents the potential $V$ against $x$?",
+      "image": "images/electric_field/s3_q05.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$V\\to+\\infty$ near $+Q$, is zero midway and $\\to-\\infty$ near $-Q$."
+    },
+    {
+      "id": "physics-ef-s3-q06",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Electrostatic Potential",
+      "question": "A positively charged small sphere is lowered into an uncharged tall metal container on an insulating surface, touches the bottom, and is removed without touching again. Which is true?",
+      "options": [
+        {
+          "text": "The container is positive outside and negative inside"
+        },
+        {
+          "text": "The charge is equally divided between sphere and container"
+        },
+        {
+          "text": "The sphere will have a negative charge"
+        },
+        {
+          "text": "The sphere retains all of its positive charge"
+        },
+        {
+          "text": "The sphere retains no charge"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "On touching the inside of a conductor, all the charge moves to the outer surface."
+    },
+    {
+      "id": "physics-ef-s3-q07",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1995",
+      "subtopic": "Electrostatic Potential",
+      "question": "The figure shows $E$ along Ox. Which graph best represents the potential $V$ along the same direction?",
+      "image": "images/electric_field/s3_q07.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$V$ falls where $E>0$, is constant where $E=0$ and rises where $E<0$."
+    },
+    {
+      "id": "physics-ef-s3-q08",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1996",
+      "subtopic": "Electrostatic Potential",
+      "question": "Which statement about electric fields and potentials is true?",
+      "options": [
+        {
+          "text": "If $E=0$ at a point, $V$ must be zero there"
+        },
+        {
+          "text": "If $V=0$ at a point, $E$ must be zero there"
+        },
+        {
+          "text": "If $E=0$ throughout a region, $V$ must be zero there"
+        },
+        {
+          "text": "If $V=0$ throughout a region, $E$ must be zero there"
+        },
+        {
+          "text": "$E$ is large where $V$ is large and small where $V$ is small"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$E$ is the potential gradient, which is zero where $V$ is constant."
+    },
+    {
+      "id": "physics-ef-s3-q09",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1999",
+      "subtopic": "Electrostatic Potential",
+      "question": "An isolated conducting sphere of radius $a$ has uniform surface charge density $\\sigma$. The potential at its centre is",
+      "options": [
+        {
+          "text": "$\\dfrac{a\\sigma}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{a^2\\sigma}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{a^2\\sigma^2}{\\varepsilon_0}$"
+        },
+        {
+          "text": "$\\dfrac{\\sigma}{2\\varepsilon_0}$"
+        },
+        {
+          "text": "$0$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$V=\\dfrac{4\\pi a^2\\sigma}{4\\pi\\varepsilon_0a}=a\\sigma/\\varepsilon_0$."
+    },
+    {
+      "id": "physics-ef-s3-q10",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "1999",
+      "subtopic": "Electrostatic Potential",
+      "question": "The figure shows potential $V$ along a direction $x$. The system can be a charged",
+      "image": "images/electric_field/s3_q10.png",
+      "options": [
+        {
+          "text": "parallel plate capacitor with air between the plates"
+        },
+        {
+          "text": "parallel plate capacitor with a metal slab between the plates"
+        },
+        {
+          "text": "parallel plate capacitor with a dielectric slab between the plates"
+        },
+        {
+          "text": "conducting sphere"
+        },
+        {
+          "text": "conducting sphere inside a charged concentric conducting shell"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "The flat section is a region with $E=0$: a metal slab."
+    },
+    {
+      "id": "physics-ef-s3-q11",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2000",
+      "subtopic": "Electrostatic Potential",
+      "question": "A uniformly charged large metal plate is at zero potential. The equipotential at $-1\\,V$ is 1 cm above it. The potential 2 cm above the plate is",
+      "image": "images/electric_field/s3_q11.png",
+      "options": [
+        {
+          "text": "$-2\\,V$"
+        },
+        {
+          "text": "$-1\\,V$"
+        },
+        {
+          "text": "$0.5\\,V$"
+        },
+        {
+          "text": "$1\\,V$"
+        },
+        {
+          "text": "$2\\,V$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "The field is uniform, so the potential changes by $-1\\,V$ per cm."
+    },
+    {
+      "id": "physics-ef-s3-q12",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2000",
+      "subtopic": "Electrostatic Potential",
+      "question": "The figure shows $V$ along the x-direction. A charge is taken from O to C. Which graph best represents the force $F$ on it?",
+      "image": "images/electric_field/s3_q12.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$F=-q\\,dV/dx$: constant positive, zero, then constant negative."
+    },
+    {
+      "id": "physics-ef-s3-q13",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2001",
+      "subtopic": "Electrostatic Potential",
+      "question": "eV (electron-volt) is a unit of",
+      "options": [
+        {
+          "text": "power"
+        },
+        {
+          "text": "energy"
+        },
+        {
+          "text": "charge"
+        },
+        {
+          "text": "voltage"
+        },
+        {
+          "text": "potential difference"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$1\\,eV=1.6\\times10^{-19}\\,J$."
+    },
+    {
+      "id": "physics-ef-s3-q14",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2002",
+      "subtopic": "Electrostatic Potential",
+      "question": "A charge $+q$ is at the centre of a circle. Another $+q$ is carried separately from A to B, A to C and A to D. The work done",
+      "image": "images/electric_field/s3_q14.png",
+      "options": [
+        {
+          "text": "is least along AB"
+        },
+        {
+          "text": "is least along AD"
+        },
+        {
+          "text": "is least along AC"
+        },
+        {
+          "text": "is the same non-zero value for all paths"
+        },
+        {
+          "text": "is zero along all paths"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "A, B, C and D are on one equipotential."
+    },
+    {
+      "id": "physics-ef-s3-q15",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2003",
+      "subtopic": "Electrostatic Potential",
+      "question": "A solid metal sphere of radius $a$ with charge $+Q$ is concentric inside an isolated (uncharged) metal shell of radius $b$. The potential of the solid sphere is",
+      "image": "images/electric_field/s3_q15.png",
+      "options": [
+        {
+          "text": "$\\dfrac{Q}{4\\pi\\varepsilon_0a}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{4\\pi\\varepsilon_0}\\left(\\dfrac1a-\\dfrac1b\\right)$"
+        },
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$\\dfrac{Q}{4\\pi\\varepsilon_0b}$"
+        },
+        {
+          "text": "$-\\dfrac{Q}{4\\pi\\varepsilon_0a}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "The induced charges on a thin shell cancel each other's contribution."
+    },
+    {
+      "id": "physics-ef-s3-q16",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2005",
+      "subtopic": "Electrostatic Potential",
+      "question": "A set of circles is centred on a stationary point charge $Q$. The circles could represent",
+      "image": "images/electric_field/s3_q16.png",
+      "options": [
+        {
+          "text": "electric field lines"
+        },
+        {
+          "text": "magnetic field lines"
+        },
+        {
+          "text": "magnetic equipotential lines"
+        },
+        {
+          "text": "gravitational field lines"
+        },
+        {
+          "text": "electric equipotential lines"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Equipotentials of a point charge are concentric spheres."
+    },
+    {
+      "id": "physics-ef-s3-q17",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2005",
+      "subtopic": "Electrostatic Potential",
+      "question": "The graph shows potential $V$ against $x$. Which graph best represents the force $F$ on a positively charged particle?",
+      "image": "images/electric_field/s3_q17.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$F=-q\\,dV/dx$: a large positive value, zero, then a smaller negative value."
+    },
+    {
+      "id": "physics-ef-s3-q18",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2005",
+      "subtopic": "Electrostatic Potential",
+      "question": "Particle X of charge $+q$ follows the path AB near a fixed charge $+Q$. Which graph best represents its speed $v$ against the distance $d$ travelled along AB?",
+      "image": "images/electric_field/s3_q18.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Repulsion slows it on approach and speeds it up as it recedes, without stopping it."
+    },
+    {
+      "id": "physics-ef-s3-q19",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2006",
+      "subtopic": "Electrostatic Potential",
+      "question": "A thin ring of radius $R$ carries charge $Q$ uniformly. The potential at a point P on its axis, a distance $x$ from the centre, is",
+      "image": "images/electric_field/s3_q19.png",
+      "options": [
+        {
+          "text": "$\\dfrac{Q}{4\\pi\\varepsilon_0x}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{4\\pi\\varepsilon_0(R^2+x^2)^{1/2}}$"
+        },
+        {
+          "text": "$\\dfrac{Q}{4\\pi\\varepsilon_0(R^2+x^2)}$"
+        },
+        {
+          "text": "$\\dfrac{Qx}{4\\pi\\varepsilon_0(R^2+x^2)^{3/2}}$"
+        },
+        {
+          "text": "$\\dfrac{QR}{4\\pi\\varepsilon_0(R^2+x^2)}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "All the charge is $\\sqrt{R^2+x^2}$ from P."
+    },
+    {
+      "id": "physics-ef-s3-q20",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2007",
+      "subtopic": "Electrostatic Potential",
+      "question": "A uniform field of $400\\,V\\,m^{-1}$ acts as shown. The value of $V_B-V_A$ is",
+      "image": "images/electric_field/s3_q20.png",
+      "options": [
+        {
+          "text": "$-6\\,V$"
+        },
+        {
+          "text": "$-3\\,V$"
+        },
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$3\\,V$"
+        },
+        {
+          "text": "$6\\,V$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$V_B-V_A=-400\\times0.03\\times\\cos60^\\circ=-6\\,V$."
+    },
+    {
+      "id": "physics-ef-s3-q21",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2008",
+      "subtopic": "Electrostatic Potential",
+      "question": "A point charge $q_0$ moves in the field of a stationary charge $q$. The change in its kinetic energy from A (distance $r_1$) to B (distance $r_2$) is",
+      "image": "images/electric_field/s3_q21.png",
+      "options": [
+        {
+          "text": "$\\dfrac{qq_0}{4\\pi\\varepsilon_0}\\left(\\dfrac1{r_1}+\\dfrac1{r_2}\\right)$"
+        },
+        {
+          "text": "$\\dfrac{qq_0}{4\\pi\\varepsilon_0}\\left(\\dfrac1{r_1}-\\dfrac1{r_2}\\right)$"
+        },
+        {
+          "text": "$\\dfrac{qq_0}{4\\pi\\varepsilon_0}(r_1+r_2)$"
+        },
+        {
+          "text": "$\\dfrac{qq_0}{4\\pi\\varepsilon_0}\\left(\\dfrac1{r_1^2}-\\dfrac1{r_2^2}\\right)$"
+        },
+        {
+          "text": "$\\dfrac{q_0^2}{4\\pi\\varepsilon_0}\\left(\\dfrac1{r_1}+\\dfrac1{r_2}\\right)$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gain in KE equals loss in PE."
+    },
+    {
+      "id": "physics-ef-s3-q22",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2008",
+      "subtopic": "Electrostatic Potential",
+      "question": "A metal ball of charge $q$ is lowered through a small hole into an uncharged conducting hollow sphere until it touches the bottom, then removed. Which graph best represents the charge $Q$ on the outer surface against time?",
+      "image": "images/electric_field/s3_q22.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$q$ appears outside once the ball is inside, and stays after it touches and leaves."
+    },
+    {
+      "id": "physics-ef-s3-q23",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2010",
+      "subtopic": "Electrostatic Potential",
+      "question": "Conducting spheres A and B of radii $R$ and $R/2$ each carry $+Q$ and are separated by $d\\gg R$. The potential at the midpoint P is $V_0$. After connecting them with a thin wire, the potential at P is",
+      "image": "images/electric_field/s3_q23.png",
+      "options": [
+        {
+          "text": "zero"
+        },
+        {
+          "text": "$V_0/2$"
+        },
+        {
+          "text": "$3V_0/4$"
+        },
+        {
+          "text": "$V_0$"
+        },
+        {
+          "text": "$2V_0$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Total charge is unchanged and P is equidistant from both."
+    },
+    {
+      "id": "physics-ef-s3-q24",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2011 N",
+      "subtopic": "Electrostatic Potential",
+      "question": "A non-conducting sphere of radius $R$ has uniform volume charge density. Which graph best represents $V$ against radial distance $r$?",
+      "image": "images/electric_field/s3_q24.png",
+      "options": [
+        {
+          "text": "Diagram (1)"
+        },
+        {
+          "text": "Diagram (2)"
+        },
+        {
+          "text": "Diagram (3)"
+        },
+        {
+          "text": "Diagram (4)"
+        },
+        {
+          "text": "Diagram (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$V$ is maximum at the centre, falls parabolically inside, then as $1/r$."
+    },
+    {
+      "id": "physics-ef-s3-q25",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2013",
+      "subtopic": "Electrostatic Potential",
+      "question": "(A) Field lines and equipotential surfaces are always perpendicular. (B) $|E|$ is the same at all points on an equipotential surface. (C) $|E|$ cannot be zero at a point on an equipotential surface. Which are true?",
+      "options": [
+        {
+          "text": "Only (A)"
+        },
+        {
+          "text": "Only (B)"
+        },
+        {
+          "text": "Only (A) and (B)"
+        },
+        {
+          "text": "Only (B) and (C)"
+        },
+        {
+          "text": "All of (A), (B), (C)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only (A) is always true."
+    },
+    {
+      "id": "physics-ef-s3-q26",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2014",
+      "subtopic": "Electrostatic Potential",
+      "question": "Conducting spheres of radii $r$ and $2r$ are connected by a thin wire. Their charges are $Q_1,Q_2$ and surface charge densities $\\sigma_1,\\sigma_2$. Then",
+      "options": [
+        {
+          "text": "$\\frac{Q_1}{Q_2}=\\frac{\\sigma_1}{\\sigma_2}=\\frac12$"
+        },
+        {
+          "text": "$\\frac{Q_1}{Q_2}=\\frac{\\sigma_1}{\\sigma_2}=2$"
+        },
+        {
+          "text": "$\\frac{Q_1}{Q_2}=\\frac12,\\ \\frac{\\sigma_1}{\\sigma_2}=2$"
+        },
+        {
+          "text": "$Q_1=Q_2,\\ \\sigma_1=\\sigma_2$"
+        },
+        {
+          "text": "$\\frac{Q_1}{Q_2}=2,\\ \\frac{\\sigma_1}{\\sigma_2}=\\frac12$"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Equal potential: $Q\\propto r$ and $\\sigma\\propto1/r$."
+    },
+    {
+      "id": "physics-ef-s3-q27",
+      "subject": "Physics",
+      "lesson": "Electric Field",
+      "year": "2015",
+      "subtopic": "Electrostatic Potential",
+      "question": "A charge $+q_1$ is at O. A and B are at distances $r_1$ and $r_2$ from O. The work done in bringing $+q_2$ from A to B along a spiral path of length $l$ is",
+      "image": "images/electric_field/s3_q27.png",
+      "options": [
+        {
+          "text": "$\\frac{q_1q_2}{4\\pi\\varepsilon_0}\\left(\\frac1{r_2}-\\frac1{r_1}\\right)$"
+        },
+        {
+          "text": "$\\frac{q_1q_2}{4\\pi\\varepsilon_0}\\left(\\frac1{r_1^2}-\\frac1{r_2^2}\\right)l$"
+        },
+        {
+          "text": "$\\frac{q_1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1-q_2}{r_2^2-r_1^2}\\right)l$"
+        },
+        {
+          "text": "$\\frac{q_1q_2}{4\\pi\\varepsilon_0}\\left(\\frac1{r_2}+\\frac1{r_1}\\right)$"
+        },
+        {
+          "text": "$\\frac{q_1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1}{r_2^2}-\\frac{q_2}{r_1^2}\\right)l$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Work is independent of the path."
+    }
+  ]
+}

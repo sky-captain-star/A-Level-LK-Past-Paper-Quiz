@@ -1,0 +1,1549 @@
+{
+  "questions": [
+    {
+      "id": "physics-mr-rad-q01",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1997,
+      "subtopic": "Radiation",
+      "question": "The figure shows the variation of the intensity $I$ of radiation emitted by a black body with the wavelength $\\lambda$. As the temperature of the black body increases, the maximum intensity:",
+      "image": "images/physics/rad-q01.png",
+      "options": [
+        {
+          "text": "$I_m$ increases and the position of $I_m$ shifts towards longer wavelengths"
+        },
+        {
+          "text": "$I_m$ increases and the position of $I_m$ shifts towards shorter wavelengths"
+        },
+        {
+          "text": "$I_m$ decreases and the position of $I_m$ shifts towards longer wavelengths"
+        },
+        {
+          "text": "$I_m$ decreases and the position of $I_m$ shifts towards shorter wavelengths"
+        },
+        {
+          "text": "$I_m$ remains constant and the position of $I_m$ shifts towards shorter wavelengths"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "A hotter body emits more at every wavelength, and by Wien's law $\\lambda_m T$ is constant, so the peak moves to shorter wavelengths."
+    },
+    {
+      "id": "physics-mr-rad-q02",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1999,
+      "subtopic": "Radiation",
+      "question": "The Sun radiates energy at the rate of $E$ per unit surface area. Assuming the Sun to be a black body, its surface temperature is given by ($\\sigma$ = Stefan constant):",
+      "options": [
+        {
+          "text": "$\\left(\\frac{E}{\\sigma}\\right)^{1/4}$"
+        },
+        {
+          "text": "$\\left(\\frac{E}{\\sigma}\\right)^{1/2}$"
+        },
+        {
+          "text": "$\\frac{E}{\\sigma}$"
+        },
+        {
+          "text": "$\\left(\\frac{E}{\\sigma}\\right)^{2}$"
+        },
+        {
+          "text": "$\\left(\\frac{E}{\\sigma}\\right)^{4}$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$E=\\sigma T^4$, so $T=(E/\\sigma)^{1/4}$."
+    },
+    {
+      "id": "physics-mr-rad-q03",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1999,
+      "subtopic": "Radiation",
+      "question": "The unit of the Planck constant $h$ is:",
+      "options": [
+        {
+          "text": "$\\text{J s}^{-1}$"
+        },
+        {
+          "text": "$\\text{J s}$"
+        },
+        {
+          "text": "$\\text{J s}^{-2}$"
+        },
+        {
+          "text": "$\\text{J}^{-1}\\text{s}$"
+        },
+        {
+          "text": "$\\text{J}^{-1}\\text{s}^{-1}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$E=hf$, so $h=E/f$ has unit J s."
+    },
+    {
+      "id": "physics-mr-rad-q04",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2002,
+      "subtopic": "Radiation",
+      "question": "The figure shows the black body radiation curve for a body at a given temperature. Consider the following statements. At a higher temperature: (A) $\\lambda_m$ would be lower; (B) intensity would be higher; (C) velocity of the emitted radiation would be higher. Of the above statements:",
+      "image": "images/physics/rad-q04.png",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (B) is true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Note: this question appears misprinted. (A) and (B) are both true and (C) is false, but 'only (A) and (B)' is not offered. The answer shown follows the book's key."
+    },
+    {
+      "id": "physics-mr-rad-q05",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2003,
+      "subtopic": "Radiation",
+      "question": "Two blocks A and B, initially at $800^\\circ$C and room temperature ($30^\\circ$C) respectively, are hung from insulated strings in an evacuated, conducting enclosure which is at room temperature. The enclosure is insulated from outside. Which of the following is correct before the system reaches equilibrium?",
+      "image": "images/physics/rad-q05.png",
+      "options": [
+        {
+          "text": "Temperatures of A, B and the enclosure remain unchanged"
+        },
+        {
+          "text": "The enclosure remains at room temperature but the temperatures of A and B change"
+        },
+        {
+          "text": "Temperatures of the enclosure and block B increase, but that of block A decreases"
+        },
+        {
+          "text": "Temperature of the enclosure increases but those of A and B remain unchanged"
+        },
+        {
+          "text": "Temperatures of A and B decrease but that of the enclosure increases"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "A radiates more than it absorbs and cools. B and the enclosure absorb more than they emit and warm up. No heat escapes outside."
+    },
+    {
+      "id": "physics-mr-rad-q06",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2003,
+      "subtopic": "Radiation",
+      "question": "A, B, C and D are four cups of the same size. A and B have rough black surfaces; C and D have smooth shining surfaces. A and C are filled with hot tea at $50^\\circ$C, and B and D with cold tea at $10^\\circ$C. If the room temperature is $30^\\circ$C, which of the following is true?",
+      "image": "images/physics/rad-q06.png",
+      "options": [
+        {
+          "text": "A cools faster than C, and B warms faster than D"
+        },
+        {
+          "text": "A cools slower than C, and B warms faster than D"
+        },
+        {
+          "text": "A and C cool at the same rate, and B warms faster than D"
+        },
+        {
+          "text": "A cools slower than C, and B warms slower than D"
+        },
+        {
+          "text": "A cools faster than C, and B warms slower than D"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rough black surfaces are better emitters and better absorbers than shiny ones."
+    },
+    {
+      "id": "physics-mr-rad-q07",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2006,
+      "subtopic": "Radiation",
+      "question": "A star (S) rotates about its own axis as shown. Which graph best represents the observed distribution of intensity $I$ against wavelength $\\lambda$ of a spectral line emitted by a gas in the star, viewed from the Earth (E)? The broken lines represent the expected distribution if the star did not rotate.",
+      "image": "images/physics/rad-q07.png",
+      "options": [
+        {
+          "text": "Graph (1)",
+          "image": "images/physics/rad-q07-option1.png"
+        },
+        {
+          "text": "Graph (2)",
+          "image": "images/physics/rad-q07-option2.png"
+        },
+        {
+          "text": "Graph (3)",
+          "image": "images/physics/rad-q07-option3.png"
+        },
+        {
+          "text": "Graph (4)",
+          "image": "images/physics/rad-q07-option4.png"
+        },
+        {
+          "text": "Graph (5)",
+          "image": "images/physics/rad-q07-option5.png"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "One side of the star approaches and the other recedes, so Doppler shifts in both directions broaden the line without moving its centre. Compare the widths of the solid and broken curves."
+    },
+    {
+      "id": "physics-mr-rad-q08",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2006,
+      "subtopic": "Radiation",
+      "question": "A black body at temperature $T$ K radiates energy at a rate of 10 mW. At a temperature of $2T$ K it will radiate energy at a rate of:",
+      "options": [
+        {
+          "text": "10 mW"
+        },
+        {
+          "text": "20 mW"
+        },
+        {
+          "text": "40 mW"
+        },
+        {
+          "text": "80 mW"
+        },
+        {
+          "text": "160 mW"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$P\\propto T^4$, so $P=2^4\\times10=160$ mW."
+    },
+    {
+      "id": "physics-mr-rad-q09",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2008,
+      "subtopic": "Radiation",
+      "question": "Two ideal gases A and B, having the same ratio of principal specific heat capacities, are at the same temperature. The mass of a molecule of A is four times that of B. The ratio $\\frac{\\text{velocity of sound in A}}{\\text{velocity of sound in B}}$ is:",
+      "options": [
+        {
+          "text": "$\\frac14$"
+        },
+        {
+          "text": "$\\frac12$"
+        },
+        {
+          "text": "$1$"
+        },
+        {
+          "text": "$2$"
+        },
+        {
+          "text": "$4$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$v=\\sqrt{\\gamma kT/m}$, so $v_A/v_B=\\sqrt{m_B/m_A}=1/2$."
+    },
+    {
+      "id": "physics-mr-rad-q10",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2009,
+      "subtopic": "Radiation",
+      "question": "If the absolute surface temperature of the Sun were three times its existing value, its radiation would be mostly in the:",
+      "options": [
+        {
+          "text": "microwave range"
+        },
+        {
+          "text": "infrared range"
+        },
+        {
+          "text": "visible range"
+        },
+        {
+          "text": "X-ray range"
+        },
+        {
+          "text": "ultraviolet range"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The peak wavelength is now about 500 nm. Tripling $T$ gives about 170 nm (Wien's law), which is ultraviolet."
+    },
+    {
+      "id": "physics-mr-rad-q11",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2014,
+      "subtopic": "Radiation",
+      "question": "A cylindrical copper block of radius $r$ and length $l=2r$ radiates as a black body at temperature $T$. If it is cut and separated into $N$ identical disks of radius $r$, the rate of emission of radiant energy at this temperature increases by a factor of:",
+      "options": [
+        {
+          "text": "$\\frac{N+3}{3}$"
+        },
+        {
+          "text": "$\\frac{N+2}{3}$"
+        },
+        {
+          "text": "$\\frac{N+1}{3}$"
+        },
+        {
+          "text": "$\\frac N3$"
+        },
+        {
+          "text": "$N$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Initial area $=6\\pi r^2$. Final area $=2N\\pi r^2+4\\pi r^2$. The ratio is $(N+2)/3$."
+    },
+    {
+      "id": "physics-mr-rad-q12",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2016,
+      "subtopic": "Radiation",
+      "question": "When a person's body temperature is $35^\\circ$C, the peak wavelength of the emitted radiation is $9.4\\,\\mu$m. If it rises to $39^\\circ$C, the peak wavelength will be (assume black body conditions):",
+      "options": [
+        {
+          "text": "$\\frac{35}{39}\\times9.4\\,\\mu$m"
+        },
+        {
+          "text": "$\\frac{39}{35}\\times9.4\\,\\mu$m"
+        },
+        {
+          "text": "$\\frac{77}{78}\\times9.4\\,\\mu$m"
+        },
+        {
+          "text": "$\\frac{78}{77}\\times9.4\\,\\mu$m"
+        },
+        {
+          "text": "$\\left(\\frac{78}{77}\\right)^4\\times9.4\\,\\mu$m"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\lambda_2=\\lambda_1 T_1/T_2=\\frac{308}{312}\\times9.4=\\frac{77}{78}\\times9.4\\,\\mu$m."
+    },
+    {
+      "id": "physics-mr-pe-q01",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1998,
+      "subtopic": "Photoelectric Effect",
+      "question": "Consider the following statements about the photoelectric effect. (A) The number of electrons emitted increases with the intensity of the incident light. (B) The maximum velocity of the emitted electrons increases with the intensity. (C) The maximum velocity of the emitted electrons increases with the wavelength of the light. Of these:",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only C is true"
+        },
+        {
+          "text": "Only A and B are true"
+        },
+        {
+          "text": "Only A and C are true"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Intensity affects the number emitted per second. Maximum speed increases with frequency, so it decreases as wavelength increases."
+    },
+    {
+      "id": "physics-mr-pe-q02",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2000,
+      "subtopic": "Photoelectric Effect",
+      "question": "A light beam is incident on a photosensitive surface. If the intensity is not changed, which graph best represents the variation of the number $N$ of electrons emitted per second with the frequency $f$? ($f_0$ is the threshold frequency.)",
+      "options": [
+        {
+          "text": "Graph (1)",
+          "image": "images/physics/pe-q02-option1.png"
+        },
+        {
+          "text": "Graph (2)",
+          "image": "images/physics/pe-q02-option2.png"
+        },
+        {
+          "text": "Graph (3)",
+          "image": "images/physics/pe-q02-option3.png"
+        },
+        {
+          "text": "Graph (4)",
+          "image": "images/physics/pe-q02-option4.png"
+        },
+        {
+          "text": "Graph (5)",
+          "image": "images/physics/pe-q02-option5.png"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "No emission occurs below $f_0$. Above it, this syllabus treats the emission rate as independent of frequency at fixed intensity."
+    },
+    {
+      "id": "physics-mr-pe-q03",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2001,
+      "subtopic": "Photoelectric Effect",
+      "question": "Electrons are emitted from a metal when monochromatic light of wavelength $\\lambda$ is incident on it. $h$ is the Planck constant and $c$ the speed of light. (A) Kinetic energy of the emitted electrons is less than $hc/\\lambda$. (B) Kinetic energy of the emitted electrons does not depend on the metal. (C) Rate of emission of electrons depends on $\\lambda$. Of the statements:",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$K_{max}=hc/\\lambda-\\phi<hc/\\lambda$, so (A) is true and (B) is false. The book treats (C) as false."
+    },
+    {
+      "id": "physics-mr-pe-q04",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2002,
+      "subtopic": "Photoelectric Effect",
+      "question": "A monochromatic beam of light falls on a photosensitive surface. An increase in the intensity of the beam:",
+      "options": [
+        {
+          "text": "will increase the rate of emission of electrons"
+        },
+        {
+          "text": "will decrease the rate of emission of electrons"
+        },
+        {
+          "text": "will increase the energy of emitted electrons"
+        },
+        {
+          "text": "will decrease the energy of emitted electrons"
+        },
+        {
+          "text": "will not change the energy or the rate of emission of electrons"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "More photons per second release more electrons per second."
+    },
+    {
+      "id": "physics-mr-pe-q05",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2003,
+      "subtopic": "Photoelectric Effect",
+      "question": "A metal plate is illuminated with light of a certain frequency. Which of the following determines whether electrons are emitted from the surface?",
+      "options": [
+        {
+          "text": "The intensity of the light"
+        },
+        {
+          "text": "The length of time of exposure"
+        },
+        {
+          "text": "The surface area of the plate"
+        },
+        {
+          "text": "The type of metal"
+        },
+        {
+          "text": "The speed of the incident photons"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The metal fixes the work function, and so the threshold frequency."
+    },
+    {
+      "id": "physics-mr-pe-q06",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2004,
+      "subtopic": "Photoelectric Effect",
+      "question": "Which of the following responses contains false information about photons and electrons?",
+      "options": [
+        {
+          "text": "Photons cannot travel at different speeds in a vacuum; electrons can"
+        },
+        {
+          "text": "Both photons and electrons can have different energies"
+        },
+        {
+          "text": "Photons can be deflected by electric fields; electrons can be deflected by electric and magnetic fields"
+        },
+        {
+          "text": "Both photons and electrons can behave as particles and waves"
+        },
+        {
+          "text": "Photons can eject electrons from materials; electrons can eject photons from materials"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Photons carry no charge, so electric fields do not deflect them."
+    },
+    {
+      "id": "physics-mr-pe-q07",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2005,
+      "subtopic": "Photoelectric Effect",
+      "question": "A photosensitive surface is illuminated separately by light of wavelengths $\\lambda_1>\\lambda_2>\\lambda_3$, with the same number of photons incident per second each time. The current–voltage characteristics are best represented by:",
+      "options": [
+        {
+          "text": "Graph (1)",
+          "image": "images/physics/pe-q07-option1.png"
+        },
+        {
+          "text": "Graph (2)",
+          "image": "images/physics/pe-q07-option2.png"
+        },
+        {
+          "text": "Graph (3)",
+          "image": "images/physics/pe-q07-option3.png"
+        },
+        {
+          "text": "Graph (4)",
+          "image": "images/physics/pe-q07-option4.png"
+        },
+        {
+          "text": "Graph (5)",
+          "image": "images/physics/pe-q07-option5.png"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Saturation current is the same. The shortest wavelength, $\\lambda_3$, needs the largest stopping potential."
+    },
+    {
+      "id": "physics-mr-pe-q08",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2006,
+      "subtopic": "Photoelectric Effect",
+      "question": "Light of wavelength 5000 Å is incident on a sodium surface of work function 2.28 eV. The maximum kinetic energy of the photoelectrons is ($hc=12.4\\times10^3$ eV Å):",
+      "options": [
+        {
+          "text": "0.03 eV"
+        },
+        {
+          "text": "0.20 eV"
+        },
+        {
+          "text": "0.60 eV"
+        },
+        {
+          "text": "1.30 eV"
+        },
+        {
+          "text": "2.00 eV"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$K_{max}=12400/5000-2.28=0.20$ eV."
+    },
+    {
+      "id": "physics-mr-pe-q09",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2007,
+      "subtopic": "Photoelectric Effect",
+      "question": "Consider the following statements about the photoelectric effect. (A) It can be explained by assuming light consists of energy packets. (B) For given monochromatic light, the energy of emitted electrons does not depend on the material. (C) The rate of emission depends on the intensity of the light. Of these:",
+      "options": [
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "(B) is false because the energy depends on the work function. Options 4 and 5 are identical in the source."
+    },
+    {
+      "id": "physics-mr-pe-q10",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2008,
+      "subtopic": "Photoelectric Effect",
+      "question": "Blue and red light falling on a photocathode both produce photoelectrons.",
+      "options": [
+        {
+          "text": "Maximum kinetic energy of the photoelectrons is higher for blue light"
+        },
+        {
+          "text": "Stopping potential is higher for red light"
+        },
+        {
+          "text": "Work function of the photocathode is higher for blue light"
+        },
+        {
+          "text": "The number of photoelectrons is always higher for blue light"
+        },
+        {
+          "text": "Stopping potential is the same for both colours"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Blue light has a higher frequency, so each photon has more energy."
+    },
+    {
+      "id": "physics-mr-pe-q11",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2009,
+      "subtopic": "Photoelectric Effect",
+      "question": "A metal plate is illuminated with light of a certain frequency. Which of the following determines whether electrons are emitted from the plate?",
+      "options": [
+        {
+          "text": "The intensity of the light"
+        },
+        {
+          "text": "Time of exposure to the light"
+        },
+        {
+          "text": "Thermal conductivity of the material"
+        },
+        {
+          "text": "The area of the plate"
+        },
+        {
+          "text": "The material of which the plate is made"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The material fixes the work function."
+    },
+    {
+      "id": "physics-mr-pe-q12",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2012,
+      "subtopic": "Photoelectric Effect",
+      "question": "The graph shows the variation of the maximum kinetic energy $K_{max}$ of photoelectrons from a metal with the frequency $f$ of the incident radiation. The work function of the metal is:",
+      "image": "images/physics/pe-q12.png",
+      "options": [
+        {
+          "text": "6.0 eV"
+        },
+        {
+          "text": "4.0 eV"
+        },
+        {
+          "text": "2.5 eV"
+        },
+        {
+          "text": "2.0 eV"
+        },
+        {
+          "text": "1.0 eV"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\\phi=hf_0=6.63\\times10^{-34}\\times6\\times10^{14}$ J $\\approx2.5$ eV."
+    },
+    {
+      "id": "physics-mr-pe-q13",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2013,
+      "subtopic": "Photoelectric Effect",
+      "question": "Radiation of frequency $f$ is incident on a photosensitive surface of threshold frequency $f_0$. Which of the following is NOT true?",
+      "options": [
+        {
+          "text": "No photoelectrons are emitted when $f<f_0$"
+        },
+        {
+          "text": "$f_0$ is characteristic of the surface material"
+        },
+        {
+          "text": "When $f>f_0$, the emission rate increases with intensity"
+        },
+        {
+          "text": "The stopping potential is directly proportional to $f^2$"
+        },
+        {
+          "text": "The stopping potential is independent of the intensity"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$eV_s=hf-\\phi$ is linear in $f$."
+    },
+    {
+      "id": "physics-mr-pe-q14",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2014,
+      "subtopic": "Photoelectric Effect",
+      "question": "The work functions of metals A and B are $W_1$ and $W_2$, with $W_1>W_2$. Which graph correctly represents the variation of $KE_{max}$ with the frequency $f$ of incident monochromatic light for the two surfaces?",
+      "options": [
+        {
+          "text": "Graph (1)",
+          "image": "images/physics/pe-q14-option1.png"
+        },
+        {
+          "text": "Graph (2)",
+          "image": "images/physics/pe-q14-option2.png"
+        },
+        {
+          "text": "Graph (3)",
+          "image": "images/physics/pe-q14-option3.png"
+        },
+        {
+          "text": "Graph (4)",
+          "image": "images/physics/pe-q14-option4.png"
+        },
+        {
+          "text": "Graph (5)",
+          "image": "images/physics/pe-q14-option5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both lines have slope $h$. A has the larger work function, so its threshold frequency is higher."
+    },
+    {
+      "id": "physics-mr-pe-q15",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2015,
+      "subtopic": "Photoelectric Effect",
+      "question": "Metals A, B and C have threshold wavelengths $0.30\\,\\mu$m, $0.28\\,\\mu$m and $0.20\\,\\mu$m. Photons of frequency $1.2\\times10^{15}$ Hz are incident on each ($c=3\\times10^8$ m s$^{-1}$). Photoelectrons are emitted:",
+      "options": [
+        {
+          "text": "only from A"
+        },
+        {
+          "text": "only from B"
+        },
+        {
+          "text": "only from C"
+        },
+        {
+          "text": "only from A and B"
+        },
+        {
+          "text": "from all of A, B and C"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$\\lambda=c/f=0.25\\,\\mu$m, which is shorter than the thresholds of A and B only."
+    },
+    {
+      "id": "physics-mr-pw-q01",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1997,
+      "subtopic": "Particles and Waves",
+      "question": "Which of the following statements about X-rays is NOT true?",
+      "options": [
+        {
+          "text": "In vacuum X-rays travel at the speed of light"
+        },
+        {
+          "text": "X-rays can be diffracted by a crystal lattice"
+        },
+        {
+          "text": "X-rays can produce the photoelectric effect"
+        },
+        {
+          "text": "X-rays can be deflected by electric or magnetic fields"
+        },
+        {
+          "text": "X-rays can ionize a gas"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "X-rays are uncharged electromagnetic waves, so fields do not deflect them."
+    },
+    {
+      "id": "physics-mr-pw-q02",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2001,
+      "subtopic": "Particles and Waves",
+      "question": "A proton is fired at an atomic nucleus. Which one of the paths shown is not possible for the proton?",
+      "image": "images/physics/pw-q02.png",
+      "options": [
+        {
+          "text": "P"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The nucleus repels the proton, so a path bending towards or around the nucleus is impossible."
+    },
+    {
+      "id": "physics-mr-pw-q03",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2010,
+      "subtopic": "Particles and Waves",
+      "question": "A free particle of kinetic energy $K$ and de Broglie wavelength $\\lambda$ enters a region where its potential energy becomes $V$. Its new de Broglie wavelength is:",
+      "options": [
+        {
+          "text": "$\\lambda\\sqrt{\\frac{K}{V-K}}$"
+        },
+        {
+          "text": "$\\lambda\\sqrt{\\frac{K}{K-V}}$"
+        },
+        {
+          "text": "$\\lambda\\left(1+\\frac KV\\right)$"
+        },
+        {
+          "text": "$\\lambda\\left(1-\\frac KV\\right)$"
+        },
+        {
+          "text": "$\\lambda\\sqrt{\\frac{K}{V+K}}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\lambda\\propto1/\\sqrt{\\text{KE}}$ and the new kinetic energy is $K-V$."
+    },
+    {
+      "id": "physics-mr-pw-q04",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": "2011 (N)",
+      "subtopic": "Particles and Waves",
+      "question": "When a beam of 100 keV electrons is stopped in a metal target, it produces:",
+      "options": [
+        {
+          "text": "$\\beta^-$ particles"
+        },
+        {
+          "text": "$\\beta^+$ particles"
+        },
+        {
+          "text": "$\\alpha$ particles"
+        },
+        {
+          "text": "neutrons"
+        },
+        {
+          "text": "X-rays"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Rapidly decelerated electrons emit X-rays."
+    },
+    {
+      "id": "physics-mr-pw-q05",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": "2011 (N)",
+      "subtopic": "Particles and Waves",
+      "question": "An electron of mass $m_e$ accelerated through a potential difference has de Broglie wavelength $\\lambda$. The wavelength for a proton of mass $m_p$ accelerated through the same potential difference is:",
+      "options": [
+        {
+          "text": "$\\lambda\\sqrt{\\frac{m_p}{m_e}}$"
+        },
+        {
+          "text": "$\\lambda\\sqrt{\\frac{m_e}{m_p}}$"
+        },
+        {
+          "text": "$\\lambda\\frac{m_e}{m_p}$"
+        },
+        {
+          "text": "$\\lambda\\frac{m_p}{m_e}$"
+        },
+        {
+          "text": "$\\frac{\\lambda m_e^2}{m_p^2}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\lambda=h/\\sqrt{2meV}\\propto1/\\sqrt m$."
+    },
+    {
+      "id": "physics-mr-ra-q01",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1998,
+      "subtopic": "Radioactivity",
+      "question": "Which one of the following statements about X-rays and $\\gamma$-rays is NOT true?",
+      "options": [
+        {
+          "text": "$\\gamma$-rays have shorter wavelengths than X-rays"
+        },
+        {
+          "text": "$\\gamma$-ray photons are charged whereas X-ray photons are neutral"
+        },
+        {
+          "text": "$\\gamma$-rays are more penetrating than X-rays"
+        },
+        {
+          "text": "Both travel at the speed of light in vacuum"
+        },
+        {
+          "text": "Both can be diffracted"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "All photons are uncharged."
+    },
+    {
+      "id": "physics-mr-ra-q02",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1998,
+      "subtopic": "Radioactivity",
+      "question": "In a radioactive sample, nuclei A decay to stable nuclei B. The variation of the number $N$ of B atoms formed with time $t$ is best represented by:",
+      "options": [
+        {
+          "text": "Graph (1)",
+          "image": "images/physics/ra-q02-option1.png"
+        },
+        {
+          "text": "Graph (2)",
+          "image": "images/physics/ra-q02-option2.png"
+        },
+        {
+          "text": "Graph (3)",
+          "image": "images/physics/ra-q02-option3.png"
+        },
+        {
+          "text": "Graph (4)",
+          "image": "images/physics/ra-q02-option4.png"
+        },
+        {
+          "text": "Graph (5)",
+          "image": "images/physics/ra-q02-option5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$N_B=N_0(1-e^{-\\lambda t})$ rises and levels off."
+    },
+    {
+      "id": "physics-mr-ra-q03",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1999,
+      "subtopic": "Radioactivity",
+      "question": "Which property is NOT common to all of $\\alpha$, $\\beta$ and $\\gamma$ radiations?",
+      "options": [
+        {
+          "text": "Carrying energy"
+        },
+        {
+          "text": "Showing particle as well as wave nature"
+        },
+        {
+          "text": "Ability to ionize air"
+        },
+        {
+          "text": "Being emitted by the nucleus"
+        },
+        {
+          "text": "Having a charge"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$\\gamma$ rays have no charge."
+    },
+    {
+      "id": "physics-mr-ra-q04",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 1999,
+      "subtopic": "Radioactivity",
+      "question": "$^{239}_{92}$U decays by emitting a $\\beta^-$ particle. Which gives the mass number $A$ and atomic number $Z$ of the new nucleus?",
+      "options": [
+        {
+          "text": "$A=235,\\ Z=90$"
+        },
+        {
+          "text": "$A=240,\\ Z=92$"
+        },
+        {
+          "text": "$A=239,\\ Z=91$"
+        },
+        {
+          "text": "$A=239,\\ Z=93$"
+        },
+        {
+          "text": "$A=239,\\ Z=90$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "$\\beta^-$ decay leaves $A$ unchanged and increases $Z$ by 1."
+    },
+    {
+      "id": "physics-mr-ra-q05",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2000,
+      "subtopic": "Radioactivity",
+      "question": "A Geiger counter can be used to detect (A) $\\alpha$ particles, (B) $\\gamma$ rays, (C) neutrons.",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (B) is true"
+        },
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "An ordinary Geiger tube relies on ionization and does not effectively detect neutrons."
+    },
+    {
+      "id": "physics-mr-ra-q06",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2000,
+      "subtopic": "Radioactivity",
+      "question": "A radioactive element $^{A}_{86}$X decays to a stable element $^{206}_{82}$Y after several $\\alpha$ emissions. The value of $A$ is:",
+      "options": [
+        {
+          "text": "206"
+        },
+        {
+          "text": "208"
+        },
+        {
+          "text": "210"
+        },
+        {
+          "text": "212"
+        },
+        {
+          "text": "214"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "$Z$ falls by 4, so there are 2 $\\alpha$ decays and $A=206+8=214$."
+    },
+    {
+      "id": "physics-mr-ra-q07",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2001,
+      "subtopic": "Radioactivity",
+      "question": "A radioactive $^{234}_{90}$Th nucleus emits two $\\beta^-$ particles followed by an $\\alpha$ particle. The resulting nucleus has:",
+      "options": [
+        {
+          "text": "86 protons and 140 neutrons"
+        },
+        {
+          "text": "88 protons and 140 neutrons"
+        },
+        {
+          "text": "90 protons and 140 neutrons"
+        },
+        {
+          "text": "90 protons and 142 neutrons"
+        },
+        {
+          "text": "96 protons and 142 neutrons"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$Z=90+2-2=90$, $A=230$, so there are 140 neutrons."
+    },
+    {
+      "id": "physics-mr-ra-q08",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2001,
+      "subtopic": "Radioactivity",
+      "question": "A fossil is found to be 72 000 years old by carbon-14 dating. If the half-life of $^{14}$C is 6000 years, the ratio $\\frac{^{14}\\text{C in the fossil}}{^{14}\\text{C in living tissue}}$ is:",
+      "options": [
+        {
+          "text": "$\\frac12$"
+        },
+        {
+          "text": "$\\frac1{2^3}$"
+        },
+        {
+          "text": "$\\frac1{2^5}$"
+        },
+        {
+          "text": "$\\frac1{2^{12}}$"
+        },
+        {
+          "text": "$\\frac1{2^{16}}$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "72 000 / 6000 = 12 half-lives."
+    },
+    {
+      "id": "physics-mr-ra-q09",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2002,
+      "subtopic": "Radioactivity",
+      "question": "A nucleus $^{A}_{Z}$X emits an $\\alpha$ particle followed by a $\\gamma$ ray. The daughter's mass number and atomic number are:",
+      "options": [
+        {
+          "text": "$A-5$ and $Z-2$"
+        },
+        {
+          "text": "$A-4$ and $Z-2$"
+        },
+        {
+          "text": "$A-5$ and $Z-3$"
+        },
+        {
+          "text": "$A-4$ and $Z-3$"
+        },
+        {
+          "text": "$A-4$ and $Z$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\alpha$ reduces $A$ by 4 and $Z$ by 2; $\\gamma$ changes neither."
+    },
+    {
+      "id": "physics-mr-ra-q10",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2003,
+      "subtopic": "Radioactivity",
+      "question": "If the mass of a radioactive sample is doubled, which is correct about its activity and half-life?",
+      "options": [
+        {
+          "text": "Activity increases; half-life increases"
+        },
+        {
+          "text": "Activity increases; half-life decreases"
+        },
+        {
+          "text": "Activity increases; half-life remains the same"
+        },
+        {
+          "text": "Activity and half-life remain the same"
+        },
+        {
+          "text": "Activity remains the same; half-life decreases"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Activity is proportional to the number of nuclei; half-life is not."
+    },
+    {
+      "id": "physics-mr-ra-q11",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2005,
+      "subtopic": "Radioactivity",
+      "question": "The rate of decay of a sample varies with time as $A=A_0e^{-\\lambda t}$. The dimensions of $\\lambda$ are:",
+      "options": [
+        {
+          "text": "T"
+        },
+        {
+          "text": "T$^{-1}$"
+        },
+        {
+          "text": "MT"
+        },
+        {
+          "text": "M$^{-1}$T"
+        },
+        {
+          "text": "MT$^{-1}$"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\lambda t$ is dimensionless."
+    },
+    {
+      "id": "physics-mr-ra-q12",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2005,
+      "subtopic": "Radioactivity",
+      "question": "(A) Both $\\alpha$ and $\\beta$ particles travel at the speed of light. (B) Generally $\\alpha$ particles penetrate deeper than $\\beta$ particles. (C) Both can ionize atoms as they travel through materials. Of these:",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both are slower than light, and alpha particles are less penetrating."
+    },
+    {
+      "id": "physics-mr-ra-q13",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2006,
+      "subtopic": "Radioactivity",
+      "question": "$^{A}_{Z}$X decays to $^{A-4}_{Z-1}$Y in two stages. The radiations emitted in the two stages are most likely:",
+      "options": [
+        {
+          "text": "$\\alpha$ then $\\beta^-$"
+        },
+        {
+          "text": "$\\beta^-$ then $\\gamma$"
+        },
+        {
+          "text": "$\\beta^+$ then $\\alpha$"
+        },
+        {
+          "text": "$\\alpha$ then $\\gamma$"
+        },
+        {
+          "text": "$\\beta^+$ then $\\gamma$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$\\alpha$ gives $(A-4,Z-2)$; $\\beta^-$ then raises $Z$ by 1."
+    },
+    {
+      "id": "physics-mr-ra-q14",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2007,
+      "subtopic": "Radioactivity",
+      "question": "100 mg of carbon from an ancient wooden tool is $\\frac14$ as radioactive as 100 mg of carbon from a live tree. The half-life of carbon-14 is 5730 years. How old is the tool?",
+      "options": [
+        {
+          "text": "1432.5 years"
+        },
+        {
+          "text": "5730 years"
+        },
+        {
+          "text": "10 162.5 years"
+        },
+        {
+          "text": "11 460 years"
+        },
+        {
+          "text": "22 920 years"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Two half-lives: $2\\times5730=11460$ years."
+    },
+    {
+      "id": "physics-mr-ra-q15",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2007,
+      "subtopic": "Radioactivity",
+      "question": "A radioactive source is at the bottom of a hole in a lead block. The radiation passes through a magnetic field as shown. The separated beams A, B and C could be, respectively:",
+      "image": "images/physics/ra-q15.png",
+      "options": [
+        {
+          "text": "$\\alpha$, $\\beta^-$ and $\\gamma$"
+        },
+        {
+          "text": "$\\beta^-$, $\\gamma$ and $\\alpha$"
+        },
+        {
+          "text": "$\\gamma$, $\\alpha$ and $\\beta^-$"
+        },
+        {
+          "text": "$\\alpha$, $\\gamma$ and $\\beta^-$"
+        },
+        {
+          "text": "$\\gamma$, $\\beta^-$ and $\\alpha$"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The undeflected middle beam is $\\gamma$; $\\alpha$ and $\\beta^-$ deflect in opposite directions."
+    },
+    {
+      "id": "physics-mr-ra-q16",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2008,
+      "subtopic": "Radioactivity",
+      "question": "When an atom emits a $\\beta^-$ particle it becomes an atom of a different element because:",
+      "options": [
+        {
+          "text": "the nucleus emits a proton"
+        },
+        {
+          "text": "the nucleus gains a neutron"
+        },
+        {
+          "text": "a proton in the nucleus changes into a neutron"
+        },
+        {
+          "text": "a neutron in the nucleus changes into a proton"
+        },
+        {
+          "text": "the atom emits one of its outer electrons"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The proton number increases by 1."
+    },
+    {
+      "id": "physics-mr-ra-q17",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2009,
+      "subtopic": "Radioactivity",
+      "question": "The SI unit of activity of a radioactive element is:",
+      "options": [
+        {
+          "text": "Bq"
+        },
+        {
+          "text": "Ci"
+        },
+        {
+          "text": "Gy"
+        },
+        {
+          "text": "Sv"
+        },
+        {
+          "text": "rad"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "1 Bq is one decay per second."
+    },
+    {
+      "id": "physics-mr-ra-q18",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2009,
+      "subtopic": "Radioactivity",
+      "question": "$^{232}_{90}$Th transforms to stable $^{208}_{82}$Pb after several decays. The numbers of $\\alpha$ and $\\beta^-$ particles emitted are:",
+      "options": [
+        {
+          "text": "6, 2"
+        },
+        {
+          "text": "6, 4"
+        },
+        {
+          "text": "6, 12"
+        },
+        {
+          "text": "4, 4"
+        },
+        {
+          "text": "4, 8"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$\\alpha=24/4=6$; $90-12+n=82$ gives $n=4$."
+    },
+    {
+      "id": "physics-mr-ra-q19",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2010,
+      "subtopic": "Radioactivity",
+      "question": "In the reaction $^{7}_{3}\\text{Li}+{}^{A}_{Z}\\text{X}\\to{}^{A+6}_{Z+2}\\text{Y}+a$, the particle $a$ is:",
+      "options": [
+        {
+          "text": "a proton"
+        },
+        {
+          "text": "an electron"
+        },
+        {
+          "text": "a neutron"
+        },
+        {
+          "text": "an $\\alpha$ particle"
+        },
+        {
+          "text": "a positron"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "$a$ has mass number 1 and charge 1."
+    },
+    {
+      "id": "physics-mr-ra-q20",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": "2012 (N)",
+      "subtopic": "Radioactivity",
+      "question": "$^{131}_{53}$I decays to $^{131}_{54}$Xe. What particle is emitted?",
+      "options": [
+        {
+          "text": "$\\alpha$"
+        },
+        {
+          "text": "$\\beta^-$"
+        },
+        {
+          "text": "$\\beta^+$"
+        },
+        {
+          "text": "p"
+        },
+        {
+          "text": "n"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "$Z$ increases by 1 with $A$ unchanged."
+    },
+    {
+      "id": "physics-mr-ra-q21",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2013,
+      "subtopic": "Radioactivity",
+      "question": "A slow neutron is absorbed by $^{235}_{92}$U: $^{1}_{0}n+{}^{235}_{92}\\text{U}\\to{}^{139}_{56}\\text{Ba}+{}^{94}_{36}\\text{Kr}+x\\,{}^{1}_{0}n$. The value of $x$ is:",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "$x=236-139-94=3$."
+    },
+    {
+      "id": "physics-mr-ra-q22",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2014,
+      "subtopic": "Radioactivity",
+      "question": "A radioactive material has a half-life of 60 minutes. The percentage that decays in 3 hours is:",
+      "options": [
+        {
+          "text": "8.75%"
+        },
+        {
+          "text": "12.5%"
+        },
+        {
+          "text": "66.6%"
+        },
+        {
+          "text": "78.3%"
+        },
+        {
+          "text": "87.5%"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "After 3 half-lives, 1/8 remains, so 87.5% has decayed."
+    },
+    {
+      "id": "physics-mr-ra-q23",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2015,
+      "subtopic": "Radioactivity",
+      "question": "Binding energies: $^4_2$He 28.3 MeV, $^{20}_{10}$Ne 160.6 MeV, $^{40}_{20}$Ca 342.1 MeV, $^{60}_{28}$Ni 526.8 MeV, $^{238}_{92}$U 1802.0 MeV. Which is the most stable nucleus?",
+      "options": [
+        {
+          "text": "$^4_2$He"
+        },
+        {
+          "text": "$^{20}_{10}$Ne"
+        },
+        {
+          "text": "$^{40}_{20}$Ca"
+        },
+        {
+          "text": "$^{60}_{28}$Ni"
+        },
+        {
+          "text": "$^{238}_{92}$U"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Ni has the highest binding energy per nucleon, about 8.78 MeV."
+    },
+    {
+      "id": "physics-mr-ra-q24",
+      "subject": "Physics",
+      "lesson": "Matter & Radiation",
+      "year": 2016,
+      "subtopic": "Radioactivity",
+      "question": "The SI unit used to measure the activity of a radioactive source is:",
+      "options": [
+        {
+          "text": "Bq"
+        },
+        {
+          "text": "Gy"
+        },
+        {
+          "text": "J Bq$^{-1}$"
+        },
+        {
+          "text": "Bq$^{-1}$"
+        },
+        {
+          "text": "Sv"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Activity is measured in becquerels."
+    }
+  ]
+}
