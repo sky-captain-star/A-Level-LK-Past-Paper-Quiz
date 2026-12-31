@@ -71,6 +71,12 @@ function refreshFilters(){
   fillSelect('subtopic',unique(byYear.map(q=>q.subtopic)),'All sub-topics');
 }
 ['subject','lesson','year'].forEach(id=>$(id).addEventListener('change',refreshFilters));
+function toImageSrc(path) {
+  if (!path) return '';
+  const clean = String(path).trim().replace(/^\/+/, '');
+  if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
+  return clean.startsWith('images/') ? `./${clean}` : `./images/${encodeURIComponent(clean)}`;
+}
 async function loadQuestions() {
   try {
     const manifest = await fetch('./questions/manifest.json').then(r => {
@@ -83,7 +89,15 @@ async function loadQuestions() {
         if (!r.ok) throw Error('Could not load ' + file);
         return r.json();
       });
-      return Array.isArray(data) ? data : (data.questions || []);
+      const list = Array.isArray(data) ? data : (data.questions || []);
+      return list.map(q => ({
+        ...q,
+        image: toImageSrc(q.image),
+        answerImage: toImageSrc(q.answerImage),
+        options: Array.isArray(q.options)
+          ? q.options.map(o => (o && typeof o === 'object' && o.image ? { ...o, image: toImageSrc(o.image) } : o))
+          : []
+      }));
     }));
     allQuestions = loaded.flat();
     fillSelect('subject', unique(allQuestions.map(q => q.subject)), 'All subjects');
@@ -94,9 +108,16 @@ async function loadQuestions() {
     $('quizContent').innerHTML = '<div class="empty"><h2>Could not load questions</h2><p class="muted">Verify <code>questions/manifest.json</code> and your question files are published.</p></div>';
   }
 }
+function shuffle(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
 function startQuiz(){
  active=allQuestions.filter(q=>(!$('subject').value||q.subject===$('subject').value)&&(! $('lesson').value||q.lesson===$('lesson').value)&&(! $('year').value||String(q.year)===$('year').value)&&(! $('subtopic').value||q.subtopic===$('subtopic').value));
- if($('mode').value==='random') active.sort(()=>Math.random()-.5);
+ if($('mode').value==='random') shuffle(active);
  index=0;score=0;answered=false;render();
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
