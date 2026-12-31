@@ -235,20 +235,53 @@ if (active.length) {
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function media(path,cls){return path?`<img class="${cls}" src="${esc(path)}" alt="Question illustration" onerror="this.style.display='none'">`:''}
-function render(){
- const root=$('quizContent');
- if(!active.length){root.innerHTML='<div class="empty"><h2>No matching questions</h2><p class="muted">Try clearing or changing the filters.</p></div>';return}
- if(index>=active.length){root.innerHTML=`<div class="empty"><h2>Quiz complete</h2><p>You scored <b>${score} / ${active.length}</b>.</p><p class="muted">${Math.round(score/active.length*100)}% correct</p><button id="again">Try again</button></div>`;$('again').onclick=startQuiz;return}
- const q=active[index], options=q.options||[];
- root.innerHTML=`<div class="topline"><span class="status">Question ${index+1} of ${active.length}</span><span class="status">Score: ${score}</span></div>
- <div class="progress"><span style="width:${index/active.length*100}%"></span></div>
- <div class="meta">${[q.subject,q.lesson,q.year,q.subtopic].filter(Boolean).map(v=>`<span class="chip">${esc(v)}</span>`).join('')}</div>
- <div class="question">${q.question||''}</div>${media(q.image,'qimage')}
- <div id="options">${options.map((o,i)=>`<label class="option" data-i="${i}"><input type="radio" name="answer" value="${i}"><span>${o.text??o}</span></label>`).join('')}</div>
- <div class="actions"><button id="check" ${options.length?'':'disabled'}>Check answer</button><button id="next" class="secondary" disabled>${index===active.length-1?'Finish':'Next question'}</button></div>
- <div id="feedback"></div>`;
- if(window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
- $('check').onclick=checkAnswer;$('next').onclick=()=>{index++;answered=false;render()};
+function isWrittenQuestion(q) {
+  const opts = Array.isArray(q.options) ? q.options : [];
+  return q.type === 'written' || opts.length === 0;
+}
+
+function render(timedOut = false) {
+  const root = $('quizContent');
+  if (!active.length) {
+    root.innerHTML = '<div class="empty"><h2>No matching questions</h2><p class="muted">Try clearing or changing the filters.</p></div>';
+    return;
+  }
+  if (index >= active.length) {
+    stopTimer();
+    root.innerHTML = `<div class="empty"><h2>${timedOut ? 'Time is up!' : 'Quiz complete'}</h2><p>You scored <b>${score} / ${active.length}</b>.</p><p class="muted">${Math.round(score / active.length * 100)}% correct</p><button id="again">Try again</button></div>`;
+    $('again').onclick = startQuiz;
+    return;
+  }
+
+  const q = active[index];
+  const options = Array.isArray(q.options) ? q.options : [];
+  const isWritten = isWrittenQuestion(q);
+
+  root.innerHTML = `
+    <div class="topline">
+      <span class="status">Question ${index + 1} of ${active.length}</span>
+      <span id="timer" class="timer-badge ${secondsLeft <= 60 ? 'low' : ''}">Time left: ${formatTime(secondsLeft)}</span>
+      <span class="status">Score: ${score}</span>
+    </div>
+    <div class="progress"><span style="width:${index / active.length * 100}%"></span></div>
+    <div class="meta">${[q.subject, q.lesson, q.year, q.subtopic].filter(Boolean).map(v => `<span class="chip">${esc(v)}</span>`).join('')}</div>
+    <div class="question">${q.question || ''}</div>
+    ${media(q.image, 'qimage')}
+    ${isWritten
+      ? '<textarea id="writtenInput" class="written-box" placeholder="Type your written answer here..."></textarea>'
+      : `<div id="options">${options.map((o, i) => `<label class="option" data-i="${i}"><input type="radio" name="answer" value="${i}"><span>${o?.text ?? o}</span></label>`).join('')}</div>`
+    }
+    <div class="actions">
+      <button id="check">${isWritten ? 'Mark with Gemini' : 'Check answer'}</button>
+      <button id="next" class="secondary" disabled>${index === active.length - 1 ? 'Finish' : 'Next question'}</button>
+    </div>
+    <div id="feedback"></div>
+  `;
+
+  paintTimer();
+  if (window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
+  $('check').onclick = isWritten ? checkWrittenAnswer : checkAnswer;
+  $('next').onclick = () => { index++; answered = false; render(); };
 }
 function checkAnswer(){
  if(answered)return;
