@@ -1,5 +1,7 @@
 # Paper Practice Quiz — setup and question-writing guide
 
+Go to https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/about.html
+
 
 
 The site automatically loads every `.json` file in the `questions/` folder. Add a new JSON file there and refresh the browser. Do not open `index.html` directly: browsers block the local file-reading request.
