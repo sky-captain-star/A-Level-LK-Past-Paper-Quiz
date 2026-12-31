@@ -163,16 +163,25 @@ if (savedMins !== null) $('minsPerQuestion').value = savedMins;
 $('minsPerQuestion').addEventListener('input', e => {
   localStorage.setItem('mins_per_question', e.target.value);
 });
-let timerId = null, secondsLeft = 0;
+let timerId = null;
+let secondsLeft = 0;
 
 function formatTime(sec) {
-  const m = Math.floor(sec / 60);
-  const s = sec % 60;
+  const safe = Math.max(0, Math.floor(Number(sec) || 0));
+  const m = Math.floor(safe / 60);
+  const s = safe % 60;
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
+function paintTimer() {
+  const el = $('timer');
+  if (!el) return;
+  el.textContent = `Time left: ${formatTime(secondsLeft)}`;
+  el.classList.toggle('low', secondsLeft <= 60);
+}
+
 function stopTimer() {
-  if (timerId) {
+  if (timerId !== null) {
     clearInterval(timerId);
     timerId = null;
   }
@@ -180,16 +189,10 @@ function stopTimer() {
 
 function startTimer(totalSeconds) {
   stopTimer();
-  secondsLeft = totalSeconds;
-  const paint = () => {
-    const el = $('timer');
-    if (!el) return;
-    el.textContent = `Time left: ${formatTime(secondsLeft)}`;
-    el.classList.toggle('low', secondsLeft <= 60);
-  };
-  paint();
+  secondsLeft = Math.max(1, Math.round(Number(totalSeconds) || 0));
+  paintTimer();
   timerId = setInterval(() => {
-    secondsLeft--;
+    secondsLeft -= 1;
     if (secondsLeft <= 0) {
       secondsLeft = 0;
       stopTimer();
@@ -197,7 +200,7 @@ function startTimer(totalSeconds) {
       render(true);
       return;
     }
-    paint();
+    paintTimer();
   }, 1000);
 }
 
@@ -221,14 +224,13 @@ active = allQuestions.filter(q =>
   score = 0;
   answered = false;
 
-  if (active.length) {
-    const mins = parseFloat($('minsPerQuestion').value);
-    const validMins = Number.isFinite(mins) && mins > 0 ? mins : 2.4;
-    const totalSeconds = Math.round(active.length * validMins * 60);
-    startTimer(totalSeconds);
-  } else {
-    stopTimer();
-  }
+if (active.length) {
+  const raw = parseFloat($('minsPerQuestion')?.value);
+  const mins = Number.isFinite(raw) && raw > 0 ? raw : 2.4;
+  startTimer(active.length * mins * 60);
+} else {
+  stopTimer();
+}
   render();
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
