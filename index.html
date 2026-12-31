@@ -71,17 +71,28 @@ function refreshFilters(){
   fillSelect('subtopic',unique(byYear.map(q=>q.subtopic)),'All sub-topics');
 }
 ['subject','lesson','year'].forEach(id=>$(id).addEventListener('change',refreshFilters));
-async function loadQuestions(){
- try{
-  const manifest=await fetch('/api/question-files').then(r=>{if(!r.ok)throw Error('Could not read question file list');return r.json()});
-  const loaded=await Promise.all(manifest.files.map(async file=>{
-    const data=await fetch('/questions/'+encodeURIComponent(file)).then(r=>{if(!r.ok)throw Error('Could not load '+file);return r.json()});
-    return Array.isArray(data)?data:(data.questions||[]);
-  }));
-  allQuestions=loaded.flat();
-  fillSelect('subject',unique(allQuestions.map(q=>q.subject)),'All subjects');refreshFilters();
-  $('available').textContent=`${allQuestions.length} question(s) loaded from ${manifest.files.length} file(s).`;
- }catch(e){$('available').textContent=e.message+'. Run start.bat or start.sh; do not open index.html directly.';$('quizContent').innerHTML='<div class="empty"><h2>Could not load questions</h2><p class="muted">Start the local server using the included launcher, then open the address it prints.</p></div>'}
+async function loadQuestions() {
+  try {
+    const manifest = await fetch('./questions/manifest.json').then(r => {
+      if (!r.ok) throw Error('Could not read questions/manifest.json');
+      return r.json();
+    });
+    const files = Array.isArray(manifest) ? manifest : (manifest.files || []);
+    const loaded = await Promise.all(files.map(async file => {
+      const data = await fetch('./questions/' + encodeURIComponent(file)).then(r => {
+        if (!r.ok) throw Error('Could not load ' + file);
+        return r.json();
+      });
+      return Array.isArray(data) ? data : (data.questions || []);
+    }));
+    allQuestions = loaded.flat();
+    fillSelect('subject', unique(allQuestions.map(q => q.subject)), 'All subjects');
+    refreshFilters();
+    $('available').textContent = `${allQuestions.length} question(s) loaded from ${files.length} file(s).`;
+  } catch (e) {
+    $('available').textContent = e.message + '. Check that questions/manifest.json exists and is valid JSON.';
+    $('quizContent').innerHTML = '<div class="empty"><h2>Could not load questions</h2><p class="muted">Verify <code>questions/manifest.json</code> and your question files are published.</p></div>';
+  }
 }
 function startQuiz(){
  active=allQuestions.filter(q=>(!$('subject').value||q.subject===$('subject').value)&&(! $('lesson').value||q.lesson===$('lesson').value)&&(! $('year').value||String(q.year)===$('year').value)&&(! $('subtopic').value||q.subtopic===$('subtopic').value));
