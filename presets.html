@@ -95,11 +95,10 @@ button.secondary{background:#e9eff8;color:#23436d}
       <div class="field">
         <label for="groupBy">Group boxes by</label>
         <select id="groupBy">
-          <option value="paper">Year + Subject (Paper)</option>
-          <option value="lesson">Year + Subject + Lesson</option>
-          <option value="subtopic">Year + Subject + Lesson + Sub-topic</option>
-          <option value="file">Source JSON file</option>
-        </select>
+  <option value="paper">Year + Subject</option>
+  <option value="lesson">Lesson + Subject</option>
+  <option value="subtopic">Lesson + Subpart + Subject</option>
+</select>
       </div>
       <div class="field">
         <label for="subjectFilter">Subject</label>
@@ -226,29 +225,27 @@ function renderPresets() {
 
   const map = new Map();
   for (const q of filtered) {
-    const year = String(q.year ?? 'Unknown');
-    const subject = String(q.subject ?? 'General');
-    const lesson = String(q.lesson ?? '');
-    const subtopic = String(q.subtopic ?? '');
-    const file = String(q._file ?? '');
+    const subject = String(q.subject ?? 'General').trim() || 'General';
+    const year = String(q.year ?? 'Unknown').trim() || 'Unknown';
+    const lesson = String(q.lesson ?? 'General').trim() || 'General';
+    const subpart = String(q.subtopic ?? q.subpart ?? 'General').trim() || 'General';
 
     const key =
-      groupBy === 'file' ? `file::${file || subject}` :
-      groupBy === 'subtopic' ? [year, subject, lesson, subtopic].join('||') :
-      groupBy === 'lesson' ? [year, subject, lesson].join('||') :
-      [year, subject].join('||');
+      groupBy === 'subtopic' ? `subtopic||${lesson}||${subpart}||${subject}` :
+      groupBy === 'lesson' ? `lesson||${lesson}||${subject}` :
+      `paper||${year}||${subject}`;
 
     if (!map.has(key)) {
-      map.set(key, { year, subject, lesson, subtopic, file, count: 0 });
+      map.set(key, { groupBy, year, subject, lesson, subpart, count: 0 });
     }
     map.get(key).count++;
   }
 
   const cards = [...map.values()].sort((a, b) =>
-    b.year.localeCompare(a.year, undefined, { numeric: true }) ||
     a.subject.localeCompare(b.subject) ||
+    b.year.localeCompare(a.year, undefined, { numeric: true }) ||
     a.lesson.localeCompare(b.lesson) ||
-    a.subtopic.localeCompare(b.subtopic)
+    a.subpart.localeCompare(b.subpart)
   );
 
   $('status').textContent = `${cards.length} preset box(es) from ${filtered.length} MCQ(s).`;
@@ -261,30 +258,27 @@ function renderPresets() {
   grid.innerHTML = cards.map(c => {
     const params = new URLSearchParams({
       type: 'mcq',
+      subject: c.subject,
       mins: String(mins),
       autostart: '1'
     });
 
-    let title = `Do ${c.year} ${c.subject} MCQs`;
-    let detail = 'Full paper MCQs';
+    let title = '';
+    let detail = '';
 
-    if (groupBy === 'file' && c.file) {
-      params.set('file', c.file);
-      title = `Do ${titleFromFilename(c.file)} MCQs`;
-      detail = `File: ${c.file}`;
+    if (groupBy === 'subtopic') {
+      params.set('lesson', c.lesson);
+      params.set('subtopic', c.subpart);
+      title = `Do ${c.lesson} / ${c.subpart} — ${c.subject} MCQs`;
+      detail = 'Lesson + Subpart + Subject';
+    } else if (groupBy === 'lesson') {
+      params.set('lesson', c.lesson);
+      title = `Do ${c.lesson} — ${c.subject} MCQs`;
+      detail = 'Lesson + Subject';
     } else {
-      if (c.year && c.year !== 'Unknown') params.set('year', c.year);
-      if (c.subject) params.set('subject', c.subject);
-      if ((groupBy === 'lesson' || groupBy === 'subtopic') && c.lesson) {
-        params.set('lesson', c.lesson);
-      }
-      if (groupBy === 'subtopic' && c.subtopic) {
-        params.set('subtopic', c.subtopic);
-      }
-      detail =
-        groupBy === 'subtopic' ? `${c.lesson || 'All lessons'} · ${c.subtopic || 'All sub-topics'}` :
-        groupBy === 'lesson' ? (c.lesson || 'All lessons') :
-        'Full paper MCQs';
+      params.set('year', c.year);
+      title = `Do ${c.year} ${c.subject} MCQs`;
+      detail = 'Year + Subject';
     }
 
     return `
@@ -296,7 +290,6 @@ function renderPresets() {
     `;
   }).join('');
 }
-
 async function loadFromManifest() {
   try {
     const manifest = await fetch('./questions/manifest.json').then(r => {
