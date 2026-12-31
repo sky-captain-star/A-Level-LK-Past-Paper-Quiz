@@ -1,4 +1,5 @@
 name: Build SEO Presets
+
 on:
   push:
     branches: [main]
@@ -6,60 +7,29 @@ on:
       - "questions/**"
       - "presets.html"
       - ".github/workflows/seo.yml"
+      - ".github/scripts/build-seo.mjs"
+  workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - env:
-          BASE_URL: "https://YOUR_USER.github.io/A-Level-LK-Past-Paper-Quiz"
-        run: node -e '
-          const fs = require("fs");
-          const path = require("path");
-          const base = process.env.BASE_URL.replace(/\/+$/, "");
-          const qDir = path.resolve("questions");
-          const manifest = JSON.parse(fs.readFileSync(path.join(qDir, "manifest.json"), "utf8"));
-          const files = Array.isArray(manifest) ? manifest : (manifest.files || []);
-          const groups = new Map();
-          for (const fname of files) {
-            const raw = JSON.parse(fs.readFileSync(path.join(qDir, fname), "utf8"));
-            const items = Array.isArray(raw) ? raw : (raw.questions || []);
-            for (const q of items) {
-              const opts = q.options || [];
-              if (q.type === "written" || opts.length === 0) continue;
-              const key = `${q.year ?? "Unknown"}||${q.subject ?? "General"}`;
-              groups.set(key, (groups.get(key) || 0) + 1);
-            }
-          }
-          const esc = s => String(s).replace(/[&<>"'\'']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","\x27":"&#39;" }[c]));
-          const entries = [...groups.entries()].map(([key, count]) => {
-            const [year, subject] = key.split("||");
-            const qs = new URLSearchParams({ type: "mcq", year, subject, autostart: "1" }).toString();
-            return { label: `Do ${year} ${subject} MCQs (${count})`, rel: `./index.html?${qs}`, abs: `${base}/index.html?${qs}` };
-          }).sort((a, b) => b.label.localeCompare(a.label, undefined, { numeric: true }));
-          const links = entries.map(e => `  <li><a href="${esc(e.rel)}">${esc(e.label)}</a></li>`).join("\n");
-          const block = `<section class="panel" style="margin-top:16px"><h2>Indexed Past Paper Sets</h2><ul>\n${links}\n</ul></section>`;
-          const presetsPath = path.resolve("presets.html");
-          const html = fs.readFileSync(presetsPath, "utf8");
-          const next = html.replace(/<!-- SEO_PRESETS_START -->[\s\S]*?<!-- SEO_PRESETS_END -->/, `<!-- SEO_PRESETS_START -->\n${block}\n<!-- SEO_PRESETS_END -->`);
-          if (next === html) throw new Error("Missing SEO_PRESETS_START/END markers in presets.html");
-          fs.writeFileSync(presetsPath, next, "utf8");
-          const xml = [
-            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
-            "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">",
-            `  <url><loc>${esc(base)}/presets.html</loc></url>`,
-            ...entries.map(e => `  <url><loc>${esc(e.abs)}</loc></url>`),
-            "</urlset>",
-            ""
-          ].join("\n");
-          fs.writeFileSync(path.resolve("sitemap.xml"), xml, "utf8");
-        '
-      - run: |
+
+      - name: Generate SEO presets and sitemap
+        env:
+          BASE_URL: "https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz"
+        run: node .github/scripts/build-seo.mjs
+
+      - name: Commit updated SEO files
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add presets.html sitemap.xml
