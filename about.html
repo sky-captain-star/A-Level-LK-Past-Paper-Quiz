@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Paper Practice Quiz</title>
+<link id="favicon" rel="icon" type="image/svg+xml">
+<script>
+(() => {
+  const glyphs = ['Q', 'π', '∑', '⚡', '📘', '✓'];
+  const colors = ['#172b4d', '#2459a6', '#278653', '#8a4b08', '#5b3c88'];
+  const g = glyphs[Math.floor(Math.random() * glyphs.length)];
+  const bg = colors[Math.floor(Math.random() * colors.length)];
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='${bg}'/><text x='32' y='43' font-size='34' text-anchor='middle' fill='#fff' font-family='sans-serif'>${g}</text></svg>`;
+  document.getElementById('favicon').href = 'data:image/svg+xml,' + encodeURIComponent(svg);
+})();
+</script>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#182235;background:#f3f6fb}
+*{box-sizing:border-box}body{margin:0}
+header{background:#172b4d;color:#fff;padding:22px max(20px,calc((100vw - 900px)/2))}
+header h1{margin:0;font-size:1.45rem}header p{margin:5px 0 0;color:#d7e2f4}
+main{max-width:900px;margin:24px auto;padding:0 18px}
+.card{background:#fff;border:1px solid #e1e7f0;border-radius:14px;padding:24px;box-shadow:0 4px 16px #1a31500a;line-height:1.65}
+h2{font-size:1.1rem;margin:20px 0 8px;color:#172b4d}h2:first-child{margin-top:0}
+.muted{color:#66758c}
+a.btn{display:inline-block;margin-top:16px;padding:10px 15px;border-radius:9px;background:#2459a6;color:#fff;text-decoration:none;font-weight:650}
+.footer{max-width:900px;margin:0 auto;padding:0 18px 28px;color:#6b7890;font-size:.82rem}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.footer-links a{color:#23436d;text-decoration:none;font-weight:600}
+.footer-links a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header><h1>About Paper Practice Quiz</h1><p>Self-paced revision by subject, lesson, year, and sub-topic.</p></header>
+<main>
+  <section class="card">
+    <h2>What This Site Is</h2>
+    <p>Paper Practice Quiz is a static study tool for practicing multiple-choice and written-response questions in your browser. Questions can be loaded from hosted JSON manifests or selected locally without a backend server.</p>
+    <h2>How Marking Works</h2>
+    <p>Multiple-choice questions check against stored answer keys and explanations. Written questions are optional and can be graded client-side using your own Gemini API key (BYOK)—your key is stored locally in your browser via <code>localStorage</code>.</p>
+    <h2>Scope &amp; Accuracy</h2>
+    <p class="muted">Always double-check worked solutions, formulas, and marking rubrics against your official syllabus or teacher guidance.</p>
+    <a class="btn" href="./">Back to quiz</a>
+  </section>
+</main>
+<footer class="footer">
+  <nav class="footer-links" aria-label="Footer">
+    <a href="./">Quiz</a>
+    <a href="./about.html">About</a>
+    <a href="./contact.html">Contact</a>
+    <a href="./privacy.html">Privacy Policy</a>
+  </nav>
+  <div>Paper Practice Quiz</div>
+</footer>
+</body>
+</html>
