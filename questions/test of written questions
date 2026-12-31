@@ -1,0 +1,12 @@
+{
+  "id": "physics-2025-q02",
+  "subject": "Physics",
+  "lesson": "Electricity",
+  "year": 2025,
+  "subtopic": "Ohm's Law",
+  "type": "written",
+  "question": "State Ohm's Law and explain one condition required for it to hold.",
+  "image": "images/circuit.png",
+  "answerImage": "images/working.png",
+  "explanation": "Current is directly proportional to potential difference across a conductor, provided temperature and physical conditions remain constant."
+}
