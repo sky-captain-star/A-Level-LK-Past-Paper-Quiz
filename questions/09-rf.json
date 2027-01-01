@@ -1,0 +1,747 @@
+{
+  "questions": [
+    {
+      "id": "physics-rf-q01",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1992,
+      "subtopic": "Refractive index",
+      "question": "The refractive index of water is $\\frac43$ and the speed of light in air is $3\\times10^8\\,\\mathrm{m\\,s^{-1}}$. The speed of light in water is",
+      "options": [
+        {
+          "text": "$2.25\\times10^8$"
+        },
+        {
+          "text": "$3\\times10^8$"
+        },
+        {
+          "text": "$4\\times10^8$"
+        },
+        {
+          "text": "$4.25\\times10^8$"
+        },
+        {
+          "text": "$1.2\\times10^8$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rf-q02",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1992,
+      "subtopic": "Ray paths",
+      "question": "A ray passes through a glass block with a spherical air cavity. The path in the cavity is best represented by the ray",
+      "image": "images/physics/rf-q02.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q03",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1993,
+      "subtopic": "Refractive index",
+      "question": "When light travelling in a rarer medium enters a denser medium,",
+      "options": [
+        {
+          "text": "its velocity increases"
+        },
+        {
+          "text": "only the frequency changes"
+        },
+        {
+          "text": "only the wavelength changes"
+        },
+        {
+          "text": "both velocity and wavelength change"
+        },
+        {
+          "text": "both frequency and wavelength remain unchanged"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rf-q04",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1995,
+      "subtopic": "Refractive index",
+      "question": "Which summarises the changes (frequency; speed; wavelength) when visible light passes from air into glass?",
+      "options": [
+        {
+          "text": "No change; no change; no change"
+        },
+        {
+          "text": "Changes; changes; no change"
+        },
+        {
+          "text": "Changes; changes; changes"
+        },
+        {
+          "text": "Changes; no change; no change"
+        },
+        {
+          "text": "No change; changes; changes"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q05",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1995,
+      "subtopic": "Apparent position",
+      "question": "A beaker contains two immiscible liquids A and B with $n_A>n_B$. A rod dipped into them and viewed from the top will appear as",
+      "image": "images/physics/rf-q05.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rf-q06",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1996,
+      "subtopic": "Total internal reflection",
+      "question": "A ray of red light AO in glass meets the glass–air interface at angle $\\alpha$, the critical angle for yellow light. The possible subsequent paths of the red ray are",
+      "image": "images/physics/rf-q06.png",
+      "options": [
+        {
+          "text": "Only OE"
+        },
+        {
+          "text": "Only OD"
+        },
+        {
+          "text": "OD and OE"
+        },
+        {
+          "text": "Only OB"
+        },
+        {
+          "text": "OC and OE"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q07",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1996,
+      "subtopic": "Refractive index",
+      "question": "A ray in a medium of index $n_1$ has speed $v_1$ and wavelength $\\lambda_1$. It enters a medium of index $n_2$. The speed and wavelength there are",
+      "options": [
+        {
+          "text": "$\\frac{n_2v_1}{n_1}$, $\\lambda_1$"
+        },
+        {
+          "text": "$\\frac{n_1v_1}{n_2}$, $\\lambda_1$"
+        },
+        {
+          "text": "$\\frac{n_1v_1}{n_2}$, $\\frac{n_1}{n_2}\\lambda_1$"
+        },
+        {
+          "text": "$\\frac{n_2v_1}{n_1}$, $\\frac{n_2}{n_1}\\lambda_1$"
+        },
+        {
+          "text": "$\\frac{n_2v_1}{n_1}$, $\\frac{n_1}{n_2}\\lambda_1$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rf-q08",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1997,
+      "subtopic": "Total internal reflection",
+      "question": "A person's eye is at P on a river bed, looking up through clear still water. Which diagram best represents the view seen?",
+      "image": "images/physics/rf-q08.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rf-q09",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1998,
+      "subtopic": "Refractive index",
+      "question": "Light of wavelength 450 nm travelling at $3\\times10^8\\,\\mathrm{m\\,s^{-1}}$ enters a medium whose index is 1.5 times that of the first. The speed (in $\\mathrm{m\\,s^{-1}}$) and wavelength are",
+      "options": [
+        {
+          "text": "$3\\times10^8$, 300 nm"
+        },
+        {
+          "text": "$2\\times10^8$, 450 nm"
+        },
+        {
+          "text": "$2\\times10^8$, 300 nm"
+        },
+        {
+          "text": "$1.5\\times10^8$, 300 nm"
+        },
+        {
+          "text": "$1.5\\times10^8$, 450 nm"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rf-q10",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 1998,
+      "subtopic": "Ray paths",
+      "question": "A ray in air is incident on a layer of water (W) on a glass block (G). Which diagram shows the subsequent path?",
+      "image": "images/physics/rf-q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q11",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2000,
+      "subtopic": "Apparent position",
+      "question": "An observer just sees the far bottom edge of an empty vessel (A). With the vessel filled with liquid, he sees a mark at the centre of the bottom (B). The refractive index of the liquid is",
+      "image": "images/physics/rf-q11.png",
+      "options": [
+        {
+          "text": "$\\frac{\\sqrt{h^2+R^2}}{\\sqrt{h^2+4R^2}}$"
+        },
+        {
+          "text": "$\\frac{2\\sqrt{h^2+R^2}}{\\sqrt{h^2+4R^2}}$"
+        },
+        {
+          "text": "$\\frac{\\sqrt{h^2+R^2}}{\\sqrt{h^2+2R^2}}$"
+        },
+        {
+          "text": "$\\frac{\\sqrt{h^2+2R^2}}{\\sqrt{h^2+R^2}}$"
+        },
+        {
+          "text": "$\\frac{h+2R}{h+R}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rf-q12",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2001,
+      "subtopic": "Apparent depth",
+      "question": "A glass cube of side 24 cm and index 1.5 contains a small bubble. From one side it appears 12 cm from that side. From the opposite side, how far from that side will it appear?",
+      "options": [
+        {
+          "text": "16 cm"
+        },
+        {
+          "text": "12 cm"
+        },
+        {
+          "text": "8 cm"
+        },
+        {
+          "text": "6 cm"
+        },
+        {
+          "text": "4 cm"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q13",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2002,
+      "subtopic": "Ray paths",
+      "question": "A ray I approaches a spherical air bubble in a glass block. Which path best represents the emergent ray?",
+      "image": "images/physics/rf-q13.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rf-q14",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2002,
+      "subtopic": "Apparent depth",
+      "question": "A travelling microscope is focused on a mark at the bottom of an empty beaker. It is raised by 1 cm. To what depth should water ($n=\\frac43$) be poured to refocus the mark?",
+      "options": [
+        {
+          "text": "5 cm"
+        },
+        {
+          "text": "4 cm"
+        },
+        {
+          "text": "3 cm"
+        },
+        {
+          "text": "2 cm"
+        },
+        {
+          "text": "1 cm"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rf-q15",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2004,
+      "subtopic": "Multiple images",
+      "question": "An object O in front of a thick plane mirror gives a series of images $I_1, I_2, I_3,\\dots$ Which statement is correct?",
+      "image": "images/physics/rf-q15.png",
+      "options": [
+        {
+          "text": "$I_1$ is brightest and intensities of $I_1, I_2, I_3,\\dots$ decrease gradually"
+        },
+        {
+          "text": "$I_2$ is brightest and intensities of $I_3, I_4,\\dots$ decrease gradually"
+        },
+        {
+          "text": "$I_2$ is brightest and intensities of $I_3, I_4,\\dots$ are the same"
+        },
+        {
+          "text": "$I_3$ is brightest and intensities of $I_2, I_4,\\dots$ are the same"
+        },
+        {
+          "text": "$I_1$ is brightest and intensities of $I_2, I_3,\\dots$ are the same"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rf-q16",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2005,
+      "subtopic": "Refractive index",
+      "question": "(A) Refractive index equals (speed of light in vacuum)/(speed in medium). (B) Frequency does not change from one medium to another. (C) Wavelength is reduced on passing from vacuum to a medium.",
+      "options": [
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q17",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2005,
+      "subtopic": "Total internal reflection",
+      "question": "A ray in water (index $n_1$) meets the water–air boundary at the critical angle. When a layer of oil (index $n_2$) is floated on the water, the angle of refraction in oil is",
+      "options": [
+        {
+          "text": "$\\sin^{-1}\\frac{1}{n_2}$"
+        },
+        {
+          "text": "$\\sin^{-1}\\frac{1}{n_1}$"
+        },
+        {
+          "text": "$\\sin^{-1}\\frac{n_1}{n_2}$"
+        },
+        {
+          "text": "$\\sin^{-1}\\frac{n_2}{n_1}$"
+        },
+        {
+          "text": "$90^\\circ$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rf-q18",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2006,
+      "subtopic": "Refractive index",
+      "question": "The indices of water and glass are $\\frac43$ and $\\frac32$. The index of glass relative to water is",
+      "options": [
+        {
+          "text": "$\\frac14$"
+        },
+        {
+          "text": "$\\frac12$"
+        },
+        {
+          "text": "$\\frac89$"
+        },
+        {
+          "text": "$\\frac98$"
+        },
+        {
+          "text": "$2$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rf-q19",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2006,
+      "subtopic": "Dispersion",
+      "question": "Indices of crown glass for red and blue light are 1.51 and 1.53. (A) Their speeds in vacuum are the same. (B) Red is faster than blue in crown glass. (C) The critical angle for red is greater than for blue.",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q20",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2007,
+      "subtopic": "Refractive index",
+      "question": "A monochromatic ray passes through a glass prism in air. Inside the prism, compared with outside: (A) the speed is lower, (B) the frequency is lower, (C) the wavelength is lower.",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rf-q21",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2009,
+      "subtopic": "Refractive index",
+      "question": "Light of frequency $4.5\\times10^{14}$ Hz has wavelength $4\\times10^{-7}$ m in a medium. With $c=3\\times10^8\\,\\mathrm{m\\,s^{-1}}$, the refractive index is",
+      "options": [
+        {
+          "text": "$\\frac65$"
+        },
+        {
+          "text": "$\\frac43$"
+        },
+        {
+          "text": "$\\frac75$"
+        },
+        {
+          "text": "$\\frac32$"
+        },
+        {
+          "text": "$\\frac53$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q22",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2010,
+      "subtopic": "Ray paths",
+      "question": "A ray is incident close and parallel to a diameter of a transparent plastic sphere and refracted as shown. The refractive index is closest to (take $\\sin\\theta\\approx\\theta$)",
+      "image": "images/physics/rf-q22.png",
+      "options": [
+        {
+          "text": "1.2"
+        },
+        {
+          "text": "1.3"
+        },
+        {
+          "text": "1.5"
+        },
+        {
+          "text": "2.0"
+        },
+        {
+          "text": "2.5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rf-q23",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": "2011N",
+      "subtopic": "Parallel layers",
+      "question": "A ray passes through four layers of indices $n_1$ to $n_4$. If emergent ray CD is parallel to incident ray AB, then",
+      "image": "images/physics/rf-q23.png",
+      "options": [
+        {
+          "text": "$n_1>n_2>n_3>n_4$"
+        },
+        {
+          "text": "$n_1<n_2<n_3<n_4$"
+        },
+        {
+          "text": "$n_1>n_2>n_3=n_4$"
+        },
+        {
+          "text": "$n_1=n_4$"
+        },
+        {
+          "text": "$n_1=n_2>n_3=n_4$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rf-q24",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": "2011N",
+      "subtopic": "Apparent position",
+      "question": "A person on the shore sees a fish below the water surface. To hit the fish with a laser, he should aim",
+      "image": "images/physics/rf-q24.png",
+      "options": [
+        {
+          "text": "above the apparent position of the fish"
+        },
+        {
+          "text": "below the apparent position of the fish"
+        },
+        {
+          "text": "directly at the apparent position of the fish"
+        },
+        {
+          "text": "directly at the actual position of the fish"
+        },
+        {
+          "text": "above the actual position of the fish"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rf-q25",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2012,
+      "subtopic": "Wavefronts",
+      "question": "The figure shows changes to a wavefront of light travelling in air (A) incident normally and transmitted through a transparent medium (T). The refractive index of the medium is",
+      "image": "images/physics/rf-q25.png",
+      "options": [
+        {
+          "text": "1.5"
+        },
+        {
+          "text": "2.0"
+        },
+        {
+          "text": "2.5"
+        },
+        {
+          "text": "3.0"
+        },
+        {
+          "text": "3.5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rf-q26",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2013,
+      "subtopic": "Apparent position",
+      "question": "Along the broken line a person sees the left corner of the bottom of an empty vessel. When filled with liquid, he sees the middle of the bottom along the same path. The refractive index is (take $\\sqrt{13}=3.6$)",
+      "image": "images/physics/rf-q26.png",
+      "options": [
+        {
+          "text": "1.11"
+        },
+        {
+          "text": "1.22"
+        },
+        {
+          "text": "1.33"
+        },
+        {
+          "text": "1.44"
+        },
+        {
+          "text": "1.55"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rf-q27",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2014,
+      "subtopic": "Total internal reflection",
+      "question": "A point source O at the bottom of a water tank produces a circular patch of radius $r$ on a horizontal screen S. $C$ is the water–air critical angle. If the source is moved vertically up by $d$, the radius of the patch will",
+      "image": "images/physics/rf-q27.png",
+      "options": [
+        {
+          "text": "increase to $r+d\\sin C$"
+        },
+        {
+          "text": "increase to $r+d\\tan C$"
+        },
+        {
+          "text": "remain unchanged"
+        },
+        {
+          "text": "decrease to $r-d\\sin C$"
+        },
+        {
+          "text": "decrease to $r-d\\tan C$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rf-q28",
+      "subject": "Physics",
+      "lesson": "Refraction",
+      "year": 2015,
+      "subtopic": "Apparent depth",
+      "question": "A vessel with a 7.5 cm thick glass bottom holds water to 13.3 cm. Indices of glass and water are 1.5 and 1.33. The apparent depth of a mark at P, seen from above, is",
+      "image": "images/physics/rf-q28.png",
+      "options": [
+        {
+          "text": "5.8 cm"
+        },
+        {
+          "text": "10.9 cm"
+        },
+        {
+          "text": "11.6 cm"
+        },
+        {
+          "text": "11.9 cm"
+        },
+        {
+          "text": "15.0 cm"
+        }
+      ],
+      "correctAnswer": 4
+    }
+  ]
+}

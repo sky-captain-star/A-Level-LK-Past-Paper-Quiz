@@ -1,0 +1,473 @@
+{
+  "questions": [
+    {
+      "id": "physics-dv-q01",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 1992,
+      "subtopic": "The eye",
+      "question": "A person with a vision defect sees more clearly under water. He is suffering from",
+      "options": [
+        {
+          "text": "short sight"
+        },
+        {
+          "text": "long sight"
+        },
+        {
+          "text": "astigmatism"
+        },
+        {
+          "text": "colour blindness"
+        },
+        {
+          "text": "both long sight and astigmatism"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-dv-q02",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 1995,
+      "subtopic": "Short sight",
+      "question": "A person sees clearly only between 0.75 m and 1.8 m. Which lenses are most suitable for seeing distant objects?",
+      "options": [
+        {
+          "text": "Concave, $f=0.75$ m"
+        },
+        {
+          "text": "Convex, $f=1.8$ m"
+        },
+        {
+          "text": "Concave, $f=1.275$ m"
+        },
+        {
+          "text": "Convex, $f=0.75$ m"
+        },
+        {
+          "text": "Concave, $f=1.275$ m"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-dv-q03",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 1996,
+      "subtopic": "The eye",
+      "question": "In the human eye the image is brought onto the retina by changing the",
+      "options": [
+        {
+          "text": "diameter of the pupil"
+        },
+        {
+          "text": "position of the lens"
+        },
+        {
+          "text": "focal length of the lens"
+        },
+        {
+          "text": "shape of the cornea"
+        },
+        {
+          "text": "diameter of the eyeball"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-dv-q04",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 1997,
+      "subtopic": "Long sight",
+      "question": "An eye has its near point at 1 m. The lens needed to change this to 25 cm is",
+      "options": [
+        {
+          "text": "convex, $f=25$ cm"
+        },
+        {
+          "text": "concave, $f=25$ cm"
+        },
+        {
+          "text": "convex, $f=33.3$ cm"
+        },
+        {
+          "text": "concave, $f=33.3$ cm"
+        },
+        {
+          "text": "convex, $f=40$ cm"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-dv-q05",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 1999,
+      "subtopic": "Short sight",
+      "question": "A person sees objects 25 cm away clearly with spectacles of power $-1.5$ D. Without them, the minimum distance of clear vision is",
+      "options": [
+        {
+          "text": "18 cm"
+        },
+        {
+          "text": "20 cm"
+        },
+        {
+          "text": "30 cm"
+        },
+        {
+          "text": "40 cm"
+        },
+        {
+          "text": "50 cm"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-dv-q06",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2000,
+      "subtopic": "The eye",
+      "question": "The maximum focal length of a normal eye lens is 2.5 cm. If the near point is 25 cm, the minimum focal length is about",
+      "options": [
+        {
+          "text": "1.5 cm"
+        },
+        {
+          "text": "1.8 cm"
+        },
+        {
+          "text": "2.0 cm"
+        },
+        {
+          "text": "2.3 cm"
+        },
+        {
+          "text": "2.5 cm"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-dv-q07",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2001,
+      "subtopic": "Long sight",
+      "question": "A long-sighted person has near point 50 cm. What spectacles are needed to view objects at 25 cm?",
+      "options": [
+        {
+          "text": "Converging, $f=100$ cm"
+        },
+        {
+          "text": "Converging, $f=50$ cm"
+        },
+        {
+          "text": "Converging, $f=25$ cm"
+        },
+        {
+          "text": "Diverging, $f=100$ cm"
+        },
+        {
+          "text": "Diverging, $f=50$ cm"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-dv-q08",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2002,
+      "subtopic": "Short sight",
+      "question": "The eye lens–retina distance is 0.025 m but the resting eye lens has power 45 D. The corrective lens needed to see distant objects is",
+      "options": [
+        {
+          "text": "Convex, 4 D"
+        },
+        {
+          "text": "Convex, 5 D"
+        },
+        {
+          "text": "Concave, 4 D"
+        },
+        {
+          "text": "Concave, 5 D"
+        },
+        {
+          "text": "Concave, 10 D"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-dv-q09",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2003,
+      "subtopic": "Long sight",
+      "question": "A defective eye has near point 0.5 m. The power needed to bring it to 0.25 m is",
+      "options": [
+        {
+          "text": "2 D"
+        },
+        {
+          "text": "1 D"
+        },
+        {
+          "text": "0.5 D"
+        },
+        {
+          "text": "0.75 D"
+        },
+        {
+          "text": "2.5 D"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-dv-q10",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2004,
+      "subtopic": "Short sight",
+      "question": "A person cannot see clearly beyond 1 m. This can be corrected with",
+      "options": [
+        {
+          "text": "concave, $f=1$ m"
+        },
+        {
+          "text": "convex, $f=1$ m"
+        },
+        {
+          "text": "concave, $f=0.5$ m"
+        },
+        {
+          "text": "convex, $f=0.5$ m"
+        },
+        {
+          "text": "convex, $f=0.25$ m"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-dv-q11",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2005,
+      "subtopic": "Long sight",
+      "question": "A long-sighted person's far point is at infinity. With a magnifying lens he sees clearly only when the object is 50 mm to 60 mm from the lens. His least distance of distinct vision is",
+      "options": [
+        {
+          "text": "25 mm"
+        },
+        {
+          "text": "50 mm"
+        },
+        {
+          "text": "250 mm"
+        },
+        {
+          "text": "300 mm"
+        },
+        {
+          "text": "350 mm"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-dv-q12",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2006,
+      "subtopic": "Long sight",
+      "question": "The near point of a defective eye is 50 cm. The lens to correct it to 25 cm is",
+      "options": [
+        {
+          "text": "converging, $f=50$ cm"
+        },
+        {
+          "text": "diverging, $f=50$ cm"
+        },
+        {
+          "text": "converging, $f=25$ cm"
+        },
+        {
+          "text": "diverging, $f=25$ cm"
+        },
+        {
+          "text": "converging, $f=75$ cm"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-dv-q13",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2007,
+      "subtopic": "The eye",
+      "question": "A normal eyeball has diameter 2 cm. The minimum power of the eye lens is",
+      "image": "images/physics/dv-q13.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "10 D"
+        },
+        {
+          "text": "25 D"
+        },
+        {
+          "text": "50 D"
+        },
+        {
+          "text": "100 D"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-dv-q14",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2008,
+      "subtopic": "Short sight",
+      "question": "The far point of a short-sighted eye is 50 cm. A lens worn 2 cm in front of the eye to see objects at infinity should be",
+      "options": [
+        {
+          "text": "converging, $f=50$ cm"
+        },
+        {
+          "text": "converging, $f=48$ cm"
+        },
+        {
+          "text": "diverging, $f=52$ cm"
+        },
+        {
+          "text": "diverging, $f=50$ cm"
+        },
+        {
+          "text": "diverging, $f=48$ cm"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-dv-q15",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2009,
+      "subtopic": "Short sight",
+      "question": "A person cannot see clearly beyond 50 cm. To see distant objects he must wear",
+      "options": [
+        {
+          "text": "concave, $f=10$ cm"
+        },
+        {
+          "text": "convex, $f=50$ cm"
+        },
+        {
+          "text": "concave, $f=50$ cm"
+        },
+        {
+          "text": "convex, $f=100$ cm"
+        },
+        {
+          "text": "concave, $f=100$ cm"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-dv-q16",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2010,
+      "subtopic": "The eye",
+      "question": "The eye lens–retina distance is 1.7 cm. The focal length of the fully relaxed eye lens is",
+      "options": [
+        {
+          "text": "0.85 cm"
+        },
+        {
+          "text": "1.0 cm"
+        },
+        {
+          "text": "1.2 cm"
+        },
+        {
+          "text": "1.4 cm"
+        },
+        {
+          "text": "1.7 cm"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-dv-q17",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": "2011NS",
+      "subtopic": "Long sight",
+      "question": "After cataract surgery a patient's fixed-focus artificial lens is best for 10 m. For reading (near point 25 cm) he should use",
+      "options": [
+        {
+          "text": "convex, $f\\approx4$ cm"
+        },
+        {
+          "text": "concave, $f\\approx4$ cm"
+        },
+        {
+          "text": "convex, $f\\approx25$ cm"
+        },
+        {
+          "text": "concave, $f\\approx25$ cm"
+        },
+        {
+          "text": "convex, $f\\approx8$ cm"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-dv-q18",
+      "subject": "Physics",
+      "lesson": "Defects of Vision",
+      "year": 2013,
+      "subtopic": "Long sight",
+      "question": "A long-sighted person's near point is 150 cm. With contact lenses he reads clearly at 25 cm. The lenses are",
+      "options": [
+        {
+          "text": "concave, $f=21.7$ cm"
+        },
+        {
+          "text": "convex, $f=21.7$ cm"
+        },
+        {
+          "text": "convex, $f=30.0$ cm"
+        },
+        {
+          "text": "convex, $f=30.0$ cm"
+        },
+        {
+          "text": "convex, $f=60.0$ cm"
+        }
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

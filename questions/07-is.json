@@ -1,0 +1,446 @@
+{
+  "questions": [
+    {
+      "id": "physics-is-q01",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 1997,
+      "subtopic": "Intensity level",
+      "question": "The intensity of sound from a source is increased to $10^6$ times its original value. The increase in intensity level in dB is",
+      "options": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "60"
+        },
+        {
+          "text": "600"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-is-q02",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 1999,
+      "subtopic": "Intensity level",
+      "question": "A source of intensity $I$ is replaced by one of intensity $100I$. The change in intensity level at a given point is",
+      "options": [
+        {
+          "text": "1 dB"
+        },
+        {
+          "text": "10 dB"
+        },
+        {
+          "text": "20 dB"
+        },
+        {
+          "text": "50 dB"
+        },
+        {
+          "text": "100 dB"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-is-q03",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2000,
+      "subtopic": "Intensity level",
+      "question": "Ten identical machines produce a certain intensity level. To reduce the level by 10 dB, the number of machines to be turned off is",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-is-q04",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2001,
+      "subtopic": "Intensity level",
+      "question": "$10^{-12}\\,\\mathrm{W\\,m^{-2}}$ is defined as 0 dB. The intensity level of $10^{-8}\\,\\mathrm{W\\,m^{-2}}$ is",
+      "options": [
+        {
+          "text": "$-40$ dB"
+        },
+        {
+          "text": "20 dB"
+        },
+        {
+          "text": "40 dB"
+        },
+        {
+          "text": "60 dB"
+        },
+        {
+          "text": "80 dB"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-is-q05",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2002,
+      "subtopic": "Intensity level",
+      "question": "A person hears 10 dB when a speaker outputs 5 W. When the output is increased to 50 W, the level heard is",
+      "options": [
+        {
+          "text": "15 dB"
+        },
+        {
+          "text": "20 dB"
+        },
+        {
+          "text": "40 dB"
+        },
+        {
+          "text": "80 dB"
+        },
+        {
+          "text": "100 dB"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-is-q06",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2002,
+      "subtopic": "Intensity and energy",
+      "question": "Sound of intensity $2.0\\,\\mathrm{W\\,m^{-2}}$ passes normally through an area of $10\\,\\mathrm{cm^2}$. The energy passing in 1 hour is",
+      "options": [
+        {
+          "text": "$7.2\\,\\mu$J"
+        },
+        {
+          "text": "$72\\,\\mu$J"
+        },
+        {
+          "text": "$0.072\\,\\mu$J"
+        },
+        {
+          "text": "7.2 J"
+        },
+        {
+          "text": "72 kJ"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-is-q07",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2003,
+      "subtopic": "Units",
+      "question": "The unit of intensity level of a sound wave is",
+      "options": [
+        {
+          "text": "Hz"
+        },
+        {
+          "text": "W"
+        },
+        {
+          "text": "$\\mathrm{J\\,m^{-2}}$"
+        },
+        {
+          "text": "$\\mathrm{W\\,m^{-2}}$"
+        },
+        {
+          "text": "dB"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-is-q08",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2005,
+      "subtopic": "Intensity level",
+      "question": "Ten persons stand on a circle. When one shouts, the level at the centre is 50 dB. If all ten shout at once, each equally loudly, the level at the centre is",
+      "options": [
+        {
+          "text": "40 dB"
+        },
+        {
+          "text": "50 dB"
+        },
+        {
+          "text": "60 dB"
+        },
+        {
+          "text": "80 dB"
+        },
+        {
+          "text": "90 dB"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-is-q09",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2006,
+      "subtopic": "Inverse square law",
+      "question": "A point source emits equally in all directions. If the level at 5 m is 70 dB, the level at 50 m is",
+      "options": [
+        {
+          "text": "30 dB"
+        },
+        {
+          "text": "40 dB"
+        },
+        {
+          "text": "50 dB"
+        },
+        {
+          "text": "60 dB"
+        },
+        {
+          "text": "80 dB"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-is-q10",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2007,
+      "subtopic": "Intensity level",
+      "question": "When the intensity at a point is increased from $I$ to $2I$, the change in level is ($\\log 2=0.3$)",
+      "options": [
+        {
+          "text": "0.3 dB"
+        },
+        {
+          "text": "3 dB"
+        },
+        {
+          "text": "6 dB"
+        },
+        {
+          "text": "9 dB"
+        },
+        {
+          "text": "15 dB"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-is-q11",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2008,
+      "subtopic": "Intensity level",
+      "question": "Audio systems A and B produce 90 dB and 95 dB, with intensities $I_A$ and $I_B$. $\\frac{I_B}{I_A}$ equals",
+      "options": [
+        {
+          "text": "500"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "$\\sqrt{50}$"
+        },
+        {
+          "text": "$\\sqrt{10}$"
+        },
+        {
+          "text": "$\\sqrt5$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-is-q12",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2009,
+      "subtopic": "Intensity level",
+      "question": "An ear-plug that decreases the intensity level by 20 dB reduces the intensity by a factor of",
+      "options": [
+        {
+          "text": "$10^4$"
+        },
+        {
+          "text": "$10^3$"
+        },
+        {
+          "text": "$10^2$"
+        },
+        {
+          "text": "$10$"
+        },
+        {
+          "text": "$\\sqrt{10}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-is-q13",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2010,
+      "subtopic": "Intensity level",
+      "question": "The ratio of two sound intensities and the difference in their levels (in dB) are numerically equal. The ratio of intensities is",
+      "options": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "1000"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-is-q14",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2013,
+      "subtopic": "Intensity level",
+      "question": "Sound of level 100 dB is how many times more intense than sound of level 20 dB?",
+      "options": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "$10^3$"
+        },
+        {
+          "text": "$10^5$"
+        },
+        {
+          "text": "$10^8$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-is-q15",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2014,
+      "subtopic": "Intensity level",
+      "question": "A noise barrier reduces the intensity of a machine's noise from $10^{-2}$ to $10^{-6}\\,\\mathrm{W\\,m^{-2}}$. The reduction in intensity level is",
+      "options": [
+        {
+          "text": "160 dB"
+        },
+        {
+          "text": "100 dB"
+        },
+        {
+          "text": "60 dB"
+        },
+        {
+          "text": "40 dB"
+        },
+        {
+          "text": "25 dB"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-is-q16",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2015,
+      "subtopic": "Intensity level",
+      "question": "By what factor does the intensity increase if the intensity level increases by 1 dB?",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "$10^{0.1}$"
+        },
+        {
+          "text": "$10^1$"
+        },
+        {
+          "text": "$10^{10}$"
+        },
+        {
+          "text": "$10^{12}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-is-q17",
+      "subject": "Physics",
+      "lesson": "Intensity of Sound",
+      "year": 2016,
+      "subtopic": "Intensity level",
+      "question": "A jet plane can create a maximum level of 150 dB. With threshold of hearing $10^{-12}\\,\\mathrm{W\\,m^{-2}}$, the maximum intensity in $\\mathrm{W\\,m^{-2}}$ is",
+      "options": [
+        {
+          "text": "100"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "400"
+        },
+        {
+          "text": "800"
+        },
+        {
+          "text": "1000"
+        }
+      ],
+      "correctAnswer": 4
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "questions": [
+    {
+      "id": "physics-shm-q01",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 1992,
+      "subtopic": "Simple pendulum",
+      "question": "A simple pendulum swings through an angle of $1^\\circ$ in one second (figure (i)). The same pendulum is made to swing through an angle of $2^\\circ$ (figure (ii)). The time taken to swing through the angle of $2^\\circ$ is,",
+      "image": "images/physics/shm-q01.png",
+      "options": [
+        {
+          "text": "0.25 s"
+        },
+        {
+          "text": "0.5 s"
+        },
+        {
+          "text": "1 s"
+        },
+        {
+          "text": "1.5 s"
+        },
+        {
+          "text": "2 s"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-shm-q02",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 1997,
+      "subtopic": "Acceleration and displacement",
+      "question": "Which of the following sketches best represents the relation between the acceleration $a$ of a body executing SHM and its displacement $x$ from the equilibrium position?",
+      "image": "images/physics/shm-q02.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-shm-q03",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 1998,
+      "subtopic": "Displacement",
+      "question": "A mass performs SHM about a point O with amplitude $a$ and period $T$. Its displacement from O at time $t=\\frac{T}{4}$ after passing through O is,",
+      "options": [
+        {
+          "text": "$0$"
+        },
+        {
+          "text": "$\\frac{a}{4}$"
+        },
+        {
+          "text": "$\\frac{a}{2}$"
+        },
+        {
+          "text": "$a$"
+        },
+        {
+          "text": "$\\frac{5a}{4}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-shm-q04",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 1999,
+      "subtopic": "Springs",
+      "question": "An elastic string with spring constant $k$ is cut into two parts of equal length. The spring constant of one part is,",
+      "options": [
+        {
+          "text": "$\\frac{k}{2}$"
+        },
+        {
+          "text": "$\\frac{1}{\\sqrt2}k$"
+        },
+        {
+          "text": "$k$"
+        },
+        {
+          "text": "$\\sqrt2 k$"
+        },
+        {
+          "text": "$2k$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-shm-q05",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2000,
+      "subtopic": "Energy",
+      "question": "Which of the following energy–displacement graphs best represents the variation of kinetic energy $K$, potential energy $V$ and total energy $T$ with displacement $d$ of a particle performing SHM?",
+      "image": "images/physics/shm-q05.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-shm-q06",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2001,
+      "subtopic": "Energy",
+      "question": "The graph shows the variation of displacement $y$ of an object with time $t$. Which graph best represents the variation of its kinetic energy $K$ with time?",
+      "image": "images/physics/shm-q06.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-shm-q07",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2002,
+      "subtopic": "Graphs",
+      "question": "The graphs show how quantities $x$, $y$ and $z$ vary with the displacement $d$ of a particle undergoing SHM. Quantities $x$, $y$ and $z$ represent",
+      "image": "images/physics/shm-q07.png",
+      "options": [
+        {
+          "text": "kinetic energy, momentum and acceleration respectively"
+        },
+        {
+          "text": "total energy, time and force respectively"
+        },
+        {
+          "text": "potential energy, time and acceleration respectively"
+        },
+        {
+          "text": "total energy, acceleration and force respectively"
+        },
+        {
+          "text": "total energy, time and momentum respectively"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-shm-q08",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2005,
+      "subtopic": "Period",
+      "question": "The period of an object performing SHM depends on (A) the amplitude of the oscillation, (B) the speed of the object at the equilibrium point, (C) the initial position of the object. Of the above statements,",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all false"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-shm-q09",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2006,
+      "subtopic": "Basic properties",
+      "question": "For an object undergoing simple harmonic motion,",
+      "options": [
+        {
+          "text": "the magnitude of the acceleration is maximum when the displacement is maximum"
+        },
+        {
+          "text": "the displacement is maximum when the speed is maximum"
+        },
+        {
+          "text": "the magnitude of the acceleration is maximum when the speed is maximum"
+        },
+        {
+          "text": "the maximum potential energy is greater than the maximum kinetic energy"
+        },
+        {
+          "text": "the acceleration is always constant"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-shm-q10",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2007,
+      "subtopic": "Velocity and speed",
+      "question": "The variation of the speed $u$ with time $t$ of a simple harmonic oscillator is shown in the top figure. The variation of its velocity with time is best represented by",
+      "image": "images/physics/shm-q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-shm-q11",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2008,
+      "subtopic": "Maximum speed",
+      "question": "A mass on a vertical spring executes SHM with amplitude $a$ and maximum speed $v$. When the amplitude is increased to $2a$, the maximum speed becomes,",
+      "options": [
+        {
+          "text": "$4v$"
+        },
+        {
+          "text": "$2v$"
+        },
+        {
+          "text": "$v$"
+        },
+        {
+          "text": "$\\frac{v}{2}$"
+        },
+        {
+          "text": "$\\frac{v}{4}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-shm-q12",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2009,
+      "subtopic": "Simple pendulum",
+      "question": "A simple pendulum hung from the ceiling of an elevator has period $T$ when the elevator is at rest. Its period when the elevator moves upwards with an acceleration of $5\\,\\mathrm{m\\,s^{-2}}$ is",
+      "options": [
+        {
+          "text": "$\\sqrt2\\,T$"
+        },
+        {
+          "text": "$\\sqrt{\\frac32}\\,T$"
+        },
+        {
+          "text": "$\\frac{T}{2}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac23}\\,T$"
+        },
+        {
+          "text": "$2T$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-shm-q13",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": "2011NS",
+      "subtopic": "Simple pendulum",
+      "question": "A simple pendulum of period $T$ on the earth is brought to the moon. If the ratio of the accelerations due to gravity of the earth and the moon is 6, its period on the moon is,",
+      "options": [
+        {
+          "text": "$T$"
+        },
+        {
+          "text": "$6T$"
+        },
+        {
+          "text": "$\\sqrt6\\,T$"
+        },
+        {
+          "text": "$\\frac{T}{\\sqrt6}$"
+        },
+        {
+          "text": "$\\frac{T}{6}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-shm-q14",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2015,
+      "subtopic": "Energy",
+      "question": "The variation of displacement $x$ with time $t$ for a particle in SHM over one period $T$ is shown in figure (a). The variation of its kinetic energy $K$ with time over the period is best represented by",
+      "image": "images/physics/shm-q14.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-shm-q15",
+      "subject": "Physics",
+      "lesson": "Simple Harmonic Motion",
+      "year": 2016,
+      "subtopic": "Vertical oscillation",
+      "question": "A mass rests on a horizontal surface which moves up and down in SHM with amplitude $A$. The maximum frequency with which the surface can move while keeping the mass always in contact is,",
+      "image": "images/physics/shm-q15.png",
+      "options": [
+        {
+          "text": "$2\\pi\\sqrt{\\frac{g}{A}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{g}{A}}$"
+        },
+        {
+          "text": "$\\frac12\\sqrt{\\frac{g}{A}}$"
+        },
+        {
+          "text": "$\\frac{1}{2\\pi}\\sqrt{\\frac{g}{A}}$"
+        },
+        {
+          "text": "$\\frac{1}{\\pi}\\sqrt{\\frac{g}{A}}$"
+        }
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

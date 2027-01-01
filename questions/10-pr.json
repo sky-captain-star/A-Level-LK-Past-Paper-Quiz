@@ -1,0 +1,618 @@
+{
+  "questions": [
+    {
+      "id": "physics-pr-q01",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1992,
+      "subtopic": "Deviation",
+      "question": "Which diagram shows a ray passing through a prism with minimum deviation?",
+      "image": "images/physics/pr-q01.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-pr-q02",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1993,
+      "subtopic": "Critical angle",
+      "question": "A ray is incident normally on face AB and emerges grazing face AC. If $A=40^\\circ$, the refractive index is",
+      "image": "images/physics/pr-q02.png",
+      "options": [
+        {
+          "text": "$\\frac{1}{\\sin40^\\circ}$"
+        },
+        {
+          "text": "$\\frac{1}{\\sin50^\\circ}$"
+        },
+        {
+          "text": "$\\sin40^\\circ$"
+        },
+        {
+          "text": "$\\sin50^\\circ$"
+        },
+        {
+          "text": "$\\frac{\\sin40^\\circ}{\\sin50^\\circ}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-pr-q03",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1994,
+      "subtopic": "Dispersion",
+      "question": "White light falls normally on face XZ and meets face XY at $41^\\circ15'$, the critical angle for yellow light. The blue component travels along",
+      "image": "images/physics/pr-q03.png",
+      "options": [
+        {
+          "text": "OA"
+        },
+        {
+          "text": "OB"
+        },
+        {
+          "text": "OC"
+        },
+        {
+          "text": "OD"
+        },
+        {
+          "text": "OE"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-pr-q04",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1995,
+      "subtopic": "Ray paths",
+      "question": "A ray X is incident on an air prism inside water. The emerging ray is most likely",
+      "image": "images/physics/pr-q04.png",
+      "options": [
+        {
+          "text": "a"
+        },
+        {
+          "text": "b"
+        },
+        {
+          "text": "c"
+        },
+        {
+          "text": "d"
+        },
+        {
+          "text": "e"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-pr-q05",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1996,
+      "subtopic": "Dispersion",
+      "question": "For which colour is the deviation by a glass prism greatest?",
+      "options": [
+        {
+          "text": "violet"
+        },
+        {
+          "text": "red"
+        },
+        {
+          "text": "blue"
+        },
+        {
+          "text": "green"
+        },
+        {
+          "text": "yellow"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-pr-q06",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1997,
+      "subtopic": "Reflecting prisms",
+      "question": "I is the image of object O. Which cases can be realised by placing a right-angled isosceles prism in the box?",
+      "image": "images/physics/pr-q06.png",
+      "options": [
+        {
+          "text": "In B only"
+        },
+        {
+          "text": "In A and C only"
+        },
+        {
+          "text": "In B and C only"
+        },
+        {
+          "text": "In A and B only"
+        },
+        {
+          "text": "In all A, B and C"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-pr-q07",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1998,
+      "subtopic": "Deviation",
+      "question": "A ray passes through a prism. (A) The angle $(i_1-r_1)$ is the angle of deviation of the prism. (B) $i_2$ always increases with $i_1$. (C) At minimum deviation $i_1=i_2$.",
+      "image": "images/physics/pr-q07.png",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only C is true"
+        },
+        {
+          "text": "Only B and C are true"
+        },
+        {
+          "text": "A, B and C are all true"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-pr-q08",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 1999,
+      "subtopic": "Reflecting prisms",
+      "question": "A narrow parallel beam is directed onto a right-angled isosceles glass prism. Which arrangement makes it emerge from the face where it entered?",
+      "image": "images/physics/pr-q08.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-pr-q09",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2000,
+      "subtopic": "Critical angle",
+      "question": "A ray is incident normally on one face of a plastic prism of index 1.40. The ray emerging into air is best shown by ($\\sin45^\\circ=\\frac{1}{1.42}$)",
+      "image": "images/physics/pr-q09.png",
+      "options": [
+        {
+          "text": "a"
+        },
+        {
+          "text": "b"
+        },
+        {
+          "text": "c"
+        },
+        {
+          "text": "d"
+        },
+        {
+          "text": "e"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-pr-q10",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2001,
+      "subtopic": "Deviation",
+      "question": "A ray undergoes minimum deviation through a prism. If the deviation at one surface is $20^\\circ$, the angle of minimum deviation is",
+      "options": [
+        {
+          "text": "$10^\\circ$"
+        },
+        {
+          "text": "$20^\\circ$"
+        },
+        {
+          "text": "$30^\\circ$"
+        },
+        {
+          "text": "$40^\\circ$"
+        },
+        {
+          "text": "$60^\\circ$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-pr-q11",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2003,
+      "subtopic": "Deviation",
+      "question": "Which is correct about the deviation $d$ produced by a glass prism?",
+      "options": [
+        {
+          "text": "$d$ is independent of the angle of incidence"
+        },
+        {
+          "text": "$d$ always increases with angle of incidence"
+        },
+        {
+          "text": "$d$ always decreases with angle of incidence"
+        },
+        {
+          "text": "$d$ has a minimum value independent of the prism angle"
+        },
+        {
+          "text": "$d$ has a minimum value which depends on the prism angle"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-pr-q12",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2003,
+      "subtopic": "Ray paths",
+      "question": "Which is a possible path of a ray through a glass prism in air?",
+      "image": "images/physics/pr-q12.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-pr-q13",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2004,
+      "subtopic": "Dispersion",
+      "question": "(A) Frequency of light changes on passing through a prism. (B) Different colours travel at different speeds inside a prism. (C) Blue deviates more than red.",
+      "options": [
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-pr-q14",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2005,
+      "subtopic": "Deviation",
+      "question": "A ray is incident on a prism of angle $A$. About the deviation $D$: (A) as $i$ is increased from zero, $D$ passes through a minimum. (B) $D$ is zero when the ray enters normally. (C) For a given $i$, $D$ does not depend on $A$.",
+      "image": "images/physics/pr-q14.png",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        },
+        {
+          "text": "only (C) is true"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-pr-q15",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": "Unknown",
+      "subtopic": "Deviation",
+      "question": "A ray is incident on a glass prism. (A) Whatever the value of $A$, the ray always emerges from the opposite face. (B) For a certain angle of incidence the deviation is minimum. (C) There is an angle of incidence for which the angle of emergence equals it.",
+      "image": "images/physics/pr-q15.png",
+      "options": [
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "(A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-pr-q16",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2008,
+      "subtopic": "Reflection",
+      "question": "A parallel beam is incident on a prism as shown. The angle $\\theta$ between the two reflected beams is",
+      "image": "images/physics/pr-q16.png",
+      "options": [
+        {
+          "text": "$\\frac{A}{4}$"
+        },
+        {
+          "text": "$\\frac{A}{2}$"
+        },
+        {
+          "text": "$A$"
+        },
+        {
+          "text": "$2A$"
+        },
+        {
+          "text": "$4A$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-pr-q17",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2009,
+      "subtopic": "Deviation",
+      "question": "The minimum deviation for a $60^\\circ$ prism is $30^\\circ$. The refractive index is",
+      "options": [
+        {
+          "text": "$\\frac32$"
+        },
+        {
+          "text": "$\\frac{3}{\\sqrt2}$"
+        },
+        {
+          "text": "$\\sqrt3$"
+        },
+        {
+          "text": "$\\sqrt2$"
+        },
+        {
+          "text": "$\\frac43$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-pr-q18",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2010,
+      "subtopic": "Dispersion",
+      "question": "When white light passes through a glass prism, which colour deviates the least?",
+      "options": [
+        {
+          "text": "green"
+        },
+        {
+          "text": "orange"
+        },
+        {
+          "text": "blue"
+        },
+        {
+          "text": "yellow"
+        },
+        {
+          "text": "indigo"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-pr-q19",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": "2011NS",
+      "subtopic": "Reflecting prisms",
+      "question": "The set-up is used to focus a parallel beam to point S. The elements A, B and C should be",
+      "image": "images/physics/pr-q19.png",
+      "options": [
+        {
+          "text": "a plane mirror, a plane mirror and a $60^\\circ$–$40^\\circ$–$60^\\circ$ prism"
+        },
+        {
+          "text": "two $60^\\circ$–$60^\\circ$–$60^\\circ$ prisms and a convex lens"
+        },
+        {
+          "text": "two $45^\\circ$–$90^\\circ$–$45^\\circ$ prisms and a $60^\\circ$–$60^\\circ$–$60^\\circ$ prism"
+        },
+        {
+          "text": "two $45^\\circ$–$90^\\circ$–$45^\\circ$ prisms and a concave lens"
+        },
+        {
+          "text": "two $45^\\circ$–$90^\\circ$–$45^\\circ$ prisms and a convex lens"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-pr-q20",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2013,
+      "subtopic": "Spectrometer",
+      "question": "A spectrometer prism table is rotated from a large angle of incidence towards smaller angles. As it rotates, the refracted image of the slit",
+      "options": [
+        {
+          "text": "moves with continuously decreasing deviation"
+        },
+        {
+          "text": "moves with continuously increasing deviation"
+        },
+        {
+          "text": "first moves with increasing deviation, turns back, then moves with decreasing deviation"
+        },
+        {
+          "text": "first moves with decreasing deviation, turns back, then moves with increasing deviation"
+        },
+        {
+          "text": "first moves with decreasing deviation and then stops"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-pr-q21",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2014,
+      "subtopic": "Reflecting prisms",
+      "question": "Which of the prism types in figure (2) can be used to bend a ray into all the forms in figure (1)?",
+      "image": "images/physics/pr-q21.png",
+      "options": [
+        {
+          "text": "Type A only"
+        },
+        {
+          "text": "Type B only"
+        },
+        {
+          "text": "Type C only"
+        },
+        {
+          "text": "Types A and B only"
+        },
+        {
+          "text": "Types B and C only"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-pr-q22",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2015,
+      "subtopic": "Critical angle",
+      "question": "Beams of blue, green and red light are incident normally on prisms X, Y, Z of the same material (critical angles $43^\\circ$, $44^\\circ$, $46^\\circ$). Viewed through faces PQ, only red is seen in",
+      "image": "images/physics/pr-q22.png",
+      "options": [
+        {
+          "text": "X only"
+        },
+        {
+          "text": "Y only"
+        },
+        {
+          "text": "X and Y only"
+        },
+        {
+          "text": "X and Z only"
+        },
+        {
+          "text": "all X, Y and Z"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-pr-q23",
+      "subject": "Physics",
+      "lesson": "Refraction through Prisms",
+      "year": 2016,
+      "subtopic": "Critical angle",
+      "question": "A ray is incident perpendicular to face AC of a right-angled prism. The minimum refractive index for it to follow the path shown is",
+      "image": "images/physics/pr-q23.png",
+      "options": [
+        {
+          "text": "1.22"
+        },
+        {
+          "text": "1.41"
+        },
+        {
+          "text": "1.58"
+        },
+        {
+          "text": "1.73"
+        },
+        {
+          "text": "1.87"
+        }
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

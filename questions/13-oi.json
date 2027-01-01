@@ -1,0 +1,526 @@
+{
+  "questions": [
+    {
+      "id": "physics-oi-q01",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1992,
+      "subtopic": "Telescopes",
+      "question": "An astronomical telescope views a distant object; the rays fill the objective of diameter $d$. If the angular magnification is $m$, the emergent beam diameter is",
+      "image": "images/physics/oi-q01.png",
+      "options": [
+        {
+          "text": "$dm$"
+        },
+        {
+          "text": "$\\frac{d}{m}$"
+        },
+        {
+          "text": "$\\frac{m}{d}$"
+        },
+        {
+          "text": "$\\frac{d}{2m}$"
+        },
+        {
+          "text": "$\\frac{2d}{m}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-oi-q02",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1994,
+      "subtopic": "Microscopes",
+      "question": "The compound microscope objective giving the greatest angular magnification with a given eyepiece must be a",
+      "options": [
+        {
+          "text": "concave lens, $f=20$ cm"
+        },
+        {
+          "text": "convex lens, $f=20$ cm"
+        },
+        {
+          "text": "convex lens, $f=15$ cm"
+        },
+        {
+          "text": "concave lens, $f=10$ cm"
+        },
+        {
+          "text": "concave lens, $f=10$ cm"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-oi-q03",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1994,
+      "subtopic": "Telescopes",
+      "question": "A telescope in normal adjustment has lenses of focal length 80 cm and 4 cm. (A) The eyepiece has the least power. (B) The angular magnification is 20. (C) The lens separation is 84 cm.",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only A and B are true"
+        },
+        {
+          "text": "Only B and C are true"
+        },
+        {
+          "text": "A, B and C are all true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-oi-q04",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1996,
+      "subtopic": "Microscopes and telescopes",
+      "question": "(A) A compound microscope's magnifying power is maximum when the final image is at the near point. (B) A large objective diameter suits astronomical telescopes. (C) A telescope's magnifying power is maximum when the final image is at infinity.",
+      "options": [
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only A and B are true"
+        },
+        {
+          "text": "Only A and C are true"
+        },
+        {
+          "text": "Only B and C are true"
+        },
+        {
+          "text": "A, B and C are all true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-oi-q05",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1997,
+      "subtopic": "Microscopes",
+      "question": "A 5 cm converging lens is used as a magnifier. With near point 25 cm, the maximum magnifying power is",
+      "options": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-oi-q06",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1998,
+      "subtopic": "Microscopes",
+      "question": "Which graph best shows the magnifying power $M$ of a simple microscope against $\\frac1f$?",
+      "image": "images/physics/oi-q06.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-oi-q07",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 1999,
+      "subtopic": "Telescopes",
+      "question": "A telescope objective has $f=60$ cm. Adjusted for a relaxed eye, the lens separation is 65 cm. The angular magnification is",
+      "options": [
+        {
+          "text": "2.4"
+        },
+        {
+          "text": "2.6"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "20"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-oi-q08",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2000,
+      "subtopic": "Microscopes and telescopes",
+      "question": "(A) High magnification in a telescope needs a long-focus objective and short-focus eyepiece. (B) In a microscope it needs a short-focus objective and long-focus eyepiece. (C) In normal adjustment the telescope lens separation equals the sum of focal lengths.",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (B) is true"
+        },
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-oi-q09",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2001,
+      "subtopic": "Telescopes",
+      "question": "A telescope has a 5 cm eyepiece and lens separation 85 cm in normal adjustment. The angular magnification is",
+      "options": [
+        {
+          "text": "90"
+        },
+        {
+          "text": "85"
+        },
+        {
+          "text": "80"
+        },
+        {
+          "text": "17"
+        },
+        {
+          "text": "16"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-oi-q10",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2002,
+      "subtopic": "Microscopes",
+      "question": "A simple microscope has a 5 cm convex lens. With least distance of distinct vision 25 cm, its magnification in normal adjustment is",
+      "options": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-oi-q11",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2003,
+      "subtopic": "Telescopes",
+      "question": "A telescope is in normal adjustment. The incident beam diameter is $d$ and the angular magnification $m$. The emergent beam diameter is",
+      "options": [
+        {
+          "text": "$\\frac{d}{m}$"
+        },
+        {
+          "text": "$dm$"
+        },
+        {
+          "text": "$d(m+1)$"
+        },
+        {
+          "text": "$\\frac{2d}{m}$"
+        },
+        {
+          "text": "$\\frac{d}{2m}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-oi-q12",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2006,
+      "subtopic": "Telescopes",
+      "question": "A telescope has convex lenses of focal lengths 50 mm and 650 mm. The moon subtends $0.5^\\circ$ at the unaided eye. In normal adjustment, the angle subtended by the image at the eye is",
+      "options": [
+        {
+          "text": "$6.5^\\circ$"
+        },
+        {
+          "text": "$5.5^\\circ$"
+        },
+        {
+          "text": "$4.5^\\circ$"
+        },
+        {
+          "text": "$3.5^\\circ$"
+        },
+        {
+          "text": "$2.5^\\circ$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-oi-q13",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2007,
+      "subtopic": "Microscopes",
+      "question": "A simple microscope has $f=10$ cm and the near point is 25 cm. The object distance for maximum angular magnification is about",
+      "options": [
+        {
+          "text": "5 cm"
+        },
+        {
+          "text": "6 cm"
+        },
+        {
+          "text": "7 cm"
+        },
+        {
+          "text": "8 cm"
+        },
+        {
+          "text": "9 cm"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-oi-q14",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2008,
+      "subtopic": "Telescopes",
+      "question": "Mars subtends $8.0\\times10^{-5}$ rad unaided and $2.4\\times10^{-3}$ rad through a telescope in normal adjustment. If the eyepiece $f=0.03$ m, the objective focal length is",
+      "options": [
+        {
+          "text": "0.001 m"
+        },
+        {
+          "text": "0.01 m"
+        },
+        {
+          "text": "0.5 m"
+        },
+        {
+          "text": "0.9 m"
+        },
+        {
+          "text": "1.0 m"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-oi-q15",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2009,
+      "subtopic": "Telescopes",
+      "question": "For a telescope in normal adjustment (objective $f_0$, eyepiece $f_e$), the length and magnifying power are",
+      "options": [
+        {
+          "text": "$2(f_0+f_e)$ and $\\frac{f_0}{f_e}$"
+        },
+        {
+          "text": "$2(f_0+f_e)$ and $\\frac{f_e}{f_0}$"
+        },
+        {
+          "text": "$f_0+f_e$ and $\\frac{f_e}{f_0}$"
+        },
+        {
+          "text": "$f_0+f_e$ and $\\frac{2f_0}{f_e}$"
+        },
+        {
+          "text": "$f_0+f_e$ and $\\frac{f_0}{f_e}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-oi-q16",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2010,
+      "subtopic": "Telescopes",
+      "question": "A telescope of magnifying power 15 has an eyepiece of power 50 D. Its length in normal adjustment is",
+      "options": [
+        {
+          "text": "15 cm"
+        },
+        {
+          "text": "28 cm"
+        },
+        {
+          "text": "30 cm"
+        },
+        {
+          "text": "32 cm"
+        },
+        {
+          "text": "64 cm"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-oi-q17",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": "2011NS",
+      "subtopic": "Microscopes",
+      "question": "The final image of a compound microscope in normal adjustment is",
+      "options": [
+        {
+          "text": "virtual, inverted and larger than the object"
+        },
+        {
+          "text": "virtual, erect and larger"
+        },
+        {
+          "text": "real, inverted and larger"
+        },
+        {
+          "text": "real, erect and larger"
+        },
+        {
+          "text": "real, inverted and smaller"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-oi-q18",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2013,
+      "subtopic": "Microscopes",
+      "question": "Compound microscope: (A) the object is just outside the focal point of the objective, (B) the eyepiece acts as a simple magnifier, (C) the angular magnification is independent of the objective focal length.",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-oi-q19",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2014,
+      "subtopic": "Microscopes",
+      "question": "Which statement about a compound microscope is NOT true?",
+      "options": [
+        {
+          "text": "It has two convex lenses"
+        },
+        {
+          "text": "The image formed by the objective is real"
+        },
+        {
+          "text": "The lens separation is much greater than either focal length"
+        },
+        {
+          "text": "The final image is virtual"
+        },
+        {
+          "text": "The object should be within the focal length of the objective"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-oi-q20",
+      "subject": "Physics",
+      "lesson": "Optical Instruments",
+      "year": 2015,
+      "subtopic": "Optical instruments",
+      "question": "(A) A simple microscope in normal adjustment produces a virtual image at the least distance of distinct vision. (B) A compound microscope in normal adjustment produces a virtual magnified image at infinity. (C) A telescope in normal adjustment produces a real magnified image at infinity.",
+      "options": [
+        {
+          "text": "only A is true"
+        },
+        {
+          "text": "only A and B are true"
+        },
+        {
+          "text": "only A and C are true"
+        },
+        {
+          "text": "only B and C are true"
+        },
+        {
+          "text": "A, B and C are all true"
+        }
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "questions": [
+    {
+      "id": "physics-wp-q01",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 1992,
+      "subtopic": "Reflection and transmission",
+      "question": "A composite string of two parts AB and BC is stretched to a given tension. The mass per unit length of AB is much smaller than that of BC. A pulse moves to the right along AB. After it reaches the junction B, the resulting pulses look like,",
+      "image": "images/physics/wp-q01.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-wp-q02",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 1995,
+      "subtopic": "Superposition",
+      "question": "Two wave pulses travel in opposite directions along a stretched string. Which diagram best represents the pulses in the subsequent motion after they meet?",
+      "image": "images/physics/wp-q02.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-wp-q03",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 1997,
+      "subtopic": "Transverse waves",
+      "question": "A transverse wave travels to the right on a water surface. A and B are two small floating objects. As the wave travels away from this position,",
+      "image": "images/physics/wp-q03.png",
+      "options": [
+        {
+          "text": "both A and B begin to move to the right"
+        },
+        {
+          "text": "both A and B begin to move to the left"
+        },
+        {
+          "text": "both A and B begin to move to the right"
+        },
+        {
+          "text": "A begins to move upwards and B begins to move downwards"
+        },
+        {
+          "text": "A begins to move downwards and B begins to move upwards"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-wp-q04",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 1998,
+      "subtopic": "Frequency",
+      "question": "Which of the following waveforms has the highest frequency?",
+      "image": "images/physics/wp-q04.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-wp-q05",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 1999,
+      "subtopic": "Superposition",
+      "question": "Two pulses of identical shape and amplitude 2 cm travel along a string in opposite directions, each at $2\\,\\mathrm{cm\\,s^{-1}}$. If they are 8 cm apart initially, the wave pattern after 2 s is given by",
+      "image": "images/physics/wp-q05.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-wp-q06",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2000,
+      "subtopic": "Reflection",
+      "question": "A transverse pulse travels on a stretched string. The left end is tied to a light ring that can slide on a frictionless rod perpendicular to the string. The reflected pulse is best represented by",
+      "image": "images/physics/wp-q06.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-wp-q07",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2002,
+      "subtopic": "Displacement-time graphs",
+      "question": "A pulse propagates with uniform speed along a stretched string. Which graph best represents the displacement $d$ of point P with time $t$?",
+      "image": "images/physics/wp-q07.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-wp-q08",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2003,
+      "subtopic": "Wave types",
+      "question": "Consider: (A) Only transverse waves can undergo refraction. (B) Both longitudinal and transverse waves can undergo interference and diffraction. (C) Both types can produce beats.",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (B) is true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "(A), (B) and (C) are all true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-wp-q09",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2004,
+      "subtopic": "Reflection and transmission",
+      "question": "Strings A and B are joined end-to-end at P, and the end of the lighter string B is fixed to a rigid wall. Masses per unit length of A and B are $0.04$ and $0.01\\,\\mathrm{kg\\,m^{-1}}$. The tension is 1 N and a pulse is created at the free end of A. After the pulse reaches P,",
+      "image": "images/physics/wp-q09.png",
+      "options": [
+        {
+          "text": "a non-inverted pulse would have travelled along B to the right at $10\\,\\mathrm{m\\,s^{-1}}$"
+        },
+        {
+          "text": "an inverted pulse would have travelled along B to the right at $10\\,\\mathrm{m\\,s^{-1}}$"
+        },
+        {
+          "text": "a non-inverted pulse would have travelled left along A at $10\\,\\mathrm{m\\,s^{-1}}$"
+        },
+        {
+          "text": "an inverted pulse would have travelled left along A at $10\\,\\mathrm{m\\,s^{-1}}$"
+        },
+        {
+          "text": "no pulse would have travelled left along A"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-wp-q10",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2005,
+      "subtopic": "Superposition",
+      "question": "Two identical pulses move towards each other along a string. The instants where (a) they overlap completely and (b) some time after overlapping are best represented by",
+      "image": "images/physics/wp-q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-wp-q11",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2006,
+      "subtopic": "Energy",
+      "question": "As a mechanical wave propagates in a medium, its energy dissipates gradually. This will gradually",
+      "options": [
+        {
+          "text": "decrease the speed of the wave"
+        },
+        {
+          "text": "decrease the amplitude of the wave"
+        },
+        {
+          "text": "decrease the frequency of the wave"
+        },
+        {
+          "text": "decrease the wavelength of the wave"
+        },
+        {
+          "text": "increase the wavelength of the wave"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-wp-q12",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2006,
+      "subtopic": "Wave speed",
+      "question": "An earthquake generates S-waves and P-waves. The P-wave arrives 3 minutes before the S-wave at a certain point. Their average speeds are $4$ (S) and $8\\,\\mathrm{km\\,s^{-1}}$ (P). How far from the point did the earthquake occur?",
+      "options": [
+        {
+          "text": "40 km"
+        },
+        {
+          "text": "540 km"
+        },
+        {
+          "text": "720 km"
+        },
+        {
+          "text": "1440 km"
+        },
+        {
+          "text": "2400 km"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-wp-q13",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2006,
+      "subtopic": "Beats",
+      "question": "An oscilloscope connected to a microphone receives a 50 Hz signal and another of frequency $f$ ($f>50$ Hz). Trace (A) shows the 50 Hz signal alone and (B) the combined signal. The value of $f$ is,",
+      "image": "images/physics/wp-q13.png",
+      "options": [
+        {
+          "text": "50 Hz"
+        },
+        {
+          "text": "55 Hz"
+        },
+        {
+          "text": "60 Hz"
+        },
+        {
+          "text": "65 Hz"
+        },
+        {
+          "text": "70 Hz"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-wp-q14",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2007,
+      "subtopic": "Forced vibration",
+      "question": "A student sounds a tuning fork in air, then again with the same amplitude while placing its handle against a large wooden board.",
+      "options": [
+        {
+          "text": "The sound intensity heard is the same in both cases"
+        },
+        {
+          "text": "The intensity is higher in air than when held against the board"
+        },
+        {
+          "text": "The fork vibrates for the same time in both cases"
+        },
+        {
+          "text": "The fork vibrates longer on the board than in air"
+        },
+        {
+          "text": "The fork vibrates longer in air than on the board"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-wp-q15",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2008,
+      "subtopic": "Reflection",
+      "question": "A symmetrical pulse moves along a string towards a rigid boundary. Which figure shows the resultant pulse when exactly half of the pulse has been reflected?",
+      "image": "images/physics/wp-q15.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-wp-q16",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2009,
+      "subtopic": "Wave speed",
+      "question": "An insect on sand generates transverse waves at $50\\,\\mathrm{m\\,s^{-1}}$ and longitudinal waves at $150\\,\\mathrm{m\\,s^{-1}}$. A scorpion detects a difference in arrival times $\\Delta t=4.0\\times10^{-3}$ s. The distance to the insect is",
+      "options": [
+        {
+          "text": "0.05 m"
+        },
+        {
+          "text": "0.10 m"
+        },
+        {
+          "text": "0.20 m"
+        },
+        {
+          "text": "0.30 m"
+        },
+        {
+          "text": "0.40 m"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-wp-q17",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2010,
+      "subtopic": "Reflection",
+      "question": "A pulse travels along a string towards its end, which is connected to a light ring that can move along a vertical wire. Which figure best shows the shape when the peak of the pulse reaches the ring?",
+      "image": "images/physics/wp-q17.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-wp-q18",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2013,
+      "subtopic": "Wave types",
+      "question": "Which of the following waves requires a physical medium for travelling?",
+      "options": [
+        {
+          "text": "Light waves"
+        },
+        {
+          "text": "Radio waves"
+        },
+        {
+          "text": "Sound waves"
+        },
+        {
+          "text": "X-rays"
+        },
+        {
+          "text": "Gamma rays"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-wp-q19",
+      "subject": "Physics",
+      "lesson": "Wave Properties",
+      "year": 2014,
+      "subtopic": "Wave types",
+      "question": "Which of the following propagates as longitudinal waves?",
+      "options": [
+        {
+          "text": "Laser light"
+        },
+        {
+          "text": "X-rays"
+        },
+        {
+          "text": "Ultrasonic waves"
+        },
+        {
+          "text": "Microwaves"
+        },
+        {
+          "text": "Radio waves"
+        }
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}
