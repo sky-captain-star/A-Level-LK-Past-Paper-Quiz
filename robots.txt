@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sky-captain-star.github.io/sitemap.xml
+Sitemap: https://sky-captain-star.github.io//A-Level-LK-Past-Paper-Quiz/sitemap.xml
