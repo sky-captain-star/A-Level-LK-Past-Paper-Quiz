@@ -145,7 +145,14 @@ function refreshFilters() {
 }
 
 ['qType', 'subject', 'lesson', 'year'].forEach(id => $(id).addEventListener('change', refreshFilters));
-
+  
+function imgSrc(path) {
+  if (!path) return '';
+  const clean = String(path).trim().replace(/^\/+/, '');
+  if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
+  const rel = clean.startsWith('images/') ? clean.slice('images/'.length) : clean;
+  return './images/' + rel.split('/').map(encodeURIComponent).join('/');
+}
 function toImageSrc(path) {
   if (!path) return '';
   const clean = String(path).trim().replace(/^\/+/, '');
@@ -314,13 +321,6 @@ function startQuiz() {
   } else {
     stopTimer();
   }
-  function imgSrc(path) {
-  if (!path) return '';
-  const clean = String(path).trim().replace(/^\/+/, '');
-  if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
-  const rel = clean.startsWith('images/') ? clean.slice('images/'.length) : clean;
-  return './images/' + rel.split('/').map(encodeURIComponent).join('/');
-}
   render();
 }
 
