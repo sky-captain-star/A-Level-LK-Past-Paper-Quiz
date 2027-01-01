@@ -1,0 +1,976 @@
+{
+  "questions": [
+    {
+      "id": "chem-airpoll-q01",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1991,
+      "subtopic": "Air pollution and composition",
+      "question": "Which is/are capable of causing damage to the environment?\n(a) SO₂\n(b) Cl₂\n(c) ³H (Tritium)\n(d) CO₂",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 1991, Q38)"
+    },
+    {
+      "id": "chem-airpoll-q02",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1995,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement(s) concerning environmental pollution is/are true?\n(a) The environment may be harmed by CO₂\n(b) The environment is polluted by NO₂\n(c) The environment is polluted by CO\n(d) All of the above statements are true",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 1995, Q35)"
+    },
+    {
+      "id": "chem-airpoll-q03",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1996,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: CO₂ does not cause any damage in our environment.\nStatement 2: The CO₂ in the environment is utilized in photosynthesis.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1996, Q48)"
+    },
+    {
+      "id": "chem-airpoll-q04",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1997,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement concerning environmental pollution caused by acidic substances is most appropriate?",
+      "options": [
+        {
+          "text": "N₂ is an important factor"
+        },
+        {
+          "text": "O₂ is an important factor"
+        },
+        {
+          "text": "Coal and O₂ are important factors"
+        },
+        {
+          "text": "H₂O is an important factor"
+        },
+        {
+          "text": "All of the above are important factors"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 1997, Q16)"
+    },
+    {
+      "id": "chem-airpoll-q05",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1998,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement(s) concerning environmental pollution is/are true?\n(a) CO₂ is an important factor\n(b) NO₂ is an important factor\n(c) Urea is an important factor\n(d) Super phosphate is an important factor",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 1998, Q34)"
+    },
+    {
+      "id": "chem-airpoll-q06",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1998,
+      "subtopic": "Air pollution and composition",
+      "question": "Which contribute(s) very considerably to acid rain?\n(a) The use of the Contact Process\n(b) The oxidation of ammonia by catalysts\n(c) The use of the Haber Process\n(d) The use of the Ammonia Soda Process",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 1998, Q38)"
+    },
+    {
+      "id": "chem-airpoll-q07",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1999,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: The oxygen present in air does not contribute to pollution of the environment.\nStatement 2: Oxygen gas is very essential to the respiration process in man.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1999, Q46)"
+    },
+    {
+      "id": "chem-airpoll-q08",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2005,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: CH₄ and CO₂ are greenhouse gases.\nStatement 2: Greenhouse gases are those that consist of carbon-containing small molecules.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2005, Q53)"
+    },
+    {
+      "id": "chem-airpoll-q09",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2008,
+      "subtopic": "Air pollution and composition",
+      "question": "A gas not likely to be present in the emission of an automobile engine is",
+      "options": [
+        {
+          "text": "CO₂"
+        },
+        {
+          "text": "SO₂"
+        },
+        {
+          "text": "H₂S"
+        },
+        {
+          "text": "NO"
+        },
+        {
+          "text": "CO"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2008, Q3)"
+    },
+    {
+      "id": "chem-airpoll-q10",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2008,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement is not true regarding ozone (O₃)?",
+      "options": [
+        {
+          "text": "It absorbs ultraviolet rays"
+        },
+        {
+          "text": "The ozone layer can be damaged by oxides of nitrogen."
+        },
+        {
+          "text": "Ozone is used as a disinfectant"
+        },
+        {
+          "text": "Ozone oxidizes I⁻ ions to I₂"
+        },
+        {
+          "text": "The dipole moment of O₃ is zero."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2008, Q15)"
+    },
+    {
+      "id": "chem-airpoll-q11",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2008,
+      "subtopic": "Air pollution and composition",
+      "question": "Which is/are not greenhouse gas(es)?\n(a) CH₄\n(b) CO₂\n(c) O₂\n(d) N₂",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2008, Q42)"
+    },
+    {
+      "id": "chem-airpoll-q12",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2008,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Solubility of gases in water increases with decreasing temperature.\nStatement 2: Dissolution of gases in water is an exothermic process.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2008, Q56)"
+    },
+    {
+      "id": "chem-airpoll-q13",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2012,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Contribution to photochemical smog cannot be reduced by attaching catalytic converters to the tail pipes of vehicles.\nStatement 2: In a catalytic converter, carbon monoxide and partially combusted hydrocarbons are oxidized to CO₂ and nitrogen oxides are reduced to N₂.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2012, Q46)"
+    },
+    {
+      "id": "chem-airpoll-q14",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2012,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Hydrochlorofluorocarbons are used as an alternative to chlorofluorocarbons to protect the ozone layer.\nStatement 2: Hydrochlorofluorocarbons are not harmful to the ozone layer.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2012, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q15",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2013,
+      "subtopic": "Air pollution and composition",
+      "question": "Which reaction is not likely to take place during chlorination of methane in the presence of light?",
+      "options": [
+        {
+          "text": "Cl−Cl → 2Cl•"
+        },
+        {
+          "text": "CH₄ + Cl• → CH₃Cl + H•"
+        },
+        {
+          "text": "CH₄ + Cl• → CH₃• + HCl"
+        },
+        {
+          "text": "CH₃• + Cl₂ → CH₃Cl + Cl•"
+        },
+        {
+          "text": "CH₃• + Cl• → CH₃Cl"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2013, Q24)"
+    },
+    {
+      "id": "chem-airpoll-q16",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2013,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement with regard to molecular oxygen (O₂) and ozone (O₃) is false?",
+      "options": [
+        {
+          "text": "Molecular oxygen and ozone are allotropes"
+        },
+        {
+          "text": "In the lower atmosphere photochemical reactions generate ozone from molecular oxygen"
+        },
+        {
+          "text": "The O−O bond length of ozone is greater than that of molecular oxygen"
+        },
+        {
+          "text": "Both molecular oxygen and ozone are greenhouse gases"
+        },
+        {
+          "text": "Since molecular oxygen and ozone absorb UV radiation in the upper atmosphere, human life on earth is protected."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2013, Q28)"
+    },
+    {
+      "id": "chem-airpoll-q17",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2014,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Formation of ozone at the lower level of the atmosphere requires the presence of hydrocarbons.\nStatement 2: Hydrocarbons react with oxygen in the presence of light to produce ozone.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2014, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q18",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2015,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Greenhouse gases prevent infra-red radiation emitted from the sun from reaching the earth's surface.\nStatement 2: An ability to absorb infra-red radiation is an important feature of a greenhouse gas.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2015, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q19",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2017,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement is true with regard to ozone layer depletion?",
+      "options": [
+        {
+          "text": "CFCs react directly with ozone and deplete the ozone layer."
+        },
+        {
+          "text": "Falling of IR radiation on the earth's surface is encouraged by the depletion of the ozone layer."
+        },
+        {
+          "text": "HFCs contribute to ozone layer depletion."
+        },
+        {
+          "text": "Ozone in the ozone layer undergoes natural decomposition in the presence of ultraviolet radiation."
+        },
+        {
+          "text": "Ozone layer depletion takes place only by ClO• free radicals."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2017, Q26)"
+    },
+    {
+      "id": "chem-airpoll-q20",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2018,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: In the presence of sunlight CO₂ is fixed in green plants.\nStatement 2: The increase of CO₂ level in the atmosphere cannot be controlled by green plants.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2018, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q21",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2019,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement(s) is/are correct regarding the elevation of carbon dioxide level in the atmosphere?\n(a) It contributes to the increase in acidity of sea water.\n(b) It reduces the hardness of water bodies.\n(c) It strongly absorbs UV radiation coming from the sun.\n(d) It does not contribute to acid rain.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2019, Q36)"
+    },
+    {
+      "id": "chem-airpoll-q22",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2019,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Although CFCs contribute to ozone layer depletion, the contribution from HFCs is negligible.\nStatement 2: HFCs undergo complete decomposition before reaching the upper atmosphere.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. The book's key says 'all'. The first statement is true and the second is false (HFCs contain no chlorine). (Paper 2019, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q23",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2020,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement(s) is/are correct with regard to CFC, HCFC and HFC?\n(a) Both CFC and HCFC have the ability to produce chlorine free radicals in the stratosphere.\n(b) Both HFC and HCFC have the ability to produce chlorine free radicals in the stratosphere.\n(c) All three classes (CFC, HCFC and HFC) are strong greenhouse gases.\n(d) All three classes (CFC, HCFC and HFC) contribute significantly to ozone layer depletion",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2020, Q36)"
+    },
+    {
+      "id": "chem-airpoll-q24",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2020,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: On a sunny day, strong photochemical smog can be seen in a city with heavy traffic congestion.\nStatement 2: Photochemical smog is caused entirely by scattering of solar radiation by small particles and water droplets emitted by vehicle exhaust systems.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2020, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q25",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2021,
+      "subtopic": "Air pollution and composition",
+      "question": "A gaseous discharge that contributes to all three of global warming, acid rain and photochemical smog is",
+      "options": [
+        {
+          "text": "exhaust gas released from fossil fuel burning vehicles."
+        },
+        {
+          "text": "exhaust gas released from coal power plants."
+        },
+        {
+          "text": "gases released during repair of air conditioners and refrigerators."
+        },
+        {
+          "text": "gases produced from the improper discharge of municipal solid waste."
+        },
+        {
+          "text": "exhaust gas released from biofuel burning vehicles."
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2021, Q25)"
+    },
+    {
+      "id": "chem-airpoll-q26",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2021,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement(s) is/are correct regarding global environmental issues and volatile halogenated hydrocarbons?\n(a) CFC, HCFC and HFC all contribute to global warming.\n(b) CFC contributes to ozone layer depletion by producing chlorine radicals in the troposphere.\n(c) HFC contributes to ozone layer depletion by producing chlorine radicals in the stratosphere\n(d) Both CFC and HCFC contribute to ozone layer depletion by producing chlorine radicals in the stratosphere.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2021, Q36)"
+    },
+    {
+      "id": "chem-airpoll-q27",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2021,
+      "subtopic": "Air pollution and composition",
+      "question": "Statement 1: Atomic oxygen is an essential factor for the formation of ozone in the atmosphere.\nStatement 2: Atomic oxygen in the atmosphere is produced only by decomposition of molecular oxygen.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2021, Q50)"
+    },
+    {
+      "id": "chem-airpoll-q28",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2022,
+      "subtopic": "Air pollution and composition",
+      "question": "Which statement(s) is/are correct regarding the ozone layer?\n(a) It is a region in the upper atmosphere (stratosphere) where only ozone is present.\n(b) It is a region in the atmosphere where atomic oxygen is abundant.\n(c) It is a region that prevents ultraviolet radiation emitted from the sun from reaching the earth's surface.\n(d) It is a region where ozone breakdown only occurs via the chlorine free radical mechanism.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. Check: the book's key is used, but only (c) looks correct (option 5). (Paper 2022, Q37)"
+    },
+    {
+      "id": "chem-water-q01",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 1999,
+      "subtopic": "Water pollution and composition",
+      "question": "For the removal of permanent hardness of water,\n(a) Na₂CO₃ can be used\n(b) Ca(OH)₂ can be used\n(c) CaCO₃ can be used\n(d) zeolite can be used",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1999, Q38)"
+    },
+    {
+      "id": "chem-water-q02",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2006,
+      "subtopic": "Water pollution and composition",
+      "question": "The cation that forms a hydroxide which readily reacts with oxygen under basic conditions is",
+      "options": [
+        {
+          "text": "Cr³⁺"
+        },
+        {
+          "text": "Cu²⁺"
+        },
+        {
+          "text": "Co²⁺"
+        },
+        {
+          "text": "Mn²⁺"
+        },
+        {
+          "text": "Fe³⁺"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2006, Q12)"
+    },
+    {
+      "id": "chem-water-q03",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2008,
+      "subtopic": "Water pollution and composition",
+      "question": "Which of the following react(s) with atmospheric oxygen?\n(a) aqueous LiI solution\n(b) Mn(OH)₂ suspension in water\n(c) aqueous Ca(OH)₂ solution\n(d) Cr(OH)₃ suspension in water",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2008, Q45)"
+    },
+    {
+      "id": "chem-water-q04",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2011,
+      "subtopic": "Water pollution and composition",
+      "question": "Statement 1: The amount of dissolved oxygen is not a measure of water pollution.\nStatement 2: Concentration of oxygen in polluted water depends only on the temperature of the water/air system.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2011, Q50)"
+    },
+    {
+      "id": "chem-water-q05",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2017,
+      "subtopic": "Water pollution and composition",
+      "question": "Which statement(s) is/are correct regarding air pollution?\n(a) Sulphates in water bodies are a source of atmospheric H₂S.\n(b) Conversion of SO₂(g) to SO₃(g) is accelerated by NO(g).\n(c) NO(g) emitted during fossil fuel combustion is not considered an air pollutant.\n(d) SO₂(g) in the atmosphere is removed by lightning.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2017, Q40)"
+    },
+    {
+      "id": "chem-water-q06",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2022,
+      "subtopic": "Water pollution and composition",
+      "question": "Which statement(s) is/are correct with regard to the dissolved oxygen level of water in water bodies?\n(a) Composition of dissolved oxygen in water is the same as that of atmospheric oxygen.\n(b) Dissolved oxygen level in water decreases due to eutrophication.\n(c) H₂S could be produced in water when the dissolved oxygen level in water is high.\n(d) Aquatic plants contribute to the dissolved oxygen level in water via photosynthesis.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2022, Q39)"
+    },
+    {
+      "id": "chem-water-q07",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2022,
+      "subtopic": "Water pollution and composition",
+      "question": "Statement 1: When a pH value of 6.5 is reported in rain water, it is considered as acid rain.\nStatement 2: Lowering of pH to below 7 in rain water occurs only due to the dissolution of the acidic gases SO₃ and NO₂.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2022, Q47)"
+    },
+    {
+      "id": "chem-oxygen-q01",
+      "subject": "Chemistry",
+      "lesson": "Environmental Chemistry",
+      "year": 2000,
+      "subtopic": "Oxygen concentration in water",
+      "question": "Which reaction(s) is/are involved in the usual method for the determination of dissolved oxygen in water?\n(a) Reaction of Mn(II) with oxygen in alkaline medium\n(b) Reaction of I⁻ with oxygen in alkaline medium\n(c) Reaction of Mn(II) with oxygen in acidic medium\n(d) Reaction of I₂ with S₂O₃²⁻ in either neutral or slightly acidic medium",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. The book's key says 1. The Winkler method uses reactions (a) and (d). (Paper 2000, Q39)"
+    }
+  ]
+}

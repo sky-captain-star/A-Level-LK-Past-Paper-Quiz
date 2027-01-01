@@ -1,0 +1,2125 @@
+{
+  "questions": [
+    {
+      "id": "chem-e-cond-q01",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1996,
+      "subtopic": "Conductivity",
+      "question": "Statement 1: Liquid HF conducts electricity very well.\nStatement 2: The electronegativity difference between H and F is high.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1996, Q43)"
+    },
+    {
+      "id": "chem-e-cond-q02",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2001,
+      "subtopic": "Conductivity",
+      "question": "Which one of the following will conduct electricity significantly by the movement of ions?",
+      "options": [
+        {
+          "text": "Copper wire"
+        },
+        {
+          "text": "Solid NaCl"
+        },
+        {
+          "text": "Graphite"
+        },
+        {
+          "text": "Polyvinyl chloride"
+        },
+        {
+          "text": "Molten NaOH"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2001, Q26)"
+    },
+    {
+      "id": "chem-e-cond-q03",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2009,
+      "subtopic": "Conductivity",
+      "question": "Statement 1: Addition of a few drops of H₂SO₄ increases the electrical conductance of water.\nStatement 2: H₂SO₄ acid increases the dissociation of water molecules.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2009, Q52)"
+    },
+    {
+      "id": "chem-e-cond-q04",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2019,
+      "subtopic": "Conductivity",
+      "question": "The decreasing order of conductivity of the following aqueous solutions, including H₂O, is (0.01 M KCl, 0.1 M KCl, 0.1 M HAc; HAc = acetic acid; M = mol dm⁻³)",
+      "options": [
+        {
+          "text": "H₂O > 0.1 M HAc > 0.1 M KCl > 0.01 M KCl"
+        },
+        {
+          "text": "0.01 M KCl > 0.1 M HAc > 0.1 M KCl > H₂O"
+        },
+        {
+          "text": "0.01 M KCl > 0.1 M KCl > 0.1 M HAc > H₂O"
+        },
+        {
+          "text": "0.1 M KCl > 0.01 M KCl > 0.1 M HAc > H₂O"
+        },
+        {
+          "text": "0.1 M HAc > H₂O > 0.01 M KCl > 0.1 M KCl"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2019, Q10)"
+    },
+    {
+      "id": "chem-e-cond-q05",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2019,
+      "subtopic": "Conductivity",
+      "question": "Which of the following statements is/are correct regarding an aqueous solution of a weak acid?\n(a) Conductivity of the solution increases as the concentration of the weak acid decreases.\n(b) Conductivity of the solution increases as the temperature increases.\n(c) Conductivity of the solution increases but the fraction dissociated of the weak acid increases as more water is added to the solution.\n(d) When NaCl(s) is dissolved in the weak acid solution, conductivity decreases.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2019, Q39)"
+    },
+    {
+      "id": "chem-e-cells-q01",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1981,
+      "subtopic": "Cells and electrodes",
+      "question": "The e.m.f. of a cell is affected by:\n(a) changes in surface area of the electrode.\n(b) changes in temperature.\n(c) changes in electrolyte concentration.\n(d) the nature of the electrolytes.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. Check: the book's key is used, but (b), (c) and (d) all appear correct, which would be option 5. (Paper 1981, Q40)"
+    },
+    {
+      "id": "chem-e-cells-q02",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1991,
+      "subtopic": "Cells and electrodes",
+      "question": "Which of the following statements is/are true concerning the electrochemical cell Zn(s) | Zn²⁺(aq) ¦ Cu²⁺(aq) | Cu(s)?\n(a) When an electric current is obtained from this cell, copper metal forms Cu²⁺(aq) cations.\n(b) When an electric current is obtained from this cell, zinc cations are converted to zinc metal.\n(c) The e.m.f. of this cell depends on the zinc ion concentration.\n(d) The e.m.f. of this cell depends on the temperature.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1991, Q39)"
+    },
+    {
+      "id": "chem-e-cells-q03",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1992,
+      "subtopic": "Cells and electrodes",
+      "question": "Which one of the following statements concerning the cell Cd(s) | Cd²⁺(aq) | Ag⁺(aq) | Ag(s) is false?",
+      "options": [
+        {
+          "text": "The cadmium ion concentration influences the e.m.f. of this cell"
+        },
+        {
+          "text": "The silver ion concentration influences the e.m.f. of this cell"
+        },
+        {
+          "text": "In this cell reaction Cd(s) and Ag⁺(aq) react in unequal molar proportions"
+        },
+        {
+          "text": "In this cell reaction Cd(s) and Ag(s) interact respectively in the mole proportion of 2 : 1"
+        },
+        {
+          "text": "Temperature influences the e.m.f. of this cell"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1992, Q24)"
+    },
+    {
+      "id": "chem-e-cells-q04",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1993,
+      "subtopic": "Cells and electrodes",
+      "question": "Cr³⁺(aq) + 3e → Cr(s), E° = −0.74 V; X₂(l) + 2e → 2X⁻(aq), E° = +1.07 V. Cell: Cr(s) | Cr³⁺(aq, 1 mol dm⁻³) ¦ X₂(l) | X⁻(aq, 1 mol dm⁻³). In this electrochemical cell:",
+      "options": [
+        {
+          "text": "X⁻ is oxidized"
+        },
+        {
+          "text": "Cr³⁺ is reduced"
+        },
+        {
+          "text": "the e.m.f. is +0.33 V"
+        },
+        {
+          "text": "the e.m.f. is +1.81 V"
+        },
+        {
+          "text": "the e.m.f. is −1.81 V"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1993, Q14)"
+    },
+    {
+      "id": "chem-e-cells-q05",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1994,
+      "subtopic": "Cells and electrodes",
+      "question": "Consider the cell Mg(s) | Mg²⁺(aq, 0.001 mol l⁻¹) ¦ Cu²⁺(aq, 1.0 mol l⁻¹) | Cu(s). Which statement(s) concerning the above cell is/are true?\n(a) The oxidation occurs at the Mg electrode\n(b) When the cell reaction occurs heat is liberated\n(c) The oxidation occurs at the Cu electrode\n(d) When the cell reaction occurs heat is absorbed",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 1994, Q39)"
+    },
+    {
+      "id": "chem-e-cells-q06",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1995,
+      "subtopic": "Cells and electrodes",
+      "question": "Consider the cell Zn(s) | Zn²⁺(aq, 1 mol dm⁻³) ¦ Ag⁺(aq, 1 mol dm⁻³) | Ag(s). E° (Zn) = −0.76 V, E° (Ag) = +0.80 V. Which one of the following statements concerning the above cell is not true?",
+      "options": [
+        {
+          "text": "E° of the cell = +1.56 V"
+        },
+        {
+          "text": "In the external circuit, electrons flow from the zinc electrode to the silver electrode"
+        },
+        {
+          "text": "When the cell operates, oxidation takes place at the zinc electrode"
+        },
+        {
+          "text": "When the cell operates, reduction takes place at the silver electrode"
+        },
+        {
+          "text": "When the cell operates, the mass of the silver electrode decreases"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 1995, Q54)"
+    },
+    {
+      "id": "chem-e-cells-q07",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1996,
+      "subtopic": "Cells and electrodes",
+      "question": "Which one of the following statements concerning the electrode Mg(s) | Mg²⁺(aq) is true?",
+      "options": [
+        {
+          "text": "As the Mg²⁺ concentration is decreased, the potential of the electrode becomes more and more negative"
+        },
+        {
+          "text": "As the Mg²⁺ concentration is increased, the potential of the electrode becomes more and more negative"
+        },
+        {
+          "text": "As the surface area of Mg(s) is increased, the potential of the electrode becomes more and more positive"
+        },
+        {
+          "text": "As the surface area of Mg(s) is decreased, the potential of the electrode becomes more and more positive"
+        },
+        {
+          "text": "None of the above is true"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 1996, Q28)"
+    },
+    {
+      "id": "chem-e-cells-q08",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1997,
+      "subtopic": "Cells and electrodes",
+      "question": "Zn²⁺(aq) + 2e → Zn(s), E° = −0.76 V; Ag⁺(aq) + e → Ag(s), E° = +0.80 V. Which one of the following statements concerning the cell Zn(s) | Zn²⁺(aq, 1 mol dm⁻³) ¦ Ag⁺(aq, 1 mol dm⁻³) | Ag(s) is false?",
+      "options": [
+        {
+          "text": "Oxidation takes place at the Zn electrode"
+        },
+        {
+          "text": "Reduction takes place at the Ag electrode"
+        },
+        {
+          "text": "The E° of this cell is +1.56 V"
+        },
+        {
+          "text": "The E° of this cell is +0.84 V"
+        },
+        {
+          "text": "In this cell the Zn electrode has a negative electrical charge"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1997, Q54)"
+    },
+    {
+      "id": "chem-e-cells-q09",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1998,
+      "subtopic": "Cells and electrodes",
+      "question": "M²⁺(aq) + 2e → M(s), E° = −0.76 V; X₂(s) + 2e → 2X⁻(aq), E° = +1.07 V. Cell: M(s) | M²⁺(aq, 1 mol dm⁻³) ¦ X₂(s) | X⁻(aq, 1 mol dm⁻³). When this cell generates electricity:",
+      "options": [
+        {
+          "text": "X⁻(aq) is oxidized"
+        },
+        {
+          "text": "M²⁺(aq) is reduced"
+        },
+        {
+          "text": "M(s) bears a negative charge"
+        },
+        {
+          "text": "The e.m.f. of the cell is −0.31 V"
+        },
+        {
+          "text": "The e.m.f. of the cell is +0.31 V"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1998, Q11)"
+    },
+    {
+      "id": "chem-e-cells-q10",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2001,
+      "subtopic": "Cells and electrodes",
+      "question": "The electrochemical system involving metals X and Y was set up by a student and potential differences measured. The potential difference between electrodes (1) and (2) was 0.75 V and between electrodes (3) and (4) was 0.75 V. The potential difference between electrodes (1) and (4) should be:",
+      "image": "images/chem/e-cells-q10.png",
+      "options": [
+        {
+          "text": "1.50 V"
+        },
+        {
+          "text": "0 V"
+        },
+        {
+          "text": "3.00 V"
+        },
+        {
+          "text": "0.75 V"
+        },
+        {
+          "text": "2.25 V"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2001, Q22)"
+    },
+    {
+      "id": "chem-e-cells-q11",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2002,
+      "subtopic": "Cells and electrodes",
+      "question": "At 25 °C: A | A²⁺(aq) ¦ B²⁺(aq) | B, E°cell = 1.8 V; C | C²⁺(aq) ¦ B²⁺(aq) | B, E°cell = 2.7 V. Which is true for the cell with A²⁺(aq)/A and C²⁺(aq)/C as electrodes at 25 °C?",
+      "options": [
+        {
+          "text": "E°cell = 4.5 V; C electrode negative"
+        },
+        {
+          "text": "E°cell = 4.5 V; A electrode negative"
+        },
+        {
+          "text": "E°cell = 0.9 V; C electrode negative"
+        },
+        {
+          "text": "E°cell = 0.9 V; A electrode negative"
+        },
+        {
+          "text": "E°cell = −0.9 V; C electrode negative"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2002, Q21)"
+    },
+    {
+      "id": "chem-e-cells-q12",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2002,
+      "subtopic": "Cells and electrodes",
+      "question": "Consider the systems (a) to (e) shown. Which of the following pairs can be considered equilibrium systems?",
+      "image": "images/chem/e-cells-q12.png",
+      "options": [
+        {
+          "text": "(a) and (b)"
+        },
+        {
+          "text": "(b) and (c)"
+        },
+        {
+          "text": "(a) and (c)"
+        },
+        {
+          "text": "(d) and (e)"
+        },
+        {
+          "text": "(c) and (e)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2002, Q22)"
+    },
+    {
+      "id": "chem-e-cells-q13",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2004,
+      "subtopic": "Cells and electrodes",
+      "question": "A student prepared an electrochemical cell using a Cu rod in aqueous CuSO₄ and an Ag rod in aqueous AgNO₃, connected with a salt bridge. A representation of the cell in standard notation is:",
+      "options": [
+        {
+          "text": "Cu²⁺(aq) / Cu(s) | Ag(s) / Ag⁺(aq)"
+        },
+        {
+          "text": "Cu(s) / Cu²⁺(aq) || Ag(s) / Ag⁺(aq)"
+        },
+        {
+          "text": "Cu²⁺(aq) / Cu(s) | Ag⁺(aq) / Ag(s)"
+        },
+        {
+          "text": "Cu(s) / Cu²⁺(aq) || Ag⁺(aq) / Ag(s)"
+        },
+        {
+          "text": "Not possible since the electrodes on the right and left hand sides are not given"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2004, Q28)"
+    },
+    {
+      "id": "chem-e-cells-q14",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2004,
+      "subtopic": "Cells and electrodes",
+      "question": "You are provided with 3 standard metal/metal ion electrodes whose standard electrode potentials are −2.7 V, −1.7 V and 0.8 V. Which statement(s) is/are true for all the electrochemical cells that can be constructed taking the electrodes pairwise?\n(a) Only 4 different electrochemical cells can be constructed\n(b) Only one of the above electrodes appears as the anode in two different cells\n(c) Only one of the above electrodes appears as the anode in one cell and as the cathode in another\n(d) Each of the above electrodes acts as the anode in at least one cell",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2004, Q44)"
+    },
+    {
+      "id": "chem-e-cells-q15",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2005,
+      "subtopic": "Cells and electrodes",
+      "question": "The standard electrode potentials of the electrodes P | P⁺ and Q | Q²⁺ are 0.80 V and −0.44 V respectively. Which of the following reaction(s) is/are consistent with these potentials?\n(a) 2P(s) + Q²⁺(aq) → 2P⁺(aq) + Q(s)\n(b) Q(s) + 2H⁺(aq) → H₂(g) + Q²⁺(aq)\n(c) H₂(g) + P₂O(s) → 2P(s) + H₂O(l)\n(d) H₂O(l) + P(s) → H₂(g) + POH(aq)",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2005, Q47)"
+    },
+    {
+      "id": "chem-e-cells-q16",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2005,
+      "subtopic": "Cells and electrodes",
+      "question": "Which of the following may be considered as standard hydrogen electrode(s) at 25 °C?\n(a) HCl(aq) (1.0 mol dm⁻³) | Pt, H₂(g) (1 atm)\n(b) CH₃COOH(aq) (1.0 mol dm⁻³) | Pt, H₂(g) (1 atm)\n(c) H₂SO₄(aq) (1.0 mol dm⁻³) | Pt, H₂(g) (1 atm)\n(d) HNO₃(aq) (1.0 mol dm⁻³) | Pt, H₂(g) (1 atm)",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2005, Q49)"
+    },
+    {
+      "id": "chem-e-cells-q17",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2006,
+      "subtopic": "Cells and electrodes",
+      "question": "The standard electrode potentials of A²⁺(aq)/A and B²⁺(aq)/B are −0.75 V and −1.0 V respectively. Which statement is incorrect regarding a cell made from these two standard electrodes, when current is drawn from it?",
+      "options": [
+        {
+          "text": "In the external circuit current flows from B to A."
+        },
+        {
+          "text": "Anions move towards the B²⁺(aq)/B electrode."
+        },
+        {
+          "text": "The A²⁺(aq)/A electrode is the cathode."
+        },
+        {
+          "text": "The mass of the metal B decreases with time."
+        },
+        {
+          "text": "Oxidation occurs at the B²⁺(aq)/B electrode."
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2006, Q22)"
+    },
+    {
+      "id": "chem-e-cells-q18",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2007,
+      "subtopic": "Cells and electrodes",
+      "question": "Cu²⁺(aq) + 2e → Cu(s), E° = +0.34 V; Ag⁺(aq) + e → Ag(s), E° = +0.80 V. Which statement(s) is/are true when a current is drawn from the cell shown at 25 °C?\n(a) The cell potential remains constant at 0.46 V\n(b) The cell cathode is Cu and the anode is Ag.\n(c) Positive ions move to the cathode compartment and negative ions move to the anode compartment.\n(d) Electrons move from the Cu electrode to the Ag electrode in the external circuit.",
+      "image": "images/chem/e-cells-q18.png",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2007, Q43)"
+    },
+    {
+      "id": "chem-e-cells-q19",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2008,
+      "subtopic": "Cells and electrodes",
+      "question": "P²⁺(aq) + 2e → P(s), E° = −2.2 V; Q²⁺(aq) + 2e → Q(s), E° = +1.2 V; R²⁺(aq) + 2e → R(s), E° = −2.8 V. Which combination of the three cells, made from half cells of P, Q and R at standard states, produces an e.m.f. of 8.0 V?",
+      "options": [
+        {
+          "text": "Diagram 1",
+          "image": "images/chem/e-cells-q19-o1.png"
+        },
+        {
+          "text": "Diagram 2",
+          "image": "images/chem/e-cells-q19-o2.png"
+        },
+        {
+          "text": "Diagram 3",
+          "image": "images/chem/e-cells-q19-o3.png"
+        },
+        {
+          "text": "Diagram 4",
+          "image": "images/chem/e-cells-q19-o4.png"
+        },
+        {
+          "text": "Diagram 5",
+          "image": "images/chem/e-cells-q19-o5.png"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2008, Q28)"
+    },
+    {
+      "id": "chem-e-cells-q20",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2009,
+      "subtopic": "Cells and electrodes",
+      "question": "Zn(s)/Zn²⁺(aq, 1.0 mol dm⁻³) and Cu(s)/Cu²⁺(aq, 1.0 mol dm⁻³) electrodes were combined through a salt bridge. E°(Zn²⁺/Zn) = −0.76 V, E°(Cu²⁺/Cu) = +0.34 V at 25 °C. The measured e.m.f. at the same temperature was 1.20 V. Which would not be a possible reason for the deviation from the expected value?",
+      "options": [
+        {
+          "text": "The concentrations of solutions were slightly different from 1.0 mol dm⁻³."
+        },
+        {
+          "text": "The temperature of measurement was different from 25 °C."
+        },
+        {
+          "text": "The Cu rod used for the Cu electrode had been corroded."
+        },
+        {
+          "text": "The Zn rod and Cu rod were immersed in Cu²⁺ and Zn²⁺ solutions, respectively."
+        },
+        {
+          "text": "The potentiometer used to measure the potential was not functioning properly."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2009, Q33)"
+    },
+    {
+      "id": "chem-e-cells-q21",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2010,
+      "subtopic": "Cells and electrodes",
+      "question": "A, B and C are three metals. Under standard conditions, B is oxidized when placed in a solution of either A²⁺(aq) or C²⁺(aq). However, C is not oxidized when placed in a solution of A²⁺(aq). E°(Pb²⁺/Pb) = −0.13 V, E°(Zn²⁺/Zn) = −0.76 V, E°(Cu²⁺/Cu) = +0.34 V. The metals A, B and C respectively are:",
+      "options": [
+        {
+          "text": "Pb, Zn and Cu"
+        },
+        {
+          "text": "Zn, Cu and Pb"
+        },
+        {
+          "text": "Zn, Pb and Cu"
+        },
+        {
+          "text": "Pb, Cu and Zn"
+        },
+        {
+          "text": "Cu, Zn and Pb"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2010, Q11)"
+    },
+    {
+      "id": "chem-e-cells-q22",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2014,
+      "subtopic": "Cells and electrodes",
+      "question": "What is the e.m.f. of the cell M(s) | M²⁺(aq) || N³⁺(aq) | N(s)? E°(M²⁺/M) = −0.72 V, E°(N³⁺/N) = 0.28 V",
+      "options": [
+        {
+          "text": "1.00 V"
+        },
+        {
+          "text": "0.44 V"
+        },
+        {
+          "text": "−1.00 V"
+        },
+        {
+          "text": "−1.44 V"
+        },
+        {
+          "text": "2.04 V"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2014, Q29)"
+    },
+    {
+      "id": "chem-e-cells-q23",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2014,
+      "subtopic": "Cells and electrodes",
+      "question": "Which method(s) can be used to prevent the oxidation of Fe²⁺ to Fe³⁺ in an aqueous solution? O₂ + 4H⁺ + 4e → 2H₂O, E° = 1.23 V; E°(Fe³⁺/Fe²⁺) = 0.77 V; E°(Fe²⁺/Fe) = −0.44 V; E°(Zn²⁺/Zn) = −0.76 V; E°(Ag⁺/Ag) = 0.80 V\n(a) Adding a small amount of Fe metal to the solution.\n(b) Adding a small amount of Zn²⁺ to the solution.\n(c) Adding a small amount of Ag metal to the solution.\n(d) Adding a small amount of Zn metal to the solution.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2014, Q37)"
+    },
+    {
+      "id": "chem-e-cells-q24",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2015,
+      "subtopic": "Cells and electrodes",
+      "question": "The potential and cell reaction of Ag(s) / AgCl(s), KCl(aq) // Ag⁺(aq) / Ag(s) at room temperature are respectively (E°(AgCl/Ag) = +0.22 V, E°(Ag⁺/Ag) = +0.78 V):",
+      "options": [
+        {
+          "text": "+0.22 V, AgCl(s) → Ag⁺(aq) + Cl⁻(aq)"
+        },
+        {
+          "text": "+0.56 V, Ag⁺(aq) + Cl⁻(aq) → AgCl(s)"
+        },
+        {
+          "text": "+1.0 V, AgCl(s) + e → Ag(s) + Cl⁻(aq)"
+        },
+        {
+          "text": "−0.56 V, Ag⁺(aq) + e → Ag(s)"
+        },
+        {
+          "text": "−1.0 V, Ag⁺(aq) + Cl⁻(aq) → AgCl(s)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2015, Q19)"
+    },
+    {
+      "id": "chem-e-cells-q25",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2015,
+      "subtopic": "Cells and electrodes",
+      "question": "Which statement is incorrect for a galvanic cell consisting of Cd(s)/Cd²⁺(aq) and Zn(s)/Zn²⁺(aq) electrodes? E°(Zn²⁺/Zn) = −0.76 V, E°(Cd²⁺/Cd) = −0.40 V",
+      "options": [
+        {
+          "text": "The Zn electrode is the anode."
+        },
+        {
+          "text": "Electrons flow from the Zn electrode to the Cd electrode through the external circuit."
+        },
+        {
+          "text": "Reduction occurs at the Zn electrode as the cell operates."
+        },
+        {
+          "text": "The concentration of Cd²⁺(aq) decreases as the cell operates."
+        },
+        {
+          "text": "The concentration of Zn²⁺(aq) increases as the cell operates."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2015, Q28)"
+    },
+    {
+      "id": "chem-e-cells-q26",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2016,
+      "subtopic": "Cells and electrodes",
+      "question": "At 25 °C, M(s) + 3Ag⁺(aq) → 3Ag(s) + M³⁺(aq), E°cell = 2.46 V; Ag⁺(aq) + e → Ag(s), E° = 0.80 V. The standard reduction potential for M³⁺(aq) + 3e → M(s) is:",
+      "options": [
+        {
+          "text": "−1.66 V"
+        },
+        {
+          "text": "−0.06 V"
+        },
+        {
+          "text": "0.06 V"
+        },
+        {
+          "text": "1.66 V"
+        },
+        {
+          "text": "3.26 V"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2016, Q19)"
+    },
+    {
+      "id": "chem-e-cells-q27",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2016,
+      "subtopic": "Cells and electrodes",
+      "question": "A cell was made using Zn²⁺(aq)/Zn(s) and Sn²⁺(aq)/Sn(s) electrodes (E° = −0.76 V and −0.14 V). Which statement correctly describes its operation?",
+      "options": [
+        {
+          "text": "Zn electrode is the cathode. Zn is oxidized, electrons flow from Sn to Zn."
+        },
+        {
+          "text": "Zn electrode is the cathode. Sn is oxidized, electrons flow from Sn to Zn."
+        },
+        {
+          "text": "Sn electrode is the anode, Zn²⁺(aq) is reduced, electrons flow from Zn to Sn."
+        },
+        {
+          "text": "Zn electrode is the anode. Zn is oxidized, electrons flow from Zn to Sn."
+        },
+        {
+          "text": "Zn electrode is the anode, Sn²⁺(aq) is reduced, electrons flow from Sn to Zn."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2016, Q28)"
+    },
+    {
+      "id": "chem-e-cells-q28",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2018,
+      "subtopic": "Cells and electrodes",
+      "question": "The electromotive force of an electrochemical cell does not depend on:",
+      "options": [
+        {
+          "text": "the nature of the electrolytes."
+        },
+        {
+          "text": "temperature."
+        },
+        {
+          "text": "the concentrations of the electrolytes."
+        },
+        {
+          "text": "the surface areas of the electrodes."
+        },
+        {
+          "text": "the types of metals that form the electrodes."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2018, Q18)"
+    },
+    {
+      "id": "chem-e-cells-q29",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2018,
+      "subtopic": "Cells and electrodes",
+      "question": "Which of the following would occur soon after connecting, by a conductor, a rod of Zn and a rod of Ag immersed in a saturated solution of AgCl with AgCl(s), as shown? E°(Zn²⁺/Zn) = −0.76 V, E°(Ag⁺/Ag) = 0.80 V",
+      "image": "images/chem/e-cells-q29.png",
+      "options": [
+        {
+          "text": "Zn dissolves, Ag deposits, AgCl(s) dissolves"
+        },
+        {
+          "text": "Zn dissolves, Ag dissolves, AgCl(s) dissolves"
+        },
+        {
+          "text": "Zn dissolves, Ag dissolves, AgCl(s) deposits"
+        },
+        {
+          "text": "Zn deposits, Ag dissolves, AgCl(s) dissolves"
+        },
+        {
+          "text": "Chloride concentration in the solution decreases."
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2018, Q27)"
+    },
+    {
+      "id": "chem-e-cells-q30",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2019,
+      "subtopic": "Cells and electrodes",
+      "question": "The standard e.m.f. of Mn(s) | Mn²⁺(aq) || Br⁻(aq) | Br₂(g) | Pt(s) is 2.27 V. The standard reduction potential of Br₂(g)|Br⁻(aq) is 1.09 V. The standard reduction potential of Mn²⁺(aq)|Mn(s) is:",
+      "options": [
+        {
+          "text": "−3.36 V"
+        },
+        {
+          "text": "−1.18 V"
+        },
+        {
+          "text": "0.59 V"
+        },
+        {
+          "text": "1.18 V"
+        },
+        {
+          "text": "3.36 V"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2019, Q15)"
+    },
+    {
+      "id": "chem-e-cells-q31",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2020,
+      "subtopic": "Cells and electrodes",
+      "question": "Which correctly denotes the standard galvanic cell constructed using a standard hydrogen electrode, a standard Mg electrode and a salt bridge at 298 K?",
+      "options": [
+        {
+          "text": "Mg(s) | Mg²⁺(aq, 1.00 mol dm⁻³) || H⁺(aq, 1.00 mol dm⁻³) | H₂(g) | Pt(s)"
+        },
+        {
+          "text": "Pt(s) | H₂(g) | H⁺(aq, 1.00 mol dm⁻³) || Mg²⁺(aq, 1.00 mol dm⁻³) | Mg(s)"
+        },
+        {
+          "text": "Mg(s), Mg²⁺(aq, 1.00 mol dm⁻³) || H⁺(aq, 1.00 mol dm⁻³) | H₂(g) | Pt(s)"
+        },
+        {
+          "text": "Mg(s) | Mg²⁺(aq, 1.00 mol dm⁻³), H⁺(aq, 1.00 mol dm⁻³), H₂(g) | Pt(s)"
+        },
+        {
+          "text": "Pt(s), H₂(g) | H⁺(aq, 1.00 mol dm⁻³) || Mg²⁺(aq, 1.00 mol dm⁻³), Mg(s)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2020, Q26)"
+    },
+    {
+      "id": "chem-e-cells-q32",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2020,
+      "subtopic": "Cells and electrodes",
+      "question": "Which statement(s) is/are correct regarding the Daniell cell operating at room temperature? (E°cell = +1.10 V)\n(a) Net electron flow occurs from Zn to Cu.\n(b) The equilibrium Zn²⁺(aq) + 2e ⇌ Zn(s) shifts to the right.\n(c) A liquid-junction potential is created due to the presence of a salt bridge.\n(d) The equilibrium Cu²⁺(aq) + 2e ⇌ Cu(s) shifts to the right.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. The book's key says 4/5. (Paper 2020, Q38)"
+    },
+    {
+      "id": "chem-e-cells-q33",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2021,
+      "subtopic": "Cells and electrodes",
+      "question": "On which factor(s) does the electrode potential of M²⁺(aq)/M(s) depend?\n(a) Surface area of M(s)\n(b) Concentration of M²⁺(aq)\n(c) Temperature\n(d) Volume of M²⁺(aq) solution",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2021, Q33)"
+    },
+    {
+      "id": "chem-e-cells-q34",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2022,
+      "subtopic": "Cells and electrodes",
+      "question": "Which statement is incorrect with regard to a galvanic cell?",
+      "options": [
+        {
+          "text": "Cell reaction is spontaneous."
+        },
+        {
+          "text": "Cell produces electrical energy."
+        },
+        {
+          "text": "Cathode is negatively charged."
+        },
+        {
+          "text": "Reduction half-reaction occurs at the cathode."
+        },
+        {
+          "text": "Oxidation half-reaction occurs at the anode."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2022, Q19)"
+    },
+    {
+      "id": "chem-e-cells-q35",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2022,
+      "subtopic": "Cells and electrodes",
+      "question": "At 25 °C, E°cell for 2H₂O₂(aq) → 2H₂O(l) + O₂(g) is +0.55 V. Half-reactions: (1) O₂(g) + 4H⁺(aq) + 4e → 2H₂O(l), E°₁ = 1.23 V; (2) O₂(g) + 2H⁺(aq) + 2e → H₂O₂(aq), E°₂ = ? E°₂ is:",
+      "options": [
+        {
+          "text": "−1.78 V"
+        },
+        {
+          "text": "−0.68 V"
+        },
+        {
+          "text": "0.00 V"
+        },
+        {
+          "text": "+0.68 V"
+        },
+        {
+          "text": "+1.78 V"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2022, Q28)"
+    },
+    {
+      "id": "chem-e-cells-q36",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2022,
+      "subtopic": "Cells and electrodes",
+      "question": "Statement 1: An electrochemical cell based on the reaction Cl₂(g) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(s) can be used to generate electricity.\nStatement 2: Cl₂(g) is a stronger reducing agent than I₂(s).",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2022, Q43)"
+    },
+    {
+      "id": "chem-e-elec-q01",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1981,
+      "subtopic": "Electrolysis",
+      "question": "The most convincing evidence for the existence of ions in electrolyte solutions comes from:",
+      "options": [
+        {
+          "text": "thermochemical experiments."
+        },
+        {
+          "text": "oxidation-reduction reactions."
+        },
+        {
+          "text": "solubility measurements."
+        },
+        {
+          "text": "electrolysis experiments."
+        },
+        {
+          "text": "the deviation of these solutions from ideal behaviour."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1981, Q16)"
+    },
+    {
+      "id": "chem-e-elec-q02",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1984,
+      "subtopic": "Electrolysis",
+      "question": "A current of 10 A was passed separately for one hour through aqueous solutions of AgNO₃, CuSO₄ and FeCl₃ of concentrations 0.30, 0.15 and 0.10 mol dm⁻³ respectively. The ratio of moles of Ag : Cu : Fe deposited is:",
+      "options": [
+        {
+          "text": "1:2:3"
+        },
+        {
+          "text": "3:2:1"
+        },
+        {
+          "text": "6:3:2"
+        },
+        {
+          "text": "1:1.5:3"
+        },
+        {
+          "text": "none of the above"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1984, Q13)"
+    },
+    {
+      "id": "chem-e-elec-q03",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": "1990S",
+      "subtopic": "Electrolysis",
+      "question": "Aqueous NaCl was electrolysed using Pt electrodes for 10 minutes with a current of 3.0 A. 207.0 ml of hydrogen (at S.T.P.) was collected. Molar volume at S.T.P. = 22.41 dm³; Avogadro constant = 6.022 × 10²³. The charge on the electron (C) from these data is:",
+      "options": [
+        {
+          "text": "1.602 × 10⁻¹⁹"
+        },
+        {
+          "text": "1.608 × 10⁻¹⁹"
+        },
+        {
+          "text": "1.612 × 10⁻¹⁹"
+        },
+        {
+          "text": "1.617 × 10⁻¹⁹"
+        },
+        {
+          "text": "1.622 × 10⁻¹⁹"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1990S, Q56)"
+    },
+    {
+      "id": "chem-e-elec-q04",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1996,
+      "subtopic": "Electrolysis",
+      "question": "How much oxygen gas at s.t.p. is expected to be liberated by passing 1 Faraday through aqueous sulphuric acid?",
+      "options": [
+        {
+          "text": "22.4 dm³"
+        },
+        {
+          "text": "11.2 dm³"
+        },
+        {
+          "text": "5.6 dm³"
+        },
+        {
+          "text": "88.8 dm³"
+        },
+        {
+          "text": "44.8 dm³"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1996, Q11)"
+    },
+    {
+      "id": "chem-e-elec-q05",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1997,
+      "subtopic": "Electrolysis",
+      "question": "Which one of the following statements concerning electrolysis of aqueous solutions is false?",
+      "options": [
+        {
+          "text": "The mass of Cd liberated in a definite time is proportional to the current passed through a Cd(NO₃)₂ solution"
+        },
+        {
+          "text": "The mass of Cu liberated by a definite current is proportional to the time for which it is passed through a Cu(NO₃)₂ solution"
+        },
+        {
+          "text": "The masses of Cd and Cu liberated by a definite quantity of electricity through CdSO₄ and CuSO₄ are proportional to the molar masses of those elements"
+        },
+        {
+          "text": "The masses of Ag, Hg and Fe liberated by a definite quantity of electricity through AgNO₃, HgSO₄ and FeCl₃ are proportional to the molar masses of those elements"
+        },
+        {
+          "text": "The masses of Ag and Cu liberated by a definite quantity of electricity through Ag₂SO₄ and CuSO₄ are proportional to the chemical equivalents of those elements"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1997, Q51)"
+    },
+    {
+      "id": "chem-e-elec-q06",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1997,
+      "subtopic": "Electrolysis",
+      "question": "Which one of the following is true?",
+      "options": [
+        {
+          "text": "Avogadro constant = 96490 C / (2 × charge on the alpha particle)"
+        },
+        {
+          "text": "Avogadro constant = 96500 C / charge on the sodium ion"
+        },
+        {
+          "text": "Avogadro constant = F / charge on the oxide ion"
+        },
+        {
+          "text": "Avogadro constant = F / charge on a mole of electrons"
+        },
+        {
+          "text": "Avogadro constant = 96490 C / charge on a mole of protons"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 1997, Q59)"
+    },
+    {
+      "id": "chem-e-elec-q07",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1998,
+      "subtopic": "Electrolysis",
+      "question": "Which statement(s) is/are true? (L = Avogadro constant)\n(a) The numerical value of L = 96490 C / charge on the ClO₄⁻ ion\n(b) The numerical value of L = 192980 C / charge on the Mg²⁺ ion\n(c) The numerical value of L = 289470 C / charge on the NO₃⁻ ion\n(d) The value of L = 385960 C / charge on the BF₄⁻ ion",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 1998, Q35)"
+    },
+    {
+      "id": "chem-e-elec-q08",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1999,
+      "subtopic": "Electrolysis",
+      "question": "In the electrolysis of aqueous LiBr using copper electrodes:\n(a) Oxidation takes place at the cathode\n(b) Lithium is formed at the cathode\n(c) An oxidation takes place at the anode\n(d) A copper compound may be formed at the anode",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1999, Q32)"
+    },
+    {
+      "id": "chem-e-elec-q09",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2001,
+      "subtopic": "Electrolysis",
+      "question": "When aqueous 0.1 mol dm⁻³ Na₂SO₄ is electrolysed, 12.044 × 10²² H₂ molecules are produced and O₂(g) is the only other product. Given the relative atomic mass of oxygen is 16.0, the other information required to calculate the mass of O₂ produced is/are:\n(a) Faraday's law of electrolysis\n(b) Avogadro constant\n(c) Universal gas constant\n(d) Faraday constant",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. Check: the book's key is used, but the Avogadro constant alone seems enough (option 5). (Paper 2001, Q47)"
+    },
+    {
+      "id": "chem-e-elec-q10",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2004,
+      "subtopic": "Electrolysis",
+      "question": "When an aqueous solution 1.0 mol dm⁻³ in K¹²⁷I and 0.1 mol dm⁻³ in K¹²⁹I is electrolysed, the iodine discharged is composed of:",
+      "options": [
+        {
+          "text": "¹²⁷I₂"
+        },
+        {
+          "text": "¹²⁹I₂"
+        },
+        {
+          "text": "¹²⁷I¹²⁹I"
+        },
+        {
+          "text": "a mixture of ¹²⁷I₂ and ¹²⁹I₂"
+        },
+        {
+          "text": "a mixture of ¹²⁷I₂, ¹²⁹I₂ and ¹²⁷I¹²⁹I"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2004, Q9)"
+    },
+    {
+      "id": "chem-e-elec-q11",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2004,
+      "subtopic": "Electrolysis",
+      "question": "Which of the following best describes the Faraday constant?",
+      "options": [
+        {
+          "text": "The charge of an electron"
+        },
+        {
+          "text": "The charge of one mole of protons"
+        },
+        {
+          "text": "The constant required to discharge one mole of Ag in one hour"
+        },
+        {
+          "text": "The charge required to produce one mole of H₂ by electrolysis"
+        },
+        {
+          "text": "The charge of one mole of NaCl"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2004, Q37)"
+    },
+    {
+      "id": "chem-e-elec-q12",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2007,
+      "subtopic": "Electrolysis",
+      "question": "An iron plate of mass 40 g was dipped into 250 cm³ of CuSO₄ solution. After a certain time the mass of the plate was 42 g. The mass of deposited Cu is (Fe = 56, Cu = 64):",
+      "options": [
+        {
+          "text": "42 g"
+        },
+        {
+          "text": "16 g"
+        },
+        {
+          "text": "14 g"
+        },
+        {
+          "text": "8 g"
+        },
+        {
+          "text": "2 g"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2007, Q28)"
+    },
+    {
+      "id": "chem-e-elec-q13",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2009,
+      "subtopic": "Electrolysis",
+      "question": "Which statement is not true regarding electrolysis?",
+      "options": [
+        {
+          "text": "Chemical energy is converted to electrical energy during electrolysis."
+        },
+        {
+          "text": "The oxidation state of at least one element of a chemical species is changed in each electrode reaction."
+        },
+        {
+          "text": "The pH of the solution is changed if H₂O is a reactant in only one of the electrode reactions."
+        },
+        {
+          "text": "The amount of a substance produced during electrolysis depends on the electric current passed."
+        },
+        {
+          "text": "Electrolysis is a convenient method to produce some metals in pure state."
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2009, Q25)"
+    },
+    {
+      "id": "chem-e-elec-q14",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2011,
+      "subtopic": "Electrolysis",
+      "question": "By which of the following process(es) is/are H₂ released at the cathode?\n(a) Electrolysis of aqueous CuSO₄ using copper electrodes.\n(b) Electrolysis of aqueous CuSO₄ using platinum electrodes.\n(c) Electrolysis of water using carbon electrodes.\n(d) Electrolysis of aqueous NaCl using carbon electrodes.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2011, Q35)"
+    },
+    {
+      "id": "chem-e-elec-q15",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2012,
+      "subtopic": "Electrolysis",
+      "question": "Which statement(s) is/are true regarding electrochemical reactions and electrode potentials?\n(a) Electrode potential is an intensive property.\n(b) Half-cell reactions are reversible.\n(c) Standard electrode potential changes its sign for the reverse reaction.\n(d) Electrode potentials are independent of temperature.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2012, Q31)"
+    },
+    {
+      "id": "chem-e-elec-q16",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2013,
+      "subtopic": "Electrolysis",
+      "question": "25.00 cm³ of aqueous CuSO₄ is electrolysed using two Pt electrodes. The current was 10⁻² A and it took 9.65 s to deposit all the Cu²⁺ as Cu. What was the concentration of Cu²⁺? (1F = 96500 C mol⁻¹)",
+      "options": [
+        {
+          "text": "1 × 10⁻⁵ M"
+        },
+        {
+          "text": "2 × 10⁻⁵ M"
+        },
+        {
+          "text": "4 × 10⁻⁵ M"
+        },
+        {
+          "text": "5 × 10⁻⁵ M"
+        },
+        {
+          "text": "1 × 10⁻⁴ M"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2013, Q29)"
+    },
+    {
+      "id": "chem-e-elec-q17",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2017,
+      "subtopic": "Electrolysis",
+      "question": "A cell was made from Ni²⁺(aq, 1.0 M)/Ni(s) and Cu²⁺(aq, 1.0 M)/Cu(s) half-cells with a voltmeter and salt bridge. The overall reaction and initial voltmeter reading are (E°(Ni²⁺/Ni) = −0.24 V, E°(Cu²⁺/Cu) = +0.34 V):",
+      "options": [
+        {
+          "text": "Ni²⁺(aq) + Cu(s) → Ni(s) + Cu²⁺(aq) : 0.00 V"
+        },
+        {
+          "text": "Cu²⁺(aq) + Ni(s) → Cu(s) + Ni²⁺(aq) : +0.58 V"
+        },
+        {
+          "text": "Cu²⁺(aq) + Ni(s) → Cu(s) + Ni²⁺(aq) : −0.58 V"
+        },
+        {
+          "text": "Cu²⁺(aq) + Ni(s) → Cu(s) + Ni²⁺(aq) : 0.00 V"
+        },
+        {
+          "text": "Cu(s) + Ni(s) → Cu²⁺(aq) + Ni²⁺(aq) + 4e : +0.58 V"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2017, Q18)"
+    },
+    {
+      "id": "chem-e-elec-q18",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2017,
+      "subtopic": "Electrolysis",
+      "question": "Which is true about the half-reaction AlF₆³⁻(aq) + 3e → Al(s) + 6F⁻(aq) occurring in an electrolytic cell?",
+      "options": [
+        {
+          "text": "Al is oxidized"
+        },
+        {
+          "text": "AlF₆³⁻ is reduced."
+        },
+        {
+          "text": "Oxidation state of Al changes from −3 to 0."
+        },
+        {
+          "text": "F⁻ acts as a reducing agent."
+        },
+        {
+          "text": "F⁻ is reduced."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2017, Q27)"
+    },
+    {
+      "id": "chem-e-elec-q19",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2020,
+      "subtopic": "Electrolysis",
+      "question": "Which correctly shows the electrolytic cell for the electrolysis of an aqueous solution of the salt MX?",
+      "options": [
+        {
+          "text": "Diagram 1",
+          "image": "images/chem/e-elec-q19-o1.png"
+        },
+        {
+          "text": "Diagram 2",
+          "image": "images/chem/e-elec-q19-o2.png"
+        },
+        {
+          "text": "Diagram 3",
+          "image": "images/chem/e-elec-q19-o3.png"
+        },
+        {
+          "text": "Diagram 4",
+          "image": "images/chem/e-elec-q19-o4.png"
+        },
+        {
+          "text": "Diagram 5",
+          "image": "images/chem/e-elec-q19-o5.png"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2020, Q19)"
+    },
+    {
+      "id": "chem-e-elec-q20",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2021,
+      "subtopic": "Electrolysis",
+      "question": "Which statement(s) is/are always correct regarding an aqueous solution of a weak electrolyte?\n(a) When conducting a current, the fraction of current carried by the anion is greater than that carried by the cation.\n(b) The conductivity of the anion is greater than that of the cation.\n(c) Only a small percentage of molecules of the weak electrolyte is dissociated into ions.\n(d) The fraction of molecules of the weak electrolyte dissociated increases with dilution.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 2021, Q35)"
+    },
+    {
+      "id": "chem-e-series-q01",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1981,
+      "subtopic": "Electrochemical series",
+      "question": "Statement 1: Bromine will not displace iodine from an iodide.\nStatement 2: Iodine is heavier than bromine.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1981, Q42)"
+    },
+    {
+      "id": "chem-e-series-q02",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1983,
+      "subtopic": "Electrochemical series",
+      "question": "Statement 1: Bromine will not liberate iodine from sodium iodide solution.\nStatement 2: Iodine is a better oxidizing agent than bromine.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Correct answer: option 5. (Paper 1983, Q42)"
+    },
+    {
+      "id": "chem-e-series-q03",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1984,
+      "subtopic": "Electrochemical series",
+      "question": "Statement 1: An element at the top of the electrochemical series can displace an element lower in the series from a salt solution of the latter.\nStatement 2: The elements at the top of the series are more powerful oxidizing agents than the elements lower in the series.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1984, Q49)"
+    },
+    {
+      "id": "chem-e-series-q04",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": "1990S",
+      "subtopic": "Electrochemical series",
+      "question": "Which statement(s) concerning the electrochemical series and electrochemical cells is/are true?\n(a) Elements at the upper end of the series are obtained by electrolysis of fused salts.\n(b) Many elements at the lower end of the series are obtained by electrolysis of fused salts.\n(c) The ions of the elements at the upper end of the series are strong oxidizing agents.\n(d) The potential difference between the electrodes of an electrochemical cell changes with temperature.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 1990S, Q39)"
+    },
+    {
+      "id": "chem-e-series-q05",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1993,
+      "subtopic": "Electrochemical series",
+      "question": "Consider the system shown. Which statement is most appropriate?",
+      "image": "images/chem/e-series-q5.png",
+      "options": [
+        {
+          "text": "When the metal M is Mg, iron corrodes very rapidly."
+        },
+        {
+          "text": "When the metal M is Zn, iron corrodes rapidly."
+        },
+        {
+          "text": "When the metal M is Sn, iron corrodes."
+        },
+        {
+          "text": "When the metal M is Cu, the corrosion of iron is suppressed to a great extent."
+        },
+        {
+          "text": "When the metal M is Ag, the corrosion of iron is completely stopped."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1993, Q58)"
+    },
+    {
+      "id": "chem-e-series-q06",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1998,
+      "subtopic": "Electrochemical series",
+      "question": "Which of the following is/are true?\n(a) F₂ + hot concentrated KOH → KFO₃ + other products\n(b) Ag(s) + aqueous Cu(NO₃)₂ → Cu(s) + other products\n(c) NH₃ + Br₂ → N₂ + other products\n(d) PICl₂ + H₂O → HI + other products",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 1998, Q33)"
+    },
+    {
+      "id": "chem-e-series-q07",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 1999,
+      "subtopic": "Electrochemical series",
+      "question": "Which statement(s) is/are true?\n(a) A metal lower in the electrochemical series is displaced by a metal higher than it.\n(b) A non-metal higher in the electrochemical series is displaced by a non-metal lower than it.\n(c) The metal highest in the series is displaced by a metal lower than it.\n(d) A non-metal lower in the series is displaced by a non-metal higher than it.",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 1999, Q33)"
+    },
+    {
+      "id": "chem-e-series-q08",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2000,
+      "subtopic": "Electrochemical series",
+      "question": "When a pure Mg ribbon is immersed in a dilute solution containing CuSO₄ and ZnSO₄, the most likely observation is that:",
+      "options": [
+        {
+          "text": "the colour of the solution increases"
+        },
+        {
+          "text": "the colour of the solution remains unchanged"
+        },
+        {
+          "text": "Cu is deposited on the surface of Mg"
+        },
+        {
+          "text": "Zn is deposited on the surface of Mg"
+        },
+        {
+          "text": "both Cu and Zn are deposited simultaneously on the surface of Mg"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2000, Q58)"
+    },
+    {
+      "id": "chem-e-series-q09",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2001,
+      "subtopic": "Electrochemical series",
+      "question": "Zn reacts with H₂SO₄ diluted with an equimolar mixture of H₂O and D₂O (D = deuterium). The gas formed is:",
+      "options": [
+        {
+          "text": "H₂ only"
+        },
+        {
+          "text": "a mixture of H₂ and D₂"
+        },
+        {
+          "text": "D₂ only"
+        },
+        {
+          "text": "a mixture of H₂, HD and D₂"
+        },
+        {
+          "text": "HD only"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2001, Q11)"
+    },
+    {
+      "id": "chem-e-series-q10",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2002,
+      "subtopic": "Electrochemical series",
+      "question": "Statement 1: Elements higher up in the electrochemical series are better reducing agents than those lower down.\nStatement 2: An element lower in the electrochemical series can be displaced from a solution of its salt by an element higher up in the series.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. The book's key says 1/3. (Paper 2002, Q54)"
+    },
+    {
+      "id": "chem-e-series-q11",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2005,
+      "subtopic": "Electrochemical series",
+      "question": "Which one of the following statements is incorrect?",
+      "options": [
+        {
+          "text": "The elements at the top of the electrochemical series are the most reducing."
+        },
+        {
+          "text": "Zn will replace Fe from a solution of FeSO₄"
+        },
+        {
+          "text": "Cl₂ will liberate I₂ from a solution of KIO₃"
+        },
+        {
+          "text": "Elements above H in the electrochemical series will liberate H₂(g) from acids."
+        },
+        {
+          "text": "The oxidation state of an element in a compound can be zero."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2005, Q12)"
+    },
+    {
+      "id": "chem-e-series-q12",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2006,
+      "subtopic": "Electrochemical series",
+      "question": "Which observation cannot be explained using the electrochemical series?",
+      "options": [
+        {
+          "text": "Reducing ability of K is more than that of Na"
+        },
+        {
+          "text": "F₂ is more easily reduced than Cl₂."
+        },
+        {
+          "text": "Cu²⁺(aq) forms a complex with Cl⁻(aq) while Mg²⁺(aq) does not."
+        },
+        {
+          "text": "Fe can be oxidized by H⁺(aq)"
+        },
+        {
+          "text": "Mg can displace Cu from aqueous CuSO₄"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2006, Q28)"
+    },
+    {
+      "id": "chem-e-series-q13",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2007,
+      "subtopic": "Electrochemical series",
+      "question": "A, B, C and D are metals. (i) Only A and C react with dil. HCl forming H₂. (ii) A, B and D are displaced when C is added to solutions containing ions of A, B and D. (iii) B is displaced when D is added to a solution containing ions of B. The correct increasing order of reducing ability is:",
+      "options": [
+        {
+          "text": "B < D < A < C"
+        },
+        {
+          "text": "D < A < B < C"
+        },
+        {
+          "text": "B < D < C < A"
+        },
+        {
+          "text": "A < B < D < C"
+        },
+        {
+          "text": "C < D < A < B"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Correct answer: option 1. (Paper 2007, Q27)"
+    },
+    {
+      "id": "chem-e-series-q14",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2008,
+      "subtopic": "Electrochemical series",
+      "question": "A, B, C and D are non-metallic elements. 2B⁻ + A₂ → B₂ + 2A⁻; 2C⁻ + B₂ → C₂ + 2B⁻; 2D⁻ + B₂ → D₂ + 2B⁻; 2C⁻ + D₂ → no reaction. The correct increasing order of oxidizing ability is:",
+      "options": [
+        {
+          "text": "A < B < C < D"
+        },
+        {
+          "text": "B < A < C < D"
+        },
+        {
+          "text": "D < C < B < A"
+        },
+        {
+          "text": "A < C < D < B"
+        },
+        {
+          "text": "A < B < D < C"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. The book's key says 1, but the reactions give D < C < B < A (option 3). (Paper 2008, Q22)"
+    },
+    {
+      "id": "chem-e-series-q15",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2009,
+      "subtopic": "Electrochemical series",
+      "question": "Which is the strongest reducing agent in the gas phase?",
+      "options": [
+        {
+          "text": "Al"
+        },
+        {
+          "text": "Na"
+        },
+        {
+          "text": "Zn"
+        },
+        {
+          "text": "H₂"
+        },
+        {
+          "text": "F₂"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Correct answer: option 2. (Paper 2009, Q23)"
+    },
+    {
+      "id": "chem-e-series-q16",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2013,
+      "subtopic": "Electrochemical series",
+      "question": "E° for Ce⁴⁺/Ce³⁺ and Fe²⁺/Fe are +1.22 V and −0.44 V respectively. Which statement(s) is/are true?\n(a) Ce³⁺ is a weaker oxidizing agent than Fe²⁺\n(b) Ce⁴⁺ will reduce Fe³⁺\n(c) Ce⁴⁺ is a better oxidizing agent than Fe²⁺\n(d) Ce⁴⁺ will oxidize Fe",
+      "options": [
+        {
+          "text": "(a) and (b) only are correct"
+        },
+        {
+          "text": "(b) and (c) only are correct"
+        },
+        {
+          "text": "(c) and (d) only are correct"
+        },
+        {
+          "text": "(d) and (a) only are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Correct answer: option 3. (Paper 2013, Q31)"
+    },
+    {
+      "id": "chem-e-series-q17",
+      "subject": "Chemistry",
+      "lesson": "Electrochemistry",
+      "year": 2014,
+      "subtopic": "Electrochemical series",
+      "question": "Statement 1: When Zn²⁺ is added to a solution containing Cu²⁺, metallic Cu is displaced.\nStatement 2: The standard reduction potential of Cu²⁺ is more positive than that of Zn²⁺.",
+      "options": [
+        {
+          "text": "Both statements are true, and the second correctly explains the first"
+        },
+        {
+          "text": "Both statements are true, but the second does not correctly explain the first"
+        },
+        {
+          "text": "The first statement is true, but the second is false"
+        },
+        {
+          "text": "The first statement is false, but the second is true"
+        },
+        {
+          "text": "Both statements are false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Correct answer: option 4. (Paper 2014, Q43)"
+    }
+  ]
+}
