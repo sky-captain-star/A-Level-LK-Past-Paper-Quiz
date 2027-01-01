@@ -1,5 +1,18 @@
 {
   "files": [
+    "01-shm.json",
+    "02-wp.json",
+    "03-tw.json",
+    "04-vs.json",
+    "05-lw.json",
+    "06-de.json",
+    "07-is.json",
+    "08-em.json",
+    "09-rf.json",
+    "10-pr.json",
+    "11-ln.json",
+    "12-dv.json",
+    "13-oi.json",
     "chem_unit10_nitrogen_compounds.json",
     "chem_unit11_chemical_kinetics.json",
     "heat-calorimetry.json",
