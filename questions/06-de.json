@@ -3,9 +3,9 @@
     {
       "id": "physics-de-q01",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Doppler effect",
+      "subtopic": "Doppler Effect",
       "question": "A source moves towards a stationary observer at $\\frac14$ of the speed of sound. The ratio (apparent frequency)/(emitted frequency) is",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-de-q02",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 1998,
-      "subtopic": "Doppler effect",
+      "subtopic": "Doppler Effect",
       "question": "A source S moves towards and away from a stationary observer O. If (velocity of sound)/(velocity of source) is 11, the ratio of maximum to minimum apparent frequencies is",
       "image": "images/physics/de-q02.png",
       "options": [
@@ -56,9 +56,9 @@
     {
       "id": "physics-de-q03",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Moving source",
+      "subtopic": "Doppler Effect",
       "question": "A source of constant frequency moves along a circular arc from A to B at constant speed. O is the centre and a stationary observer is at X. The variation of the observed frequency $f$ is best represented by",
       "image": "images/physics/de-q03.png",
       "options": [
@@ -83,9 +83,9 @@
     {
       "id": "physics-de-q04",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Doppler effect",
+      "subtopic": "Doppler Effect",
       "question": "A train travels along a straight track, with another behind it moving the same direction at the same speed. A train blows a whistle of frequency $f_0$. A passenger in the second train hears frequency $f$. Then",
       "options": [
         {
@@ -109,9 +109,9 @@
     {
       "id": "physics-de-q05",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Moving observer",
+      "subtopic": "Doppler Effect",
       "question": "An observer moves at $40\\,\\mathrm{m\\,s^{-1}}$ towards a stationary 600 Hz siren. Speed of sound is $320\\,\\mathrm{m\\,s^{-1}}$. The frequency heard is",
       "options": [
         {
@@ -135,9 +135,9 @@
     {
       "id": "physics-de-q06",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Moving source",
+      "subtopic": "Doppler Effect",
       "question": "A train moving at $30\\,\\mathrm{m\\,s^{-1}}$ emits 600 Hz. With speed of sound $330\\,\\mathrm{m\\,s^{-1}}$, the wavelength of sound propagated forward is",
       "options": [
         {
@@ -161,9 +161,9 @@
     {
       "id": "physics-de-q07",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Moving observer",
+      "subtopic": "Doppler Effect",
       "question": "A driver in a parked car sounds a 340 Hz horn as another car approaches. The moving driver detects 348 Hz. With speed of sound $340\\,\\mathrm{m\\,s^{-1}}$, the speed of the moving car is",
       "options": [
         {
@@ -187,9 +187,9 @@
     {
       "id": "physics-de-q08",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2005,
-      "subtopic": "Beats",
+      "subtopic": "Doppler Effect",
       "question": "A car travels at $20\\,\\mathrm{m\\,s^{-1}}$ towards a stationary 1 kHz source. Reflected waves from the car beat with the original waves. The approximate beat frequency is (speed of sound $320\\,\\mathrm{m\\,s^{-1}}$)",
       "options": [
         {
@@ -213,9 +213,9 @@
     {
       "id": "physics-de-q09",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2007,
-      "subtopic": "Wavefronts",
+      "subtopic": "Doppler Effect",
       "question": "The figures show wavefronts emitted from three sources of sound. They respectively represent sources",
       "image": "images/physics/de-q09.png",
       "options": [
@@ -240,9 +240,9 @@
     {
       "id": "physics-de-q10",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Doppler effect",
+      "subtopic": "Doppler Effect",
       "question": "A source S moving with velocity $V_S$ emits frequency $f_0$. An observer O moving with velocity $V_0$, as shown, measures $f'$. Which statement is true?",
       "image": "images/physics/de-q10.png",
       "options": [
@@ -267,9 +267,9 @@
     {
       "id": "physics-de-q11",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2009,
-      "subtopic": "Moving source",
+      "subtopic": "Doppler Effect",
       "question": "A satellite moves at constant speed along a circular orbit, sending radio signals of frequency $f_0$ to a station P on earth. The detected frequency $f$ as it moves from A to B is best represented by",
       "image": "images/physics/de-q11.png",
       "options": [
@@ -294,9 +294,9 @@
     {
       "id": "physics-de-q12",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Doppler effect",
+      "subtopic": "Doppler Effect",
       "question": "Car A sounds a horn of frequency $f_0$ continuously. Car B ahead initially moves faster than A, then slows down and stops. A continues at the same speed and passes B. Which graph shows the frequency heard by B's driver with time?",
       "image": "images/physics/de-q12.png",
       "options": [
@@ -321,9 +321,9 @@
     {
       "id": "physics-de-q13",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": "2011NS",
-      "subtopic": "Wavefronts",
+      "subtopic": "Doppler Effect",
       "question": "A source of sound moves to the right at the speed of sound. Which figure correctly shows the wavefronts?",
       "image": "images/physics/de-q13.png",
       "options": [
@@ -348,9 +348,9 @@
     {
       "id": "physics-de-q14",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Moving observer",
+      "subtopic": "Doppler Effect",
       "question": "A child on a swing hears a stationary whistle in front of him. The minimum and maximum frequencies heard are 1314 Hz and 1326 Hz. Speed of sound is $330\\,\\mathrm{m\\,s^{-1}}$. The wavelength emitted is",
       "image": "images/physics/de-q14.png",
       "options": [
@@ -375,9 +375,9 @@
     {
       "id": "physics-de-q15",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2014,
-      "subtopic": "Graphs",
+      "subtopic": "Doppler Effect",
       "question": "An ambulance with a siren of frequency $f_0$ travels at constant velocity $v_0$. A car starting from rest follows it, with the velocity–time graph shown, reaching $v_0$ at time $t_0$. The frequency heard in the car with time is best represented by",
       "image": "images/physics/de-q15.png",
       "options": [
@@ -402,9 +402,9 @@
     {
       "id": "physics-de-q16",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Wind",
+      "subtopic": "Doppler Effect",
       "question": "A stationary siren emits 1600 Hz while a wind of $60\\,\\mathrm{m\\,s^{-1}}$ blows from the shore towards land. A driver moves towards land (with the wind) at $30\\,\\mathrm{m\\,s^{-1}}$. Speed of sound in still air is $340\\,\\mathrm{m\\,s^{-1}}$. The frequency heard is",
       "options": [
         {
@@ -428,9 +428,9 @@
     {
       "id": "physics-de-q17",
       "subject": "Physics",
-      "lesson": "Doppler Effect",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "Circular motion",
+      "subtopic": "Doppler Effect",
       "question": "A whistle of frequency $f$ moves round a circle of radius $r$ at angular velocity $\\omega$. $v$ is the speed of sound. The highest frequency heard by a listener at rest outside the circle is",
       "options": [
         {

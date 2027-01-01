@@ -3,9 +3,9 @@
     {
       "id": "physics-is-q01",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "The intensity of sound from a source is increased to $10^6$ times its original value. The increase in intensity level in dB is",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-is-q02",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "A source of intensity $I$ is replaced by one of intensity $100I$. The change in intensity level at a given point is",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-is-q03",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "Ten identical machines produce a certain intensity level. To reduce the level by 10 dB, the number of machines to be turned off is",
       "options": [
         {
@@ -81,9 +81,9 @@
     {
       "id": "physics-is-q04",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "$10^{-12}\\,\\mathrm{W\\,m^{-2}}$ is defined as 0 dB. The intensity level of $10^{-8}\\,\\mathrm{W\\,m^{-2}}$ is",
       "options": [
         {
@@ -107,9 +107,9 @@
     {
       "id": "physics-is-q05",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "A person hears 10 dB when a speaker outputs 5 W. When the output is increased to 50 W, the level heard is",
       "options": [
         {
@@ -133,9 +133,9 @@
     {
       "id": "physics-is-q06",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Intensity and energy",
+      "subtopic": "Intensity of Sound",
       "question": "Sound of intensity $2.0\\,\\mathrm{W\\,m^{-2}}$ passes normally through an area of $10\\,\\mathrm{cm^2}$. The energy passing in 1 hour is",
       "options": [
         {
@@ -159,9 +159,9 @@
     {
       "id": "physics-is-q07",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Units",
+      "subtopic": "Intensity of Sound",
       "question": "The unit of intensity level of a sound wave is",
       "options": [
         {
@@ -185,9 +185,9 @@
     {
       "id": "physics-is-q08",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2005,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "Ten persons stand on a circle. When one shouts, the level at the centre is 50 dB. If all ten shout at once, each equally loudly, the level at the centre is",
       "options": [
         {
@@ -211,9 +211,9 @@
     {
       "id": "physics-is-q09",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2006,
-      "subtopic": "Inverse square law",
+      "subtopic": "Intensity of Sound",
       "question": "A point source emits equally in all directions. If the level at 5 m is 70 dB, the level at 50 m is",
       "options": [
         {
@@ -237,9 +237,9 @@
     {
       "id": "physics-is-q10",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2007,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "When the intensity at a point is increased from $I$ to $2I$, the change in level is ($\\log 2=0.3$)",
       "options": [
         {
@@ -263,9 +263,9 @@
     {
       "id": "physics-is-q11",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "Audio systems A and B produce 90 dB and 95 dB, with intensities $I_A$ and $I_B$. $\\frac{I_B}{I_A}$ equals",
       "options": [
         {
@@ -289,9 +289,9 @@
     {
       "id": "physics-is-q12",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2009,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "An ear-plug that decreases the intensity level by 20 dB reduces the intensity by a factor of",
       "options": [
         {
@@ -315,9 +315,9 @@
     {
       "id": "physics-is-q13",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "The ratio of two sound intensities and the difference in their levels (in dB) are numerically equal. The ratio of intensities is",
       "options": [
         {
@@ -341,9 +341,9 @@
     {
       "id": "physics-is-q14",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "Sound of level 100 dB is how many times more intense than sound of level 20 dB?",
       "options": [
         {
@@ -367,9 +367,9 @@
     {
       "id": "physics-is-q15",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2014,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "A noise barrier reduces the intensity of a machine's noise from $10^{-2}$ to $10^{-6}\\,\\mathrm{W\\,m^{-2}}$. The reduction in intensity level is",
       "options": [
         {
@@ -393,9 +393,9 @@
     {
       "id": "physics-is-q16",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "By what factor does the intensity increase if the intensity level increases by 1 dB?",
       "options": [
         {
@@ -419,9 +419,9 @@
     {
       "id": "physics-is-q17",
       "subject": "Physics",
-      "lesson": "Intensity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "Intensity level",
+      "subtopic": "Intensity of Sound",
       "question": "A jet plane can create a maximum level of 150 dB. With threshold of hearing $10^{-12}\\,\\mathrm{W\\,m^{-2}}$, the maximum intensity in $\\mathrm{W\\,m^{-2}}$ is",
       "options": [
         {

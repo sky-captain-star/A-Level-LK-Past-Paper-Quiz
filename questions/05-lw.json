@@ -3,9 +3,9 @@
     {
       "id": "physics-lw-q01",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "The speed of sound in air is $332\\,\\mathrm{m\\,s^{-1}}$. The fundamental frequency of an open pipe 50 cm long is",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-lw-q02",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1993,
-      "subtopic": "Harmonics",
+      "subtopic": "Longitudinal Waves",
       "question": "Which will produce overtones with even-integral multiples of its fundamental frequency? (A) An open organ pipe (B) A pipe closed at one end (C) A rod clamped at the centre producing transverse vibrations",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-lw-q03",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1993,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "A pipe closed at one end (length $L_1$) and a pipe open at both ends (length $L_2$) have the same frequency at their first overtones. $\\frac{L_1}{L_2}$ is",
       "options": [
         {
@@ -81,9 +81,9 @@
     {
       "id": "physics-lw-q04",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "Air column in a tube closed at one end: (A) the first overtone frequency is twice the fundamental, (B) maximum air pressure occurs at the closed end, (C) the wavelength of the air column changes with humidity.",
       "options": [
         {
@@ -107,9 +107,9 @@
     {
       "id": "physics-lw-q05",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1996,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "Stationary waves in a pipe open at both ends: (A) allowed modes form pressure nodes at each end, (B) allowed frequencies consist of all harmonics of the fundamental, (C) the pipe length for allowed modes is always an integral multiple of the wavelength.",
       "options": [
         {
@@ -133,9 +133,9 @@
     {
       "id": "physics-lw-q06",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "An organ pipe 50 cm long is closed at one end. With the speed of sound $300\\,\\mathrm{m\\,s^{-1}}$, the two lowest resonant frequencies are",
       "options": [
         {
@@ -159,9 +159,9 @@
     {
       "id": "physics-lw-q07",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1998,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "A closed pipe and an open pipe have the same fundamental frequency $f_0$. The open pipe is inserted fully into the closed pipe until it hits the bottom. Neglecting end corrections, the new fundamental frequency is",
       "options": [
         {
@@ -185,9 +185,9 @@
     {
       "id": "physics-lw-q08",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Beats",
+      "subtopic": "Longitudinal Waves",
       "question": "Organ pipes of lengths 50 cm and 50.5 cm sounded together give 3 beats per second. Neglecting end corrections, their frequencies are respectively",
       "options": [
         {
@@ -211,9 +211,9 @@
     {
       "id": "physics-lw-q09",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Resonance",
+      "subtopic": "Longitudinal Waves",
       "question": "A closed organ pipe resonates with a guitar string whose length is 0.8 times that of the pipe, both at their fundamentals. Neglecting end correction, (speed of wave on string)/(speed of sound in air) is",
       "options": [
         {
@@ -237,9 +237,9 @@
     {
       "id": "physics-lw-q10",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Resonance",
+      "subtopic": "Longitudinal Waves",
       "question": "A 50 cm tube open at both ends has a sound source near one end. Increasing the frequency from a very low value, it first resonates at 320 Hz. The speed of sound is",
       "options": [
         {
@@ -263,9 +263,9 @@
     {
       "id": "physics-lw-q11",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2007,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "An organ pipe filled with $O_2$ has fundamental frequency $f_0$. Filled with $H_2$ at the same temperature and pressure, its fundamental frequency is (relative molecular masses: $H_2=2$, $O_2=32$)",
       "options": [
         {
@@ -289,9 +289,9 @@
     {
       "id": "physics-lw-q12",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": "2011N",
-      "subtopic": "Standing waves",
+      "subtopic": "Longitudinal Waves",
       "question": "The arrows represent the magnitude and direction of motion of air molecules. Which figure correctly shows the displacement of molecules in a closed tube resonating in its first overtone?",
       "image": "images/physics/lw-q12.png",
       "options": [
@@ -316,9 +316,9 @@
     {
       "id": "physics-lw-q13",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": "2011N",
-      "subtopic": "Interference",
+      "subtopic": "Longitudinal Waves",
       "question": "A speaker at B faces a smooth wall A and emits a single frequency. A pressure-sensitive detector moved from A to B finds a minimum 2 m from the wall. Speed of sound is $320\\,\\mathrm{m\\,s^{-1}}$. The frequency could be",
       "image": "images/physics/lw-q13.png",
       "options": [
@@ -343,9 +343,9 @@
     {
       "id": "physics-lw-q14",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2012,
-      "subtopic": "Pipes",
+      "subtopic": "Longitudinal Waves",
       "question": "The human vocal tract can be considered a tube open at one end. If its length is 17 cm and the speed of sound is $340\\,\\mathrm{m\\,s^{-1}}$, the lowest two harmonics are",
       "options": [
         {
@@ -369,9 +369,9 @@
     {
       "id": "physics-lw-q15",
       "subject": "Physics",
-      "lesson": "Longitudinal Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Wave speed",
+      "subtopic": "Longitudinal Waves",
       "question": "A wire of radius 1.0 mm and Young's modulus $4\\times10^{11}\\,\\mathrm{N\\,m^{-2}}$ is under a tension of 30 N. The ratio $\\frac{v_L}{v_T}$ of longitudinal to transverse wave velocity is (take $\\pi=3$)",
       "options": [
         {

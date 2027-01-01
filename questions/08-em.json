@@ -3,9 +3,9 @@
     {
       "id": "physics-em-q01",
       "subject": "Physics",
-      "lesson": "Electromagnetic Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "EM spectrum and properties",
+      "subtopic": "Electromagnetic Waves",
       "question": "Give the order of decreasing frequency: (A) visible light (B) VHF television waves (C) UHF television waves (D) FM radio waves",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-em-q02",
       "subject": "Physics",
-      "lesson": "Electromagnetic Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "EM spectrum and properties",
+      "subtopic": "Electromagnetic Waves",
       "question": "EM waves: (A) all have the same speed in any medium, (B) are transverse, (C) do not require a material medium.",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-em-q03",
       "subject": "Physics",
-      "lesson": "Electromagnetic Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "EM spectrum and properties",
+      "subtopic": "Electromagnetic Waves",
       "question": "About infrared, ultraviolet, X-rays, radio waves and gamma rays: (A) all are EM waves, (B) all have the same speed in free space, (C) radio waves have the longest wavelength.",
       "options": [
         {
@@ -81,9 +81,9 @@
     {
       "id": "physics-em-q04",
       "subject": "Physics",
-      "lesson": "Electromagnetic Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2012,
-      "subtopic": "Lasers",
+      "subtopic": "Electromagnetic Waves",
       "question": "About laser light: (A) a laser photon has more energy than a normal-light photon of the same frequency, (B) a laser beam cannot be refracted by a glass prism, (C) all photons in a laser beam have the same energy, phase and direction.",
       "options": [
         {
@@ -107,9 +107,9 @@
     {
       "id": "physics-em-q05",
       "subject": "Physics",
-      "lesson": "Electromagnetic Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "EM spectrum and properties",
+      "subtopic": "Electromagnetic Waves",
       "question": "Which of the following is NOT true about EM waves?",
       "options": [
         {
@@ -133,9 +133,9 @@
     {
       "id": "physics-em-q06",
       "subject": "Physics",
-      "lesson": "Electromagnetic Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "Photon flux",
+      "subtopic": "Electromagnetic Waves",
       "question": "Monochromatic beams A, B, C have the same intensity. A has a longer wavelength than B, and C has a smaller frequency than A. In ascending order of photon flux they are",
       "options": [
         {

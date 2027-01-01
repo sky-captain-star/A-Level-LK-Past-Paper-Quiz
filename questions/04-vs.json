@@ -3,9 +3,9 @@
     {
       "id": "physics-vs-q01",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "Speed of sound",
+      "subtopic": "Velocity of Sound",
       "question": "The velocity of sound is greatest in,",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-vs-q02",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 1993,
-      "subtopic": "Temperature",
+      "subtopic": "Velocity of Sound",
       "question": "If the velocity of sound in air at $0^\\circ$C is $v_0$, the temperature at which it becomes $2v_0$ is",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-vs-q03",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Sound quality",
+      "subtopic": "Velocity of Sound",
       "question": "The quality of sound depends on its,",
       "options": [
         {
@@ -81,9 +81,9 @@
     {
       "id": "physics-vs-q04",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Temperature",
+      "subtopic": "Velocity of Sound",
       "question": "The velocity of sound in a gas at $27^\\circ$C is $V$. The temperature at which it becomes $2V$ is",
       "options": [
         {
@@ -107,9 +107,9 @@
     {
       "id": "physics-vs-q05",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Speed of sound",
+      "subtopic": "Velocity of Sound",
       "question": "Which could influence the speed of sound in air? (A) Frequency of the wave (B) Temperature of air (C) Humidity of air",
       "options": [
         {
@@ -133,9 +133,9 @@
     {
       "id": "physics-vs-q06",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Speed of sound",
+      "subtopic": "Velocity of Sound",
       "question": "Speed of sound in air: (A) increases with pressure at constant temperature, (B) increases with temperature and humidity, (C) decreases with increasing density at constant temperature.",
       "options": [
         {
@@ -159,9 +159,9 @@
     {
       "id": "physics-vs-q07",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Speed of sound",
+      "subtopic": "Velocity of Sound",
       "question": "A gas is in a closed container. (A) The speed of sound does not change when the volume is changed at constant temperature. (B) The speed changes with temperature. (C) The speed changes when more gas is added at constant temperature.",
       "options": [
         {
@@ -185,9 +185,9 @@
     {
       "id": "physics-vs-q08",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Refraction of sound",
+      "subtopic": "Velocity of Sound",
       "question": "A source of sound is at O above the earth. In the daytime air temperature decreases with height. Which figure best represents how the wavefronts propagate?",
       "image": "images/physics/vs-q08.png",
       "options": [
@@ -212,9 +212,9 @@
     {
       "id": "physics-vs-q09",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Speed of sound",
+      "subtopic": "Velocity of Sound",
       "question": "(A) The speed of sound in air increases with temperature. (B) At a given temperature it is higher in a metal than in air. (C) It depends on the frequency of the wave.",
       "options": [
         {
@@ -238,9 +238,9 @@
     {
       "id": "physics-vs-q10",
       "subject": "Physics",
-      "lesson": "Velocity of Sound",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Gas mixtures",
+      "subtopic": "Velocity of Sound",
       "question": "Ideal diatomic gases A and B of volumes $V_A$, $V_B$ and different densities, at the same temperature and pressure, are mixed at that temperature. If $u_A$, $u_B$ are their speeds of sound, the speed of sound in the mixture is",
       "options": [
         {

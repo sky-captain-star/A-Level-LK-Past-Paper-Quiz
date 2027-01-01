@@ -3,9 +3,9 @@
     {
       "id": "physics-tw-q01",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "A string vibrates with its fundamental frequency. The fundamental frequency could be doubled by,",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-tw-q02",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1993,
-      "subtopic": "Beats",
+      "subtopic": "Transverse Waves",
       "question": "Two strings under the same tension would produce beats if (A) the wavelengths of their sounds differ only slightly, (B) their lengths differ slightly but linear densities are the same, (C) their linear densities differ slightly but lengths are the same.",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-tw-q03",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1993,
-      "subtopic": "Wave properties",
+      "subtopic": "Transverse Waves",
       "question": "About transverse waves in a string: (A) they are associated with compressions and rarefactions, (B) they are associated with troughs and crests, (C) the shortest distance between two particles in an identical state of motion is one wavelength.",
       "options": [
         {
@@ -81,9 +81,9 @@
     {
       "id": "physics-tw-q04",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "Beats",
+      "subtopic": "Transverse Waves",
       "question": "A sonometer wire produces 2 beats per second with a second wire for lengths of 122 cm and 120 cm of the second wire. The second wire has the same tension and overtone both times. The frequency of the first wire is,",
       "options": [
         {
@@ -107,9 +107,9 @@
     {
       "id": "physics-tw-q05",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1995,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "Which diagram best represents the wave pattern at successive times of a stretched string fixed at both ends, vibrating in its first overtone with period $T$?",
       "image": "images/physics/tw-q05.png",
       "options": [
@@ -134,9 +134,9 @@
     {
       "id": "physics-tw-q06",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1995,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "A violin string of length 0.4 m is tuned to a fundamental frequency of 480 Hz. By how much must it be shortened to raise the fundamental to 600 Hz?",
       "options": [
         {
@@ -160,9 +160,9 @@
     {
       "id": "physics-tw-q07",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1996,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "Two steel violin strings A and B of the same length and tension have fundamental frequencies $f_1$ and $f_2$. The ratio (diameter of A)/(diameter of B) is",
       "options": [
         {
@@ -186,9 +186,9 @@
     {
       "id": "physics-tw-q08",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Wave speed",
+      "subtopic": "Transverse Waves",
       "question": "The velocity of transverse waves in a stretched string depends upon,",
       "options": [
         {
@@ -212,9 +212,9 @@
     {
       "id": "physics-tw-q09",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1998,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "A stretched wire 1 m long has fundamental frequency 320 Hz. A second wire of the same material, length and tension has 4 times the diameter. Its fundamental frequency is",
       "options": [
         {
@@ -238,9 +238,9 @@
     {
       "id": "physics-tw-q10",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Wave speed",
+      "subtopic": "Transverse Waves",
       "question": "A string stretched between supports 0.5 m apart has fundamental frequency 440 Hz. The speed of transverse waves along it is",
       "options": [
         {
@@ -264,9 +264,9 @@
     {
       "id": "physics-tw-q11",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "A standing wave is set up on a string at frequency $f_1$. The tension is tripled while keeping the same number of loops, giving frequency $f_2$. The ratio $\\frac{f_2}{f_1}$ is",
       "options": [
         {
@@ -290,9 +290,9 @@
     {
       "id": "physics-tw-q12",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Beats",
+      "subtopic": "Transverse Waves",
       "question": "A 256 Hz tuning fork sounded with a sonometer wire gives 3 beats per second. When the wire tension is reduced, 3 beats per second are again heard. The wire frequency after reducing the tension is",
       "options": [
         {
@@ -316,9 +316,9 @@
     {
       "id": "physics-tw-q13",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Harmonics",
+      "subtopic": "Transverse Waves",
       "question": "The frequencies of the fundamental and first overtone of a string fixed at both ends are $f_1$ and $f_2$. The ratio $\\frac{f_1}{f_2}$ is",
       "options": [
         {
@@ -342,9 +342,9 @@
     {
       "id": "physics-tw-q14",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Harmonics",
+      "subtopic": "Transverse Waves",
       "question": "A string between two fixed supports has two consecutive resonant frequencies of 300 Hz and 400 Hz. The lowest resonant frequency is",
       "options": [
         {
@@ -368,9 +368,9 @@
     {
       "id": "physics-tw-q15",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Wave speed",
+      "subtopic": "Transverse Waves",
       "question": "Strings A and B of equal length $l$ and cross-section but densities $d_A$ and $d_B$ are joined and stretched between walls. Pulses sent from X and Y at $t=0$ pass the centre O at times $t_A$ and $t_B$. If $d_A=4d_B$, then",
       "image": "images/physics/tw-q15.png",
       "options": [
@@ -395,9 +395,9 @@
     {
       "id": "physics-tw-q16",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "A string of mass per unit length $m$ joins a tuning fork to a mass $M$ over a frictionless pulley, forming the standing wave shown. The frequency of the fork is",
       "image": "images/physics/tw-q16.png",
       "options": [
@@ -422,9 +422,9 @@
     {
       "id": "physics-tw-q17",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2005,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "A 0.5 m violin string is tuned to 440 Hz. To obtain 550 Hz, at what distance from the sound box end should the finger be placed?",
       "options": [
         {
@@ -448,9 +448,9 @@
     {
       "id": "physics-tw-q18",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "When the tension in a guitar string is doubled without changing its length, the frequency of a given tone will",
       "options": [
         {
@@ -474,9 +474,9 @@
     {
       "id": "physics-tw-q19",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "Both nodes and antinodes of a standing wave of period $T$ have zero displacement at time $t_0$. This happens next at time",
       "options": [
         {
@@ -500,9 +500,9 @@
     {
       "id": "physics-tw-q20",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2009,
-      "subtopic": "Beats",
+      "subtopic": "Transverse Waves",
       "question": "A guitar string sounded with a 191 Hz tuning fork gives five beats per second. When the fork is heated, the beat frequency rises to eight per second. The string frequency is",
       "options": [
         {
@@ -526,9 +526,9 @@
     {
       "id": "physics-tw-q21",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2009,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "Strings P and Q are identical, with P under greater tension. Which of the situations shown could represent the strings vibrating at the same frequency?",
       "image": "images/physics/tw-q21.png",
       "options": [
@@ -553,9 +553,9 @@
     {
       "id": "physics-tw-q22",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Vibrating strings",
+      "subtopic": "Transverse Waves",
       "question": "Guitar wires A and B are identical except that A has twice the diameter of B; both have the same tension. The ratio of the fundamental frequency of A to that of B is",
       "options": [
         {
@@ -579,9 +579,9 @@
     {
       "id": "physics-tw-q23",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "When a standing wave is set up on a string fixed at both ends,",
       "options": [
         {
@@ -605,9 +605,9 @@
     {
       "id": "physics-tw-q24",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": "2011N",
-      "subtopic": "Wave speed",
+      "subtopic": "Transverse Waves",
       "question": "A tsunami wave of wavelength $\\lambda$ and amplitude $A$ reaches the beach. Its speed is approximately $v=\\sqrt{gd}$, where $d$ is the depth. As it reaches the beach,",
       "image": "images/physics/tw-q24.png",
       "options": [
@@ -632,9 +632,9 @@
     {
       "id": "physics-tw-q25",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "A stretched string vibrates with four loops. If the frequency is doubled, the number of loops formed would be",
       "options": [
         {
@@ -658,9 +658,9 @@
     {
       "id": "physics-tw-q26",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2014,
-      "subtopic": "Wave types",
+      "subtopic": "Transverse Waves",
       "question": "When a guitar is played, it produces",
       "options": [
         {
@@ -684,9 +684,9 @@
     {
       "id": "physics-tw-q27",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2014,
-      "subtopic": "Beats",
+      "subtopic": "Transverse Waves",
       "question": "Two identical strings at tension $T$ each produce frequency $f$. The tension of one is reduced to $0.81T$ and both are plucked together, giving five beats per second. The value of $f$ is",
       "options": [
         {
@@ -710,9 +710,9 @@
     {
       "id": "physics-tw-q28",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Beats",
+      "subtopic": "Transverse Waves",
       "question": "A sonometer wire of mass per unit length $1.0\\,\\mathrm{g\\,m^{-1}}$ and tension 40 N is sounded with a 320 Hz fork while its vibrating length is increased from a small value. Beats of $5\\,\\mathrm{s^{-1}}$ are observed at lengths (in m)",
       "options": [
         {
@@ -736,9 +736,9 @@
     {
       "id": "physics-tw-q29",
       "subject": "Physics",
-      "lesson": "Transverse Waves",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "Standing waves",
+      "subtopic": "Transverse Waves",
       "question": "About a standing wave on a string: (A) energy does not propagate along the string. (B) The position of a node does not vary with time. (C) The maximum displacement of each particle depends on its position.",
       "options": [
         {
