@@ -1,5 +1,16 @@
 {
   "files": [
+    "chem_unit10_nitrogen_compounds.json",
+    "chem_unit11_chemical_kinetics.json",
+    "heat-calorimetry.json",
+    "heat-conductivity.json",
+    "heat-convection.json",
+    "heat-gases.json",
+    "heat-hygrometry.json",
+    "heat-liquids.json",
+    "heat-solids.json",
+    "heat-thermodynamics.json",
+    "heat-thermometry.json",
     "physics_01_coulomb.json",
     "physics_02_gauss.json",
     "physics_03_potential.json",
