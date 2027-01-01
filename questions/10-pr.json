@@ -3,9 +3,9 @@
     {
       "id": "physics-pr-q01",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "Which diagram shows a ray passing through a prism with minimum deviation?",
       "image": "images/physics/pr-q01.png",
       "options": [
@@ -30,9 +30,9 @@
     {
       "id": "physics-pr-q02",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1993,
-      "subtopic": "Critical angle",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray is incident normally on face AB and emerges grazing face AC. If $A=40^\\circ$, the refractive index is",
       "image": "images/physics/pr-q02.png",
       "options": [
@@ -57,9 +57,9 @@
     {
       "id": "physics-pr-q03",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "Dispersion",
+      "subtopic": "Refraction through Prisms",
       "question": "White light falls normally on face XZ and meets face XY at $41^\\circ15'$, the critical angle for yellow light. The blue component travels along",
       "image": "images/physics/pr-q03.png",
       "options": [
@@ -84,9 +84,9 @@
     {
       "id": "physics-pr-q04",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1995,
-      "subtopic": "Ray paths",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray X is incident on an air prism inside water. The emerging ray is most likely",
       "image": "images/physics/pr-q04.png",
       "options": [
@@ -111,9 +111,9 @@
     {
       "id": "physics-pr-q05",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1996,
-      "subtopic": "Dispersion",
+      "subtopic": "Refraction through Prisms",
       "question": "For which colour is the deviation by a glass prism greatest?",
       "options": [
         {
@@ -137,9 +137,9 @@
     {
       "id": "physics-pr-q06",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Reflecting prisms",
+      "subtopic": "Refraction through Prisms",
       "question": "I is the image of object O. Which cases can be realised by placing a right-angled isosceles prism in the box?",
       "image": "images/physics/pr-q06.png",
       "options": [
@@ -164,9 +164,9 @@
     {
       "id": "physics-pr-q07",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1998,
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray passes through a prism. (A) The angle $(i_1-r_1)$ is the angle of deviation of the prism. (B) $i_2$ always increases with $i_1$. (C) At minimum deviation $i_1=i_2$.",
       "image": "images/physics/pr-q07.png",
       "options": [
@@ -191,9 +191,9 @@
     {
       "id": "physics-pr-q08",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Reflecting prisms",
+      "subtopic": "Refraction through Prisms",
       "question": "A narrow parallel beam is directed onto a right-angled isosceles glass prism. Which arrangement makes it emerge from the face where it entered?",
       "image": "images/physics/pr-q08.png",
       "options": [
@@ -218,9 +218,9 @@
     {
       "id": "physics-pr-q09",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Critical angle",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray is incident normally on one face of a plastic prism of index 1.40. The ray emerging into air is best shown by ($\\sin45^\\circ=\\frac{1}{1.42}$)",
       "image": "images/physics/pr-q09.png",
       "options": [
@@ -245,9 +245,9 @@
     {
       "id": "physics-pr-q10",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray undergoes minimum deviation through a prism. If the deviation at one surface is $20^\\circ$, the angle of minimum deviation is",
       "options": [
         {
@@ -271,9 +271,9 @@
     {
       "id": "physics-pr-q11",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "Which is correct about the deviation $d$ produced by a glass prism?",
       "options": [
         {
@@ -297,9 +297,9 @@
     {
       "id": "physics-pr-q12",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Ray paths",
+      "subtopic": "Refraction through Prisms",
       "question": "Which is a possible path of a ray through a glass prism in air?",
       "image": "images/physics/pr-q12.png",
       "options": [
@@ -324,9 +324,9 @@
     {
       "id": "physics-pr-q13",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Dispersion",
+      "subtopic": "Refraction through Prisms",
       "question": "(A) Frequency of light changes on passing through a prism. (B) Different colours travel at different speeds inside a prism. (C) Blue deviates more than red.",
       "options": [
         {
@@ -350,9 +350,9 @@
     {
       "id": "physics-pr-q14",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2005,
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray is incident on a prism of angle $A$. About the deviation $D$: (A) as $i$ is increased from zero, $D$ passes through a minimum. (B) $D$ is zero when the ray enters normally. (C) For a given $i$, $D$ does not depend on $A$.",
       "image": "images/physics/pr-q14.png",
       "options": [
@@ -377,9 +377,9 @@
     {
       "id": "physics-pr-q15",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": "Unknown",
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray is incident on a glass prism. (A) Whatever the value of $A$, the ray always emerges from the opposite face. (B) For a certain angle of incidence the deviation is minimum. (C) There is an angle of incidence for which the angle of emergence equals it.",
       "image": "images/physics/pr-q15.png",
       "options": [
@@ -404,9 +404,9 @@
     {
       "id": "physics-pr-q16",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Reflection",
+      "subtopic": "Refraction through Prisms",
       "question": "A parallel beam is incident on a prism as shown. The angle $\\theta$ between the two reflected beams is",
       "image": "images/physics/pr-q16.png",
       "options": [
@@ -431,9 +431,9 @@
     {
       "id": "physics-pr-q17",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2009,
-      "subtopic": "Deviation",
+      "subtopic": "Refraction through Prisms",
       "question": "The minimum deviation for a $60^\\circ$ prism is $30^\\circ$. The refractive index is",
       "options": [
         {
@@ -457,9 +457,9 @@
     {
       "id": "physics-pr-q18",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Dispersion",
+      "subtopic": "Refraction through Prisms",
       "question": "When white light passes through a glass prism, which colour deviates the least?",
       "options": [
         {
@@ -483,9 +483,9 @@
     {
       "id": "physics-pr-q19",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": "2011NS",
-      "subtopic": "Reflecting prisms",
+      "subtopic": "Refraction through Prisms",
       "question": "The set-up is used to focus a parallel beam to point S. The elements A, B and C should be",
       "image": "images/physics/pr-q19.png",
       "options": [
@@ -510,9 +510,9 @@
     {
       "id": "physics-pr-q20",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Spectrometer",
+      "subtopic": "Refraction through Prisms",
       "question": "A spectrometer prism table is rotated from a large angle of incidence towards smaller angles. As it rotates, the refracted image of the slit",
       "options": [
         {
@@ -536,9 +536,9 @@
     {
       "id": "physics-pr-q21",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2014,
-      "subtopic": "Reflecting prisms",
+      "subtopic": "Refraction through Prisms",
       "question": "Which of the prism types in figure (2) can be used to bend a ray into all the forms in figure (1)?",
       "image": "images/physics/pr-q21.png",
       "options": [
@@ -563,9 +563,9 @@
     {
       "id": "physics-pr-q22",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Critical angle",
+      "subtopic": "Refraction through Prisms",
       "question": "Beams of blue, green and red light are incident normally on prisms X, Y, Z of the same material (critical angles $43^\\circ$, $44^\\circ$, $46^\\circ$). Viewed through faces PQ, only red is seen in",
       "image": "images/physics/pr-q22.png",
       "options": [
@@ -590,9 +590,9 @@
     {
       "id": "physics-pr-q23",
       "subject": "Physics",
-      "lesson": "Refraction through Prisms",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "Critical angle",
+      "subtopic": "Refraction through Prisms",
       "question": "A ray is incident perpendicular to face AC of a right-angled prism. The minimum refractive index for it to follow the path shown is",
       "image": "images/physics/pr-q23.png",
       "options": [

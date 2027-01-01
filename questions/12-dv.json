@@ -3,9 +3,9 @@
     {
       "id": "physics-dv-q01",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "The eye",
+      "subtopic": "Defects of Vision",
       "question": "A person with a vision defect sees more clearly under water. He is suffering from",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-dv-q02",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 1995,
-      "subtopic": "Short sight",
+      "subtopic": "Defects of Vision",
       "question": "A person sees clearly only between 0.75 m and 1.8 m. Which lenses are most suitable for seeing distant objects?",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-dv-q03",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 1996,
-      "subtopic": "The eye",
+      "subtopic": "Defects of Vision",
       "question": "In the human eye the image is brought onto the retina by changing the",
       "options": [
         {
@@ -81,9 +81,9 @@
     {
       "id": "physics-dv-q04",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "An eye has its near point at 1 m. The lens needed to change this to 25 cm is",
       "options": [
         {
@@ -107,9 +107,9 @@
     {
       "id": "physics-dv-q05",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Short sight",
+      "subtopic": "Defects of Vision",
       "question": "A person sees objects 25 cm away clearly with spectacles of power $-1.5$ D. Without them, the minimum distance of clear vision is",
       "options": [
         {
@@ -133,9 +133,9 @@
     {
       "id": "physics-dv-q06",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "The eye",
+      "subtopic": "Defects of Vision",
       "question": "The maximum focal length of a normal eye lens is 2.5 cm. If the near point is 25 cm, the minimum focal length is about",
       "options": [
         {
@@ -159,9 +159,9 @@
     {
       "id": "physics-dv-q07",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "A long-sighted person has near point 50 cm. What spectacles are needed to view objects at 25 cm?",
       "options": [
         {
@@ -185,9 +185,9 @@
     {
       "id": "physics-dv-q08",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Short sight",
+      "subtopic": "Defects of Vision",
       "question": "The eye lens–retina distance is 0.025 m but the resting eye lens has power 45 D. The corrective lens needed to see distant objects is",
       "options": [
         {
@@ -211,9 +211,9 @@
     {
       "id": "physics-dv-q09",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "A defective eye has near point 0.5 m. The power needed to bring it to 0.25 m is",
       "options": [
         {
@@ -237,9 +237,9 @@
     {
       "id": "physics-dv-q10",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Short sight",
+      "subtopic": "Defects of Vision",
       "question": "A person cannot see clearly beyond 1 m. This can be corrected with",
       "options": [
         {
@@ -263,9 +263,9 @@
     {
       "id": "physics-dv-q11",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2005,
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "A long-sighted person's far point is at infinity. With a magnifying lens he sees clearly only when the object is 50 mm to 60 mm from the lens. His least distance of distinct vision is",
       "options": [
         {
@@ -289,9 +289,9 @@
     {
       "id": "physics-dv-q12",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2006,
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "The near point of a defective eye is 50 cm. The lens to correct it to 25 cm is",
       "options": [
         {
@@ -315,9 +315,9 @@
     {
       "id": "physics-dv-q13",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2007,
-      "subtopic": "The eye",
+      "subtopic": "Defects of Vision",
       "question": "A normal eyeball has diameter 2 cm. The minimum power of the eye lens is",
       "image": "images/physics/dv-q13.png",
       "options": [
@@ -342,9 +342,9 @@
     {
       "id": "physics-dv-q14",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Short sight",
+      "subtopic": "Defects of Vision",
       "question": "The far point of a short-sighted eye is 50 cm. A lens worn 2 cm in front of the eye to see objects at infinity should be",
       "options": [
         {
@@ -368,9 +368,9 @@
     {
       "id": "physics-dv-q15",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2009,
-      "subtopic": "Short sight",
+      "subtopic": "Defects of Vision",
       "question": "A person cannot see clearly beyond 50 cm. To see distant objects he must wear",
       "options": [
         {
@@ -394,9 +394,9 @@
     {
       "id": "physics-dv-q16",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "The eye",
+      "subtopic": "Defects of Vision",
       "question": "The eye lens–retina distance is 1.7 cm. The focal length of the fully relaxed eye lens is",
       "options": [
         {
@@ -420,9 +420,9 @@
     {
       "id": "physics-dv-q17",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": "2011NS",
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "After cataract surgery a patient's fixed-focus artificial lens is best for 10 m. For reading (near point 25 cm) he should use",
       "options": [
         {
@@ -446,9 +446,9 @@
     {
       "id": "physics-dv-q18",
       "subject": "Physics",
-      "lesson": "Defects of Vision",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Long sight",
+      "subtopic": "Defects of Vision",
       "question": "A long-sighted person's near point is 150 cm. With contact lenses he reads clearly at 25 cm. The lenses are",
       "options": [
         {

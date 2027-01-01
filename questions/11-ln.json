@@ -3,9 +3,9 @@
     {
       "id": "physics-ln-q01",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "A convex lens forms an image on a screen. When the upper half of the lens is painted opaque,",
       "options": [
         {
@@ -29,9 +29,9 @@
     {
       "id": "physics-ln-q02",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1992,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "For a close-up photograph the lens–film distance is 50 mm. The focal length of the lens",
       "options": [
         {
@@ -55,9 +55,9 @@
     {
       "id": "physics-ln-q03",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "A convex lens ($f=8$ cm) is 2 cm left of a concave lens ($f=6$ cm). A parallel beam of diameter 1 cm falls on the convex lens. The emergent beam will",
       "image": "images/physics/ln-q03.png",
       "options": [
@@ -82,9 +82,9 @@
     {
       "id": "physics-ln-q04",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1994,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "A ray PQ from the midpoint P of an object meets a convex lens as shown. Which point gives the correct continuation?",
       "image": "images/physics/ln-q04.png",
       "options": [
@@ -109,9 +109,9 @@
     {
       "id": "physics-ln-q05",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1995,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "A student draws four rays from point Q of an object in front of a convex lens. Which will pass through the image of Q?",
       "image": "images/physics/ln-q05.png",
       "options": [
@@ -136,9 +136,9 @@
     {
       "id": "physics-ln-q06",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1996,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "Which ray diagram is incorrect?",
       "image": "images/physics/ln-q06.png",
       "options": [
@@ -163,9 +163,9 @@
     {
       "id": "physics-ln-q07",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1996,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "Two rays enter a box and leave as shown. The possible elements inside the box are",
       "image": "images/physics/ln-q07.png",
       "options": [
@@ -190,9 +190,9 @@
     {
       "id": "physics-ln-q08",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1997,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "The focal length of a convex lens is 5 cm. The magnitude of its power in dioptres is",
       "options": [
         {
@@ -216,9 +216,9 @@
     {
       "id": "physics-ln-q09",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1998,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "Two thin lenses in contact focus a parallel beam 10 cm away. The combination consists of",
       "options": [
         {
@@ -242,9 +242,9 @@
     {
       "id": "physics-ln-q10",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "A small object O and a plane mirror are on opposite sides of a convex lens of focal length 0.5 m. Which statement about the images is correct?",
       "image": "images/physics/ln-q10.png",
       "options": [
@@ -269,9 +269,9 @@
     {
       "id": "physics-ln-q11",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 1999,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "The index of each optical element is less than that of its surroundings. Which ray diagram is correct?",
       "image": "images/physics/ln-q11.png",
       "options": [
@@ -296,9 +296,9 @@
     {
       "id": "physics-ln-q12",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "A lens combination has power 44 D and one lens has 40 D. The focal length of the other is",
       "options": [
         {
@@ -322,9 +322,9 @@
     {
       "id": "physics-ln-q13",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2000,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "Rays a and b emerge from element P as shown. P is a",
       "image": "images/physics/ln-q13.png",
       "options": [
@@ -349,9 +349,9 @@
     {
       "id": "physics-ln-q14",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2001,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "A convex lens ($f=25$ cm) is in contact with a concave lens ($f=10$ cm). The magnitude of the power in dioptres is",
       "options": [
         {
@@ -375,9 +375,9 @@
     {
       "id": "physics-ln-q15",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Magnification",
+      "subtopic": "Refraction through Lenses",
       "question": "Magnification $m$ of a convex lens as object distance increases: (A) from $u=0$ to $f$, $m$ increases; (B) from $u=f$ to $2f$, $m$ decreases; (C) from $u=2f$ to $\\infty$, $m$ increases.",
       "options": [
         {
@@ -401,9 +401,9 @@
     {
       "id": "physics-ln-q16",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2002,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "Which could turn a ray as shown? (A) a prism (B) a convex lens (C) a concave lens",
       "image": "images/physics/ln-q16.png",
       "options": [
@@ -428,9 +428,9 @@
     {
       "id": "physics-ln-q17",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "A broad parallel beam can be converted to a narrow parallel beam with (A) two convex lenses, (B) two concave lenses, (C) a convex and a concave lens.",
       "options": [
         {
@@ -454,9 +454,9 @@
     {
       "id": "physics-ln-q18",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2003,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "An object 10 cm from a lens has its image formed 10 cm behind the object. The focal length and type are",
       "options": [
         {
@@ -480,9 +480,9 @@
     {
       "id": "physics-ln-q19",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "A thin glass lens ($n=1.5$) is immersed in water ($n=1.33$). Which ray diagram is wrong?",
       "image": "images/physics/ln-q19.png",
       "options": [
@@ -507,9 +507,9 @@
     {
       "id": "physics-ln-q20",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2004,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "A beam converging to a point 10 cm behind a lens actually converges 8 cm behind it. The lens is",
       "options": [
         {
@@ -533,9 +533,9 @@
     {
       "id": "physics-ln-q21",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2005,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "The image formed by a diverging lens of an erect virtual object between the lens and its focus is",
       "options": [
         {
@@ -559,9 +559,9 @@
     {
       "id": "physics-ln-q22",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2006,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "A 1 mm laser beam is to become a 10 mm beam using two convex lenses ($f_1=1.5$ cm). Find $f_2$ and the separation $d$.",
       "image": "images/physics/ln-q22.png",
       "options": [
@@ -586,9 +586,9 @@
     {
       "id": "physics-ln-q23",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2007,
-      "subtopic": "Magnification",
+      "subtopic": "Refraction through Lenses",
       "question": "An object 10 cm from a convex lens gives an erect image twice its size. The focal length is",
       "options": [
         {
@@ -612,9 +612,9 @@
     {
       "id": "physics-ln-q24",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2007,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "Rays from a monochromatic source are deviated by an element as shown. It is likely to be",
       "image": "images/physics/ln-q24.png",
       "options": [
@@ -639,9 +639,9 @@
     {
       "id": "physics-ln-q25",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2008,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "For real images of a convex lens, values of $u$ and $v$ are marked on the two axes. Which shows the pattern when corresponding points are joined by straight lines?",
       "image": "images/physics/ln-q25.png",
       "options": [
@@ -666,9 +666,9 @@
     {
       "id": "physics-ln-q26",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Ray diagrams",
+      "subtopic": "Refraction through Lenses",
       "question": "A point object O is in front of a thin convex lens. The refracted path of the ray shown is best represented by",
       "image": "images/physics/ln-q26.png",
       "options": [
@@ -693,9 +693,9 @@
     {
       "id": "physics-ln-q27",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2010,
-      "subtopic": "Magnification",
+      "subtopic": "Refraction through Lenses",
       "question": "A 10 cm pencil lies along the axis of a convex lens as shown. If its image is also 10 cm long, the focal length is",
       "image": "images/physics/ln-q27.png",
       "options": [
@@ -720,9 +720,9 @@
     {
       "id": "physics-ln-q28",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": "2011NS",
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "The image I of object pin O formed by a concave lens L is viewed through a small hole H at the centre of the lens. Which view is correct?",
       "image": "images/physics/ln-q28.png",
       "options": [
@@ -747,9 +747,9 @@
     {
       "id": "physics-ln-q29",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2013,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "A candle is in front of a convex lens (figure (a)). The flame bends towards Y (figure (b)). Which shows the image?",
       "image": "images/physics/ln-q29.png",
       "options": [
@@ -774,9 +774,9 @@
     {
       "id": "physics-ln-q30",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2014,
-      "subtopic": "Image formation",
+      "subtopic": "Refraction through Lenses",
       "question": "A convex lens forms a clear image on a screen 30 cm away of an object 20 cm away. To focus a distant tree on the screen, the lens–image distance is",
       "options": [
         {
@@ -800,9 +800,9 @@
     {
       "id": "physics-ln-q31",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2015,
-      "subtopic": "Lens combinations and power",
+      "subtopic": "Refraction through Lenses",
       "question": "An object 30 cm in front of lens $L_1$ ($f=10$ cm) forms an image behind it. When $L_2$ is placed in contact with $L_1$, the image is at infinity. $L_2$ is",
       "options": [
         {
@@ -826,9 +826,9 @@
     {
       "id": "physics-ln-q32",
       "subject": "Physics",
-      "lesson": "Refraction through Lenses",
+      "lesson": "Waves and Oscillations",
       "year": 2016,
-      "subtopic": "Magnification",
+      "subtopic": "Refraction through Lenses",
       "question": "A convex lens of focal length $f_1$ forms a real image at $V_1$ with magnification $m_1$. It is replaced by one with $f_2<f_1$. The new $V_2$ and $m_2$ satisfy",
       "options": [
         {
