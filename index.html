@@ -150,7 +150,7 @@ function imgSrc(path) {
   if (!path) return '';
   const clean = String(path).trim().replace(/^\/+/, '');
   if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
-  const rel = clean.startsWith('images/') ? clean.slice('images/'.length) : clean;
+  const rel = clean.replace(/^(?:\.\/)?images\//i, '');
   return './images/' + rel.split('/').map(encodeURIComponent).join('/');
 }
 function toImageSrc(path) {
