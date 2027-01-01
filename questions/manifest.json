@@ -1,14 +1,18 @@
 {
   "files": [
-    "Gravitational Fields.json",
-"physics_01_coulomb.json",
-"physics_02_gauss.json",
-"physics_03_potential.json",
-"physics_04_capacitance.json",
-"physics_matter_radiation.json",
-"properties-of-matter-elasticity.json",
-"properties-of-matter-surface-tension.json",
-"properties-of-matter-viscosity.json",
-    "test of written questions.json"
+    "physics-gravitational-fields.json",
+    "physics_01_coulomb.json",
+    "physics_02_gauss.json",
+    "physics_03_potential.json",
+    "physics_04_capacitance.json",
+    "physics_matter_radiation.json",
+    "properties-of-matter-elasticity.json",
+    "properties-of-matter-surface-tension.json",
+    "properties-of-matter-viscosity.json",
+    "unit13-electrochemistry.json",
+    "unit14-environment.json",
+    "unit14-industrial.json",
+    "test of written questions.json",
+    "sample.json"
   ]
 }
