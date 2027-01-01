@@ -1,0 +1,2035 @@
+{
+  "questions": [
+    {
+      "id": "chem-u11-factors-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1981,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: The rate constant is a measure of the ease with which a reaction takes place.\nStatement 2: The rate is dependent only on concentration of the reactants.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1981-44. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1983,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: Hydrogen and chlorine do not react spontaneously when mixed in the dark.\nStatement 2: The reaction is not highly exothermic.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1983-46. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1983,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Which of the following statements about the rate of a chemical reaction is not true?",
+      "options": [
+        {
+          "text": "the rate always increases with increase of temperature."
+        },
+        {
+          "text": "the rate depends on the activation energy."
+        },
+        {
+          "text": "the rate can be changed by catalysts."
+        },
+        {
+          "text": "the rate of some reactions can be dependent on the pressure."
+        },
+        {
+          "text": "the rate is directly proportional to the product of the concentration of the reactants."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1983-57. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-factors-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1991,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "At a given temperature a catalyst,",
+      "options": [
+        {
+          "text": "increases the rate of the forward reaction only"
+        },
+        {
+          "text": "decreases the rate of the reverse reaction only"
+        },
+        {
+          "text": "changes the activation energies of the forward reaction and the reverse reaction."
+        },
+        {
+          "text": "increases the heat of reaction of an exothermic reaction."
+        },
+        {
+          "text": "increases the heat of reaction of an endothermic reaction."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1991-16. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1992,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Which of the following statements/statement are/is true?\na) For a reaction to occur between gas molecules, the pressure should always be high\nb) For a reaction to occur between gas molecules, the gas molecule should always collide\nc) For a reaction to occur between gas molecules, the temperature should always be higher than room temperature\nd) For a reaction to occur between gas molecules, a catalyst is always necessary",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1992-40. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-factors-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1992,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: When the temperature increases, the rate of a reaction also increases.\nStatement 2: Kp and Kc of a reaction depend on temperature.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1992-43. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-factors-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1993,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "On which of the following factors/factor do/does the rate of a chemical reaction depend?\n(a) The enthalpy of products  (b) The enthalpy change in the reaction\n(c) The activation energy of the reaction  (d) The temperature",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1993-34. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1993,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: In all catalyst processes adsorption is very important.\nStatement 2: Adsorbed molecules are highly reactive.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1993-47. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-factors-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1995,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: At ordinary temperature the reaction between gaseous H₂ and gaseous F₂ does not require a catalyst.\nStatement 2: This reaction is highly exothermic.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1995-43. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-factors-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1995,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "When the temperature increases by 10 °C the rate of a reaction,",
+      "options": [
+        {
+          "text": "increases approximately by 10%"
+        },
+        {
+          "text": "increases approximately by 50%"
+        },
+        {
+          "text": "is approximately doubled"
+        },
+        {
+          "text": "goes up about ten fold"
+        },
+        {
+          "text": "remains almost constant"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1995-52. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1998,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Which of the following statements concerning the catalyst is most appropriate?",
+      "options": [
+        {
+          "text": "The catalyst decreases the activation energy of a reaction"
+        },
+        {
+          "text": "The catalyst increases the activation energy of a reaction"
+        },
+        {
+          "text": "The catalyst changes the activation energy of a reaction"
+        },
+        {
+          "text": "The catalyst decreases the standard enthalpy of formation of products"
+        },
+        {
+          "text": "The catalyst changes the enthalpy of formation of reactants"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Official key is printed as '1/3'. Paper code 1998-59. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-factors-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2000,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: The rate of the reaction between SO₂(g) and O₂(g) can be increased by introducing NO(g) to the reaction mixture.\nStatement 2: The mechanism of the reaction between SO₂(g) and O₂(g) is modified in the presence of NO(g).",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2000-47. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-factors-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2002,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Which of the following is not a characteristic of catalysts?",
+      "options": [
+        {
+          "text": "Catalysts are chemically unchanged at the end of the reaction"
+        },
+        {
+          "text": "Catalysts are specific in action"
+        },
+        {
+          "text": "Catalysts reduce the enthalpy change accompanying a reaction"
+        },
+        {
+          "text": "Catalysts provide an alternative route for a reaction"
+        },
+        {
+          "text": "Catalysts lower the activation energy barrier of a reaction"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2002-27. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2002,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "1.0 g of uniformly powdered CaCO₃ (relative molecular mass = 100) was reacted with 100 cm³ of 0.2 mol dm⁻³ HCl solution. When the volume of CO₂(g) collected was plotted against time the graph shown in the figure was obtained. According to the graph,\n(a) the rate at which CO₂(g) is liberated decreases with time.\n(b) approximately __ minutes after starting the reaction, an equilibrium is reached.\n(c) the rate at which CO₂(g) is liberated increases with time.\n(d) approximately 6 minutes after starting the reaction, the concentrations of different species present in the solution become constant.",
+      "image": "images/unit11/u11-factors-q14.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2002-48. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-factors-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2003,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: The rate of a reaction consisting of several steps is determined by the step with the lowest activation energy.\nStatement 2: At a given temperature the rate of a reaction with a lower activation energy will always be faster than another reaction with a higher activation energy.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2003-51. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-factors-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2003,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: In industry catalysts are used to get more product from a given amount of reactant(s) in a given time.\nStatement 2: A good catalyst does not catalyse the reverse reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2003-57. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2004,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "The rate of a chemical reaction occurring at constant temperature decreases as the reaction continues because,",
+      "options": [
+        {
+          "text": "the percentage of reaction molecules having energy in excess of the activation energy decreases"
+        },
+        {
+          "text": "the rates of the forward and reverse reactions decrease to zero as equilibrium is approached"
+        },
+        {
+          "text": "the activation energy of the reaction increases"
+        },
+        {
+          "text": "the concentration of the reactants decreases with time"
+        },
+        {
+          "text": "the enthalpy change of the reaction decreases as it proceeds"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2004-29. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-factors-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2004,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: The rate of an exothermic reaction increases with temperature.\nStatement 2: The fraction of molecules with energy above a certain value increases with temperature.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2004-60. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-factors-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2005,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "The rate of a chemical reaction increases when the concentrations of the reactants are increased at constant temperature, because,\na) the number of collisions between molecules increases.\nb) the fraction of molecules with energy in excess of the activation energy increases.\nc) the energy of the collisions increases.\nd) the fraction of collisions with the correct geometry increases.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2005-46. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-factors-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2005,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: Under a given set of conditions, a catalyst increases the amount of product obtained in unit time.\nStatement 2: A catalyst alters the enthalpy change of a reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2005-52. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-factors-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2005,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: Two different reactions taking place at the same rate, at the same temperature should have the same activation energy.\nStatement 2: The rate of a reaction is directly proportional to the activation energy.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2005-54. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-factors-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2021,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "Statement 1: When a catalyst is added, the position of equilibrium of a reversible reaction changes.\nStatement 2: A catalyst always increases the rate of the forward reaction more than the rate of the reverse reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2021-44. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-factors-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2022,
+      "subtopic": "Factors affecting the rate of a reaction",
+      "question": "For a given chemical reaction, which of the following is/are affected by the temperature?\na) Collision frequency of reactant molecules\nb) Kinetic energy of colliding molecules\nc) Standard enthalpy change of the reaction at 25 °C\nd) Activation energy of the reaction",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2022-31. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": "1990S",
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements/statement concerning catalyst are/is true?\na) Some catalysts increase the equilibrium concentrations of the products of certain reactions.\nb) Some catalysts decrease the equilibrium concentrations of the products of certain reactions.\nc) The activation energies of certain reactions are decreased by some catalysts.\nd) The activation energies of certain reactions are increased by some catalysts.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1990S-38. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1992,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which one of the following statements concerning a catalyst is most appropriate?",
+      "options": [
+        {
+          "text": "Increases the activation energy of the forward reaction"
+        },
+        {
+          "text": "Increases the activation energy of the reverse reaction"
+        },
+        {
+          "text": "Decreases the activation energy of the forward reaction"
+        },
+        {
+          "text": "Decreases the enthalpy change in an exothermic reaction"
+        },
+        {
+          "text": "None of the above statements is appropriate"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1992-20. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1996,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which one of the following statements concerning a catalyst is most appropriate?",
+      "options": [
+        {
+          "text": "A catalyst decreases the enthalpy change of a reaction"
+        },
+        {
+          "text": "A catalyst decreases the enthalpy change of the forward reaction"
+        },
+        {
+          "text": "A catalyst decreases the activation energy of the forward reaction"
+        },
+        {
+          "text": "A catalyst increases the activation energy of the reverse reaction"
+        },
+        {
+          "text": "A catalyst changes the enthalpy change of a reaction"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Printed as in the book; option wording partly illegible in the scan. Paper code 1996-57. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1997,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: All catalysts increase the rates of the relevant chemical reactions.\nStatement 2: All catalysts decrease the activation energies of the relevant chemical reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1997-46. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1997,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The reaction between H₂(g) and Cl₂(g) is catalysed by palladium. Which one of the following statements concerning this reaction is most appropriate?",
+      "options": [
+        {
+          "text": "The enthalpy change of formation of HCl(g) is decreased by palladium"
+        },
+        {
+          "text": "The enthalpy change of decomposition of HCl(g) is decreased by palladium"
+        },
+        {
+          "text": "H₂ is adsorbed on palladium"
+        },
+        {
+          "text": "Cl₂ is adsorbed on palladium"
+        },
+        {
+          "text": "Both hydrogen and chlorine are adsorbed on palladium"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1997-55. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 1999,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements concerning catalyst is/are true?\na) The velocities of gaseous molecules are decreased by some catalyst\nb) The velocities of gaseous molecules are increased by some catalyst\nc) The rates of reaction not decreased by some catalyst\nd) The standard enthalpy changes of reaction are changed by some catalyst",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1999-31. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2000,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "2A + B → 2D is a single step reaction. For given concentrations of A and B the rate of the reaction is equal to R. When the concentrations of A and B are doubled the rate of the reaction may be given by,",
+      "options": [
+        {
+          "text": "2R"
+        },
+        {
+          "text": "4R"
+        },
+        {
+          "text": "8R"
+        },
+        {
+          "text": "4R²"
+        },
+        {
+          "text": "R²"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2000-14. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2001,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The rate determining step in a certain reaction has been found to be 2X → Y + Z. When the concentration of X is 0.60 mol dm⁻³ the rate of the reaction is r mol dm⁻³ s⁻¹. Therefore when the concentration of X is 0.12 mol dm⁻³ the rate of the reaction (mol dm⁻³ s⁻¹) is,",
+      "options": [
+        {
+          "text": "0.04 r"
+        },
+        {
+          "text": "0.02 r"
+        },
+        {
+          "text": "0.40 r"
+        },
+        {
+          "text": "0.20 r"
+        },
+        {
+          "text": "0.50 r"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2001-25. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2002,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "In a particular reaction involving two reactants P and Q experimental data obtained at 353 K are given below:\n[P]/mol dm⁻³ | [Q]/mol dm⁻³ | Initial rate/mol dm⁻³ min⁻¹\n3.2 × 10⁻³ | 2.5 × 10⁻² | 1.74 × 10⁻⁵\n3.2 × 10⁻³ | 5.0 × 10⁻² | 3.48 × 10⁻⁵\n1.6 × 10⁻³ | 2.5 × 10⁻² | 8.70 × 10⁻⁶\nThe relevant rate equation for the reaction is,",
+      "options": [
+        {
+          "text": "rate ∝ [P]"
+        },
+        {
+          "text": "rate ∝ [Q]"
+        },
+        {
+          "text": "rate ∝ [P][Q]"
+        },
+        {
+          "text": "rate ∝ [P][Q]²"
+        },
+        {
+          "text": "rate ∝ [P]²[Q]"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2002-24. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2003,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The reaction 2NO(g) + 2H₂(g) → N₂(g) + 2H₂O(g) is second order with respect to NO(g) and first order with respect to H₂(g). Under certain reaction conditions when a mixture of 1 mol of NO(g) and 1 mol of H₂(g) are made to react the rate of N₂(g) formed initially is 0.02 mol s⁻¹. Under these conditions,\na) the rate of reaction of H₂(g) is 0.02 mol s⁻¹\nb) the rate of reaction of NO(g) is 0.04 mol s⁻¹\nc) the rate of reaction of H₂(g) is 0.04 mol s⁻¹\nd) the rate of reaction of NO(g) is 0.02 mol s⁻¹",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2003-45. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2004,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: In a reaction consisting of several elementary steps the step with the highest activation energy is the slowest step.\nStatement 2: Reactions with different activation energies cannot have the same rate.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2004-51. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2006,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which one of the following statements is true?",
+      "options": [
+        {
+          "text": "The rate of an exothermic reaction decreases with increasing temperature"
+        },
+        {
+          "text": "The rate of an endothermic reaction increases with increasing temperature"
+        },
+        {
+          "text": "Temperature has no effect on solid-state reactions."
+        },
+        {
+          "text": "A catalyst converts an endothermic reaction to an exothermic one."
+        },
+        {
+          "text": "A catalyst decreases the enthalpy change of a reaction"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2006-33. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2006,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: At constant temperature, the rate of hydrogenation of ethylene on Ni catalyst should be the same as that on Pd catalyst.\nStatement 2: At constant temperature, rate of hydrogenation depends only on the initial concentration of the reactants.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-52. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2006,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: The rate of the gaseous reaction A(g) → B(g) remains constant as long as the temperature remains constant.\nStatement 2: At constant temperature, the number of collisions between reactant molecules as well as the fraction of molecules with sufficient energy for reaction remains constant.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-57. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2008,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: When the temperature is increased the equilibrium of an endothermic reaction in the forward direction forms more products.\nStatement 2: For an endothermic reaction the activation energy of the forward reaction is higher than for the reverse reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2008-57. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2010,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which one of the following statements is true regarding the kinetics of chemical reactions?",
+      "options": [
+        {
+          "text": "The unit of the rate of a reaction depends on the overall order of the reaction."
+        },
+        {
+          "text": "A mathematical expression for the rate of any reaction can be written using the balanced overall chemical equation."
+        },
+        {
+          "text": "Rates of all reactions increase with increasing temperature."
+        },
+        {
+          "text": "The overall rate of a multi-step reaction depends on the rates of all steps."
+        },
+        {
+          "text": "The activation energy of a reaction changes when the initial concentrations of the reactants are changed."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2010-25. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2010,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements regarding a catalyst is/are valid?\na) It changes the enthalpy change of a reaction.\nb) It decreases the activation energy of a chemical reaction.\nc) It is not consumed during a chemical reaction.\nd) It increases the rates of forward and reverse reactions in a chemical reaction at equilibrium by the same factor.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2010-4. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2011,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Consider the following statements regarding the kinetics of a chemical reaction.\na) The unit of rate is mol dm⁻³ s⁻¹ and it is independent of the overall order of the reaction.\nb) Increase in temperature decreases the rate of an exothermic reaction.\nc) Increase in concentration of reactants does not affect the overall order of a reaction.\nWhich of the above statements is/are true?",
+      "options": [
+        {
+          "text": "(a) only"
+        },
+        {
+          "text": "(b) only"
+        },
+        {
+          "text": "(c) only"
+        },
+        {
+          "text": "(b) and (c) only"
+        },
+        {
+          "text": "All of (a), (b) and (c)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2011-26. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2011,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: As long as the temperature is maintained constant, the equilibrium constant of a chemical equilibrium system does not change by the addition of a catalyst.\nStatement 2: A catalyst decreases the activation energy of both the forward reaction and the backward reaction by the same fraction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2011-44. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2011,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: In a chemical reaction all molecules with energy greater than the activation energy form products.\nStatement 2: In all chemical reactions, the reactants must go through a state having energy greater than the energy of reactants.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2011-47. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2013,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Consider the following elementary reaction A(g) + B(g) → C(g). The rate constant of the reaction at temperature T is k. n mol of A and n mol of B were mixed and allowed to react in a rigid container of volume V. If the universal gas constant is R, and the rate of reaction at time t is Q, the pressure (P) of the vessel at time t is given by,",
+      "options": [
+        {
+          "text": "P = Q² RT / V"
+        },
+        {
+          "text": "P = [n/V + (Q/k)^(1/2)] RT"
+        },
+        {
+          "text": "P = (Q/k)(RT/V)"
+        },
+        {
+          "text": "P = (n/V + Q/k) RT"
+        },
+        {
+          "text": "P = 2nRT / V"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Option 3 was hard to read in the scan; please verify. Paper code 2013-11. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2013,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The energy diagram for the reaction X + Y → Z is shown in the figure. The rate of this reaction is dependent on,",
+      "image": "images/unit11/u11-rate-q22.png",
+      "options": [
+        {
+          "text": "ΔE₁ only"
+        },
+        {
+          "text": "ΔE₂ only"
+        },
+        {
+          "text": "ΔE₃ only"
+        },
+        {
+          "text": "ΔE₁ + ΔE₂"
+        },
+        {
+          "text": "ΔE₂ + ΔE₃"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2013-25. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2013,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The gases A and B react to form the product P. The material X in fine particle form is suggested for use as a catalyst for this reaction. The material X provides an alternative mechanism consisting of three steps. The activation energies (kJ mol⁻¹) for those steps and for the reaction without X are: without X 50; with X step I 10; step II 5; step III 50.\nWhich of the following statements is/are true?\na) Use of X will not change the reaction rate significantly\nb) Activation energy in step III can be lowered by using more X\nc) Use of X increases the rate of the reaction because X is a material with a large surface area\nd) Increasing of temperature will increase the reaction rate, regardless of whether X is used or not",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2013-35. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2013,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: At constant temperature, doubling the concentration of all the reactants in the elementary reaction 2A + B → 3D + E increases the rate by a factor of 8.\nStatement 2: In an elementary reaction, the order with respect to a reactant is equal to its stoichiometric coefficient.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2013-47. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2013,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: Increasing the temperature will always increase the reaction rate.\nStatement 2: The activation energy of a reaction decreases when the temperature is increased.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2013-49. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2014,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The gas A dissociates at temperature T, according to the elementary reaction A(g) → 2B(g) + C(g). n moles of gas A were kept in a rigid container and allowed to dissociate at temperature T. The initial pressure is P₀ and the pressure at time t is P. Identify which of the following terms is proportional to the rate of reaction at time t.",
+      "options": [
+        {
+          "text": "2P₀ − P"
+        },
+        {
+          "text": "2P₀ − 2P"
+        },
+        {
+          "text": "3P₀ − P"
+        },
+        {
+          "text": "P − P₀"
+        },
+        {
+          "text": "P₀ − 3P"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2014-18. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2014,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: The rate of an elementary reaction increases with increasing concentration of reactants.\nStatement 2: The rate of an elementary reaction is always linearly proportional to the concentrations of the reactants.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2014-49. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2015,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Select the answer with the correct relationship for the rate of the reaction given below.\n2MnO₄⁻(aq) + 5C₂O₄²⁻(aq) + 16H⁺(aq) → 2Mn²⁺(aq) + 10CO₂(g) + 8H₂O(l)",
+      "image": "images/unit11/u11-rate-q28.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2015-18. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2015,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements is/are false with regard to the order of a reaction?\n(a) The order of an elementary reaction should be a whole number.\n(b) The order of a reaction is an experimentally determined value.\n(c) The order of a reaction is always equal to the sum of the stoichiometric coefficients of the reactants in the balanced equation.\n(d) The order of a reaction is the sum of the powers of the molar concentrations of the reactants in the rate law expression.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2015-31. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2015,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements is/are false with regard to the activation energy of a reaction?\n(a) The activation energy of the forward reaction in an exothermic process is lower than that of the backward reaction.\n(b) The activation energy of a slow reaction is less than that of a fast reaction.\n(c) The activation energy of a given reaction pathway is unaffected by a catalyst.\n(d) The higher the initial concentration of reactants, the lower the activation energy.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2015-37. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q31",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2016,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements is/are always true regarding the rate of an elementary reaction?\na) The rate can be increased by increasing temperature.\nb) The rate can be increased by removing the products from the reaction medium.\nc) The rate of the reaction depends on the rate of the slowest step.\nd) The rate of the reaction can be increased by making ΔG < 0.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2016-34. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q32",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2016,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements is/are true for a balanced chemical equation of an elementary reaction?\na) The order of reaction is the same as molecularity.\nb) The order of reaction is less than the molecularity.\nc) The order of reaction is higher than the molecularity.\nd) Molecularity cannot be zero.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2016-38. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q33",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2017,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "AX and BX₂ are two sparingly soluble salts in water. At room temperature, their solubility products are Ksp1 and Ksp2 respectively. Solubility of AX is p while that of BX₂ is q. When each salt is in equilibrium with its saturated solution, if Ksp1/Ksp2 = [A⁺(aq)]/[B²⁺(aq)], which of the following is correct?",
+      "options": [
+        {
+          "text": "p = q"
+        },
+        {
+          "text": "p² = q"
+        },
+        {
+          "text": "4p = q²"
+        },
+        {
+          "text": "p = 4q²"
+        },
+        {
+          "text": "p = 2q²"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2017-7. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q34",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2017,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The initial rate of a zero-order reaction is R₀ and its rate constant is k. The rate of the reaction when the initial concentration is reduced by 50% is,",
+      "options": [
+        {
+          "text": "k"
+        },
+        {
+          "text": "1/k"
+        },
+        {
+          "text": "k/2"
+        },
+        {
+          "text": "R₀/2"
+        },
+        {
+          "text": "R₀/4"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "The book's key for this item is hand-corrected and hard to read; for a zero-order reaction the rate stays equal to k (= R₀), so option 1 is used. Please verify. Paper code 2017-17. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q35",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2017,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following is/are always correct for the slowest step of a multi-step reaction?\na) Its molecularity is an integer.\nb) Its molecularity is higher than the overall order of the reaction.\nc) The overall rate of the reaction depends on its rate.\nd) Its molecularity is equal to the number of steps in the reaction.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Official key is printed as '5/all'. Paper code 2017-34. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q36",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2017,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Which of the following statements is/are correct regarding an elementary bimolecular reaction in the gas phase?\na) The experimentally determined order of the reaction is two only when the concentrations of reactants are equal.\nb) The experimentally determined order of the reaction becomes three when the concentrations of reactants are in the 1 : 3 ratio.\nc) When the concentration of one of the reactants is in large excess compared to the other, the rate of the reaction becomes independent of the concentration of that reactant.\nd) When the volume of the container containing reactants is reduced at a constant temperature, the rate of collision between reactant molecules increases.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2017-38. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q37",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2018,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The elementary reaction 2A(g) → B(g) occurs in a closed rigid container at constant temperature. The initial pressure of the container is P₀ and the pressure when the rate of reaction is 50% of the initial value is P₁. Which of the following gives the correct value for P₁/P₀?",
+      "options": [
+        {
+          "text": "P₁/P₀ = 1/2"
+        },
+        {
+          "text": "P₁/P₀ = 1/√2"
+        },
+        {
+          "text": "P₁/P₀ = (1+√2)/(2√2)"
+        },
+        {
+          "text": "P₁/P₀ = √2/(1+√2)"
+        },
+        {
+          "text": "P₁/P₀ = (√2−1)/(1+√2)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2018-14. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q38",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2018,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The half life of a reaction is,",
+      "options": [
+        {
+          "text": "always independent of the initial concentration of reactants."
+        },
+        {
+          "text": "always dependent on the rate constant."
+        },
+        {
+          "text": "always independent of the order of the reaction."
+        },
+        {
+          "text": "always independent of temperature."
+        },
+        {
+          "text": "equal to twice the total reaction time."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2018-17. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q39",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2018,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "An experiment was carried out to find the order (m) with respect to S₂O₃²⁻ of the reaction S₂O₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + SO₂(g) + S(s). Initial rate of the reaction (R) was measured by adding different volumes (v) of 0.01 mol dm⁻³ S₂O₃²⁻ into a solution of an acid. The H⁺ concentration of the reaction mixture was kept constant, but the total volume (V) was allowed to vary. Which of the following relations regarding the initial rate of the reaction is correct?",
+      "options": [
+        {
+          "text": "R ∝ (v/V)^m"
+        },
+        {
+          "text": "R ∝ v^m"
+        },
+        {
+          "text": "R ∝ v^(1/m)"
+        },
+        {
+          "text": "R ∝ (v/V)^(1/m)"
+        },
+        {
+          "text": "R ∝ V^m"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Options 3 and 4 were hard to read in the scan; please verify. Paper code 2018-30. Book answer key: 1."
+    },
+    {
+      "id": "chem-u11-rate-q40",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2018,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Temperature must be maintained at a constant value during the experimental determination of the order of an elementary reaction, because,\na) the order of the reaction depends on temperature.\nb) the activation energy changes with temperature.\nc) the mechanism of the reaction changes with temperature.\nd) the rate constant changes with temperature.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2018-34. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q41",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2018,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Cyclopropane → propene is an elementary reaction. Which of the following statement/s is/are correct regarding the above reaction?\na) Half life of the reaction depends on cyclopropane concentration.\nb) Rate of reaction does not depend on propene concentration.\nc) The fraction of cyclopropane molecules having energy greater than the activation energy increases with increasing temperature.\nd) Reaction occurs via a bimolecular collision (molecularity = 2).",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2018-38. Book answer key: 2."
+    },
+    {
+      "id": "chem-u11-rate-q42",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2018,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: A reaction at equilibrium can be driven forward (i.e. shift of equilibrium point to the right) by adding a catalyst.\nStatement 2: The catalyst provides a pathway with a low activation energy only to the forward reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2018-43. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q43",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2019,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "A mixture of A(g) and D(g) was introduced into a rigid evacuated container at temperature T. At this temperature, both A(g) and D(g) decompose according to the elementary reactions given below.\n2A(g) → B(g) + 3C(g); rate constant k₁\nD(g) → B(g) + 2C(g)\nThe initial pressure of the container, P, changed to 2.7 P after the complete decomposition of both reactants. The initial rate of decomposition of A(g) at this temperature is (R is the universal gas constant),",
+      "options": [
+        {
+          "text": "1.7 k₁ (P/RT)"
+        },
+        {
+          "text": "2.7 k₁ (P/RT)"
+        },
+        {
+          "text": "0.09 k₁ (P/RT)²"
+        },
+        {
+          "text": "2.89 k₁ (P/RT)²"
+        },
+        {
+          "text": "7.29 k₁ (P/RT)²"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2019-19. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q44",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2019,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Activation energy of the elementary reaction A(g) + B(g) → C(g) is Ea. This reaction is catalysed by the metal M. The energy diagram of the catalysed reaction is given in the figure. Which of the following is always correct with regard to this reaction?",
+      "image": "images/unit11/u11-rate-q44.png",
+      "options": [
+        {
+          "text": "Ea < E₁"
+        },
+        {
+          "text": "Ea = E₁ + E₂ + E₃ − ΔH₁"
+        },
+        {
+          "text": "Ea < E₁, Ea < E₂ and Ea < E₃"
+        },
+        {
+          "text": "Ea > E₁ + E₂"
+        },
+        {
+          "text": "Ea > ΔH₁ + E₂"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2019-27. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q45",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2020,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "A reaction C₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g) occurs in a rigid closed container at a given temperature. After a certain time, it was found that the rate of the reaction with respect to consumption of C₂H₄(g) was x mol dm⁻³ s⁻¹. Which of the following shows the rates of consumption of O₂(g), formation of CO₂(g) and formation of H₂O(g) respectively, during that time?",
+      "image": "images/unit11/u11-rate-q45.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2020-28. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q46",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2020,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Consider the following reaction occurring in a rigid-closed container at temperature ?\nM(g) + Q(g) → R(g) + Z(g)\nThe rate of reaction doubled when the concentration of M was doubled. The rate of reaction is 5.00 × 10⁻⁴ mol dm⁻³ s⁻¹ when the concentrations of M and Q are 1.0 × 10⁻⁵ and 2.0 mol dm⁻³ respectively. The rate constant of the reaction under these conditions is,",
+      "options": [
+        {
+          "text": "2.5 × 10⁻⁴ s⁻¹"
+        },
+        {
+          "text": "12.5 s⁻¹"
+        },
+        {
+          "text": "25 s⁻¹"
+        },
+        {
+          "text": "50 s⁻¹"
+        },
+        {
+          "text": "500 s⁻¹"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Official key is 'all' (question effectively cancelled). Option 4 is used here (zero order in Q). Paper code 2020-29. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q47",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2020,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: If P + Q → R is a first order reaction with respect to the reactant P, the graph of rate against concentration of P gives a straight line passing through the origin.\nStatement 2: Initial rate of a first order reaction is independent of the concentration of reactant(s).",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Official key is printed as '3/5'. Paper code 2020-49. Book answer key: 3."
+    },
+    {
+      "id": "chem-u11-rate-q48",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2021,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The elementary reaction A(g) → B(g) + C(g) occurs in a closed rigid container at constant temperature. The initial pressure of the container when only A(g) is present was measured to be 2P₀. The pressure of the container after two half lives of A(g) would be,",
+      "options": [
+        {
+          "text": "P₀/2"
+        },
+        {
+          "text": "P₀/4"
+        },
+        {
+          "text": "3P₀/4"
+        },
+        {
+          "text": "3P₀/2"
+        },
+        {
+          "text": "7P₀/2"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2021-10. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q49",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2021,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The elementary reaction A(aq) + H₃O⁺(aq) → B⁺(aq) occurs in an aqueous solution at constant temperature. Which of the following graphs correctly represents the relationship between log(initial rate) vs pH at a constant concentration of A(aq)?",
+      "image": "images/unit11/u11-rate-q49.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2021-13. Book answer key: 5."
+    },
+    {
+      "id": "chem-u11-rate-q50",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2021,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "An excess amount of A(g) and a small amount of B(g) are introduced into an evacuated rigid container. Then the following elementary reactions take place at constant temperature:\nA(g) + B(g) → C(g)  fast\nA(g) + C(g) → 3D(g)  slow\nWhich of the following statements is correct regarding the variation of pressure of the system with time?",
+      "options": [
+        {
+          "text": "Pressure remains unchanged."
+        },
+        {
+          "text": "Pressure increases and then becomes constant."
+        },
+        {
+          "text": "Pressure decreases and then becomes constant."
+        },
+        {
+          "text": "Pressure decreases and returns to the initial value again."
+        },
+        {
+          "text": "Pressure increases initially, then decreases and returns to the initial value again."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2021-14. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q51",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2022,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "The details of an initial rate measuring experiment carried out for the reaction X(aq) + Y(aq) → Z(aq) at a given temperature are given in the table.\nExperiment 1: [X]₀ = 0.40 mol dm⁻³, [Y]₀ = 0.10 mol dm⁻³, initial rate = R mol dm⁻³ s⁻¹\nExperiment 2: [X]₀ = 0.20 mol dm⁻³, [Y]₀ = 0.20 mol dm⁻³, initial rate = ?\nThe initial rate of formation of Z(aq) in experiment (1) is R. The reaction is first order with respect to X(aq) and second order with respect to Y(aq). The initial rate of formation of Z(aq) in experiment (2) is,",
+      "options": [
+        {
+          "text": "R/4"
+        },
+        {
+          "text": "R/2"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "2R"
+        },
+        {
+          "text": "4R"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2022-12. Book answer key: 4."
+    },
+    {
+      "id": "chem-u11-rate-q52",
+      "subject": "Chemistry",
+      "lesson": "Unit 11 – Chemical kinetics",
+      "year": 2022,
+      "subtopic": "Determination of rate constant, order and rate of a reaction",
+      "question": "Statement 1: At a given temperature, the half-life t½ of a first order reaction is given by the equation t½ = 0.693/k where k is the first order rate constant.\nStatement 2: In a first order reaction with t½ = 50 s, 87.5% of the reaction is completed after 150 s.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2022-48. Book answer key: 2."
+    }
+  ]
+}

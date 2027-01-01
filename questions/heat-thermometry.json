@@ -1,0 +1,398 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-thermometry-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Thermometry",
+   "question": "The sensitivity of a liquid-in-glass thermometer can be increased by<br>(A) increasing the length of the capillary.<br>(B) increasing the internal radius of the capillary.<br>(C) increasing the volume of the liquid bulb.",
+   "options": [
+    {
+     "text": "Only (A) is true"
+    },
+    {
+     "text": "Only (B) is true"
+    },
+    {
+     "text": "Only (C) is true"
+    },
+    {
+     "text": "Only (A) and (B) are true"
+    },
+    {
+     "text": "Only (A) and (C) are true"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermometry-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1992,
+   "subtopic": "Thermometry",
+   "question": "Once the necessary materials are provided, which of the following thermometers is easiest to construct in a laboratory?",
+   "options": [
+    {
+     "text": "Thermocouple"
+    },
+    {
+     "text": "Alcohol-in-glass thermometer"
+    },
+    {
+     "text": "Constant pressure gas thermometer"
+    },
+    {
+     "text": "Mercury-in-glass thermometer"
+    },
+    {
+     "text": "Constant volume gas thermometer"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermometry-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Thermometry",
+   "question": "The mercury column of an uncalibrated thermometer stands at 12 cm in steam, 2 cm in melting ice and 4 cm in salt water. The approximate temperature of the salt water is",
+   "options": [
+    {
+     "text": "$2^\\circ$C"
+    },
+    {
+     "text": "$20^\\circ$C"
+    },
+    {
+     "text": "$33^\\circ$C"
+    },
+    {
+     "text": "$40^\\circ$C"
+    },
+    {
+     "text": "$80^\\circ$C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-thermometry-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Thermometry",
+   "question": "The thermometric substance used in a thermometer must",
+   "options": [
+    {
+     "text": "remain a liquid over the entire range of temperature to be measured"
+    },
+    {
+     "text": "have a property whose value increases linearly with temperature"
+    },
+    {
+     "text": "have a property that varies with temperature"
+    },
+    {
+     "text": "obey Boyle's law"
+    },
+    {
+     "text": "have a constant expansivity"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermometry-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Thermometry",
+   "question": "The distances between consecutive degree marks on two mercury-in-glass thermometers P and Q are 1 mm and 3 mm respectively.<br>(A) Q has a smaller capillary bore radius than P.<br>(B) Q has a larger mercury bulb than P.<br>(C) Readings taken with Q are more accurate than those taken with P.<br>Which are true?",
+   "options": [
+    {
+     "text": "Only A"
+    },
+    {
+     "text": "Only B"
+    },
+    {
+     "text": "Only C"
+    },
+    {
+     "text": "Only A and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermometry-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Thermometry",
+   "question": "A mercury-in-glass thermometer and a thermocouple were used to measure the temperature of a hot liquid. The thermocouple indicated a higher reading. The most appropriate reason is that",
+   "options": [
+    {
+     "text": "the thermocouple is more sensitive than the mercury thermometer"
+    },
+    {
+     "text": "the thermocouple responds quicker than the mercury thermometer"
+    },
+    {
+     "text": "the thermocouple absorbs more heat than the mercury thermometer to register a reading"
+    },
+    {
+     "text": "the volume of the liquid is very small"
+    },
+    {
+     "text": "the specific heat capacity of mercury is smaller than those of the thermocouple metals"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-thermometry-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Thermometry",
+   "question": "The mercury column rises in a mercury-in-glass thermometer when the temperature is raised. The most appropriate reason is",
+   "options": [
+    {
+     "text": "mercury is a good conductor of heat"
+    },
+    {
+     "text": "glass is a poor conductor of heat"
+    },
+    {
+     "text": "glass expands when heated"
+    },
+    {
+     "text": "glass expands less than mercury when heated"
+    },
+    {
+     "text": "mercury expands uniformly with rise in temperature"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-thermometry-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2003,
+   "subtopic": "Thermometry",
+   "question": "(A) A constant volume gas thermometer is not suitable for rapidly changing temperatures because it is not accurate.<br>(B) A thermocouple is suitable for rapidly changing temperatures because its heat capacity is large.<br>(C) A mercury-in-glass thermometer is not suitable for rapidly changing temperatures because its heat capacity is very small.<br>Which are true?",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-thermometry-q09",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2006,
+   "subtopic": "Thermometry",
+   "question": "The graph shows the variation of liquid column length $l$ with temperature $\\theta$ for a mercury-in-glass thermometer (P) and an alcohol-in-glass thermometer (Q). Based only on the graph, which general conclusions can be safely drawn?<br>(A) Mercury thermometers are more sensitive than alcohol thermometers.<br>(B) Mercury thermometers are longer than alcohol thermometers.<br>(C) Volume expansivity of mercury is greater than that of alcohol.",
+   "image": "images/heat/thermometry-q09.png",
+   "options": [
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    },
+    {
+     "text": "None of (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-thermometry-q10",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Thermometry",
+   "question": "A thermometer must possess good sensitivity and good accuracy. Which row of the table is true for a mercury-in-glass thermometer?",
+   "image": "images/heat/thermometry-q10.png",
+   "options": [
+    {
+     "text": "(i)"
+    },
+    {
+     "text": "(ii)"
+    },
+    {
+     "text": "(iii)"
+    },
+    {
+     "text": "(iv)"
+    },
+    {
+     "text": "(v)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermometry-q11",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2011 NS",
+   "subtopic": "Thermometry",
+   "question": "A mercury-in-glass thermometer with a capillary of uneven bore, calibrated against a correct thermometer, gives the curve shown ($\\theta_P$: correct reading, $\\theta_F$: uneven thermometer reading). Which figure best models the shape of the bore?",
+   "image": "images/heat/thermometry-q11.png",
+   "options": [
+    {
+     "text": "Figure 1"
+    },
+    {
+     "text": "Figure 2"
+    },
+    {
+     "text": "Figure 3"
+    },
+    {
+     "text": "Figure 4"
+    },
+    {
+     "text": "Figure 5"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermometry-q12",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2012 N",
+   "subtopic": "Thermometry",
+   "question": "(A) To measure quick changes of temperature, the thermometer must have a large variation of the thermometric property with temperature.<br>(B) The thermal capacity of the thermometer must be negligible compared with that of the environment measured.<br>(C) The thermometric property must vary linearly with temperature.<br>Which are true?",
+   "options": [
+    {
+     "text": "Only B"
+    },
+    {
+     "text": "Only A and B"
+    },
+    {
+     "text": "Only B and C"
+    },
+    {
+     "text": "Only A and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermometry-q13",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2014,
+   "subtopic": "Thermometry",
+   "question": "Thermometers P, Q and R (range 0–110 °C) at 30 °C are simultaneously dipped into a large oil bath at 100 °C. The curves show their readings $\\theta$ against time $t$.<br>(A) P is the most sensitive thermometer.<br>(B) P and R are accurate but not Q.<br>(C) The scale of R is not linear.<br>Which are true?",
+   "image": "images/heat/thermometry-q13.png",
+   "options": [
+    {
+     "text": "Only A"
+    },
+    {
+     "text": "Only B"
+    },
+    {
+     "text": "Only A and B"
+    },
+    {
+     "text": "Only B and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-thermometry-q14",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2015,
+   "subtopic": "Thermometry",
+   "question": "Two mercury-in-glass thermometers A and B have equal bulb volumes and capillary radii $r$ and $\\frac{r}{3}$. When the bulbs are heated by 1 °C, the ratio (change in column length in A)/(change in column length in B) is approximately (neglect expansion of glass)",
+   "options": [
+    {
+     "text": "$\\frac{1}{9}$"
+    },
+    {
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "text": "$1$"
+    },
+    {
+     "text": "$3$"
+    },
+    {
+     "text": "$9$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermometry-q15",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2016,
+   "subtopic": "Thermometry",
+   "question": "A liquid-in-glass thermometer with a uniform bore is calibrated using the boiling point of water and the melting point of ice. What is the most essential property of the thermometric liquid?",
+   "options": [
+    {
+     "text": "High volume expansivity"
+    },
+    {
+     "text": "Uniform volume expansion"
+    },
+    {
+     "text": "High thermal conductivity"
+    },
+    {
+     "text": "Low specific heat capacity"
+    },
+    {
+     "text": "Low vapour pressure"
+    }
+   ],
+   "correctAnswer": 1
+  }
+ ]
+}

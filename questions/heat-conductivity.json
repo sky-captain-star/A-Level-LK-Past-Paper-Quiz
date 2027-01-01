@@ -1,0 +1,593 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-conductivity-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1992,
+   "subtopic": "Conductivity",
+   "question": "Two identical lagged beams end to end pass 10 J in 2 minutes with a 100 °C difference. If placed one on top of the other (in parallel), the time for the same heat is",
+   "image": "images/heat/conductivity-q01.png",
+   "options": [
+    {
+     "text": "0.25 min"
+    },
+    {
+     "text": "0.5 min"
+    },
+    {
+     "text": "1 min"
+    },
+    {
+     "text": "1.5 min"
+    },
+    {
+     "text": "2 min"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-conductivity-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Conductivity",
+   "question": "A heater supplying power $W$ keeps a reservoir at 100 °C. Heat flows along a lagged rod PQ (length $L$, area $A$, conductivity $K$). The minimum temperature to which end Q can be lowered without altering conditions is",
+   "image": "images/heat/conductivity-q02.png",
+   "options": [
+    {
+     "text": "$0$"
+    },
+    {
+     "text": "$\\frac{WL}{KA}$"
+    },
+    {
+     "text": "$100-\\frac{WL}{KA}$"
+    },
+    {
+     "text": "$\\frac{100K}{LA}$"
+    },
+    {
+     "text": "$\\frac{KA}{WL}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-conductivity-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Conductivity",
+   "question": "A lagged bar PQ encloses a section XY of another material. The steady temperature difference across XY is independent of",
+   "image": "images/heat/conductivity-q03.png",
+   "options": [
+    {
+     "text": "the temperature difference between P and Q"
+    },
+    {
+     "text": "the material of bar PQ"
+    },
+    {
+     "text": "the length of XY"
+    },
+    {
+     "text": "the material of XY"
+    },
+    {
+     "text": "the position of XY along PQ"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-conductivity-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Conductivity",
+   "question": "End A of a lagged rod is in a reservoir heated at constant rate W; end B is held at temperature $\\theta$. Which curve best shows steady heat flow rate R against $\\theta$?",
+   "image": "images/heat/conductivity-q04.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-conductivity-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Conductivity",
+   "question": "A thin-walled tank of surface area 4 m$^2$ heated by a 1 kW heater has 4 cm of insulation ($k=0.2$ W m$^{-1}$ K$^{-1}$). The outer surface is at 20 °C. The water temperature at steady state is",
+   "options": [
+    {
+     "text": "35 °C"
+    },
+    {
+     "text": "50 °C"
+    },
+    {
+     "text": "60 °C"
+    },
+    {
+     "text": "70 °C"
+    },
+    {
+     "text": "80 °C"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-conductivity-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Conductivity",
+   "question": "A lagged rod APQB has ends at 100 °C and 0 °C. Portion PQ has a smaller thermal conductivity than the rest. Which graph best shows temperature along the bar at steady state?",
+   "image": "images/heat/conductivity-q06.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-conductivity-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1999,
+   "subtopic": "Conductivity",
+   "question": "A lagged metal rod has a central cylindrical cavity filled with insulator; its ends are at 100 °C and 0 °C. The temperature along line PQ at steady state is best shown by",
+   "image": "images/heat/conductivity-q07.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-conductivity-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2000,
+   "subtopic": "Conductivity",
+   "question": "A long bar is normally used to measure the thermal conductivity of a good conductor in order to",
+   "options": [
+    {
+     "text": "obtain steady state"
+    },
+    {
+     "text": "achieve a higher heat flow rate"
+    },
+    {
+     "text": "obtain a measurable temperature difference along the bar"
+    },
+    {
+     "text": "make lagging easy"
+    },
+    {
+     "text": "ensure parallel heat flow"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-conductivity-q09",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Conductivity",
+   "question": "Two identical metal rods are joined by a thin poor conductor C. With steady heat flow from A to B, the temperature along the rod is best shown by",
+   "image": "images/heat/conductivity-q09.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-conductivity-q10",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Conductivity",
+   "question": "A piece of metal feels colder than a piece of wood because",
+   "options": [
+    {
+     "text": "metal is generally at a lower temperature than wood"
+    },
+    {
+     "text": "metal has a higher heat capacity"
+    },
+    {
+     "text": "wood is generally closer to body temperature"
+    },
+    {
+     "text": "metal has a higher thermal conductivity than wood"
+    },
+    {
+     "text": "metal has a higher surface emissivity"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-conductivity-q11",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2003,
+   "subtopic": "Conductivity",
+   "question": "Identical thin cans A and B with equal water and identical heaters stand on a large metal block M and a large wooden block W. Which curves best show temperature against time?",
+   "image": "images/heat/conductivity-q11.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-conductivity-q12",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2004,
+   "subtopic": "Conductivity",
+   "question": "A lagged composite rod of equal pieces P and Q (conductivity of P twice that of Q) has ends at 100 °C and 0 °C, in order PQ (a) and QP (b).<br>(A) The temperature variation along the rod is the same in both.<br>(B) The junction temperature is higher in (a) than (b).<br>(C) The heat flow rate is the same in both.<br>Which are true?",
+   "image": "images/heat/conductivity-q12.png",
+   "options": [
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-conductivity-q13",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2005,
+   "subtopic": "Conductivity",
+   "question": "A lagged Y-shaped copper structure has three identical limbs. Two free ends are at $T_1$ and the third at $T_0$. The junction temperature is",
+   "image": "images/heat/conductivity-q13.png",
+   "options": [
+    {
+     "text": "$\\frac{T_0+T_1}{2}$"
+    },
+    {
+     "text": "$\\frac{3T_0+T_1}{2}$"
+    },
+    {
+     "text": "$\\frac{2T_0+T_1}{3}$"
+    },
+    {
+     "text": "$\\frac{T_0+3T_1}{2}$"
+    },
+    {
+     "text": "$\\frac{T_0+2T_1}{3}$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-conductivity-q14",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2006,
+   "subtopic": "Conductivity",
+   "question": "An IC core dissipates 60 W and is covered by material of conductivity 6 W m$^{-1}$ K$^{-1}$. The top surface (10 cm$^2$) is 1 mm from the core. At what temperature must the top be kept to hold the core at 90 °C?",
+   "image": "images/heat/conductivity-q14.png",
+   "options": [
+    {
+     "text": "70 °C"
+    },
+    {
+     "text": "80 °C"
+    },
+    {
+     "text": "89.9 °C"
+    },
+    {
+     "text": "91 °C"
+    },
+    {
+     "text": "100 °C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-conductivity-q15",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Conductivity",
+   "question": "Ice forms on Arctic sea water with a constant temperature difference between water and atmosphere. The rate R of heat extraction per unit area against time is best shown by",
+   "image": "images/heat/conductivity-q15.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-conductivity-q16",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2009,
+   "subtopic": "Conductivity",
+   "question": "Five bars of different materials, same area but different lengths, are joined end to end with the steady temperatures shown. Which has the smallest thermal conductivity?",
+   "image": "images/heat/conductivity-q16.png",
+   "options": [
+    {
+     "text": "A"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "D"
+    },
+    {
+     "text": "E"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-conductivity-q17",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Conductivity",
+   "question": "A metal rod at 0 °C has one end put in boiling water and the other held by fingers at 37 °C. Which curve shows heat flow rate along the rod against x at a certain instant?",
+   "image": "images/heat/conductivity-q17.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-conductivity-q18",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2011 NS",
+   "subtopic": "Conductivity",
+   "question": "The unit of thermal conductivity is",
+   "options": [
+    {
+     "text": "J m$^{-1}$ K$^{-1}$"
+    },
+    {
+     "text": "W m$^{-1}$ K$^{-1}$"
+    },
+    {
+     "text": "W m$^{-2}$ K$^{-1}$"
+    },
+    {
+     "text": "J m$^{-2}$ K$^{-1}$"
+    },
+    {
+     "text": "W m$^{-2}$ K$^{-2}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-conductivity-q19",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2012 N",
+   "subtopic": "Conductivity",
+   "question": "The face and interface temperatures of a lagged composite slab of equal-thickness materials A–D with steady heat flow are shown. Then",
+   "image": "images/heat/conductivity-q19.png",
+   "options": [
+    {
+     "text": "$k_A>k_B>k_C>k_D$"
+    },
+    {
+     "text": "$k_A<k_B<k_C<k_D$"
+    },
+    {
+     "text": "$k_B=k_D>k_A>k_C$"
+    },
+    {
+     "text": "$k_B=k_D<k_A<k_C$"
+    },
+    {
+     "text": "$k_B=k_D=k_A>k_C$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-conductivity-q20",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2013,
+   "subtopic": "Conductivity",
+   "question": "The measured thermal conductivity of a lagged rod is smaller than expected. This could occur if<br>(A) the measured heat flow rate is lower than the expected value<br>(B) lagging is poor<br>(C) the measured temperature gradient is larger than expected",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-conductivity-q21",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2014,
+   "subtopic": "Conductivity",
+   "question": "Adjacent ends of two identical lagged rods (length $l$, area $A$, conductivity $k$) are heated by an element of power $P$, shared equally. The free ends are at $T_0$. The steady temperature $T$ of the heated ends is",
+   "image": "images/heat/conductivity-q21.png",
+   "options": [
+    {
+     "text": "$T_0+\\frac{Pl}{kA}$"
+    },
+    {
+     "text": "$T_0+\\frac{Pl}{2kA}$"
+    },
+    {
+     "text": "$T_0+\\frac{2Pl}{kA}$"
+    },
+    {
+     "text": "$2T_0$"
+    },
+    {
+     "text": "$2\\left(T_0+\\frac{Pl}{kA}\\right)$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-conductivity-q22",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2015,
+   "subtopic": "Conductivity",
+   "question": "Water flows through an insulating tube of length L. Many identical insulated rods, equally spaced, transfer heat to it from a reservoir at 100 °C. Inlet water is at room temperature. Which graph shows heat flow rate R through the rods and water temperature $\\theta$ along the tube?",
+   "image": "images/heat/conductivity-q22.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 4
+  }
+ ]
+}

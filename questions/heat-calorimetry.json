@@ -1,0 +1,1010 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-calorimetry-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Calorimetry",
+   "question": "The ratio (heat to raise a body's temperature by 1 °C)/(heat to raise the same body's temperature by 1 K) is",
+   "options": [
+    {
+     "text": "$273$"
+    },
+    {
+     "text": "$1$"
+    },
+    {
+     "text": "$\\frac59$"
+    },
+    {
+     "text": "$\\frac{100}{373}$"
+    },
+    {
+     "text": "$\\frac1{273}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-calorimetry-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Calorimetry",
+   "question": "Which curve best represents temperature t against heat supplied Q for a substance undergoing a change of state at a given pressure?",
+   "image": "images/heat/calorimetry-q02.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Calorimetry",
+   "question": "To find the specific latent heat L of ice by the method of mixtures, a student drops a large wet piece of ice into water at room temperature. Mist forms on the outside of the calorimeter. He can expect a lower value of L<br>(A) as the ice was wet<br>(B) as the ice takes considerable time to melt<br>(C) due to the formation of mist",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Calorimetry",
+   "question": "Heat is supplied at the same rate to 100 g of paraffin and 100 g of water in similar containers. The paraffin warms faster because it",
+   "options": [
+    {
+     "text": "is denser than water"
+    },
+    {
+     "text": "is less dense than water"
+    },
+    {
+     "text": "is a better conductor than water"
+    },
+    {
+     "text": "has a smaller specific heat capacity"
+    },
+    {
+     "text": "has a larger specific heat capacity"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Calorimetry",
+   "question": "A 150 W immersion heater is in a large block of ice at 0 °C. Latent heat of fusion is $3\\times10^5$ J kg$^{-1}$. How long does it take to melt 10 g?",
+   "options": [
+    {
+     "text": "2 s"
+    },
+    {
+     "text": "10 s"
+    },
+    {
+     "text": "20 s"
+    },
+    {
+     "text": "150 s"
+    },
+    {
+     "text": "4500 s"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-calorimetry-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Calorimetry",
+   "question": "Hot liquid wax in a container of negligible heat capacity cools at 2 K per minute just before solidifying. The temperature then stays steady for 10 min until all has solidified. The ratio (latent heat of fusion)/(specific heat capacity of liquid wax) is",
+   "options": [
+    {
+     "text": "$\\frac1{20}$ K"
+    },
+    {
+     "text": "$\\frac1{10}$ K"
+    },
+    {
+     "text": "1 K"
+    },
+    {
+     "text": "10 K"
+    },
+    {
+     "text": "20 K"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Calorimetry",
+   "question": "When 10 g of water at 100 °C is added to some water at 30 °C, the final temperature is 40 °C. If 20 g at 100 °C is added instead, the final temperature is (neglect losses)",
+   "options": [
+    {
+     "text": "45 °C"
+    },
+    {
+     "text": "47.5 °C"
+    },
+    {
+     "text": "50 °C"
+    },
+    {
+     "text": "52.5 °C"
+    },
+    {
+     "text": "55 °C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-calorimetry-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Calorimetry",
+   "question": "1 kg of water in a container of negligible heat capacity, heated by a 1 kW heater, rises from 25 °C to 45 °C in 100 s. The average rate of heat loss is ($c=4.2\\times10^3$ J kg$^{-1}$ K$^{-1}$)",
+   "options": [
+    {
+     "text": "40 W"
+    },
+    {
+     "text": "80 W"
+    },
+    {
+     "text": "160 W"
+    },
+    {
+     "text": "320 W"
+    },
+    {
+     "text": "640 W"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Loss = (100 kJ - 84 kJ) / 100 s = 160 W. The printed key says All."
+  },
+  {
+   "id": "physics-heat-calorimetry-q09",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Calorimetry",
+   "question": "The graph shows temperature against time for ice initially at −10 °C heated at a constant rate. The ratio (specific heat capacity of ice)/(specific heat capacity of water) is",
+   "image": "images/heat/calorimetry-q09.png",
+   "options": [
+    {
+     "text": "$\\frac{t_1}{t_3-t_2}$"
+    },
+    {
+     "text": "$\\frac{10t_1}{t_3-t_2}$"
+    },
+    {
+     "text": "$\\frac{t_3-t_2}{10t_1}$"
+    },
+    {
+     "text": "$\\frac{t_3-t_2}{t_1}$"
+    },
+    {
+     "text": "$\\frac{10t_1}{t_3-t_1}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-calorimetry-q10",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Calorimetry",
+   "question": "For the heating graph shown, the ratio (latent heat of fusion of ice)/(latent heat of vaporization of water) is",
+   "image": "images/heat/calorimetry-q09.png",
+   "options": [
+    {
+     "text": "$\\frac{t_4-t_3}{t_2-t_1}$"
+    },
+    {
+     "text": "$\\frac{t_2}{t_4}$"
+    },
+    {
+     "text": "$\\frac{t_2-t_1}{t_4-t_3}$"
+    },
+    {
+     "text": "$\\frac{t_4-t_2}{t_3-t_1}$"
+    },
+    {
+     "text": "$\\frac{t_3}{t_1}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-calorimetry-q11",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Calorimetry",
+   "question": "Assuming no heat loss, a final temperature of 50 °C could be obtained by mixing equal masses of",
+   "options": [
+    {
+     "text": "ice at −5 °C and steam at 105 °C"
+    },
+    {
+     "text": "ice at 0 °C and water at 100 °C"
+    },
+    {
+     "text": "water at 0 °C and steam at 100 °C"
+    },
+    {
+     "text": "ice at 0 °C and steam at 100 °C"
+    },
+    {
+     "text": "water at 0 °C and water at 100 °C"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q12",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Calorimetry",
+   "question": "Crushed ice at −80 °C is heated at a constant rate until it is all steam. The specific heat capacity of water exceeds that of ice. Which graph best shows temperature against time?",
+   "image": "images/heat/calorimetry-q12.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q13",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Calorimetry",
+   "question": "A lead bullet at 130 m s$^{-1}$ is stopped in wood. Specific heat capacity of lead is 130 J kg$^{-1}\\,^\\circ$C$^{-1}$. If all the energy heats the bullet, its temperature rise is",
+   "options": [
+    {
+     "text": "45 °C"
+    },
+    {
+     "text": "55 °C"
+    },
+    {
+     "text": "65 °C"
+    },
+    {
+     "text": "75 °C"
+    },
+    {
+     "text": "85 °C"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-calorimetry-q14",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Calorimetry",
+   "question": "A metal vessel of water is heated at a constant rate with no losses. The rate of heat absorption R by the vessel against time is represented by",
+   "image": "images/heat/calorimetry-q14.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q15",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1998,
+   "subtopic": "Calorimetry",
+   "question": "Equal heat is given to liquids A (mass $m$) and B (mass $\\frac m2$). A has half the specific heat capacity of B. The temperature rises satisfy",
+   "options": [
+    {
+     "text": "$\\theta_A=\\theta_B$"
+    },
+    {
+     "text": "$\\theta_A=\\frac{\\theta_B}{2}$"
+    },
+    {
+     "text": "$\\theta_A=2\\theta_B$"
+    },
+    {
+     "text": "$\\theta_A=\\frac{\\theta_B}{4}$"
+    },
+    {
+     "text": "$\\theta_A=4\\theta_B$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q16",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2000,
+   "subtopic": "Calorimetry",
+   "question": "Latent heats of fusion of ice and vaporization of water are $3\\times10^5$ and $20\\times10^5$ J kg$^{-1}$, and $c_{water}=4\\times10^3$ J kg$^{-1}\\,^\\circ$C$^{-1}$. The minimum energy to convert 1 kg of ice at 0 °C to steam at 100 °C is",
+   "options": [
+    {
+     "text": "$27\\times10^5$ J"
+    },
+    {
+     "text": "$24\\times10^5$ J"
+    },
+    {
+     "text": "$23\\times10^5$ J"
+    },
+    {
+     "text": "$20\\times10$ J"
+    },
+    {
+     "text": "$7\\times10^3$ J"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q17",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Calorimetry",
+   "question": "A heater raises water from 20 °C to 30 °C and supplies it at 1 kg per minute. The minimum power is ($c=4200$ J kg$^{-1}\\,^\\circ$C$^{-1}$)",
+   "options": [
+    {
+     "text": "7 W"
+    },
+    {
+     "text": "70 W"
+    },
+    {
+     "text": "700 W"
+    },
+    {
+     "text": "4200 W"
+    },
+    {
+     "text": "8400 W"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-calorimetry-q18",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Calorimetry",
+   "question": "Ice at −20 °C is heated at a constant rate as shown. With specific heat capacity of ice $C$ and latent heat of fusion $L$, the ratio $\\frac{t_2}{t_1}$ is",
+   "image": "images/heat/calorimetry-q18.png",
+   "options": [
+    {
+     "text": "$\\frac LC$"
+    },
+    {
+     "text": "$\\frac CL$"
+    },
+    {
+     "text": "$\\frac{20L}{C}$"
+    },
+    {
+     "text": "$\\frac{L}{20C}$"
+    },
+    {
+     "text": "$\\frac{LC}{20}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q19",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Calorimetry",
+   "question": "10 g of steam at 100 °C is mixed with 10 g of ice at 0 °C. The final temperature is most likely",
+   "options": [
+    {
+     "text": "40 °C"
+    },
+    {
+     "text": "less than 40 °C"
+    },
+    {
+     "text": "45 °C"
+    },
+    {
+     "text": "50 °C"
+    },
+    {
+     "text": "greater than 50 °C"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q20",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Calorimetry",
+   "question": "Matter heated at a constant rate gives the temperature–time curve shown.<br>(A) It shows a change of state with temperature.<br>(B) It should have a large specific latent heat of fusion or vaporization.<br>(C) It has definitely reached its boiling point.<br>Which are true?",
+   "image": "images/heat/calorimetry-q20.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q21",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2003,
+   "subtopic": "Calorimetry",
+   "question": "A heater supplies water at 40 °C at 1 kg s$^{-1}$ from water at 30 °C. Neglecting losses, its minimum power is ($c=4200$ J kg$^{-1}\\,^\\circ$C$^{-1}$)",
+   "options": [
+    {
+     "text": "$4.2\\times10^4$ W"
+    },
+    {
+     "text": "$4.2\\times10^3$ W"
+    },
+    {
+     "text": "$1.2\\times10^4$ W"
+    },
+    {
+     "text": "$1.8\\times10^4$ W"
+    },
+    {
+     "text": "$1.8\\times10^3$ W"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q22",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2004,
+   "subtopic": "Calorimetry",
+   "question": "Ice of mass $m_i$ at 0 °C is added to water of mass $m_w$ at 30 °C and stirred until melted. The minimum temperature of the mixture is 10 °C. The heat absorbed from the container and surroundings is (specific heat of water $S_w$, latent heat $L$)",
+   "options": [
+    {
+     "text": "$m_i\\frac{L+10S_w}{20m_wS_w}$"
+    },
+    {
+     "text": "$m_i(L+10S_w)-20m_wS_w$"
+    },
+    {
+     "text": "$10m_wS_wm_i(L+10S_w)$"
+    },
+    {
+     "text": "$m_i(L+10S_w)-10m_wS_w$"
+    },
+    {
+     "text": "$20m_wS_w-m_i(L+10S_w)$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-calorimetry-q23",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2005,
+   "subtopic": "Calorimetry",
+   "question": "Metal block X (mass $m$, 0 °C) touches block Y (mass $2m$, 100 °C) with no losses. Their specific heat capacities are $C_X$, $C_Y$. If the final temperature is 20 °C, then",
+   "options": [
+    {
+     "text": "$C_X=8C_Y$"
+    },
+    {
+     "text": "$C_X=4C_Y$"
+    },
+    {
+     "text": "$C_X=2C_Y$"
+    },
+    {
+     "text": "$C_X=\\frac12C_Y$"
+    },
+    {
+     "text": "$C_X=\\frac14C_Y$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q24",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2005,
+   "subtopic": "Calorimetry",
+   "question": "Crushed ice at 0 °C in an insulated closed container is heated at a constant rate at constant pressure. The variation of temperature with time is best represented by",
+   "image": "images/heat/calorimetry-q24.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q25",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Calorimetry",
+   "question": "The figure shows the cooling curve of liquid wax of mass $m$, specific heat capacity $S_1$ and latent heat of fusion $L$ (container heat capacity negligible).<br>(A) The gradient of AA′ at A equals the gradient of BB′ at B.<br>(B) The rate of heat release during time T is $\\frac{mL}{T}$.<br>(C) The gradient of AA′ at A $=\\frac{1}{S_1}\\cdot\\frac LT$.<br>Which are true?",
+   "image": "images/heat/calorimetry-q25.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C) are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-calorimetry-q26",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2008,
+   "subtopic": "Calorimetry",
+   "question": "The figure shows heat Q absorbed by 1 kg of ice heated from −50 °C to 100 °C. Which statement is incorrect?",
+   "image": "images/heat/calorimetry-q26.png",
+   "options": [
+    {
+     "text": "Latent heat of fusion of ice is $333\\times10^3$ J kg$^{-1}$"
+    },
+    {
+     "text": "Latent heat of vaporization of water is $2256\\times10^3$ J kg$^{-1}$"
+    },
+    {
+     "text": "Specific heat capacity of ice is 1110 J kg$^{-1}\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "Specific heat capacity of ice is less than that of water"
+    },
+    {
+     "text": "Specific heat capacity of water is 4190 J kg$^{-1}\\,^\\circ$C$^{-1}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-calorimetry-q27",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2008,
+   "subtopic": "Calorimetry",
+   "question": "A vessel of negligible heat capacity holds water of mass $m_0$ at 30 °C. Water of mass $m_1$ at 100 °C is added and the mixture reaches maximum temperature $\\theta_m$. The variation of $\\theta_m$ with $\\frac{m_1}{m_0}$ is best represented by",
+   "image": "images/heat/calorimetry-q27.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The answer key accepts options 2 or 3."
+  },
+  {
+   "id": "physics-heat-calorimetry-q28",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2009,
+   "subtopic": "Calorimetry",
+   "question": "The minimum heat needed to completely melt a 30 g ice cube at 0 °C is (latent heat $3.3\\times10^5$ J kg$^{-1}$)",
+   "options": [
+    {
+     "text": "11 J"
+    },
+    {
+     "text": "990 J"
+    },
+    {
+     "text": "1100 J"
+    },
+    {
+     "text": "9900 J"
+    },
+    {
+     "text": "11000 J"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q29",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Calorimetry",
+   "question": "The SI unit of quantity of heat is",
+   "options": [
+    {
+     "text": "cal"
+    },
+    {
+     "text": "W"
+    },
+    {
+     "text": "K"
+    },
+    {
+     "text": "J"
+    },
+    {
+     "text": "cd"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The SI unit of heat is the joule. The printed answer key says option 2 (W), which is wrong."
+  },
+  {
+   "id": "physics-heat-calorimetry-q30",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Calorimetry",
+   "question": "A kettle uses 0.2 kWh to heat 2 kg of water from 28 °C to 100 °C ($c=4200$ J kg$^{-1}$ K$^{-1}$). Its efficiency is",
+   "options": [
+    {
+     "text": "42%"
+    },
+    {
+     "text": "54%"
+    },
+    {
+     "text": "60%"
+    },
+    {
+     "text": "72%"
+    },
+    {
+     "text": "84%"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q31",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Calorimetry",
+   "question": "A 110 W heater is in a metal container of heat capacity 200 J K$^{-1}$ holding 1 kg of water. Though left on for a long time, the water rises only to 90 °C. The temperature 10 s after switching off is closest to ($c=4200$ J kg$^{-1}$ K$^{-1}$)",
+   "options": [
+    {
+     "text": "89.50 °C"
+    },
+    {
+     "text": "89.68 °C"
+    },
+    {
+     "text": "89.70 °C"
+    },
+    {
+     "text": "89.73 °C"
+    },
+    {
+     "text": "89.75 °C"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q32",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Calorimetry",
+   "question": "Equal masses of liquids P and Q are heated identically as shown.<br>(A) Q is a better thermometric liquid than P for small quantities of liquid.<br>(B) Q is more suitable than P for a constant temperature bath.<br>(C) Q is better than P for heating air in a room through a spiral pipe.<br>Which are true?",
+   "image": "images/heat/calorimetry-q32.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q33",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2011 NS",
+   "subtopic": "Calorimetry",
+   "question": "Ice at 0 °C is heated at a steady rate and becomes steam at 100 °C after time $t$ (latent heat of fusion $3\\times10^5$ J kg$^{-1}$, $c_{water}=4\\times10^3$ J kg$^{-1}$ K$^{-1}$, latent heat of vaporization $2\\times10^6$ J kg$^{-1}$; no losses). At time $\\frac t2$ the container has",
+   "options": [
+    {
+     "text": "ice and water at 0 °C"
+    },
+    {
+     "text": "water at 30 °C"
+    },
+    {
+     "text": "water at 50 °C"
+    },
+    {
+     "text": "water at 70 °C"
+    },
+    {
+     "text": "water and steam at 100 °C"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q34",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2012 N",
+   "subtopic": "Calorimetry",
+   "question": "Body A has twice the mass of body B and three times its specific heat capacity. They receive equal heat. If A changes by $\\Delta T$, B changes by",
+   "options": [
+    {
+     "text": "$\\frac{\\Delta T}{2}$"
+    },
+    {
+     "text": "$\\frac23\\Delta T$"
+    },
+    {
+     "text": "$\\Delta T$"
+    },
+    {
+     "text": "$\\frac32\\Delta T$"
+    },
+    {
+     "text": "$6\\Delta T$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-calorimetry-q35",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2012 N",
+   "subtopic": "Calorimetry",
+   "question": "Equal masses of water and ice are placed in an insulated container and reach equilibrium; their temperatures against time are shown. Which conclusion can be drawn?",
+   "image": "images/heat/calorimetry-q35.png",
+   "options": [
+    {
+     "text": "Water has fully frozen and no ice has melted"
+    },
+    {
+     "text": "Water has partly frozen and no ice has melted"
+    },
+    {
+     "text": "Water has partly frozen and ice has fully melted"
+    },
+    {
+     "text": "Water has fully frozen and ice has fully melted"
+    },
+    {
+     "text": "Water has fully frozen and ice has partly melted"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q36",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2015,
+   "subtopic": "Calorimetry",
+   "question": "0.1 kg of ice at −50 °C is heated at 10 W. If the specific heat capacity of ice is $\\alpha$ (SI), then water's is $2\\alpha$, latent heat of fusion $160\\alpha$ and of vaporization $1200\\alpha$. Which graph best shows temperature against time?",
+   "image": "images/heat/calorimetry-q36.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-calorimetry-q37",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2016,
+   "subtopic": "Calorimetry",
+   "question": "A closed room in a brick house is at 35 °C at night. The windows are opened briefly to let in air at 27 °C. After closing them the temperature quickly returns to almost 35 °C. Which explanation is most unlikely to be accepted?",
+   "options": [
+    {
+     "text": "Rapid movement of air molecules in the room"
+    },
+    {
+     "text": "Collision of air molecules with the walls"
+    },
+    {
+     "text": "Low specific heat capacity of air"
+    },
+    {
+     "text": "Low thermal conductivity of air"
+    },
+    {
+     "text": "High specific heat capacity of brick walls"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-calorimetry-q38",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2016,
+   "subtopic": "Calorimetry",
+   "question": "A 1 kg ice cube at 0 °C with a small metal sphere inside needs 300 kJ to melt completely to water at 0 °C (latent heat 330 kJ kg⁻¹). The mass of the sphere in grams is approximately",
+   "image": "images/heat/calorimetry-q38.png",
+   "options": [
+    {
+     "text": "30"
+    },
+    {
+     "text": "33"
+    },
+    {
+     "text": "91"
+    },
+    {
+     "text": "110"
+    },
+    {
+     "text": "333"
+    }
+   ],
+   "correctAnswer": 2
+  }
+ ]
+}

@@ -1,0 +1,2195 @@
+{
+  "questions": [
+    {
+      "id": "chem-u10-amine-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1991,
+      "subtopic": "Reaction of amines",
+      "question": "The organic compound X, when reacted with NaNO₂ and dilute HCl, gives N₂ gas. However, a phenol is not formed in this reaction. When the organic product formed in this reaction is oxidized under vigorous conditions, the organic compound Y is obtained. When Y is reacted with HOCH₂CH₂OH in the presence of H₂SO₄, terylene is not obtained. Identify Y.",
+      "image": "images/unit10/u10-amine-q01.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Official key is printed as '2/all' (ambiguous). Paper code 1991-28. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-amine-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1994,
+      "subtopic": "Reaction of amines",
+      "question": "Which one of the following is least likely to react with benzoyl chloride (C₆H₅COCl)?",
+      "image": "images/unit10/u10-amine-q02.png",
+      "options": [
+        {
+          "text": "Phenol (C₆H₅OH)"
+        },
+        {
+          "text": "Anisole (C₆H₅OCH₃)"
+        },
+        {
+          "text": "Aniline (C₆H₅NH₂)"
+        },
+        {
+          "text": "The benzene ring bearing three acetyl (COCH₃) groups"
+        },
+        {
+          "text": "Diphenylamine (C₆H₅NHC₆H₅)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1994-29. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-amine-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1994,
+      "subtopic": "Reaction of amines",
+      "question": "When the organic compound P is treated with NaNO₂ and dilute HCl, the compound Q and nitrogen gas are obtained. Q is not a phenol. Q on oxidation gives R. When R and HOCH₂CH₂CH₂OH are heated with concentrated H₂SO₄, a material similar to terylene is obtained. Which one of the following could be P?",
+      "image": "images/unit10/u10-amine-q03.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1994-53. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-amine-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1998,
+      "subtopic": "Reaction of amines",
+      "question": "With which of the following pairs of compounds can you start and proceed to distinguish chemically between p-toluidine (CH₃–C₆H₄–NH₂) and benzylamine (C₆H₅CH₂NH₂)?",
+      "image": "images/unit10/u10-amine-q04.png",
+      "options": [
+        {
+          "text": "C₆H₅COCl and anhydrous AlCl₃"
+        },
+        {
+          "text": "CH₃I and water"
+        },
+        {
+          "text": "NaOH and HNO₃"
+        },
+        {
+          "text": "NH₃ and HNO₃"
+        },
+        {
+          "text": "H₂SO₄ and NaOH"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1998-53. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-amine-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1999,
+      "subtopic": "Reaction of amines",
+      "question": "The unsaturated orange compound Q reacts with HBr and forms R. R reacts with an excess of ammonia and forms a primary amine S. When treated with NaNO₂/dilute HCl, S gives a tertiary alcohol. Which one of the following could be Q?",
+      "options": [
+        {
+          "text": "CH₃CH=CH₂"
+        },
+        {
+          "text": "(CH₃)₂C=CH₂"
+        },
+        {
+          "text": "CH₃CH=CHCH₃"
+        },
+        {
+          "text": "CH₃CH₂CH=CH₂"
+        },
+        {
+          "text": "Q could not be any of the above."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1999-29. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-amine-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2001,
+      "subtopic": "Reaction of amines",
+      "question": "Consider the following reaction: R–CO–Cl + R'NH₂ → R–CO–NHR' + HCl.\nWhich of the following statement(s) is/are true?\n(a) In this reaction, R'NH₂ acts as a nucleophile.\n(b) The reaction is an electrophilic substitution reaction on R–CO–Cl. In this reaction R–CO–Cl acts as a nucleophile.\n(c) The reaction is a nucleophilic substitution reaction on R–CO–Cl.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Option wording assumed (standard A/L wording); option set for this 3-statement question should be checked against the paper. Paper code 2001-49. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-amine-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2005,
+      "subtopic": "Reaction of amines",
+      "question": "Statement 1: Ethylamine does not give a stable diazonium salt with HNO₂.\nStatement 2: HNO₂ reacts with aromatic amines only.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2005-51. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-amine-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2006,
+      "subtopic": "Reaction of amines",
+      "question": "Solubilities of four organic compounds A, B, C and D in water and in an aqueous 5% HCl are given in the table (water: A, B, C, D all insoluble; 5% HCl: A insoluble, B soluble, C insoluble, D insoluble). Which one of the following rows of compounds (1) to (5) is consistent with the above observations?",
+      "image": "images/unit10/u10-amine-q08.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2006-13. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-amine-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2021,
+      "subtopic": "Reaction of amines",
+      "question": "Compound A reacts with NaNO₂/dilute HCl to give B. When B is treated with acidified aqueous K₂Cr₂O₇, the solution turns green. When treated with Fehling's reagent A did not give a brick red precipitate. Compound A could be,",
+      "image": "images/unit10/u10-amine-q09.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2021-16. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-aniline-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1981,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following will react with bromine water to give substitution products?\n(a) Phenol (b) Benzene (c) Styrene (d) Aniline",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1981-32. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1984,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following compound / compounds will yield both observations given below?\n1) Gives a precipitate when heated with ammoniacal AgNO₃ solution.\n2) Evolves CO₂ when heated with NaHCO₃ solution.\n(a) HCO₂H  (b)–(d) benzene derivatives shown in the figure",
+      "image": "images/unit10/u10-aniline-q02.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1984-36. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1984,
+      "subtopic": "Reactions of aniline",
+      "question": "Statement 1: Aniline undergoes an addition reaction with bromine water to give a white precipitate.\nStatement 2: Bromine adds across the double bonds in aniline.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1984-42. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-aniline-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": "1990S",
+      "subtopic": "Reactions of aniline",
+      "question": "Consider the compound shown in the figure (a substituted benzene carrying a nitro group, an N(CH₃)₂ group and a HOCH₂–CH(OH)– side chain). Which one of the statements concerning the above compound is true?",
+      "image": "images/unit10/u10-aniline-q04.png",
+      "options": [
+        {
+          "text": "It reacts with C₆H₅OH"
+        },
+        {
+          "text": "It reacts with Sr(OH)₂"
+        },
+        {
+          "text": "It reacts with BaCl₂"
+        },
+        {
+          "text": "It reacts with CH₃OH"
+        },
+        {
+          "text": "It does not react with any of the above."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1990S-18. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-aniline-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1991,
+      "subtopic": "Reactions of aniline",
+      "question": "Statement 1: Aniline undergoes bromination more easily than benzene.\nStatement 2: The –NH₂ group activates the benzene ring.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1991-42. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-aniline-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1995,
+      "subtopic": "Reactions of aniline",
+      "question": "With which of the following could you start to perform a chemical test to distinguish between C₆H₅CH₂NH₂ and C₆H₅NH₂?",
+      "options": [
+        {
+          "text": "CH₃COCl"
+        },
+        {
+          "text": "C₆H₅COCl"
+        },
+        {
+          "text": "CHCl₃"
+        },
+        {
+          "text": "KNO₃"
+        },
+        {
+          "text": "NH₄NO₃"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1995-58. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1996,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following statements concerning distinguishing between the two compounds shown (a benzene ring bearing –NH₂ and –SO₂OH; and anilinium hydrogen sulphate, C₆H₅NH₃⁺HSO₄⁻) is/are true?\na) An aqueous solution of sodium hydroxide can be used for this purpose\nb) An aqueous solution of sodium carbonate can be used for this purpose\nc) An aqueous solution of hydrochloric acid can be used for this purpose\nd) None of the above solution can be used for this purpose",
+      "image": "images/unit10/u10-aniline-q07.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "This question is printed with the number 8 in the book (the numbering skips 7); the answer key treats it as 7. Paper code 1996-34. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-aniline-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2000,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following statements concerning methylamine and aniline is/are true?\na) Methylamine has a higher Kb value than aniline because methylamine is a stronger base than aniline\nb) Aniline is a stronger base than methylamine because the lone pair of electrons on the nitrogen atom overlaps with the π-electrons of the phenyl group in aniline\nc) Aniline is a stronger base than methylamine because methylamine is a primary amine while aniline is a secondary amine\nd) Methylamine and aniline can both act as nucleophiles due to the presence of a lone pair of electrons on the N atom",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2000-35. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2001,
+      "subtopic": "Reactions of aniline",
+      "question": "Statement 1: Reaction of aniline with aqueous nitrous acid at 20 °C produces phenol, whereas reaction of ethylamine with aqueous acid at 20 °C produces ethanol.\nStatement 2: Benzenediazonium chloride is more stable than ethanediazonium chloride.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2001-51. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-aniline-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2002,
+      "subtopic": "Reactions of aniline",
+      "question": "When aniline is reacted with NaNO₂/HCl at 5–10 °C and the reaction mixture obtained is added to a solution of phenol in aqueous NaOH, the major product formed is,",
+      "image": "images/unit10/u10-aniline-q10.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2002-38. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-aniline-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2004,
+      "subtopic": "Reactions of aniline",
+      "question": "Which arrangement given below gives the correct increasing order of basicity of the following compounds A, B, C and D?\n(A) aniline (C₆H₅NH₂)  (B) CH₃NH₂  (C) CH₃CH₂OH  (D) phenol (C₆H₅OH)",
+      "options": [
+        {
+          "text": "A < B < C < D"
+        },
+        {
+          "text": "C < D < A < B"
+        },
+        {
+          "text": "D < C < A < B"
+        },
+        {
+          "text": "C < D < B < A"
+        },
+        {
+          "text": "A < B < D < C"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2004-12. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-aniline-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2004,
+      "subtopic": "Reactions of aniline",
+      "question": "The compound CH₃–C₆H₄–NH₂ (p-toluidine) is treated with nitrous acid at 0–5 °C and the resultant solution is added to a solution of phenol (C₆H₅OH) and benzoic acid (C₆H₅COOH) in aqueous NaOH at 0–5 °C. The major organic product in thereafter reaction is,",
+      "image": "images/unit10/u10-aniline-q12.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2004-36. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-aniline-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2007,
+      "subtopic": "Reactions of aniline",
+      "question": "A. p-nitroaniline (O₂N–C₆H₄–NH₂)  B. aniline (C₆H₅NH₂)  C. CH₃CH₂NH₂  D. p-toluidine (CH₃–C₆H₄–NH₂)\nWhich of the following correctly represents the increasing order of base strength of the compounds A, B, C and D given above?",
+      "options": [
+        {
+          "text": "A < B < C < D"
+        },
+        {
+          "text": "A < D < B < C"
+        },
+        {
+          "text": "A < C < B < D"
+        },
+        {
+          "text": "A < B < D < C"
+        },
+        {
+          "text": "B < C < D < A"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2007-17. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2007,
+      "subtopic": "Reactions of aniline",
+      "question": "Which one of the following cannot be used to distinguish between aniline (C₆H₅NH₂) and phenol (C₆H₅OH)?",
+      "options": [
+        {
+          "text": "Br₂ water"
+        },
+        {
+          "text": "NaOH solution"
+        },
+        {
+          "text": "HNO₂ solution"
+        },
+        {
+          "text": "Neutral FeCl₃ solution"
+        },
+        {
+          "text": "Moist blue litmus paper"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2007-18. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-aniline-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2008,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following compounds P, Q, R, S and T will form a diazonium salt when treated with dil. HCl and NaNO₂ at 5 °C?\n(P) C₆H₅CH₂NH₂  (Q) C₆H₅NH₃⁺Cl⁻  (R) C₆H₅CONH₂  (S) CH₃CH₂NH₂  (T) C₆H₅ND₂ (D = deuterium)",
+      "options": [
+        {
+          "text": "P and Q"
+        },
+        {
+          "text": "Q and R"
+        },
+        {
+          "text": "R and T"
+        },
+        {
+          "text": "Q and T"
+        },
+        {
+          "text": "S and T"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2008-32. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2009,
+      "subtopic": "Reactions of aniline",
+      "question": "Compound A reacts with aqueous Na₂CO₃ releasing a gas that turns lime water milky. A is insoluble in aqueous NaOH. A gives a red dye when treated with nitrous acid followed by phenol in aqueous NaOH. What is the structure of A?",
+      "image": "images/unit10/u10-aniline-q16.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2009-34. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-aniline-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2009,
+      "subtopic": "Reactions of aniline",
+      "question": "Statement 1: C₆H₅CH₂NH₂ and C₆H₅NH₂ are soluble in aqueous HCl but C₆H₅CONH₂ is insoluble in aqueous HCl.\nStatement 2: Base strength of C₆H₅CONH₂ is higher than that of either C₆H₅CH₂NH₂ or C₆H₅NH₂.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2009-57. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-aniline-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2010,
+      "subtopic": "Reactions of aniline",
+      "question": "Consider the compounds (a) to (d) shown in the figure. What compounds show all of the following observations?\ni) Liberates CO₂ with Na₂CO₃ solution.\nii) Liberates a gas with NaNO₂ and dil. HCl at 25 °C.\niii) Gives a green coloured solution, when the solution from ii) above is warmed with a small amount of K₂Cr₂O₇.",
+      "image": "images/unit10/u10-aniline-q18.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Option wording assumed (standard A/L wording). Paper code 2010-45. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-aniline-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2015,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following methods is most suitable to transform aniline into 1,3,5-tribromobenzene?",
+      "image": "images/unit10/u10-aniline-q19.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2015-26. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-aniline-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2017,
+      "subtopic": "Reactions of aniline",
+      "question": "Which of the following is not a resonance structure of aniline?",
+      "image": "images/unit10/u10-aniline-q20.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2017-16. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-aniline-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2018,
+      "subtopic": "Reactions of aniline",
+      "question": "Statement 1: The lone pair of electrons on nitrogen in an amine has a lower tendency to form a bond with H⁺ than the lone pair of electrons on oxygen in an alcohol.\nStatement 2: Nitrogen is less electronegative than oxygen.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2018-42. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-aniline-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2022,
+      "subtopic": "Reactions of aniline",
+      "question": "Statement 1: While diazonium salts formed from aniline are stable at low temperatures (0–5 °C), diazonium salts formed from primary aliphatic amines are unstable at these temperatures.\nStatement 2: The lone pair of electrons on the nitrogen atom of aniline is delocalized on the benzene ring.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2022-45. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-diazonium-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1981,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "The product formed when benzene diazonium chloride is treated with ethyl alcohol is,",
+      "image": "images/unit10/u10-diazonium-q01.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Official key printed as '2/all'. Paper code 1981-14. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-diazonium-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1993,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Which one of the following statements concerning a solution of diazonium chloride is incorrect?",
+      "options": [
+        {
+          "text": "It reacts with warm water giving C₆H₅OH"
+        },
+        {
+          "text": "It reacts with CuCl/concentrated HCl giving C₆H₅Cl"
+        },
+        {
+          "text": "It reacts with H₃PO₂ giving C₆H₆"
+        },
+        {
+          "text": "It reacts with aqueous H₂SO₄ giving C₆H₅SO₂OH"
+        },
+        {
+          "text": "It reacts with CuCN/KCN giving C₆H₅CN"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1993-57. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-diazonium-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1995,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Statement 1: C₆H₅N⁺(CH₃)₃Cl⁻ undergoes nitration readily.\nStatement 2: In N(CH₃)₃ there is a pair of electrons with donor properties.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1995-46. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-diazonium-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2000,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "When benzenediazonium chloride is reacted with 2-naphthol in an alkaline medium, the product obtained is,",
+      "image": "images/unit10/u10-diazonium-q04.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2000-53. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-diazonium-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2003,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "One of the following groups consists of compounds, all of which react rapidly with water at room temperature. Which is this group?",
+      "image": "images/unit10/u10-diazonium-q05.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2003-33. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-diazonium-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2003,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "The compound H₂N–C₆H₄–CH₂NH₂ was reacted with nitrous acid at 0–5 °C, and the resulting solution was added to a solution of phenol in aqueous NaOH at 0–5 °C. The product obtained has the structure,",
+      "image": "images/unit10/u10-diazonium-q06.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Official key printed as 'all'; the handwritten correction in the PDF marks HO–CH₂–C₆H₄–N=N–C₆H₄–OH (option 3). Paper code 2003-36. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-diazonium-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2007,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Which one of the following statements about the compound C₆H₅–CH(OH)–CH(CH₃)–NH₂ is not true?",
+      "image": "images/unit10/u10-diazonium-q07.png",
+      "options": [
+        {
+          "text": "It is soluble in dil. HCl."
+        },
+        {
+          "text": "It has four optical isomers."
+        },
+        {
+          "text": "It reacts with ethanoyl chloride to form an amide."
+        },
+        {
+          "text": "It reacts with hot alkaline KMnO₄ to form benzoic acid."
+        },
+        {
+          "text": "It forms a diazonium salt with HNO₂."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Official key printed as '4/5'; option 5 is chemically the untrue statement (aliphatic amine). Paper code 2007-29. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-diazonium-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2010,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "The conversion of aniline to 2,4,6-tribromo-chlorobenzene (1-chloro-2,4,6-tribromobenzene) could be done by,",
+      "image": "images/unit10/u10-diazonium-q08.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Option wording assumed (standard A/L wording). The sequences (a)–(d) are in the image. Paper code 2010-44. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-diazonium-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2011,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Statement 1: Diazonium salts of aromatic amines react with water to form phenols.\nStatement 2: Diazonium salts can act as nucleophilic reagents.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2011-43. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-diazonium-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2014,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Statement 1: Benzene diazonium chloride reacts with phenol to give an orange coloured compound.\nStatement 2: Diazonium salts act as nucleophiles.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Official key printed as '3/5'. Paper code 2014-48. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-diazonium-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2015,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Consider the two reactions of phenol shown in the figure (phenol with CH₃COCl gives A; phenol with (1) NaOH, (2) C₆H₅N₂⁺Cl⁻ (0–5 °C) gives B). The structures of A and B are respectively,",
+      "image": "images/unit10/u10-diazonium-q11.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2015-29. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-diazonium-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2021,
+      "subtopic": "Reactions of diazonium salts",
+      "question": "Statement 1: Benzenediazonium chloride reacts with phenol in the presence of aqueous NaOH to give 4-hydroxyazobenzene (C₆H₅–N=N–C₆H₄–OH).\nStatement 2: Benzenediazonium ions can react as electrophiles.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2021-48. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-acidity-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1983,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "Which arrangement of the following compounds (a)–(d) (substituted phenols/benzoic acid shown in the figure) corresponds to the decreasing order of acidic strength?",
+      "image": "images/unit10/u10-acidity-q01.png",
+      "options": [
+        {
+          "text": "c > d > b > a"
+        },
+        {
+          "text": "b > d > a > c"
+        },
+        {
+          "text": "d > b > a > c"
+        },
+        {
+          "text": "a > c > b > d"
+        },
+        {
+          "text": "c > d > a > b"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1983-11. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-acidity-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": "1990S",
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "(a) (CH₃)₃CCOOH  (b) ClCH₂COOH  (c) Cl₂CHCOOH  (d) ICH₂COOH\nThe acidic strength of the above acids decreases as follows.",
+      "options": [
+        {
+          "text": "a > b > c > d"
+        },
+        {
+          "text": "b > a > d > c"
+        },
+        {
+          "text": "c > d > b > a"
+        },
+        {
+          "text": "c > b > d > a"
+        },
+        {
+          "text": "b > c > d > a"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Compound formulae in the scan are partly illegible; please verify against the original. Paper code 1990S-10. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-acidity-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": "1990S",
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "Statement 1: 3-nitrobenzoic acid is more acidic than benzoic acid.\nStatement 2: The nitro group exhibits a meta-directing property.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1990S-44. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-acidity-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1993,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "(a) phenol  (b) F₃CCOOH  (c) 2,4-dinitrophenol  (d) ClF₂CCOOH\nThe acidic nature of the above compounds increases as follows.",
+      "options": [
+        {
+          "text": "a < c < b < d"
+        },
+        {
+          "text": "a < d < c < b"
+        },
+        {
+          "text": "c < a < b < d"
+        },
+        {
+          "text": "a < c < d < b"
+        },
+        {
+          "text": "c < a < d < b"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1993-11. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-acidity-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2005,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "Which arrangement of compounds given below gives the correct increasing order of acid strength?",
+      "options": [
+        {
+          "text": "H₂O < CH₃OH < CH₃COOH < C₆H₅OH"
+        },
+        {
+          "text": "CH₃OH < H₂O < CH₃COOH < C₆H₅OH"
+        },
+        {
+          "text": "H₂O < CH₃OH < C₆H₅OH < CH₃COOH"
+        },
+        {
+          "text": "CH₃OH < H₂O < C₆H₅OH < CH₃COOH"
+        },
+        {
+          "text": "H₂O < C₆H₅OH < CH₃OH < CH₃COOH"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2005-3. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-acidity-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2006,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "Which arrangement of compounds given below gives the correct increasing order of acid strength?",
+      "options": [
+        {
+          "text": "C₆H₅OH < CH₃COOH < CH₃CH=CH₂ < CH₃C≡CH"
+        },
+        {
+          "text": "CH₃CH=CH₂ < C₆H₅OH < CH₃COOH < CH₃C≡CH"
+        },
+        {
+          "text": "CH₃CH=CH₂ < CH₃C≡CH < CH₃COOH < C₆H₅OH"
+        },
+        {
+          "text": "CH₃C≡CH < CH₃CH=CH₂ < C₆H₅OH < CH₃COOH"
+        },
+        {
+          "text": "CH₃CH=CH₂ < CH₃C≡CH < C₆H₅OH < CH₃COOH"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-17. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-acidity-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2007,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "Which arrangement of the compounds given below gives the correct increasing order of acid strength? (compounds: phenol, p-nitrophenol, HCOOH, CH₃COOH)",
+      "image": "images/unit10/u10-acidity-q07.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2007-7. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-acidity-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2008,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "The correct increasing order of the acid strength of the compounds A, B, C and D is, (A) phenol, (B) o-nitrophenol, (C) p-nitrophenol, (D) p-methoxyphenol (structures in the figure)",
+      "image": "images/unit10/u10-acidity-q08.png",
+      "options": [
+        {
+          "text": "D < A < B < C"
+        },
+        {
+          "text": "D < B < A < C"
+        },
+        {
+          "text": "A < D < B < C"
+        },
+        {
+          "text": "D < A < C < B"
+        },
+        {
+          "text": "A < B < C < D"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Structures of A–D should be checked against the figure. Paper code 2008-16. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-acidity-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2009,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "The correct increasing order of the acid strength of the compounds A, B, C and D is, (four compounds shown in the figure: cyclohexanol, phenol and two cyclohexyl-substituted alkyne/alkene compounds)",
+      "image": "images/unit10/u10-acidity-q09.png",
+      "options": [
+        {
+          "text": "A < C < B < D"
+        },
+        {
+          "text": "D < C < A < B"
+        },
+        {
+          "text": "B < D < C < A"
+        },
+        {
+          "text": "C < A < B < D"
+        },
+        {
+          "text": "A < C < D < B"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2009-4. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-acidity-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2010,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "The increasing order of acidity of H atoms marked as a, b and c of the above two compounds is, (CH₂–C≡C–H carrying a and b; CH₃–C(=O)–H carrying c)",
+      "image": "images/unit10/u10-acidity-q10.png",
+      "options": [
+        {
+          "text": "a < b < c"
+        },
+        {
+          "text": "b < a < c"
+        },
+        {
+          "text": "a < c < b"
+        },
+        {
+          "text": "c < a < b"
+        },
+        {
+          "text": "c < b < a"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2010-19. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-acidity-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2010,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "Consider the following reaction sequence: the compound CONH₂ / CO₂H-substituted benzene is treated with (1) LiAlH₄ then (2) H⁺/H₂O to give P, which reacts with C₆H₅CHO to give Q. P and Q respectively are,",
+      "image": "images/unit10/u10-acidity-q11.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2010-38. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-acidity-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2012,
+      "subtopic": "Change of acidity in organic compounds",
+      "question": "The acidities of the above compounds (A–D, substituted benzoic acids/phenol shown in the figure) increase in the order,",
+      "image": "images/unit10/u10-acidity-q12.png",
+      "options": [
+        {
+          "text": "A < D < B < C"
+        },
+        {
+          "text": "B < C < A < D"
+        },
+        {
+          "text": "B < C < D < A"
+        },
+        {
+          "text": "C < B < A < D"
+        },
+        {
+          "text": "D < A < B < C"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2012-11. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-basicity-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1992,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "(a) CH₃NH₂  (b) (CH₃)₂NH  (c) C₆H₅NH₂  (d) C₆H₅NHCH₃\nThe basic strength of the above compounds increases in the following order.",
+      "options": [
+        {
+          "text": "d < c < a < b"
+        },
+        {
+          "text": "c < d < a < b"
+        },
+        {
+          "text": "c < d < b < a"
+        },
+        {
+          "text": "a < d < c < b"
+        },
+        {
+          "text": "The correct order is not given above."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1992-15. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-basicity-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1998,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Statement 1: Aniline is more basic than C₆H₅CONHCH₃.\nStatement 2: The –CH₃ group repels electrons.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1998-46. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-basicity-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1999,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Statement 1: (CH₃)₃CCONH₂ is strongly basic.\nStatement 2: The three CH₃– groups repel electrons.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1999-41. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-basicity-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2001,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Statement 1: CH₃CONH₂ is a stronger base than CH₃NH₂.\nStatement 2: The lone pair electrons of the N atom in CH₃CONH₂ are delocalized due to the interaction with the carbonyl group.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The scan of Statement 2 is slightly garbled; wording reconstructed. Paper code 2001-52. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-basicity-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2003,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Consider the following compounds: (A) aniline (C₆H₅NH₂), (B) NH₃, (C) CH₃CH₂NH₂. The correct order of basicity of these compounds is",
+      "options": [
+        {
+          "text": "A > B > C"
+        },
+        {
+          "text": "B > C > A"
+        },
+        {
+          "text": "C > B > A"
+        },
+        {
+          "text": "A > C > B"
+        },
+        {
+          "text": "C > A > B"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2003-37. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-basicity-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2005,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Which arrangement of compounds given below gives the correct increasing order of base strength?",
+      "options": [
+        {
+          "text": "C₆H₅NH₂ < CH₃CONH₂ < CH₃NH₂ < NH₃"
+        },
+        {
+          "text": "CH₃CONH₂ < C₆H₅NH₂ < NH₃ < CH₃NH₂"
+        },
+        {
+          "text": "NH₃ < CH₃CONH₂ < CH₃NH₂ < C₆H₅NH₂"
+        },
+        {
+          "text": "CH₃NH₂ < NH₃ < CH₃CONH₂ < C₆H₅NH₂"
+        },
+        {
+          "text": "CH₃CONH₂ < CH₃NH₂ < C₆H₅NH₂ < NH₃"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2005-5. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-basicity-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2006,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Consider the compounds (a)–(d) (aniline and substituted anilines shown in the figure). Which arrangement of the compounds a, b, c and d given below gives the correct increasing order of base strength?",
+      "image": "images/unit10/u10-basicity-q07.png",
+      "options": [
+        {
+          "text": "a < b < c < d"
+        },
+        {
+          "text": "d < c < b < a"
+        },
+        {
+          "text": "d < c < a < b"
+        },
+        {
+          "text": "c < d < a < b"
+        },
+        {
+          "text": "b < a < c < d"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2006-21. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-basicity-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2014,
+      "subtopic": "Change of basicity in organic compounds",
+      "question": "Statement 1: C₆H₅CH₂NH₂ is more basic than C₆H₅NHCOCH₃.\nStatement 2: The lone pair of electrons on the nitrogen atom of an amide is delocalized onto the carbonyl group by resonance.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2014-42. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-boiling-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 1983,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: The boiling point of o-nitrophenol is higher than that of p-nitrophenol.\nStatement 2: o-nitrophenol forms intramolecular hydrogen bonds.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1983-49. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2002,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Which of the following statements is incorrect?",
+      "options": [
+        {
+          "text": "Amides are less basic than ammonia"
+        },
+        {
+          "text": "Phenol readily reacts with formaldehyde in an alkaline medium"
+        },
+        {
+          "text": "Phenols are more acidic than alcohol"
+        },
+        {
+          "text": "Phenol readily undergoes an addition reaction with Br₂/H₂O to give a white precipitate"
+        },
+        {
+          "text": "Boiling points of carboxylic acids are higher than those of aldehydes with comparable relative molecular masses"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2002-33. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2003,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: Propanone has a higher boiling point than that of propan-2-ol.\nStatement 2: The carbon–oxygen double bond in propanone is more polarized than the carbon–oxygen single bond in propan-2-ol.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2003-50. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2004,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Which of the following arrangements gives the correct increasing order of boiling points of the compounds?",
+      "options": [
+        {
+          "text": "C₂H₅OH < C₂H₆ < C₂H₅F < H₂O"
+        },
+        {
+          "text": "C₂H₆ < C₂H₅F < H₂O < C₂H₅OH"
+        },
+        {
+          "text": "C₂H₅F < C₂H₆ < C₂H₅OH < H₂O"
+        },
+        {
+          "text": "C₂H₆ < C₂H₅F < C₂H₅OH < H₂O"
+        },
+        {
+          "text": "C₂H₆ < C₂H₅OH < C₂H₅F < H₂O"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2004-4. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2006,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Which arrangement of compounds given below gives the correct increasing order of boiling points?",
+      "options": [
+        {
+          "text": "CH₃CH₂CH₂CH₂CH₃ < CH₃CH₂COCH₃ < CH₃CH₂COOH < CH₃CH₂CH₂CH₂OH"
+        },
+        {
+          "text": "CH₃CH₂CH₂CH₂CH₃ < CH₃CH₂COOH < CH₃CH₂COCH₃ < CH₃CH₂CH₂CH₂OH"
+        },
+        {
+          "text": "CH₃CH₂COCH₃ < CH₃CH₂CH₂CH₂CH₃ < CH₃CH₂CH₂CH₂OH < CH₃CH₂COOH"
+        },
+        {
+          "text": "CH₃CH₂COCH₃ < CH₃CH₂COOH < CH₃CH₂CH₂CH₂OH < CH₃CH₂CH₂CH₂CH₃"
+        },
+        {
+          "text": "CH₃CH₂CH₂CH₂CH₃ < CH₃CH₂COCH₃ < CH₃CH₂CH₂CH₂OH < CH₃CH₂COOH"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-3. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-boiling-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2008,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "A = Benzoic acid, B = Ethanoic acid, C = Acetone, D = Ethanol. Which of the following represents the correct increasing order of boiling points of the corresponding A, B, C and D?",
+      "options": [
+        {
+          "text": "D < C < A < B"
+        },
+        {
+          "text": "D < C < B < A"
+        },
+        {
+          "text": "C < D < A < B"
+        },
+        {
+          "text": "C < D < B < A"
+        },
+        {
+          "text": "B < C < D < A"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2008-19. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2010,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: Boiling point of butane is higher than that of acetone.\nStatement 2: Only σ bonds are present in butane while σ bonds and one π bond are present in acetone.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2010-57. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2011,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "A = CH₃CH₂CH₂CH₃, B = CH₃CH₂CH₂OH, C = CH₃CH₂CHO, D = CH₃COOH. The increasing order of boiling points of the above compounds is?",
+      "options": [
+        {
+          "text": "A < B < C < D"
+        },
+        {
+          "text": "A < C < B < D"
+        },
+        {
+          "text": "A < C < D < B"
+        },
+        {
+          "text": "C < A < D < B"
+        },
+        {
+          "text": "C < B < D < A"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2011-15. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-boiling-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2011,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: The boiling point of CO₂ is higher than the boiling point of formaldehyde.\nStatement 2: Intermolecular attractive forces between CO₂ molecules are stronger than intermolecular attractive forces between formaldehyde molecules.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2011-49. Book answer key: 5."
+    },
+    {
+      "id": "chem-u10-boiling-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2013,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: 2-Butanone (MW 72) has a higher boiling point than that of pentane (MW 72).\nStatement 2: There are no hydrogen bonds between pentane molecules.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2013-42. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-boiling-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2014,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: The boiling point of 2,2-dimethylbutane is higher than the boiling point of n-hexane.\nStatement 2: In molecules, as the surface area decreases the strength of dispersion forces decreases.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2014-45. Book answer key: 4."
+    },
+    {
+      "id": "chem-u10-boiling-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2018,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Statement 1: The boiling point of CH₃CH₂CH₂OH is higher than the boiling points of CH₃CH₂CHO and CH₃COCH₃.\nStatement 2: The carbon–oxygen double bond is stronger than the carbon–oxygen single bond.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2018-45. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-boiling-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2022,
+      "subtopic": "Boiling points of organic compounds",
+      "question": "Which of the following statements is/are correct?\na) The boiling point of propanoic acid is higher than that of 1-butanol.\nb) The boiling point of pentane is higher than that of 2-methylbutane.\nc) The boiling point of butanal is higher than that of 1-butanol.\nd) The boiling point of hexane is higher than that of 1-pentanol.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2022-35. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-solubility-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2004,
+      "subtopic": "Solubility of organic compounds",
+      "question": "Which one of the following compounds has the lowest solubility in water at room temperature?",
+      "image": "images/unit10/u10-solubility-q01.png",
+      "options": [
+        {
+          "text": "Anisole (C₆H₅OCH₃)"
+        },
+        {
+          "text": "CH₃OH"
+        },
+        {
+          "text": "Benzoic acid (C₆H₅CO₂H)"
+        },
+        {
+          "text": "Phenol (C₆H₅OH)"
+        },
+        {
+          "text": "An aniline-type compound (C₆H₄–NH₂, structure in figure)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2004-8. Book answer key: 1."
+    },
+    {
+      "id": "chem-u10-solubility-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2009,
+      "subtopic": "Solubility of organic compounds",
+      "question": "The structure which is closest to the true structure of the sulphate ion is,",
+      "options": [
+        {
+          "text": "Dichloromethane"
+        },
+        {
+          "text": "Diethyl ether"
+        },
+        {
+          "text": "Ethanol"
+        },
+        {
+          "text": "Ethyl acetate"
+        },
+        {
+          "text": "Propanone"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Printed as in the book; the stem/key pairing looks odd, please verify. Paper code 2009-39. Book answer key: 3."
+    },
+    {
+      "id": "chem-u10-solubility-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2010,
+      "subtopic": "Solubility of organic compounds",
+      "question": "A = CH₃CH₂CH₂CH₂OH, B = CH₃CH₂CH₂OH, C = CH₃CH₂CH₂CHO, D = CH₃CH₂CH₂CH₂Cl. The increasing order of the solubility of the above compounds in water is,",
+      "options": [
+        {
+          "text": "C < D < A < B"
+        },
+        {
+          "text": "D < C < A < B"
+        },
+        {
+          "text": "D < C < B < A"
+        },
+        {
+          "text": "C < D < B < A"
+        },
+        {
+          "text": "A < D < C < B"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2010-7. Book answer key: 2."
+    },
+    {
+      "id": "chem-u10-solubility-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 10 – Nitrogen containing organic compounds",
+      "year": 2012,
+      "subtopic": "Solubility of organic compounds",
+      "question": "(A) CH₃CH₂CH₂CH₂OH  (B) CH₃CH₂CH₂CH₂Cl  (C) HOCH₂CH₂CH₂CH₂OH  (D) CH₃CH₂CH₂CHO\nWhich of the following arrangements shows the correct increasing order of solubility of the above compounds in water?",
+      "options": [
+        {
+          "text": "B < A < D < C"
+        },
+        {
+          "text": "B < C < D < A"
+        },
+        {
+          "text": "B < D < A < C"
+        },
+        {
+          "text": "C < A < D < B"
+        },
+        {
+          "text": "D < B < A < C"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2012-15. Book answer key: 3."
+    }
+  ]
+}

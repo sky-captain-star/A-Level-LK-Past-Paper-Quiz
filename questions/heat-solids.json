@@ -1,0 +1,429 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-solids-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Expansion of Solids",
+   "question": "Two metre rulers of linear expansivity $25\\times10^{-6}\\,^\\circ$C$^{-1}$, calibrated at 0 °C, are fixed at one end to a wall side by side. One is kept at 0 °C and the other at 100 °C. Which two scale markings coincide?",
+   "image": "images/heat/solids-q01.png",
+   "options": [
+    {
+     "text": "25.0 cm and 25.1 cm"
+    },
+    {
+     "text": "24.9 cm and 25.0 cm"
+    },
+    {
+     "text": "39.9 cm and 40.0 cm"
+    },
+    {
+     "text": "40.0 cm and 40.1 cm"
+    },
+    {
+     "text": "80.0 cm and 79.9 cm"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-solids-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1992,
+   "subtopic": "Expansion of Solids",
+   "question": "A spiral spring of length $L$, $n$ turns and coil diameter $d$ is heated from $\\theta_1$ to $\\theta_2$. If the linear expansivity is $\\alpha$, the increase in length of the spring is",
+   "options": [
+    {
+     "text": "$L[1+\\pi dn\\alpha(\\theta_2-\\theta_1)]$"
+    },
+    {
+     "text": "$L\\alpha(\\theta_2-\\theta_1)$"
+    },
+    {
+     "text": "$\\pi dn\\alpha(\\theta_2-\\theta_1)$"
+    },
+    {
+     "text": "$L[1+\\alpha(\\theta_2-\\theta_1)]$"
+    },
+    {
+     "text": "$2\\pi dn\\alpha(\\theta_2-\\theta_1)$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-solids-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Expansion of Solids",
+   "question": "The graphs show length $L$ against temperature $\\theta$ for metal strips A, B, C and D. Which bimetallic strip will bend upwards when clamped at one end and heated?",
+   "image": "images/heat/solids-q03.png",
+   "options": [
+    {
+     "text": "Strip 1"
+    },
+    {
+     "text": "Strip 2"
+    },
+    {
+     "text": "Strip 3"
+    },
+    {
+     "text": "Strip 4"
+    },
+    {
+     "text": "Strip 5"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-solids-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Expansion of Solids",
+   "question": "An aluminium plate 80 mm × 20 mm has a rectangular hole 20 mm × 5 mm. On uniform heating the plate length increases by 0.002%. The length of the hole",
+   "options": [
+    {
+     "text": "increases by $4.0\\times10^{-4}$ mm"
+    },
+    {
+     "text": "decreases by $4.0\\times10^{-4}$ mm"
+    },
+    {
+     "text": "increases by $1.2\\times10^{-4}$ mm"
+    },
+    {
+     "text": "decreases by $1.2\\times10^{-4}$ mm"
+    },
+    {
+     "text": "remains the same"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-solids-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Expansion of Solids",
+   "question": "(A) is a circular hole of diameter $d$ in an aluminium sheet, (B) an aluminium disc of diameter $d$, (C) an aluminium wire bent into a spiral of diameter $d$. For a given temperature change, the changes in $d$ satisfy",
+   "image": "images/heat/solids-q05.png",
+   "options": [
+    {
+     "text": "$\\Delta d_A=\\Delta d_B<\\Delta d_C$"
+    },
+    {
+     "text": "$\\Delta d_A=\\Delta d_B>\\Delta d_C$"
+    },
+    {
+     "text": "$\\Delta d_A<\\Delta d_B<\\Delta d_C$"
+    },
+    {
+     "text": "$\\Delta d_A=\\Delta d_B=\\Delta d_C$"
+    },
+    {
+     "text": "$\\Delta d_A<\\Delta d_B>\\Delta d_C$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-solids-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1998,
+   "subtopic": "Expansion of Solids",
+   "question": "The fractional change in volume of a solid heated from 0 °C to 10 °C is 0.0027. The linear expansivity is",
+   "options": [
+    {
+     "text": "$0.0003\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$0.00009\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$0.003\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$0.0027\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$0.0009\\,^\\circ$C$^{-1}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-solids-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Expansion of Solids",
+   "question": "The volume expansivity of a metal is equal to",
+   "options": [
+    {
+     "text": "its linear expansivity"
+    },
+    {
+     "text": "twice its linear expansivity"
+    },
+    {
+     "text": "three times its linear expansivity"
+    },
+    {
+     "text": "half of its linear expansivity"
+    },
+    {
+     "text": "one third of its linear expansivity"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-solids-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2003,
+   "subtopic": "Expansion of Solids",
+   "question": "A circular hole is made in a steel sheet of linear expansivity $1.2\\times10^{-5}\\,^\\circ$C$^{-1}$. When the temperature is raised by 100 °C, the area of the hole",
+   "options": [
+    {
+     "text": "increases by a fraction of $2.4\\times10^{-3}$"
+    },
+    {
+     "text": "decreases by a fraction of $2.4\\times10^{-3}$"
+    },
+    {
+     "text": "increases by a fraction of $1.2\\times10^{-3}$"
+    },
+    {
+     "text": "decreases by a fraction of $1.2\\times10^{-3}$"
+    },
+    {
+     "text": "remains unchanged"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-solids-q09",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2004,
+   "subtopic": "Expansion of Solids",
+   "question": "A coil of wire of linear expansivity $2\\times10^{-5}$ K$^{-1}$ has $n$ turns. When heated by 1 °C with radius $R$ kept constant, the number of turns becomes $n+1$. The value of $n$ is",
+   "image": "images/heat/solids-q09.png",
+   "options": [
+    {
+     "text": "$2.5\\times10^{9}$"
+    },
+    {
+     "text": "$10^{5}$"
+    },
+    {
+     "text": "$5\\times10^{4}$"
+    },
+    {
+     "text": "$2.5\\times10^{4}$"
+    },
+    {
+     "text": "$\\sqrt{5}\\times10^{4}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-solids-q10",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Expansion of Solids",
+   "question": "About the linear expansivity of a material:<br>(A) Its SI unit is K$^{-1}$.<br>(B) Its value changes when temperature is measured in Celsius instead of kelvin.<br>(C) Its value changes when temperature is measured in Fahrenheit instead of kelvin.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-solids-q11",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Expansion of Solids",
+   "question": "Three hollow cylinders A, B and C of lead, brass and steel barely fit one another at room temperature. On heating, C falls off while A becomes tightly wedged in B. If $\\alpha_{lead}>\\alpha_{brass}>\\alpha_{steel}$, then A, B and C are likely made of",
+   "image": "images/heat/solids-q11.png",
+   "options": [
+    {
+     "text": "brass, lead, steel"
+    },
+    {
+     "text": "steel, lead, brass"
+    },
+    {
+     "text": "brass, steel, lead"
+    },
+    {
+     "text": "steel, brass, lead"
+    },
+    {
+     "text": "lead, brass, steel"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-solids-q12",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2009,
+   "subtopic": "Expansion of Solids",
+   "question": "The free end of an aluminium rod of length 2.0 cm must move at a constant 100 nm s$^{-1}$. The rate of temperature increase required is (linear expansivity $=2.0\\times10^{-5}\\,^\\circ$C$^{-1}$)",
+   "image": "images/heat/solids-q12.png",
+   "options": [
+    {
+     "text": "0.25 °C s$^{-1}$"
+    },
+    {
+     "text": "0.30 °C s$^{-1}$"
+    },
+    {
+     "text": "0.55 °C s$^{-1}$"
+    },
+    {
+     "text": "0.65 °C s$^{-1}$"
+    },
+    {
+     "text": "0.75 °C s$^{-1}$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-solids-q13",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "Unknown",
+   "subtopic": "Expansion of Solids",
+   "question": "A wheel made of three bimetal (P, Q) strips on radial metal parts oscillates about its central axis, and is designed so that its period is unaffected by surrounding temperature.<br>(A) Its moment of inertia should not change with temperature.<br>(B) Its shape should not change with temperature.<br>(C) The linear expansivity of P should be greater than that of Q.<br>Which are true?",
+   "image": "images/heat/solids-q13.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-solids-q14",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2013,
+   "subtopic": "Expansion of Solids",
+   "question": "A simple pendulum has a small metal bob on a fine wire of the same metal. Its period at $\\theta_1$ is $T_1$. At a higher temperature $\\theta_2$ the period is (linear expansivity $\\alpha$)",
+   "options": [
+    {
+     "text": "$T_1\\sqrt{1+\\alpha(\\theta_2-\\theta_1)}$"
+    },
+    {
+     "text": "$T_1\\sqrt{\\frac{1}{1+\\alpha(\\theta_2-\\theta_1)}}$"
+    },
+    {
+     "text": "$\\frac{T_1}{1+\\alpha(\\theta_2-\\theta_1)}$"
+    },
+    {
+     "text": "$[1+\\alpha(\\theta_2-\\theta_1)]\\frac{1}{T_1}$"
+    },
+    {
+     "text": "$T_1\\sqrt{\\alpha(\\theta_2-\\theta_1)}$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-solids-q15",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2014,
+   "subtopic": "Expansion of Solids",
+   "question": "The graphs of expansion $\\Delta l$ against temperature rise $\\Delta\\theta$ for two rods A and B coincide. This could happen only if",
+   "image": "images/heat/solids-q15.png",
+   "options": [
+    {
+     "text": "the two rods are made of the same material"
+    },
+    {
+     "text": "A and B have the same length"
+    },
+    {
+     "text": "A and B have the same linear expansivity"
+    },
+    {
+     "text": "the product linear expansivity × original length is the same for both"
+    },
+    {
+     "text": "the two rods are heated together"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-solids-q16",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2016,
+   "subtopic": "Expansion of Solids",
+   "question": "$l_{Al}$ and $l_{Cu}$ are the fractional increases in length of aluminium and copper rods heated by $\\theta$ °C from room temperature. Which graph best represents them? ($\\alpha_{Al}=2.3\\times10^{-5}$, $\\alpha_{Cu}=1.7\\times10^{-5}\\,^\\circ$C$^{-1}$)",
+   "image": "images/heat/solids-q16.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  }
+ ]
+}

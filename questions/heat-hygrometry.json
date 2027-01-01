@@ -1,0 +1,771 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-hygrometry-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Hygrometry",
+   "question": "Which graph best represents relative humidity (curve A) and absolute humidity (curve B) against time inside a closed empty refrigerator in a Sri Lankan home switched on for the first time?",
+   "image": "images/heat/hygrometry-q01.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-hygrometry-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1992,
+   "subtopic": "Hygrometry",
+   "question": "The graph shows relative humidity of a closed room against time due to temperature change. Which of graphs (A)–(D) represent the temperature variation?",
+   "image": "images/heat/hygrometry-q02.png",
+   "options": [
+    {
+     "text": "A only"
+    },
+    {
+     "text": "B only"
+    },
+    {
+     "text": "C only"
+    },
+    {
+     "text": "D only"
+    },
+    {
+     "text": "A and B only"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-hygrometry-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Hygrometry",
+   "question": "A region with maximum relative humidity and minimum absolute humidity is most likely found",
+   "options": [
+    {
+     "text": "just above boiling water"
+    },
+    {
+     "text": "just above a block of ice in still air at 30 °C"
+    },
+    {
+     "text": "inside a closed room at dew point"
+    },
+    {
+     "text": "inside a closed freezer at −10 °C"
+    },
+    {
+     "text": "inside a crowded, poorly ventilated room"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-hygrometry-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Hygrometry",
+   "question": "The graph shows the difference h between dry and wet bulb readings against time at constant temperature. Which curve best shows relative humidity?",
+   "image": "images/heat/hygrometry-q04.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Hygrometry",
+   "question": "The volume of a mixture of air and unsaturated vapour is decreased at constant temperature. Which best represents PV against V (P = total pressure)?",
+   "image": "images/heat/hygrometry-q05.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-hygrometry-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1995,
+   "subtopic": "Hygrometry",
+   "question": "At $t=0$ the bulb of a sensitive thermometer is wrapped in damp cloth at room temperature $\\theta_0$ and left in still, unsaturated air. Which curve best shows the reading?",
+   "image": "images/heat/hygrometry-q06.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Hygrometry",
+   "question": "A large vessel of water is placed in a closed room of 50% relative humidity at constant temperature. As time goes on<br>(A) absolute humidity increases continuously<br>(B) relative humidity stays constant<br>(C) the dew point becomes equal to room temperature<br>Which are true?",
+   "options": [
+    {
+     "text": "Only B"
+    },
+    {
+     "text": "Only C"
+    },
+    {
+     "text": "Only A and B"
+    },
+    {
+     "text": "Only B and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-hygrometry-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Hygrometry",
+   "question": "Equal masses of dry air and air with a little unsaturated water vapour are used to verify Charles' law. Which $P$–$\\theta$ curves are expected? (X: with vapour, Y: without)",
+   "image": "images/heat/hygrometry-q08.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-hygrometry-q09",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Hygrometry",
+   "question": "The dew point of city X is twice that of city Y.<br>(A) The temperature of Y should be twice that of X.<br>(B) The relative humidity of X should be twice that of Y.<br>(C) The absolute humidity of X at its dew point should be greater than that of Y at its dew point.<br>Which are true?",
+   "options": [
+    {
+     "text": "Only A"
+    },
+    {
+     "text": "Only C"
+    },
+    {
+     "text": "Only B and C"
+    },
+    {
+     "text": "Only A and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-hygrometry-q10",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1998,
+   "subtopic": "Hygrometry",
+   "question": "A vessel of volume V contains an ideal gas and a saturated vapour. It is slowly compressed to $\\frac V2$ at constant temperature. Then",
+   "options": [
+    {
+     "text": "the vapour pressure is reduced and the gas pressure is doubled"
+    },
+    {
+     "text": "the vapour pressure is reduced and the gas pressure is doubled"
+    },
+    {
+     "text": "the vapour pressure is doubled and the gas pressure remains constant"
+    },
+    {
+     "text": "the vapour pressure remains constant and the gas pressure is doubled"
+    },
+    {
+     "text": "both pressures remain constant"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-hygrometry-q11",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1998,
+   "subtopic": "Hygrometry",
+   "question": "A closed room at constant temperature has 50% relative humidity. With a few people inside it rises to 70%. The water vapour content has increased by",
+   "options": [
+    {
+     "text": "10%"
+    },
+    {
+     "text": "20%"
+    },
+    {
+     "text": "30%"
+    },
+    {
+     "text": "40%"
+    },
+    {
+     "text": "50%"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-hygrometry-q12",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1999,
+   "subtopic": "Hygrometry",
+   "question": "The saturated vapour pressure of water at 30 °C is $1.6\\times10^3$ Pa. The partial pressure of water vapour on a day at 30 °C is $1.2\\times10^3$ Pa. The relative humidity is",
+   "options": [
+    {
+     "text": "50%"
+    },
+    {
+     "text": "60%"
+    },
+    {
+     "text": "75%"
+    },
+    {
+     "text": "80%"
+    },
+    {
+     "text": "85%"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q13",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2000,
+   "subtopic": "Hygrometry",
+   "question": "Dew cannot appear if",
+   "options": [
+    {
+     "text": "temperature is high and relative humidity is 100%"
+    },
+    {
+     "text": "temperature is low and absolute humidity equals its value at dew point"
+    },
+    {
+     "text": "temperature is high and absolute humidity equals its value at dew point"
+    },
+    {
+     "text": "temperature is below dew point and relative humidity is 100%"
+    },
+    {
+     "text": "temperature is low and absolute humidity is less than the maximum possible at that temperature"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-hygrometry-q14",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2000,
+   "subtopic": "Hygrometry",
+   "question": "A closed vessel with a liquid and its vapour is slowly expanded at constant temperature, with some liquid always remaining. During the expansion",
+   "options": [
+    {
+     "text": "vapour pressure increases linearly with volume"
+    },
+    {
+     "text": "vapour pressure decreases linearly with volume"
+    },
+    {
+     "text": "vapour pressure remains constant"
+    },
+    {
+     "text": "vapour molecules per unit volume increases"
+    },
+    {
+     "text": "kinetic energy of vapour molecules decreases"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q15",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Hygrometry",
+   "question": "Relative humidity in a closed chamber can be increased by<br>(A) adding water vapour<br>(B) decreasing the temperature<br>(C) decreasing the volume",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-hygrometry-q16",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Hygrometry",
+   "question": "The curve shows absolute humidity H of an isolated volume of air against temperature $\\theta$. The relative humidity at",
+   "image": "images/heat/hygrometry-q16.png",
+   "options": [
+    {
+     "text": "point A can be 100%"
+    },
+    {
+     "text": "point B can be 100%"
+    },
+    {
+     "text": "points A and C can be the same"
+    },
+    {
+     "text": "point C can be less than 100%"
+    },
+    {
+     "text": "point D can never be less than 100%"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-hygrometry-q17",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2003,
+   "subtopic": "Hygrometry",
+   "question": "About the space just above a small ice block in still air at 30 °C and 80% RH:<br>(A) Absolute humidity is higher than away from the block.<br>(B) Relative humidity is higher than away from the block.<br>(C) The air is drier than away from the block.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q18",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2004,
+   "subtopic": "Hygrometry",
+   "question": "The figure shows mean temperature $\\theta$ and dew point $T$ on 10 consecutive mornings.<br>(A) Relative humidity is maximum on day 9.<br>(B) Day 6 has more water vapour than day 8.<br>(C) Mist is possible on none of the days.",
+   "image": "images/heat/hygrometry-q18.png",
+   "options": [
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-hygrometry-q19",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2005,
+   "subtopic": "Hygrometry",
+   "question": "Water vapour concentration in a closed room is 24.0 g m$^{-3}$ at 60% RH. If the air is saturated at the same temperature, the concentration is",
+   "options": [
+    {
+     "text": "14.4 g m$^{-3}$"
+    },
+    {
+     "text": "24.0 g m$^{-3}$"
+    },
+    {
+     "text": "40.0 g m$^{-3}$"
+    },
+    {
+     "text": "60.0 g m$^{-3}$"
+    },
+    {
+     "text": "100.0 g m$^{-3}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q20",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2006,
+   "subtopic": "Hygrometry",
+   "question": "Air at 30 °C and 80% RH flows slowly through chambers Y (0 °C) and Z (40 °C). Saturated vapour densities at 0, 30, 40 °C are $4.8$, $30$ and $48\\times10^{-3}$ kg m$^{-3}$. Which table gives RH and absolute humidity in X, Y and Z?",
+   "image": "images/heat/hygrometry-q20.png",
+   "options": [
+    {
+     "text": "Table 1"
+    },
+    {
+     "text": "Table 2"
+    },
+    {
+     "text": "Table 3"
+    },
+    {
+     "text": "Table 4"
+    },
+    {
+     "text": "Table 5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-hygrometry-q21",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Hygrometry",
+   "question": "Volume $V_1$ of air at 100% RH is mixed with volume $V_2$ of dry air at the same temperature and pressure, final volume $V_1+V_2$. The relative humidity is",
+   "options": [
+    {
+     "text": "$\\frac{V_1}{V_2}\\times100\\%$"
+    },
+    {
+     "text": "$\\frac{V_1-V_2}{V_1+V_2}\\times100\\%$"
+    },
+    {
+     "text": "$\\frac{V_1}{V_1+V_2}\\times100\\%$"
+    },
+    {
+     "text": "$\\frac{V_2}{V_1}\\times100\\%$"
+    },
+    {
+     "text": "$\\frac{V_2}{V_1+V_2}\\times100\\%$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q22",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2008,
+   "subtopic": "Hygrometry",
+   "question": "The temperature of air in a closed room varies as curve A and relative humidity as curve B. The absolute humidity against time is represented by",
+   "image": "images/heat/hygrometry-q22.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-hygrometry-q23",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2009,
+   "subtopic": "Hygrometry",
+   "question": "A film of water forms on a person's spectacles on moving from room P to room Q.<br>(A) Temperature of P > Q<br>(B) Temperature of Q > P<br>(C) RH of P > Q<br>(D) RH of Q > P<br>Which condition(s) must definitely be satisfied?",
+   "options": [
+    {
+     "text": "(A) only"
+    },
+    {
+     "text": "(B) only"
+    },
+    {
+     "text": "(B) and (C) only"
+    },
+    {
+     "text": "(A) and (C) only"
+    },
+    {
+     "text": "(B) and (D) only"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-hygrometry-q24",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Hygrometry",
+   "question": "Boxes of 0.1 m$^3$ and 0.3 m$^3$ of air at 30 °C are sealed and refrigerated; the larger has silica gel. The small box reaches 100% RH at 15 °C and the large one at 5 °C. Saturated absolute humidities at 5 °C and 15 °C are 6.8 and 12.7 g m$^{-3}$. The water absorbed by the gel is",
+   "options": [
+    {
+     "text": "1.77 g"
+    },
+    {
+     "text": "2.04 g"
+    },
+    {
+     "text": "3.81 g"
+    },
+    {
+     "text": "6.80 g"
+    },
+    {
+     "text": "12.70 g"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-hygrometry-q25",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2012 N",
+   "subtopic": "Hygrometry",
+   "question": "Water condenses on a cooled soft drink bottle. The total water condensed before the bottle reaches atmospheric temperature will not depend on",
+   "options": [
+    {
+     "text": "initial temperature of the bottle"
+    },
+    {
+     "text": "thermal capacity of the bottle"
+    },
+    {
+     "text": "rate of temperature increase of the bottle"
+    },
+    {
+     "text": "dew point of the atmosphere"
+    },
+    {
+     "text": "thermal conductivity of glass"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-hygrometry-q26",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2013,
+   "subtopic": "Hygrometry",
+   "question": "A closed room of volume $V$ at $\\theta_0$ has relative humidity X%. An air conditioner reduces these to $\\theta_1$ and Y%. With saturated absolute humidities $A_0$ and $A_1$ at $\\theta_0$ and $\\theta_1$, the mass of vapour removed is",
+   "options": [
+    {
+     "text": "$\\frac{XA_0V-YA_1V}{100}$"
+    },
+    {
+     "text": "$\\left(\\frac{XA_0}{Y}-\\frac{YA_0}{Y}\\right)100$"
+    },
+    {
+     "text": "$\\left(\\frac{X}{A_0Y}-\\frac{Y}{A_1V}\\right)\\frac1{100}$"
+    },
+    {
+     "text": "$\\left(\\frac{XV}{A_0}-\\frac{YV}{A_1}\\right)100$"
+    },
+    {
+     "text": "$\\left(\\frac{A_0V}{X}-\\frac{A_1V}{Y}\\right)100$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-hygrometry-q27",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2014,
+   "subtopic": "Hygrometry",
+   "question": "Isolated air at 30 °C with dew point 25 °C is heated to 80 °C then cooled to 15 °C at uniform rates and constant pressure. Relative humidity R and absolute humidity A against time are best shown by",
+   "image": "images/heat/hygrometry-q27.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-hygrometry-q28",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2015,
+   "subtopic": "Hygrometry",
+   "question": "An outdoor brick structure has a lime-plastered shrine sealed with glass. Vapour often condenses inside the glass, mostly in evenings. Which deduction is most unlikely?",
+   "image": "images/heat/hygrometry-q28.png",
+   "options": [
+    {
+     "text": "Water vapour can enter from the bulk of the brick structure"
+    },
+    {
+     "text": "Relative humidity near the inner glass surface varies during the day"
+    },
+    {
+     "text": "Atmospheric temperature has no effect on condensation"
+    },
+    {
+     "text": "The bricks may have absorbed water during rainy seasons"
+    },
+    {
+     "text": "Condensation can be reduced by waterproofing the walls and sealing in a dry season"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-hygrometry-q29",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2016,
+   "subtopic": "Hygrometry",
+   "question": "Closed rooms A, B, C of volumes $V_A, V_B, V_C$ have absolute humidities $S_A, S_B, S_C$. The dew point in A is $T_0$. When the doors are opened and the air mixes, the common dew point remains $T_0$ if",
+   "image": "images/heat/hygrometry-q29.png",
+   "options": [
+    {
+     "text": "$S_A=\\frac{V_BS_B+V_CS_C}{V_B+V_C}$"
+    },
+    {
+     "text": "$S_A=\\frac{S_B+S_C}{2}$"
+    },
+    {
+     "text": "$V_AS_A=V_BS_B+V_CS_C$"
+    },
+    {
+     "text": "$\\frac{S_A}{V_A}=\\frac{S_B}{V_B}+\\frac{S_C}{V_C}$"
+    },
+    {
+     "text": "$S_A=\\sqrt{S_BS_C}$"
+    }
+   ],
+   "correctAnswer": 0
+  }
+ ]
+}

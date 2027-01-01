@@ -1,0 +1,217 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-liquids-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1991,
+   "subtopic": "Expansion of Liquids",
+   "question": "Which graph best represents the variation of the density of water with temperature?",
+   "image": "images/heat/liquids-q01.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-liquids-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1993,
+   "subtopic": "Expansion of Liquids",
+   "question": "Five identical beakers with different amounts of lead shot are filled with water to the same level. In which will the water level rise most when heated to about 85 °C?",
+   "image": "images/heat/liquids-q02.png",
+   "options": [
+    {
+     "text": "A"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "D"
+    },
+    {
+     "text": "E"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-liquids-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Expansion of Liquids",
+   "question": "A uniform cylindrical vessel holds liquid of volume expansivity $\\gamma$ to height $h_0$. The linear expansivity of the vessel is $\\alpha$. If the temperature rises by $\\theta$, the new height is",
+   "options": [
+    {
+     "text": "$h=h_0(1+\\alpha\\theta)$"
+    },
+    {
+     "text": "$h=h_0[1+(\\gamma-3\\alpha)\\theta]$"
+    },
+    {
+     "text": "$h=\\frac{h_0(1+\\gamma\\theta)}{1+2\\alpha\\theta}$"
+    },
+    {
+     "text": "$h=h_0(1+\\gamma\\theta)$"
+    },
+    {
+     "text": "$h=h_0(1+2\\alpha\\theta)(1+\\gamma\\theta)$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-liquids-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Expansion of Liquids",
+   "question": "A mercury-in-glass thermometer has a bulb of volume 0.5 cm$^3$ and a stem of cross-section $4\\times10^{-4}$ cm$^2$. The 0 °C and 100 °C marks are 20 cm apart. The apparent volume expansivity of mercury in glass is approximately",
+   "options": [
+    {
+     "text": "$8\\times10^{-5}\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$1.6\\times10^{-5}\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$8\\times10^{-4}\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$1.6\\times10^{-4}\\,^\\circ$C$^{-1}$"
+    },
+    {
+     "text": "$3.5\\times10^{-5}\\,^\\circ$C$^{-1}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-liquids-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Expansion of Liquids",
+   "question": "While ice forms on a pond in cold weather, the possible temperatures at points A, B and C are",
+   "image": "images/heat/liquids-q05.png",
+   "options": [
+    {
+     "text": "$-5,\\ 0,\\ 0\\,^\\circ$C"
+    },
+    {
+     "text": "$-5,\\ 0,\\ 4\\,^\\circ$C"
+    },
+    {
+     "text": "$-5,\\ 0,\\ 4\\,^\\circ$C"
+    },
+    {
+     "text": "$-5,\\ 4,\\ 4\\,^\\circ$C"
+    },
+    {
+     "text": "$-5,\\ 4,\\ 0\\,^\\circ$C"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "physics-heat-liquids-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2005,
+   "subtopic": "Expansion of Liquids",
+   "question": "A glass vessel of volume $V$ is completely filled with a liquid of volume expansivity $\\gamma_1$. That of glass is $\\gamma_g$ ($\\gamma_1>\\gamma_g$). If the temperature rises by $\\theta$, the volume of liquid expelled is",
+   "options": [
+    {
+     "text": "$V(\\gamma_1-\\gamma_g)\\theta$"
+    },
+    {
+     "text": "$V(\\gamma_1+\\gamma_g)\\theta$"
+    },
+    {
+     "text": "$V\\gamma_1\\theta$"
+    },
+    {
+     "text": "$V\\gamma_g\\theta$"
+    },
+    {
+     "text": "zero"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-liquids-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2006,
+   "subtopic": "Expansion of Liquids",
+   "question": "A liquid of volume expansivity $\\gamma$ forms a thread of length $l_0$ in a tube of linear expansivity $\\alpha$. If the temperature rises by $\\theta$, the thread length becomes",
+   "image": "images/heat/liquids-q07.png",
+   "options": [
+    {
+     "text": "$l_0$"
+    },
+    {
+     "text": "$l_0\\frac{1+\\gamma\\theta}{1+\\alpha\\theta}$"
+    },
+    {
+     "text": "$l_0(1+\\gamma\\theta)(1+2\\alpha\\theta)$"
+    },
+    {
+     "text": "$l_0\\frac{1+\\gamma\\theta}{1+2\\alpha\\theta}$"
+    },
+    {
+     "text": "$l_0\\frac{1+\\gamma\\theta}{1+3\\alpha\\theta}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-liquids-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2009,
+   "subtopic": "Expansion of Liquids",
+   "question": "A glass container with a narrow neck is filled with liquid to height $h$. Neglecting expansion of the container, the rate of change $R$ of $h$ with temperature $\\theta$ is best represented by",
+   "image": "images/heat/liquids-q08.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1
+  }
+ ]
+}

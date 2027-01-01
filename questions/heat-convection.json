@@ -1,0 +1,163 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-convection-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1994,
+   "subtopic": "Convection",
+   "question": "Identical 100 g copper calorimeters hold 60 g of water and 140 g of another liquid ($c_{Cu}=400$, $c_{water}=4200$ J kg$^{-1}$ K$^{-1}$). Both take 40 minutes to cool from 67 °C to 27 °C. The specific heat capacity of the liquid (J kg$^{-1}$ K$^{-1}$) is",
+   "options": [
+    {
+     "text": "600"
+    },
+    {
+     "text": "1200"
+    },
+    {
+     "text": "1800"
+    },
+    {
+     "text": "2400"
+    },
+    {
+     "text": "3000"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-convection-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1996,
+   "subtopic": "Convection",
+   "question": "The graph shows the cooling of a liquid in a room at 30 °C (t in minutes).<br>(A) The rate of heat loss in the first 3 minutes is twice that in the second 3 minutes.<br>(B) The total heat loss in the first 3 minutes is twice that in the second.<br>(C) The liquid may reach room temperature after 9 minutes.<br>Which are true?",
+   "image": "images/heat/convection-q02.png",
+   "options": [
+    {
+     "text": "Only A"
+    },
+    {
+     "text": "Only C"
+    },
+    {
+     "text": "Only A and B"
+    },
+    {
+     "text": "Only B and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-convection-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1999,
+   "subtopic": "Convection",
+   "question": "A liquid takes 5.0 minutes to cool from 65 °C to 55 °C in a room at 30 °C. The time to cool from 55 °C to 45 °C is",
+   "options": [
+    {
+     "text": "5.0 min"
+    },
+    {
+     "text": "6.5 min"
+    },
+    {
+     "text": "7.5 min"
+    },
+    {
+     "text": "8.0 min"
+    },
+    {
+     "text": "10.0 min"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-convection-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Convection",
+   "question": "With a 90 W heater, water in a calorimeter reaches a steady 35 °C; with a 180 W heater, 45 °C. The room temperature is",
+   "options": [
+    {
+     "text": "10 °C"
+    },
+    {
+     "text": "15 °C"
+    },
+    {
+     "text": "20 °C"
+    },
+    {
+     "text": "25 °C"
+    },
+    {
+     "text": "30 °C"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The first heater rating is unreadable in the paper; 90 W is assumed to match the key."
+  },
+  {
+   "id": "physics-heat-convection-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2002,
+   "subtopic": "Convection",
+   "question": "Two bodies with thermal capacities in ratio 1:4 are cooling. If their rates of fall of temperature are equal at some instant, their rates of heat loss are in the ratio",
+   "options": [
+    {
+     "text": "1:1"
+    },
+    {
+     "text": "1:2"
+    },
+    {
+     "text": "1:4"
+    },
+    {
+     "text": "2:1"
+    },
+    {
+     "text": "4:1"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-convection-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Convection",
+   "question": "Masses $m_1,m_2,m_3$ of hot water at $\\theta_1,\\theta_2,\\theta_3$ are added to three identical containers of water, giving the same final $\\theta_0$. Cooling curves are shown. If the rate of heat loss is the same for each, then",
+   "image": "images/heat/convection-q06.png",
+   "options": [
+    {
+     "text": "$m_1<m_2<m_3$ and $\\theta_1<\\theta_2<\\theta_3$"
+    },
+    {
+     "text": "$m_1<m_2<m_3$ and $\\theta_1>\\theta_2>\\theta_3$"
+    },
+    {
+     "text": "$m_1>m_2>m_3$ and $\\theta_1<\\theta_2<\\theta_3$"
+    },
+    {
+     "text": "$m_1>m_2>m_3$ and $\\theta_1>\\theta_2>\\theta_3$"
+    },
+    {
+     "text": "$m_1=m_2=m_3$ and $\\theta_1=\\theta_2=\\theta_3$"
+    }
+   ],
+   "correctAnswer": 2
+  }
+ ]
+}

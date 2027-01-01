@@ -1,0 +1,512 @@
+{
+ "questions": [
+  {
+   "id": "physics-heat-thermodynamics-q01",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1997,
+   "subtopic": "Thermodynamics",
+   "question": "For an ideal gas:<br>(A) for a constant volume process $\\Delta Q=\\Delta U$<br>(B) for an isothermal process $\\Delta U$ is always zero<br>(C) for an adiabatic compression $\\Delta U>0$<br>Which are true?",
+   "options": [
+    {
+     "text": "Only A"
+    },
+    {
+     "text": "Only A and B"
+    },
+    {
+     "text": "Only B and C"
+    },
+    {
+     "text": "Only A and C"
+    },
+    {
+     "text": "All A, B and C"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-thermodynamics-q02",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1998,
+   "subtopic": "Thermodynamics",
+   "question": "500 J of heat is supplied to a system while 100 J of work is done on it. The internal energy will",
+   "options": [
+    {
+     "text": "increase by 600 J"
+    },
+    {
+     "text": "decrease by 600 J"
+    },
+    {
+     "text": "increase by 400 J"
+    },
+    {
+     "text": "decrease by 400 J"
+    },
+    {
+     "text": "remain unchanged"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q03",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 1999,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas goes from state $i$ to $f$ by $i\\to f$, $i\\to a\\to f$ or $i\\to b\\to f$.<br>(A) Maximum work is done by the system in $iaf$.<br>(B) The change in internal energy is the same for all three.<br>(C) Maximum heat absorption occurs in $ibf$.<br>Which are true?",
+   "image": "images/heat/thermodynamics-q03.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-thermodynamics-q04",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2000,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas is taken from a to b along three paths, with $U_b>U_a$.<br>(A) The work done by the gas is the same for all three.<br>(B) Heat is absorbed along path 1 but released along path 3.<br>(C) The temperature at b is higher than at a.<br>Which are true?",
+   "image": "images/heat/thermodynamics-q04.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermodynamics-q05",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2001,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas goes through the cycle shown, with $U_b>U_a$.<br>(A) The net work done by the gas is positive.<br>(B) Heat is absorbed along a→b and released along b→a.<br>(C) The temperature at the start equals that at the end.<br>Which are true?",
+   "image": "images/heat/thermodynamics-q05.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-thermodynamics-q06",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2003,
+   "subtopic": "Thermodynamics",
+   "question": "In an adiabatic process, always",
+   "options": [
+    {
+     "text": "no heat enters or leaves the system"
+    },
+    {
+     "text": "no work is done on or by the system"
+    },
+    {
+     "text": "the temperature of the system remains constant"
+    },
+    {
+     "text": "the pressure remains constant"
+    },
+    {
+     "text": "the volume remains constant"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q07",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2004,
+   "subtopic": "Thermodynamics",
+   "question": "The work done during the cyclic process shown is",
+   "image": "images/heat/thermodynamics-q07.png",
+   "options": [
+    {
+     "text": "$PV$"
+    },
+    {
+     "text": "$2PV$"
+    },
+    {
+     "text": "$3PV$"
+    },
+    {
+     "text": "$4PV$"
+    },
+    {
+     "text": "$5PV$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermodynamics-q08",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2005,
+   "subtopic": "Thermodynamics",
+   "question": "A perfect gas undergoes the cycle ABCA shown. In this process",
+   "image": "images/heat/thermodynamics-q08.png",
+   "options": [
+    {
+     "text": "3 J of heat is absorbed"
+    },
+    {
+     "text": "3 J of heat is removed"
+    },
+    {
+     "text": "6 J of heat is absorbed"
+    },
+    {
+     "text": "6 J of heat is removed"
+    },
+    {
+     "text": "no heat is absorbed or removed"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q09",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2006,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas undergoes the cycle ABCA, where BC is isothermal. The work done by the gas in one cycle is nearly",
+   "image": "images/heat/thermodynamics-q09.png",
+   "options": [
+    {
+     "text": "600 kJ"
+    },
+    {
+     "text": "300 kJ"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "−300 kJ"
+    },
+    {
+     "text": "−600 kJ"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "physics-heat-thermodynamics-q10",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2007,
+   "subtopic": "Thermodynamics",
+   "question": "In the cycle shown, 1–2 is isothermal with 60 J of heat entering. 2–3 is at constant volume with 40 J leaving. The change in internal energy in 3–1 is",
+   "image": "images/heat/thermodynamics-q10.png",
+   "options": [
+    {
+     "text": "−40 J"
+    },
+    {
+     "text": "−20 J"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "+20 J"
+    },
+    {
+     "text": "+40 J"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-thermodynamics-q11",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2008,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas undergoes the cycle shown.<br>(A) Over a cycle net work is done by the gas.<br>(B) Over a cycle net heat goes out of the gas.<br>(C) The temperature is unchanged throughout.<br>Which are true?",
+   "image": "images/heat/thermodynamics-q11.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q12",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2009,
+   "subtopic": "Thermodynamics",
+   "question": "For the closed cycle shown, the change in internal energy along ca is −160 J. Heat given to the gas is 200 J along ab and 40 J along bc. The work done by the gas along ab is",
+   "image": "images/heat/thermodynamics-q12.png",
+   "options": [
+    {
+     "text": "80 J"
+    },
+    {
+     "text": "100 J"
+    },
+    {
+     "text": "280 J"
+    },
+    {
+     "text": "320 J"
+    },
+    {
+     "text": "400 J"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q13",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2010,
+   "subtopic": "Thermodynamics",
+   "question": "Air is rapidly pumped into a tyre by a bicycle pump. Which is true for the air in the pump? $(\\Delta Q, \\Delta W, \\Delta U)$",
+   "options": [
+    {
+     "text": "0, negative, positive"
+    },
+    {
+     "text": "positive, positive, positive"
+    },
+    {
+     "text": "0, positive, negative"
+    },
+    {
+     "text": "0, positive, positive"
+    },
+    {
+     "text": "negative, negative, positive"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q14",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2011 NS",
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas is expanded by moving a piston from P to Q (A) very slowly and (B) very rapidly. Which row of the table is correct?",
+   "image": "images/heat/thermodynamics-q14.png",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q15",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": "2012 N",
+   "subtopic": "Thermodynamics",
+   "question": "Air is quickly leaking out of a balloon. Which is true? $(\\Delta Q, \\Delta W, \\Delta U)$",
+   "options": [
+    {
+     "text": "+, +, +"
+    },
+    {
+     "text": "−, −, −"
+    },
+    {
+     "text": "0, 0, 0"
+    },
+    {
+     "text": "0, −, −"
+    },
+    {
+     "text": "0, +, −"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "physics-heat-thermodynamics-q16",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2013,
+   "subtopic": "Thermodynamics",
+   "question": "A system undergoes the cycle shown. The work done by the system from A to B and from B to C are",
+   "image": "images/heat/thermodynamics-q16.png",
+   "options": [
+    {
+     "text": "400 J, 0"
+    },
+    {
+     "text": "400 J, 360 J"
+    },
+    {
+     "text": "480 J, 360 J"
+    },
+    {
+     "text": "480 J, 0"
+    },
+    {
+     "text": "520 J, 0"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "physics-heat-thermodynamics-q17",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2014,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas can go from a to c along paths adc, ac and abc. Along which is the heat exchanged highest?",
+   "image": "images/heat/thermodynamics-q17.png",
+   "options": [
+    {
+     "text": "adc"
+    },
+    {
+     "text": "ac"
+    },
+    {
+     "text": "abc"
+    },
+    {
+     "text": "adc and ac equally"
+    },
+    {
+     "text": "adc and abc equally"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermodynamics-q18",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2015,
+   "subtopic": "Thermodynamics",
+   "question": "A fixed mass of ideal gas undergoes the cycle shown. The temperatures at A–E satisfy",
+   "image": "images/heat/thermodynamics-q18.png",
+   "options": [
+    {
+     "text": "$T_A>T_B>T_C>T_D>T_E$"
+    },
+    {
+     "text": "$T_A=T_B<T_C<T_D=T_E$"
+    },
+    {
+     "text": "$T_C=T_D>T_B=T_E>T_A$"
+    },
+    {
+     "text": "$T_A=T_B>T_C>T_D=T_E$"
+    },
+    {
+     "text": "$T_D=T_C>T_B>T_A=T_E$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "physics-heat-thermodynamics-q19",
+   "subject": "Physics",
+   "lesson": "Heat",
+   "year": 2016,
+   "subtopic": "Thermodynamics",
+   "question": "An ideal gas goes from a to b by paths acb and adb. Along acb, 100 J of heat is absorbed and 50 J of work done by the gas. If the work along adb is 10 J, the heat absorbed along adb is",
+   "image": "images/heat/thermodynamics-q19.png",
+   "options": [
+    {
+     "text": "40 J"
+    },
+    {
+     "text": "50 J"
+    },
+    {
+     "text": "−50 J"
+    },
+    {
+     "text": "60 J"
+    },
+    {
+     "text": "−60 J"
+    }
+   ],
+   "correctAnswer": 3
+  }
+ ]
+}
