@@ -3,7 +3,13 @@
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/presets.html</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Properties+of+Matter&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Matter+%26+Radiation&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Industrial+Chemistry&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Forces&amp;subject=Science&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Environmental+Chemistry&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electrochemistry&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electric+Field&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Algebra&amp;subject=Mathematics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Properties+of+Matter&amp;subtopic=Viscosity&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Properties+of+Matter&amp;subtopic=Surface+Tension&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Properties+of+Matter&amp;subtopic=Elasticity&amp;subject=Physics&amp;autostart=1</loc></url>
@@ -11,38 +17,104 @@
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Matter+%26+Radiation&amp;subtopic=Radiation&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Matter+%26+Radiation&amp;subtopic=Photoelectric+Effect&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Matter+%26+Radiation&amp;subtopic=Particles+and+Waves&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Industrial+Chemistry&amp;subtopic=Industries+based+on+sea+water&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Industrial+Chemistry&amp;subtopic=Industries+based+on+polymers&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Industrial+Chemistry&amp;subtopic=Industries+based+on+plants&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Industrial+Chemistry&amp;subtopic=Industries+based+on+earth&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Industrial+Chemistry&amp;subtopic=Industries+based+on+air&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Weightlessness&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Variation+of+weight+with+height&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Surface+gravity&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Superposition+of+forces&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Satellites&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Newton%27s+law+of+gravitation&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Mean+density&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Gravitational+potential+energy&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Gravitational+potential&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Force+due+to+extended+bodies&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Force+due+to+a+ring&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Escape+velocity&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Equilibrium+of+masses&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Gravitational+Force+Fields&amp;subtopic=Binary+stars&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Forces&amp;subtopic=Balanced+forces&amp;subject=Science&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Environmental+Chemistry&amp;subtopic=Water+pollution+and+composition&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Environmental+Chemistry&amp;subtopic=Oxygen+concentration+in+water&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Environmental+Chemistry&amp;subtopic=Air+pollution+and+composition&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electrochemistry&amp;subtopic=Electrolysis&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electrochemistry&amp;subtopic=Electrochemical+series&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electrochemistry&amp;subtopic=Conductivity&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electrochemistry&amp;subtopic=Cells+and+electrodes&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electric+Field&amp;subtopic=Gauss+Theorem&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electric+Field&amp;subtopic=Electrostatic+Potential&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electric+Field&amp;subtopic=Electric+Field+Intensity+and+Coulomb%27s+Law&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Electric+Field&amp;subtopic=Capacitance+and+Capacitors&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;lesson=Algebra&amp;subtopic=Expanding+brackets&amp;subject=Mathematics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2025&amp;subject=Mathematics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2024&amp;subject=Science&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2022&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2021&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2020&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2019&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2018&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2017&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2016&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2016&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2015&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2015&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2014&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2014&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2013&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2013&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2012&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2012+N&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2012&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2012+%28N%29&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2011&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2011+N&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2011&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2011+%28N%29&amp;subject=Physics&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2010&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2010&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2009&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2009&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2008&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2008&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2007&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2007&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2006&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2006&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2005&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2005&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2004&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2004&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2003&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2003&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2002&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2002&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2001&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2001&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2000&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=2000&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1999&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1999&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1998&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1998&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1997&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1997&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1996&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1996&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1995&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1995&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1994&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1994&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1993&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1993&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1992&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1992&amp;subject=Chemistry&amp;autostart=1</loc></url>
   <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1991&amp;subject=Physics&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1991&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1990S&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1984&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1983&amp;subject=Chemistry&amp;autostart=1</loc></url>
+  <url><loc>https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/index.html?type=mcq&amp;year=1981&amp;subject=Chemistry&amp;autostart=1</loc></url>
 </urlset>
