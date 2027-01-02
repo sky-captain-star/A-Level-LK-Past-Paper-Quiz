@@ -1,0 +1,274 @@
+{
+  "questions": [
+    {
+      "id": "physics-current-wheatstone-bridge-q01",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1991,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "The equivalent resistance between points X and Y of the network is",
+      "image": "images/current-electricity/wheatstone-bridge-q01.png",
+      "options": [
+        {
+          "text": "5R"
+        },
+        {
+          "text": "4R"
+        },
+        {
+          "text": "$\\frac52R$"
+        },
+        {
+          "text": "2R"
+        },
+        {
+          "text": "R"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q02",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1991,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "The 6 V cell has negligible internal resistance and voltmeter V reads zero. The reading of ammeter A (negligible resistance) is",
+      "image": "images/current-electricity/wheatstone-bridge-q02.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "0.05 A"
+        },
+        {
+          "text": "0.1 A"
+        },
+        {
+          "text": "0.6 A"
+        },
+        {
+          "text": "Cannot be calculated from the given data"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q03",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1995,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "For what value of R does the $10\\,\\Omega$ resistor produce no heat?",
+      "image": "images/current-electricity/wheatstone-bridge-q03.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$3\\,\\Omega$"
+        },
+        {
+          "text": "$6\\,\\Omega$"
+        },
+        {
+          "text": "$9\\,\\Omega$"
+        },
+        {
+          "text": "1$2\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q04",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "The Wheatstone bridge shown is balanced. The balance condition does not change when (A) G is replaced by another with different resistance, (B) cell E is replaced by another with different e.m.f., (C) R and S are interchanged.",
+      "image": "images/current-electricity/wheatstone-bridge-q04.png",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (B) is true"
+        },
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q05",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "The current through the $50\\,\\Omega$ resistor is",
+      "image": "images/current-electricity/wheatstone-bridge-q05.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "0.1 A"
+        },
+        {
+          "text": "0.2 A"
+        },
+        {
+          "text": "0.4 A"
+        },
+        {
+          "text": "0.5 A"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q06",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "The value of the variable resistor R that minimizes the heat generated in the $5\\,\\Omega$ resistor is",
+      "image": "images/current-electricity/wheatstone-bridge-q06.png",
+      "options": [
+        {
+          "text": "$6\\,\\Omega$"
+        },
+        {
+          "text": "$9\\,\\Omega$"
+        },
+        {
+          "text": "1$5\\,\\Omega$"
+        },
+        {
+          "text": "4$5\\,\\Omega$"
+        },
+        {
+          "text": "9$0\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q07",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "The diagram shows a balanced metre bridge. P is a pair of identical resistive wires in parallel. When one wire is removed, the new balance length is approximately",
+      "image": "images/current-electricity/wheatstone-bridge-q07.png",
+      "options": [
+        {
+          "text": "22 cm"
+        },
+        {
+          "text": "44 cm"
+        },
+        {
+          "text": "55 cm"
+        },
+        {
+          "text": "67 cm"
+        },
+        {
+          "text": "92 cm"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q08",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "Which set of resistances $(R_1,R_2,R_3,R_4)$, in ohms, produces the largest deflection in voltmeter V of the bridge circuit?",
+      "image": "images/current-electricity/wheatstone-bridge-q08.png",
+      "options": [
+        {
+          "text": "Set 1: 30, 5, 30, 5"
+        },
+        {
+          "text": "Set 2: 20, 15, 10, 25"
+        },
+        {
+          "text": "Set 3: 25, 10, 10, 25"
+        },
+        {
+          "text": "Set 4: 10, 25, 25, 10"
+        },
+        {
+          "text": "Set 5: 30, 5, 5, 30"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q09",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "ac is a uniform resistive wire of length 1 m. When the galvanometer reading is zero, the distance from a to b is 20 cm. The ratio $\\frac{R_1}{R_2}$ is",
+      "image": "images/current-electricity/wheatstone-bridge-q09.png",
+      "options": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "$\\frac14$"
+        },
+        {
+          "text": "$\\frac15$"
+        },
+        {
+          "text": "$\\frac1{10}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-wheatstone-bridge-q10",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Wheatstone bridge and metre bridge",
+      "question": "Three fixed resistances R and a variable resistor r are connected to a battery of e.m.f. E with zero internal resistance. The variation of the p.d. $V_0$ between A and B with r is best represented by",
+      "image": "images/current-electricity/wheatstone-bridge-q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

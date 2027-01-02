@@ -1,0 +1,403 @@
+{
+  "questions": [
+    {
+      "id": "physics-current-moving-coil-meters-q01",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Moving coil meters",
+      "question": "A voltmeter of resistance $R_V$ and an ammeter of resistance $R_A$ are connected to measure a resistance R as shown. The measured resistance $R'$ is given by",
+      "image": "images/current-electricity/moving-coil-meters-q01.png",
+      "options": [
+        {
+          "text": "$\\frac1{R'}=\\frac1R-\\frac1{R_V}-\\frac1{R_A}$"
+        },
+        {
+          "text": "$\\frac1{R'}=\\frac1R-\\frac1{R_V}$"
+        },
+        {
+          "text": "$\\frac1{R'}=\\frac1R+\\frac1{R_V}$"
+        },
+        {
+          "text": "$R'=R+R_V+R_A$"
+        },
+        {
+          "text": "$R'=\\frac{R}{R_V}+R_A$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q02",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1995,
+      "subtopic": "Moving coil meters",
+      "question": "A galvanometer of resistance $75\\,\\Omega$ with 1 mA full scale deflection can measure up to 1 A by connecting a $0.751\\,\\Omega$ resistor suitably. The effective resistance of the ammeter is approximately",
+      "options": [
+        {
+          "text": "7$5\\,\\Omega$"
+        },
+        {
+          "text": "75.07$5\\,\\Omega$"
+        },
+        {
+          "text": "0.07$5\\,\\Omega$"
+        },
+        {
+          "text": "69.92$5\\,\\Omega$"
+        },
+        {
+          "text": "0.7$5\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q03",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1996,
+      "subtopic": "Moving coil meters",
+      "question": "Voltmeters A, B and C connected separately across a cell read 8.95 V, 8.85 V and 8.75 V. When all three are connected across the cell at the same time, their readings $(V_A, V_B, V_C)$ in volts will most probably be",
+      "options": [
+        {
+          "text": "8.95, 8.95, 8.95"
+        },
+        {
+          "text": "8.85, 8.85, 8.85"
+        },
+        {
+          "text": "8.75, 8.75, 8.75"
+        },
+        {
+          "text": "8.61, 8.61, 8.61"
+        },
+        {
+          "text": "8.75, 8.61, 8.51"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q04",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1998,
+      "subtopic": "Moving coil meters",
+      "question": "To allow only 20% of the total current to flow through an ammeter of resistance $96\\,\\Omega$, the shunt required is",
+      "options": [
+        {
+          "text": "9.$6\\,\\Omega$"
+        },
+        {
+          "text": "19.$2\\,\\Omega$"
+        },
+        {
+          "text": "2$4\\,\\Omega$"
+        },
+        {
+          "text": "4$8\\,\\Omega$"
+        },
+        {
+          "text": "6$0\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q05",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1998,
+      "subtopic": "Moving coil meters",
+      "question": "The ammeter has negligible resistance. When the voltmeter is removed, the ammeter reading changes by 1.5 mA. The internal resistance of the voltmeter is",
+      "image": "images/current-electricity/moving-coil-meters-q05.png",
+      "options": [
+        {
+          "text": "50$0\\,\\Omega$"
+        },
+        {
+          "text": "100$0\\,\\Omega$"
+        },
+        {
+          "text": "150$0\\,\\Omega$"
+        },
+        {
+          "text": "200$0\\,\\Omega$"
+        },
+        {
+          "text": "300$0\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q06",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Moving coil meters",
+      "question": "Both cells have e.m.f. E and negligible internal resistance. (A) The p.d.s across XY in circuits P and Q are equal. (B) A voltmeter of finite resistance across XY reads a steady non-zero voltage only in Q. (C) An ideal voltmeter gives the same reading across XY in both circuits.",
+      "image": "images/current-electricity/moving-coil-meters-q06.png",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q07",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2003,
+      "subtopic": "Moving coil meters",
+      "question": "A multi-scale voltmeter gives full-scale readings of 1 V, 10 V and 100 V for the three settings of switch S. Galvanometer G has full-scale current 1 mA and negligible resistance. $R_1, R_2, R_3$ are respectively",
+      "image": "images/current-electricity/moving-coil-meters-q07.png",
+      "options": [
+        {
+          "text": "$1\\,k\\Omega$, $1\\,k\\Omega$, $1\\,k\\Omega$"
+        },
+        {
+          "text": "$1\\,k\\Omega$, 1$0\\,k\\Omega$, 10$0\\,k\\Omega$"
+        },
+        {
+          "text": "$1\\,k\\Omega$, $9\\,k\\Omega$, 9$9\\,k\\Omega$"
+        },
+        {
+          "text": "$1\\,k\\Omega$, $9\\,k\\Omega$, 9$0\\,k\\Omega$"
+        },
+        {
+          "text": "$1\\,k\\Omega$, 10$0\\,k\\Omega$, 100$0\\,k\\Omega$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q08",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Moving coil meters",
+      "question": "(A) The negative terminal of the ammeter and the positive terminal of the voltmeter should be connected together. (B) The voltmeter resistance should be lower than R. (C) If A and V are interchanged by mistake, the ammeter is expected to read a smaller current than under proper operation.",
+      "image": "images/current-electricity/moving-coil-meters-q08.png",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q09",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Moving coil meters",
+      "question": "A galvanometer of resistance $200\\,\\Omega$ gives full-scale deflection at 5 mA. To use it as an ammeter with full scale 10 A, the approximate external resistance and connection are",
+      "options": [
+        {
+          "text": "0.2$5\\,\\Omega$ in series"
+        },
+        {
+          "text": "0.$2\\,\\Omega$ in parallel"
+        },
+        {
+          "text": "2.$0\\,\\Omega$ in parallel"
+        },
+        {
+          "text": "0.$1\\,\\Omega$ in series"
+        },
+        {
+          "text": "0.$1\\,\\Omega$ in parallel"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q10",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Moving coil meters",
+      "question": "Voltmeters A and B of resistances $1500\\,\\Omega$ and $13500\\,\\Omega$ are connected (a) in series and (b) in parallel with an ideal 10 V battery. Which gives the readings (A, B) in volts?",
+      "options": [
+        {
+          "text": "series 10, 10; parallel 10, 10"
+        },
+        {
+          "text": "series 1, 9; parallel 10, 10"
+        },
+        {
+          "text": "series 10, 10; parallel 9, 10"
+        },
+        {
+          "text": "series 9, 10; parallel 1, 9"
+        },
+        {
+          "text": "series 1, 9; parallel 9, 10"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q11",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Moving coil meters",
+      "question": "In which circuit does the ammeter have the highest risk of getting damaged?",
+      "image": "images/current-electricity/moving-coil-meters-q11.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q12",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Moving coil meters",
+      "question": "(A) A voltmeter has a large internal resistance and an ammeter a small one. (B) A voltmeter is connected in series with a component to measure the voltage across it. (C) An ammeter measures the charge per unit time flowing through it.",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q13",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Moving coil meters",
+      "question": "The circuit uses ideal components, with ammeter A and voltmeter $V_X$. If a student mistakenly replaces A with an ideal voltmeter $V_Y$, then $V_X$ and $V_Y$ respectively read",
+      "image": "images/current-electricity/moving-coil-meters-q13.png",
+      "options": [
+        {
+          "text": "1 V, 1 V"
+        },
+        {
+          "text": "1 V, 0"
+        },
+        {
+          "text": "2 V, 0"
+        },
+        {
+          "text": "0, 1 V"
+        },
+        {
+          "text": "2 V, 2 V"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q14",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2015,
+      "subtopic": "Moving coil meters",
+      "question": "If voltmeter V and ammeter A (both ideal) are interchanged by mistake, the readings of the ammeter and voltmeter would be",
+      "image": "images/current-electricity/moving-coil-meters-q14.png",
+      "options": [
+        {
+          "text": "0 A, 0 V"
+        },
+        {
+          "text": "0 A, 5 V"
+        },
+        {
+          "text": "0 A, 2.5 V"
+        },
+        {
+          "text": "0.1 A, 0 V"
+        },
+        {
+          "text": "0.05 A, 2.5 V"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-moving-coil-meters-q15",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2016,
+      "subtopic": "Moving coil meters",
+      "question": "Which set of internal resistances (ammeter, voltmeter) suits best for measuring the current I and the voltage across the $1\\,k\\Omega$ resistor?",
+      "image": "images/current-electricity/moving-coil-meters-q15.png",
+      "options": [
+        {
+          "text": "$1\\,\\Omega$, $5\\,k\\Omega$"
+        },
+        {
+          "text": "$5\\,\\Omega$, $1\\,k\\Omega$"
+        },
+        {
+          "text": "$1\\,\\Omega$, $20\\,\\Omega$"
+        },
+        {
+          "text": "$20\\,\\Omega$, $5\\,k\\Omega$"
+        },
+        {
+          "text": "$5\\,\\Omega$, $50\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "questions": [
+    {
+      "id": "physics-current-potentiometer-q01",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Potentiometer",
+      "question": "Each cell has negligible internal resistance. The reading of the voltmeter is",
+      "image": "images/current-electricity/potentiometer-q01.png",
+      "options": [
+        {
+          "text": "0 V"
+        },
+        {
+          "text": "2 V"
+        },
+        {
+          "text": "4 V"
+        },
+        {
+          "text": "6 V"
+        },
+        {
+          "text": "10 V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-potentiometer-q02",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Potentiometer",
+      "question": "Wire AB is 200 cm long. With a standard cell $E_1$ of e.m.f. 1.0183 V, contact P is set with AP = 101.83 cm and R is adjusted until G shows no deflection. The total potential drop between A and B is",
+      "image": "images/current-electricity/potentiometer-q02.png",
+      "options": [
+        {
+          "text": "0.01 V"
+        },
+        {
+          "text": "0.1 V"
+        },
+        {
+          "text": "0.2 V"
+        },
+        {
+          "text": "1 V"
+        },
+        {
+          "text": "2 V"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q03",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Potentiometer",
+      "question": "Each cell has negligible internal resistance. The reading of voltmeter V is",
+      "image": "images/current-electricity/potentiometer-q03.png",
+      "options": [
+        {
+          "text": "0 V"
+        },
+        {
+          "text": "3 V"
+        },
+        {
+          "text": "6 V"
+        },
+        {
+          "text": "9 V"
+        },
+        {
+          "text": "12 V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-potentiometer-q04",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1995,
+      "subtopic": "Potentiometer",
+      "question": "Two uniform wires PQ and RS of different cross-sectional areas and resistivities but the same length $L_0$ are subjected to a p.d. V. A and B are points with $PA=l_1$ and $RB=l_2$. The p.d. between A and B depends",
+      "image": "images/current-electricity/potentiometer-q04.png",
+      "options": [
+        {
+          "text": "on the areas, resistivities, $L_0$, V and $(l_1-l_2)$"
+        },
+        {
+          "text": "only on resistivities, $L_0$, V and $(l_1-l_2)$"
+        },
+        {
+          "text": "only on $L_0$, V and $(l_2-l_1)$"
+        },
+        {
+          "text": "only on V and $(l_2-l_1)$"
+        },
+        {
+          "text": "only on $(l_1-l_2)$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-potentiometer-q05",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1996,
+      "subtopic": "Potentiometer",
+      "question": "The balance length $l$ stays the same when R is varied. This is only possible if (A) the internal resistance of Y is negligible compared with R, (B) the internal resistance of X is negligible compared with R, (C) the resistance of the potentiometer wire is very high compared with R.",
+      "image": "images/current-electricity/potentiometer-q05.png",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only C is true"
+        },
+        {
+          "text": "Only A and B are true"
+        },
+        {
+          "text": "Only A and C are true"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-potentiometer-q06",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Potentiometer",
+      "question": "Cell P has e.m.f. $E_P$ and internal resistance $r_P$; cell Q has $E_Q$ and $r_Q$. Reasons given for not achieving a balance point: (A) $E_P>E_Q$, $r_P=0$, $r_Q>0$; (B) $E_P<E_Q$, $r_P=0$, $r_Q=0$; (C) $E_P=E_Q$, $r_P>0$, $r_Q>0$.",
+      "image": "images/current-electricity/potentiometer-q06.png",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only C is true"
+        },
+        {
+          "text": "Only B and C are true"
+        },
+        {
+          "text": "all A, B and C are true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-potentiometer-q07",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1998,
+      "subtopic": "Potentiometer",
+      "question": "The balance length $l$ is reduced to $l/2$ when a resistor R is connected across the terminals of cell P. The internal resistance of P is",
+      "image": "images/current-electricity/potentiometer-q07.png",
+      "options": [
+        {
+          "text": "$\\frac R2$"
+        },
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$2R$"
+        },
+        {
+          "text": "$\\frac{3R}{2}$"
+        },
+        {
+          "text": "$3R$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-potentiometer-q08",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1999,
+      "subtopic": "Potentiometer",
+      "question": "The potentiometer circuit can be used to find the e.m.f. E of a cell; $E_s$ is the e.m.f. of the standard cell. Which statement is incorrect regarding the proper function of the circuit?",
+      "image": "images/current-electricity/potentiometer-q08.png",
+      "options": [
+        {
+          "text": "$E_s$ should be greater than E"
+        },
+        {
+          "text": "the internal resistance of the standard cell is not important"
+        },
+        {
+          "text": "the balance points depend on the internal resistance of cell A"
+        },
+        {
+          "text": "the terminals of all the cells are connected correctly"
+        },
+        {
+          "text": "cell A should supply a steady current to the slide wire"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-potentiometer-q09",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Potentiometer",
+      "question": "The internal resistance of cell E is negligible. The balance length for cell $E_0$ is doubled when a resistance R is connected in series with E. The resistance of the potentiometer wire is",
+      "image": "images/current-electricity/potentiometer-q09.png",
+      "options": [
+        {
+          "text": "$\\frac R2$"
+        },
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$2R$"
+        },
+        {
+          "text": "$3R$"
+        },
+        {
+          "text": "$4R$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-potentiometer-q10",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2001,
+      "subtopic": "Potentiometer",
+      "question": "Resistance AB, an ideal voltmeter and an ideal ammeter are connected to a source. Readings V and I are taken while contact P slides from A to B. Which pair of graphs correctly represents the variation of I and V with x?",
+      "image": "images/current-electricity/potentiometer-q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-potentiometer-q11",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2001,
+      "subtopic": "Potentiometer",
+      "question": "The cells $E_1$ and $E_2$ ($E_1>E_2$) have negligible internal resistance. For what value of R will ammeter A read zero?",
+      "image": "images/current-electricity/potentiometer-q11.png",
+      "options": [
+        {
+          "text": "$\\frac{E_1}{E_2}R_2$"
+        },
+        {
+          "text": "$\\frac{E_1+E_2}{E_1}R_1$"
+        },
+        {
+          "text": "$\\frac{E_1-E_2}{E_1}R_1$"
+        },
+        {
+          "text": "$\\frac{E_1+E_2}{E_2}R_1$"
+        },
+        {
+          "text": "$\\frac{E_1-E_2}{E_2}R_1$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q12",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Potentiometer",
+      "question": "The balance length for a cell E of e.m.f. 1.3 V is 65 cm. With another cell substituted for E, the balance length is 45 cm. The e.m.f. of the second cell is",
+      "image": "images/current-electricity/potentiometer-q12.png",
+      "options": [
+        {
+          "text": "1.5 V"
+        },
+        {
+          "text": "1.1 V"
+        },
+        {
+          "text": "1.0 V"
+        },
+        {
+          "text": "0.9 V"
+        },
+        {
+          "text": "0.8 V"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-potentiometer-q13",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Potentiometer",
+      "question": "The cell has negligible internal resistance. As pointer P moves from A to B, which best represents the variation of the potential $V_x$ at X?",
+      "image": "images/current-electricity/potentiometer-q13.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-potentiometer-q14",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2003,
+      "subtopic": "Potentiometer",
+      "question": "The battery has negligible internal resistance. The potential variation around the circuit when the switch is open is best represented by",
+      "image": "images/current-electricity/potentiometer-q14.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-potentiometer-q15",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Potentiometer",
+      "question": "The balance length $l$ is obtained for a cell P having internal resistance. When another resistor is connected with P,",
+      "image": "images/current-electricity/potentiometer-q15.png",
+      "options": [
+        {
+          "text": "$l$ increases if the resistor is in parallel with P"
+        },
+        {
+          "text": "$l$ does not change if the resistor is in parallel with P"
+        },
+        {
+          "text": "$l$ increases if the resistor is in series with P"
+        },
+        {
+          "text": "$l$ decreases if the resistor is in series with P"
+        },
+        {
+          "text": "$l$ does not change if the resistor is in series with P"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q16",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Potentiometer",
+      "question": "B is a battery, R a variable resistor with sliding contact P, and S a fixed resistor. Which circuit is most suitable to verify Ohm's law?",
+      "image": "images/current-electricity/potentiometer-q16.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-potentiometer-q17",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Potentiometer",
+      "question": "When the galvanometer is connected to points A and B, the balance lengths are 75 cm and 300 cm respectively. The ratio $\\frac{R_2}{R_1}$ is",
+      "image": "images/current-electricity/potentiometer-q17.png",
+      "options": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "$\\frac12$"
+        },
+        {
+          "text": "$\\frac13$"
+        },
+        {
+          "text": "$\\frac14$"
+        },
+        {
+          "text": "3"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q18",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Potentiometer",
+      "question": "With switch S connected to A the balance length is $l$. With S connected to B the balance length will be",
+      "image": "images/current-electricity/potentiometer-q18.png",
+      "options": [
+        {
+          "text": "$\\frac l4$"
+        },
+        {
+          "text": "$\\frac l2$"
+        },
+        {
+          "text": "$\\frac{3l}{4}$"
+        },
+        {
+          "text": "$\\frac{4l}{3}$"
+        },
+        {
+          "text": "$\\frac{5l}{4}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q19",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Potentiometer",
+      "question": "A potentiometer is balanced with a cell of e.m.f. 2V across A and B. The same balance length can be obtained if another cell E of suitable e.m.f. is connected in series with the 2V cell as",
+      "image": "images/current-electricity/potentiometer-q19.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-potentiometer-q20",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Potentiometer",
+      "question": "There is a possibility for the centre-zero ammeter A to indicate current in either direction if $V_0$ is",
+      "image": "images/current-electricity/potentiometer-q20.png",
+      "options": [
+        {
+          "text": "1 V"
+        },
+        {
+          "text": "2 V"
+        },
+        {
+          "text": "4 V"
+        },
+        {
+          "text": "5 V"
+        },
+        {
+          "text": "6 V"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q21",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Potentiometer",
+      "question": "The sensitivity of a potentiometer can be increased by",
+      "options": [
+        {
+          "text": "increasing the e.m.f. of the cell connected across the wire"
+        },
+        {
+          "text": "reducing the resistivity of the wire"
+        },
+        {
+          "text": "connecting a resistance in series with the wire"
+        },
+        {
+          "text": "reducing the diameter of the wire"
+        },
+        {
+          "text": "maintaining the wire at room temperature"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-potentiometer-q22",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2011 N",
+      "subtopic": "Potentiometer",
+      "question": "$V_0$ is a battery of negligible internal resistance and E is a cell with finite internal resistance. The variation of the balance length $l$ with R is best represented by",
+      "image": "images/current-electricity/potentiometer-q22.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-potentiometer-q23",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2015,
+      "subtopic": "Potentiometer",
+      "question": "The voltage of the 2 V accumulator across a potentiometer wire is found to be dropping while measuring the e.m.f. of a cell X. Yet a student could obtain a fixed balance point. Which explanation can be accepted?",
+      "options": [
+        {
+          "text": "Balance length does not depend on the accumulator voltage"
+        },
+        {
+          "text": "Difference in end errors could give a fixed balance point"
+        },
+        {
+          "text": "Though the accumulator voltage was reducing, cell X maintained a constant potential gradient"
+        },
+        {
+          "text": "The rise in temperature of the wire nullified the voltage reduction"
+        },
+        {
+          "text": "The voltage of cell X too may have been dropping during the experiment"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-potentiometer-q24",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2016,
+      "subtopic": "Potentiometer",
+      "question": "Methods suggested to increase the voltage sensitivity (V/cm) of a potentiometer wire: (A) increasing the length of the wire, (B) connecting a resistor in series with the wire, (C) increasing the voltage across the wire.",
+      "options": [
+        {
+          "text": "Only A is correct"
+        },
+        {
+          "text": "Only A and B are correct"
+        },
+        {
+          "text": "Only B and C are correct"
+        },
+        {
+          "text": "Only A and C are correct"
+        },
+        {
+          "text": "All A, B and C are correct"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-potentiometer-q25",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2016,
+      "subtopic": "Potentiometer",
+      "question": "Both cells have negligible internal resistances and R' is a variable resistor. The variation of $V_{AB}=V_A-V_B$ with R' is best represented by",
+      "image": "images/current-electricity/potentiometer-q25.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

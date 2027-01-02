@@ -1,0 +1,825 @@
+{
+  "questions": [
+    {
+      "id": "physics-current-heating-effect-q01",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Heating effect of electric current",
+      "question": "An electric kettle of mass 0.6 kg working at 1.4 kW is used to boil 2 kg of water initially at 30 °C. The specific heat capacities of water and the kettle material are 4200 and 900 J kg$^{-1}$ K$^{-1}$. The time taken is",
+      "options": [
+        {
+          "text": "27 s"
+        },
+        {
+          "text": "30 s"
+        },
+        {
+          "text": "420 s"
+        },
+        {
+          "text": "447 s"
+        },
+        {
+          "text": "450 s"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q02",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Heating effect of electric current",
+      "question": "A 12 V battery delivers 1 A for 100 hours. If all its energy is used to lift objects, it can raise a 1200 kg object to a maximum height of",
+      "options": [
+        {
+          "text": "0.12 m"
+        },
+        {
+          "text": "1.2 m"
+        },
+        {
+          "text": "14.4 m"
+        },
+        {
+          "text": "144 m"
+        },
+        {
+          "text": "360 m"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q03",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Heating effect of electric current",
+      "question": "Two bulbs connected separately to 120 V draw 0.83 A and 1.66 A. If they are connected in series across 240 V, the current through the bulbs would be",
+      "options": [
+        {
+          "text": "1.66 A through the first and 3.32 A through the second"
+        },
+        {
+          "text": "0.83 A through the first and 1.66 A through the second"
+        },
+        {
+          "text": "0.83 A through both"
+        },
+        {
+          "text": "1.66 A through both"
+        },
+        {
+          "text": "1.11 A through both"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q04",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Heating effect of electric current",
+      "question": "A dry cell of e.m.f. 9 V and internal resistance $0.5\\,\\Omega$ is connected to a resistor and an ammeter in series. The ammeter reads 1 A. The rate of energy dissipation in the resistor is",
+      "options": [
+        {
+          "text": "0.5 W"
+        },
+        {
+          "text": "2 W"
+        },
+        {
+          "text": "2.5 W"
+        },
+        {
+          "text": "8.5 W"
+        },
+        {
+          "text": "9 W"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q05",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Heating effect of electric current",
+      "question": "You are given two cells, each of e.m.f. 2 V and internal resistance $0.1\\,\\Omega$, and two $2\\,\\Omega$ resistors. Which circuit gives the maximum power through any of the $2\\,\\Omega$ resistors?",
+      "image": "images/current-electricity/heating-effect-q05.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-heating-effect-q06",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Heating effect of electric current",
+      "question": "Electricity is transmitted across a country at a very high voltage. This is",
+      "options": [
+        {
+          "text": "because generators produce electricity at high voltages"
+        },
+        {
+          "text": "because high voltage is needed to push electrons a long way"
+        },
+        {
+          "text": "because it allows a larger current to flow"
+        },
+        {
+          "text": "to prevent people damaging the transmission lines"
+        },
+        {
+          "text": "because more power can be sent efficiently"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q07",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Heating effect of electric current",
+      "question": "The circuit is used to regulate the brightness of a bulb. A and B are connected to the mains and the sliding key P moves across resistor R. (A) If P is at C, the bulb has full brightness. (B) The power dissipation in R is the same whether P is at C or D. (C) Total power consumption is always the same.",
+      "image": "images/current-electricity/heating-effect-q07.png",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only B is true"
+        },
+        {
+          "text": "Only C is true"
+        },
+        {
+          "text": "Only A and B are true"
+        },
+        {
+          "text": "all A, B and C are true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q08",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1996,
+      "subtopic": "Heating effect of electric current",
+      "question": "Ampere-hour is a unit of",
+      "options": [
+        {
+          "text": "current"
+        },
+        {
+          "text": "power"
+        },
+        {
+          "text": "energy"
+        },
+        {
+          "text": "time"
+        },
+        {
+          "text": "quantity of charge"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q09",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Heating effect of electric current",
+      "question": "Three 1.5 V, 0.50 A bulbs are connected as shown to a battery of e.m.f. 12 V and negligible internal resistance. For the bulbs to light with normal brightness, R should be",
+      "image": "images/current-electricity/heating-effect-q09.png",
+      "options": [
+        {
+          "text": "$5\\,\\Omega$"
+        },
+        {
+          "text": "$7\\,\\Omega$"
+        },
+        {
+          "text": "1$5\\,\\Omega$"
+        },
+        {
+          "text": "2$1\\,\\Omega$"
+        },
+        {
+          "text": "3$0\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q10",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Heating effect of electric current",
+      "question": "The maximum power that can be dissipated in each resistor of the network shown is 20 W. The maximum power the network can dissipate is",
+      "image": "images/current-electricity/heating-effect-q10.png",
+      "options": [
+        {
+          "text": "20 W"
+        },
+        {
+          "text": "30 W"
+        },
+        {
+          "text": "40 W"
+        },
+        {
+          "text": "60 W"
+        },
+        {
+          "text": "80 W"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q11",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1998,
+      "subtopic": "Heating effect of electric current",
+      "question": "The cell has e.m.f. E and internal resistance r. If I is the current in the circuit, EI represents",
+      "image": "images/current-electricity/heating-effect-q11.png",
+      "options": [
+        {
+          "text": "the energy dissipated inside the cell"
+        },
+        {
+          "text": "the power dissipated in R"
+        },
+        {
+          "text": "the power dissipated in r"
+        },
+        {
+          "text": "the energy dissipated in R"
+        },
+        {
+          "text": "the power dissipated in the circuit"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q12",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1999,
+      "subtopic": "Heating effect of electric current",
+      "question": "Two equal resistors in series across a battery of negligible internal resistance together dissipate 10 W. If they are connected in parallel across the same battery, the total power dissipated is",
+      "options": [
+        {
+          "text": "5 W"
+        },
+        {
+          "text": "10 W"
+        },
+        {
+          "text": "20 W"
+        },
+        {
+          "text": "40 W"
+        },
+        {
+          "text": "60 W"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q13",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Heating effect of electric current",
+      "question": "An immersion heater of resistance $115\\,\\Omega$ connected to a 230 V supply is immersed in boiling water. The specific latent heat of vaporization of water is $2.3\\times10^6$ J kg$^{-1}$. The rate of vaporization in kg s$^{-1}$ is",
+      "options": [
+        {
+          "text": "$1\\times10^{-4}$"
+        },
+        {
+          "text": "$2\\times10^{-4}$"
+        },
+        {
+          "text": "$3\\times10^{-4}$"
+        },
+        {
+          "text": "$2\\times10^{-3}$"
+        },
+        {
+          "text": "$1\\times10^{-1}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q14",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Heating effect of electric current",
+      "question": "A 100 W filament bulb is replaced with a 10 W energy saving bulb. If used 4 hours daily, the electrical units (kWh) saved in 100 days would be",
+      "options": [
+        {
+          "text": "3.6"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "36"
+        },
+        {
+          "text": "9000"
+        },
+        {
+          "text": "36000"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-heating-effect-q15",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2003,
+      "subtopic": "Heating effect of electric current",
+      "question": "Which quantities must be known to calculate the energy consumed by an electrical appliance?",
+      "options": [
+        {
+          "text": "Supply voltage and current"
+        },
+        {
+          "text": "Current and time of operation"
+        },
+        {
+          "text": "Current and resistance"
+        },
+        {
+          "text": "Power consumed and time of operation"
+        },
+        {
+          "text": "Power consumed and supply voltage"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q16",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Heating effect of electric current",
+      "question": "Electrical energy costs Rs. 5.00 per kWh. The cost to operate a $60\\,\\Omega$ appliance for 6 minutes on a 240 V supply is",
+      "options": [
+        {
+          "text": "Rs. 0.08"
+        },
+        {
+          "text": "Rs. 0.48"
+        },
+        {
+          "text": "Rs. 0.50"
+        },
+        {
+          "text": "Rs. 2.80"
+        },
+        {
+          "text": "Rs. 480.00"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q17",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Heating effect of electric current",
+      "question": "The bulb operates at its rated values and the internal resistance of the cell is negligible. The value of R is",
+      "image": "images/current-electricity/heating-effect-q17.png",
+      "options": [
+        {
+          "text": "$1\\,\\Omega$"
+        },
+        {
+          "text": "$3\\,\\Omega$"
+        },
+        {
+          "text": "$6\\,\\Omega$"
+        },
+        {
+          "text": "1$2\\,\\Omega$"
+        },
+        {
+          "text": "1$8\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-heating-effect-q18",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Heating effect of electric current",
+      "question": "The filament of a 100 W bulb takes 200 ms to reach full brightness on a constant 230 V supply. (A) During this period the filament resistance increases. (B) During this period the power drawn decreases to 100 W from a higher value. (C) The filament emits energy as electromagnetic radiation.",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "All three statements are true. (The printed key lists both option 3 and option 5.)"
+    },
+    {
+      "id": "physics-current-heating-effect-q19",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Heating effect of electric current",
+      "question": "Four identical bulbs are connected to a battery as shown. If all are lit and the intensities of bulbs A, B and C are $I_A, I_B, I_C$, then",
+      "image": "images/current-electricity/heating-effect-q19.png",
+      "options": [
+        {
+          "text": "$I_A>I_C>I_B$"
+        },
+        {
+          "text": "$I_A>I_B=I_C$"
+        },
+        {
+          "text": "$I_B>I_C>I_A$"
+        },
+        {
+          "text": "$I_A>I_B>I_C$"
+        },
+        {
+          "text": "$I_A=I_B=I_C$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q20",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Heating effect of electric current",
+      "question": "Bulbs A (110 V, 40 W) and B (110 V, 100 W) are connected in series with a 220 V supply. Which statement is false?",
+      "options": [
+        {
+          "text": "The current through A is the same as through B"
+        },
+        {
+          "text": "The potential drop across A is greater than across B"
+        },
+        {
+          "text": "The current through B is less than its rated current"
+        },
+        {
+          "text": "The power dissipation of A is greater than that of B"
+        },
+        {
+          "text": "There is a higher probability of burning bulb B"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q21",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Heating effect of electric current",
+      "question": "A heating element draws a current of 10 A when connected to a 240 V source. The power of the element is",
+      "options": [
+        {
+          "text": "2.4 W"
+        },
+        {
+          "text": "24 W"
+        },
+        {
+          "text": "240 W"
+        },
+        {
+          "text": "2.4 kW"
+        },
+        {
+          "text": "24 kW"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q22",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Heating effect of electric current",
+      "question": "Identical kettles with heating coils of different wattages boil the same amount of water. Which best represents the variation of the time t to reach boiling point with the wattage W?",
+      "image": "images/current-electricity/heating-effect-q22.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q23",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Heating effect of electric current",
+      "question": "A radio is powered by six 1.5 V batteries in series with negligible internal resistance. A single battery can provide 9600 C. At a certain sound level the radio acts as a $270\\,\\Omega$ resistance. The number of hours it can operate at this level is",
+      "options": [
+        {
+          "text": "60"
+        },
+        {
+          "text": "80"
+        },
+        {
+          "text": "90"
+        },
+        {
+          "text": "240"
+        },
+        {
+          "text": "480"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q24",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Heating effect of electric current",
+      "question": "Power dissipation in circuit (B) can be made equal to that of (A) if the resistances in (B) are changed from R to",
+      "image": "images/current-electricity/heating-effect-q24.png",
+      "options": [
+        {
+          "text": "8R"
+        },
+        {
+          "text": "4R"
+        },
+        {
+          "text": "2R"
+        },
+        {
+          "text": "$\\frac R2$"
+        },
+        {
+          "text": "$\\frac R4$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q25",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2011 O",
+      "subtopic": "Heating effect of electric current",
+      "question": "Two identical batteries of negligible internal resistance connected in series deliver power to a load R at a constant rate P for a time $t_0$. If only one battery is connected across R, it will deliver power at a constant rate of",
+      "options": [
+        {
+          "text": "P for a time $t_0$"
+        },
+        {
+          "text": "$\\frac P2$ for a time $t_0$"
+        },
+        {
+          "text": "$\\frac P2$ for a time $\\frac{t_0}{2}$"
+        },
+        {
+          "text": "$\\frac P4$ for a time $\\frac{t_0}{2}$"
+        },
+        {
+          "text": "$\\frac P4$ for a time $2t_0$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q26",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2011 N",
+      "subtopic": "Heating effect of electric current",
+      "question": "Two identical batteries of negligible internal resistance connected in series as shown deliver power to a load R at a constant rate P for a time $t_0$. If only one battery is connected across R, it will deliver power at a constant rate of",
+      "image": "images/current-electricity/heating-effect-q26.png",
+      "options": [
+        {
+          "text": "P for a time $t_0$"
+        },
+        {
+          "text": "$\\frac P2$ for a time $t_0$"
+        },
+        {
+          "text": "$\\frac P2$ for a time $\\frac{t_0}{2}$"
+        },
+        {
+          "text": "$\\frac P4$ for a time $\\frac{t_0}{2}$"
+        },
+        {
+          "text": "$\\frac P4$ for a time $2t_0$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q27",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2011 N",
+      "subtopic": "Heating effect of electric current",
+      "question": "The quality of a dry cell can be evaluated from the variation of voltage V and internal resistance r with time t while drawing a constant current. The graphs include possible and impossible curves. Which possible curve in each graph represents the best cell?",
+      "image": "images/current-electricity/heating-effect-q27.png",
+      "options": [
+        {
+          "text": "A and P"
+        },
+        {
+          "text": "C and Q"
+        },
+        {
+          "text": "D and S"
+        },
+        {
+          "text": "B and R"
+        },
+        {
+          "text": "B and Q"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-heating-effect-q28",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2011 N",
+      "subtopic": "Heating effect of electric current",
+      "question": "A metal wire of radius a and resistance R per unit length has an insulation cover of thickness d and thermal conductivity k. It carries current I and is cooled in a liquid at constant temperature. Which is true for the steady state temperature difference $\\Delta\\theta$ across the insulation?",
+      "options": [
+        {
+          "text": "If $d\\ll a$, $\\Delta\\theta=\\frac{I^2Rd}{2\\pi k(a+\\frac d2)}$"
+        },
+        {
+          "text": "If $d>a$, $\\Delta\\theta=\\frac{I^2Rd}{2\\pi k(a+\\frac d2)}$"
+        },
+        {
+          "text": "For all d, $\\Delta\\theta=\\frac{I^2Rd}{2\\pi k(a+\\frac d2)}$"
+        },
+        {
+          "text": "If $d\\ll a$, $\\Delta\\theta=\\frac{I^2Rd}{2\\pi k(a+\\frac d2)^2}$"
+        },
+        {
+          "text": "For all d, $\\Delta\\theta=\\frac{I^2Rd}{2\\pi k(a+\\frac d2)^2}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-heating-effect-q29",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2013,
+      "subtopic": "Heating effect of electric current",
+      "question": "The figure shows three types of bulbs (A), (B), (C) which produce approximately the same brightness. Compared with (A), the power consumptions of (B) and (C) are approximately",
+      "image": "images/current-electricity/heating-effect-q29.png",
+      "options": [
+        {
+          "text": "same as (A)"
+        },
+        {
+          "text": "$\\frac1{10}$ and $\\frac15$ of (A), respectively"
+        },
+        {
+          "text": "10 times and 5 times of (A), respectively"
+        },
+        {
+          "text": "$\\frac16$ and $\\frac1{12}$ of (A), respectively"
+        },
+        {
+          "text": "6 times and 12 times of (A), respectively"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-heating-effect-q30",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2014,
+      "subtopic": "Heating effect of electric current",
+      "question": "The same current I is sent through resistor networks A, B and C as shown. All resistors are equal. The maximum power is consumed by",
+      "image": "images/current-electricity/heating-effect-q30.png",
+      "options": [
+        {
+          "text": "network A"
+        },
+        {
+          "text": "network B"
+        },
+        {
+          "text": "network C"
+        },
+        {
+          "text": "networks A and B"
+        },
+        {
+          "text": "networks B and C equally"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-heating-effect-q31",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2016,
+      "subtopic": "Heating effect of electric current",
+      "question": "Two cells of e.m.f. 3 V and 3.2 V, each of internal resistance $0.5\\,\\Omega$, are connected in parallel as shown. The power dissipation by the cell combination is",
+      "image": "images/current-electricity/heating-effect-q31.png",
+      "options": [
+        {
+          "text": "0.01 W"
+        },
+        {
+          "text": "0.02 W"
+        },
+        {
+          "text": "0.03 W"
+        },
+        {
+          "text": "0.04 W"
+        },
+        {
+          "text": "0.05 W"
+        }
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

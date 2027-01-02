@@ -1,0 +1,702 @@
+{
+  "questions": [
+    {
+      "id": "physics-current-kirchhoff-cells-q01",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The battery has e.m.f. 6 V and internal resistance $0.2\\,\\Omega$. If the current through the cell is 2 A, the reading of voltmeter V is",
+      "image": "images/current-electricity/kirchhoff-cells-q01.png",
+      "options": [
+        {
+          "text": "6 V"
+        },
+        {
+          "text": "5.8 V"
+        },
+        {
+          "text": "5.6 V"
+        },
+        {
+          "text": "5.4 V"
+        },
+        {
+          "text": "2.8 V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q02",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1995,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Consider a 9 V cell with $10\\,\\Omega$ internal resistance. (A) It cannot be used to obtain currents greater than 0.9 A. (B) It will produce only a potential difference less than 4.5 V across a resistor having resistance greater than $10\\,\\Omega$ connected across its terminals. (C) It will provide 9 V to an external circuit only if the circuit does not draw any current.",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (C) is true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "Only (B) and (C) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q03",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "E is a cell of e.m.f. 12 V and internal resistance $3\\,\\Omega$, and A is an ammeter of negligible resistance. When switch S is closed the reading of A is",
+      "image": "images/current-electricity/kirchhoff-cells-q03.png",
+      "options": [
+        {
+          "text": "0.5 A"
+        },
+        {
+          "text": "1 A"
+        },
+        {
+          "text": "2 A"
+        },
+        {
+          "text": "4 A"
+        },
+        {
+          "text": "8 A"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q04",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Two cells have the same e.m.f., one with zero and the other with finite internal resistance. (A) Both produce infinite currents when short circuited. (B) Both show the same p.d. when connected across identical resistors. (C) One of the cells gets heated when a large current is drawn from it.",
+      "options": [
+        {
+          "text": "Only A is true"
+        },
+        {
+          "text": "Only C is true"
+        },
+        {
+          "text": "Only B and C are true"
+        },
+        {
+          "text": "Only A and C are true"
+        },
+        {
+          "text": "all A, B and C are true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q05",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The voltmeter reads 2 V when the ammeter reading is made zero, and the ammeter reads 1 A when the voltmeter reading is made zero (for a short time). If the ammeter has negligible resistance, the internal resistance of the cell is",
+      "image": "images/current-electricity/kirchhoff-cells-q05.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "0.$5\\,\\Omega$"
+        },
+        {
+          "text": "$1\\,\\Omega$"
+        },
+        {
+          "text": "$2\\,\\Omega$"
+        },
+        {
+          "text": "$3\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q06",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1998,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The cells have negligible internal resistances. The potential at point X with respect to Y is",
+      "image": "images/current-electricity/kirchhoff-cells-q06.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "-1 V"
+        },
+        {
+          "text": "+1 V"
+        },
+        {
+          "text": "-3 V"
+        },
+        {
+          "text": "+3 V"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q07",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Three identical cells of e.m.f. E and negligible internal resistance are connected as shown. The potential drop across AB is",
+      "image": "images/current-electricity/kirchhoff-cells-q07.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac E2$"
+        },
+        {
+          "text": "$E$"
+        },
+        {
+          "text": "$2E$"
+        },
+        {
+          "text": "$3E$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q08",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Which of the following does not show that a 1.5 V dry cell has an internal resistance?",
+      "options": [
+        {
+          "text": "Its terminal voltage varies with the resistance it is connected to"
+        },
+        {
+          "text": "Terminal voltage increases slightly when several such cells are connected in parallel"
+        },
+        {
+          "text": "Terminal voltage depends on the internal resistance of the voltmeter used"
+        },
+        {
+          "text": "The cell becomes warm when short circuited"
+        },
+        {
+          "text": "Terminal voltage measured with an ideal voltmeter shows 1.5 V"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q09",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "A cell of e.m.f. E and internal resistance r is in series with a variable resistance R. Which best represents the variation of the current I with R?",
+      "image": "images/current-electricity/kirchhoff-cells-q09.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q10",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2002,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Circuits (A) and (B) use identical cells with negligible internal resistance. The switches S are closed at t = 0 and left for a long time. Which best represents the variation of the p.d. V across R with t?",
+      "image": "images/current-electricity/kirchhoff-cells-q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q11",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The internal resistances of the cells are negligible. The voltage across XY is",
+      "image": "images/current-electricity/kirchhoff-cells-q11.png",
+      "options": [
+        {
+          "text": "1.6 V"
+        },
+        {
+          "text": "3.75 V"
+        },
+        {
+          "text": "5 V"
+        },
+        {
+          "text": "7.5 V"
+        },
+        {
+          "text": "15 V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q12",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The internal resistances of all the cells are negligible and the current in the circuit is I. Which equation is true?",
+      "image": "images/current-electricity/kirchhoff-cells-q12.png",
+      "options": [
+        {
+          "text": "$E_1+E_2+E_3=I(r_1+r_2+r_3)$"
+        },
+        {
+          "text": "$E_1+E_2+E_3=I(-r_1+r_2+r_3)$"
+        },
+        {
+          "text": "$E_1-E_2-E_3=I(r_1-r_2-r_3)$"
+        },
+        {
+          "text": "$-E_1+E_2+E_3=I(r_1+r_2+r_3)$"
+        },
+        {
+          "text": "$-E_1+E_2-E_3=I(-r_1+r_2-r_3)$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q13",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The filament of a 60 W, 230 V bulb has become shorter than standard due to a defect. (A) It will glow brighter and consume more power than a standard bulb. (B) The wavelength of maximum intensity will be lower than for a standard bulb. (C) The surface temperature of the glass envelope will be higher than for a standard bulb.",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q14",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The cells $E_1$ and $E_2$ have zero internal resistance. The voltage V across terminals A and B is",
+      "image": "images/current-electricity/kirchhoff-cells-q14.png",
+      "options": [
+        {
+          "text": "$E_1-E_2$"
+        },
+        {
+          "text": "$E_1+E_2$"
+        },
+        {
+          "text": "$\\frac{E_1+E_2}{4}$"
+        },
+        {
+          "text": "$\\frac{E_1-E_2}{2}$"
+        },
+        {
+          "text": "$\\frac{E_1+E_2}{2}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q15",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The batteries have negligible internal resistances. $V_A,V_B,V_C,V_D$ are the potentials at points A, B, C and D. Then",
+      "image": "images/current-electricity/kirchhoff-cells-q15.png",
+      "options": [
+        {
+          "text": "$V_B-V_D=18$ V"
+        },
+        {
+          "text": "$V_A\\neq V_D$"
+        },
+        {
+          "text": "$V_B-V_C=\\frac{6}{124}$ V"
+        },
+        {
+          "text": "$V_A-V_C=-6$ V"
+        },
+        {
+          "text": "$V_A-V_D=0$ only if $R=0$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q16",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Four identical batteries with negligible internal resistances are connected as in figures (A), (B) and (C). The currents through the batteries are zero in",
+      "image": "images/current-electricity/kirchhoff-cells-q16.png",
+      "options": [
+        {
+          "text": "(A) only"
+        },
+        {
+          "text": "(C) only"
+        },
+        {
+          "text": "(A) and (C) only"
+        },
+        {
+          "text": "(B) and (C) only"
+        },
+        {
+          "text": "(A) and (B) only"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q17",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The current through the $150\\,\\Omega$ resistor is",
+      "image": "images/current-electricity/kirchhoff-cells-q17.png",
+      "options": [
+        {
+          "text": "0.01 A"
+        },
+        {
+          "text": "0.05 A"
+        },
+        {
+          "text": "0.10 A"
+        },
+        {
+          "text": "0.33 A"
+        },
+        {
+          "text": "0.50 A"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q18",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The current through ammeter A of the circuit shown is",
+      "image": "images/current-electricity/kirchhoff-cells-q18.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac{V}{3R}$"
+        },
+        {
+          "text": "$\\frac{3V}{2R}$"
+        },
+        {
+          "text": "$\\frac VR$"
+        },
+        {
+          "text": "$\\frac{3V}{R}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q19",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2011 N",
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The batteries have negligible internal resistances. Which is not true regarding the magnitudes of the currents?",
+      "image": "images/current-electricity/kirchhoff-cells-q19.png",
+      "options": [
+        {
+          "text": "$I_1=I_3$"
+        },
+        {
+          "text": "$I_3=I_5$"
+        },
+        {
+          "text": "$I_2=0$"
+        },
+        {
+          "text": "$I_4=0$"
+        },
+        {
+          "text": "$I_6=I_1$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q20",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2012,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The current through the $10\\,\\Omega$ resistor is",
+      "image": "images/current-electricity/kirchhoff-cells-q20.png",
+      "options": [
+        {
+          "text": "0 A"
+        },
+        {
+          "text": "1.5 A"
+        },
+        {
+          "text": "3.0 A"
+        },
+        {
+          "text": "5.0 A"
+        },
+        {
+          "text": "6.0 A"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q21",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2013,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "If no current flows through the $5\\,\\Omega$ resistor, the value of $\\frac{R_1}{R_2}$ is",
+      "image": "images/current-electricity/kirchhoff-cells-q21.png",
+      "options": [
+        {
+          "text": "$\\frac25$"
+        },
+        {
+          "text": "$\\frac35$"
+        },
+        {
+          "text": "$\\frac23$"
+        },
+        {
+          "text": "$1$"
+        },
+        {
+          "text": "$\\frac32$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q22",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2013,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "When a p.d. V is applied between A and B, 3 A flows through $R_1$ and 2 A through $R_2$. The equivalent resistance between A and B is",
+      "image": "images/current-electricity/kirchhoff-cells-q22.png",
+      "options": [
+        {
+          "text": "$\\frac43\\,\\Omega$"
+        },
+        {
+          "text": "$\\frac75\\,\\Omega$"
+        },
+        {
+          "text": "$\\frac32\\,\\Omega$"
+        },
+        {
+          "text": "$6\\,\\Omega$"
+        },
+        {
+          "text": "$7\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q23",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2014,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "Two cells, each of e.m.f. E and internal resistance r, connected as shown are equivalent to a single cell with",
+      "image": "images/current-electricity/kirchhoff-cells-q23.png",
+      "options": [
+        {
+          "text": "e.m.f. E and internal resistance r"
+        },
+        {
+          "text": "e.m.f. 2E and internal resistance 2r"
+        },
+        {
+          "text": "e.m.f. 2E and internal resistance r"
+        },
+        {
+          "text": "e.m.f. E and internal resistance $\\frac r2$"
+        },
+        {
+          "text": "e.m.f. E and internal resistance 2r"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q24",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2014,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "When $R_2$ is varied from zero to infinity, the potential at A relative to B changes from",
+      "image": "images/current-electricity/kirchhoff-cells-q24.png",
+      "options": [
+        {
+          "text": "zero to zero"
+        },
+        {
+          "text": "$\\frac{R_1}{R_4+R_1}V_0$ to zero"
+        },
+        {
+          "text": "$\\frac{R_1}{R_4+R_3}V_0$ to $\\frac{R_1}{R_4+R_1}V_0-V_0$"
+        },
+        {
+          "text": "$\\frac{R_3}{R_4+R_3}V_0$ to $\\frac{R_3}{R_4+R_3}V_0-V_0$"
+        },
+        {
+          "text": "$\\frac{R_3}{R_4+R_3}V_0$ to $\\frac{R_4}{R_4+R_3}V_0-V_0$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q25",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2015,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The ammeter A shows the same reading when switches $S_1$ and $S_2$ are both closed or both open. If A is ideal, R is",
+      "image": "images/current-electricity/kirchhoff-cells-q25.png",
+      "options": [
+        {
+          "text": "$1\\,\\Omega$"
+        },
+        {
+          "text": "$2\\,\\Omega$"
+        },
+        {
+          "text": "$3\\,\\Omega$"
+        },
+        {
+          "text": "$4\\,\\Omega$"
+        },
+        {
+          "text": "$6\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-kirchhoff-cells-q26",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2016,
+      "subtopic": "Kirchhoff's laws and combinations of cells",
+      "question": "The two cells have negligible internal resistances. In the circuit,",
+      "image": "images/current-electricity/kirchhoff-cells-q26.png",
+      "options": [
+        {
+          "text": "a current of $\\frac{3}{2R}$ passes through the 2 V cell"
+        },
+        {
+          "text": "a current of $\\frac6R$ passes through the 2 V cell"
+        },
+        {
+          "text": "a current of $\\frac{10}{R}$ passes through the 2 V cell"
+        },
+        {
+          "text": "a current of $\\frac3R$ passes through the 2 V cell"
+        },
+        {
+          "text": "no current passes through the 2 V cell"
+        }
+      ],
+      "correctAnswer": 4
+    }
+  ]
+}

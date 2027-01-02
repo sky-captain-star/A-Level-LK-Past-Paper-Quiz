@@ -1,0 +1,1586 @@
+{
+  "questions": [
+    {
+      "id": "physics-current-ohms-law-q01",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Three equal resistors, $12\\,\\Omega$ each, are provided. What is the value of the resistance that cannot be obtained from one or more of them in combination?",
+      "options": [
+        {
+          "text": "3$6\\,\\Omega$"
+        },
+        {
+          "text": "2$4\\,\\Omega$"
+        },
+        {
+          "text": "$6\\,\\Omega$"
+        },
+        {
+          "text": "$4\\,\\Omega$"
+        },
+        {
+          "text": "$2\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q02",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The effective resistance between the points A and B of the network shown is",
+      "image": "images/current-electricity/ohms-law-q02.png",
+      "options": [
+        {
+          "text": "$1\\,\\Omega$"
+        },
+        {
+          "text": "$2\\,\\Omega$"
+        },
+        {
+          "text": "$3\\,\\Omega$"
+        },
+        {
+          "text": "$4\\,\\Omega$"
+        },
+        {
+          "text": "$6\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q03",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1992,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "In the circuit shown, XY is a rheostat whose centre is earthed. When the slider S is moved through the entire length of the resistor from X to Y, which of the following best represents the variation of the potential $V_A$ at A with respect to the earth?",
+      "image": "images/current-electricity/ohms-law-q03.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q04",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "In a normal three pin plug top the earth pin is thicker than the other two pins. This is because",
+      "options": [
+        {
+          "text": "the earth pin should have a higher resistance than the other two"
+        },
+        {
+          "text": "the earth pin should have a higher thermal capacity"
+        },
+        {
+          "text": "the earth pin opens gates to the other two pins when the plug is pushed into a socket"
+        },
+        {
+          "text": "it is earthed first"
+        },
+        {
+          "text": "to provide a low resistance to the earth line"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q05",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "In the circuit shown, P is a variable resistor, Q is a fixed resistor and the cell has negligible internal resistance. A is an ammeter and V is a voltmeter. As the resistance of P is increased, the reading of",
+      "image": "images/current-electricity/ohms-law-q05.png",
+      "options": [
+        {
+          "text": "both A and V decrease"
+        },
+        {
+          "text": "A decreases and V increases"
+        },
+        {
+          "text": "both A and V remain unchanged"
+        },
+        {
+          "text": "A decreases and V remains unchanged"
+        },
+        {
+          "text": "both A and V increase"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q06",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1993,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Twelve equal resistors each of resistance R are joined to form the network shown. The effective resistance between the points A and B is equal to",
+      "image": "images/current-electricity/ohms-law-q06.png",
+      "options": [
+        {
+          "text": "$\\frac{1}{3}R$"
+        },
+        {
+          "text": "$\\frac{2}{3}R$"
+        },
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$\\frac{5}{6}R$"
+        },
+        {
+          "text": "$\\frac{4}{3}R$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q07",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Two conductors A and B of uniform cross-section and made of the same material have equal volumes. If the area of cross-section of A is four times that of B and the resistance of A is $2\\,\\Omega$, the resistance of B is",
+      "options": [
+        {
+          "text": "$2\\,\\Omega$"
+        },
+        {
+          "text": "$4\\,\\Omega$"
+        },
+        {
+          "text": "$8\\,\\Omega$"
+        },
+        {
+          "text": "1$6\\,\\Omega$"
+        },
+        {
+          "text": "3$2\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q08",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A battery of negligible internal resistance and e.m.f. E is connected as shown. The potential difference across A and B is",
+      "image": "images/current-electricity/ohms-law-q08.png",
+      "options": [
+        {
+          "text": "$\\frac{E}{8}$"
+        },
+        {
+          "text": "$\\frac{E}{5}$"
+        },
+        {
+          "text": "$\\frac{E}{4}$"
+        },
+        {
+          "text": "$\\frac{E}{2}$"
+        },
+        {
+          "text": "$E$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q09",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Ten resistors each of resistance $1\\,\\Omega$ are connected to form a closed loop ABCD as shown. A cell of e.m.f. 10 V is connected between A and C. If the cell has negligible internal resistance, the potential difference between D and B is",
+      "image": "images/current-electricity/ohms-law-q09.png",
+      "options": [
+        {
+          "text": "2 V"
+        },
+        {
+          "text": "4 V"
+        },
+        {
+          "text": "6 V"
+        },
+        {
+          "text": "8 V"
+        },
+        {
+          "text": "10 V"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q10",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1994,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Four resistors are arranged to form a square as shown. The resistance of the square is a maximum across",
+      "image": "images/current-electricity/ohms-law-q10.png",
+      "options": [
+        {
+          "text": "P and Q"
+        },
+        {
+          "text": "Q and R"
+        },
+        {
+          "text": "R and S"
+        },
+        {
+          "text": "S and P"
+        },
+        {
+          "text": "Q and S"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q11",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1995,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Twelve resistors of $1\\,\\Omega$ each are connected as shown. The equivalent resistance across XY is",
+      "image": "images/current-electricity/ohms-law-q11.png",
+      "options": [
+        {
+          "text": "$\\frac{2}{3}\\,\\Omega$"
+        },
+        {
+          "text": "$\\frac{3}{4}\\,\\Omega$"
+        },
+        {
+          "text": "$1\\,\\Omega$"
+        },
+        {
+          "text": "$\\frac{4}{3}\\,\\Omega$"
+        },
+        {
+          "text": "$\\frac{3}{2}\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q12",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1996,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Which of the following current (I) against potential difference (V) curves obey(s) Ohm's law?",
+      "image": "images/current-electricity/ohms-law-q12.png",
+      "options": [
+        {
+          "text": "A only"
+        },
+        {
+          "text": "A and C only"
+        },
+        {
+          "text": "A, B and C only"
+        },
+        {
+          "text": "A, C and D only"
+        },
+        {
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q13",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1996,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The light bulbs in the circuit shown are identical. The bulb which gives most light and the one which gives least light are respectively",
+      "image": "images/current-electricity/ohms-law-q13.png",
+      "options": [
+        {
+          "text": "A and D"
+        },
+        {
+          "text": "E and A"
+        },
+        {
+          "text": "A and B"
+        },
+        {
+          "text": "B and E"
+        },
+        {
+          "text": "C and D"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q14",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1997,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Which of the following I-V curves is for a filament electric bulb?",
+      "image": "images/current-electricity/ohms-law-q14.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q15",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1998,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Which of the following is most suitable when connecting electrical components in a laboratory experimental setup?",
+      "options": [
+        {
+          "text": "Thin short insulated wires"
+        },
+        {
+          "text": "Thick short insulated wires"
+        },
+        {
+          "text": "Thick long bare wires"
+        },
+        {
+          "text": "Thick short bare wires"
+        },
+        {
+          "text": "Thin long bare wires"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q16",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1999,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The three graphs A, B and C show variations in electrical resistivity $\\rho$ with temperature T of three materials. Which of the following combinations (A, B, C) correctly represents the curves?",
+      "image": "images/current-electricity/ohms-law-q16.png",
+      "options": [
+        {
+          "text": "Metallic conductor, superconductor, semiconductor"
+        },
+        {
+          "text": "Metallic conductor, semiconductor, superconductor"
+        },
+        {
+          "text": "Semiconductor, metallic conductor, superconductor"
+        },
+        {
+          "text": "Semiconductor, superconductor, metallic conductor"
+        },
+        {
+          "text": "Superconductor, metallic conductor, semiconductor"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q17",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1999,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "An underground cable of length 4 km, consisting of a pair of identical conducting wires, has a short somewhere along its length as shown. The resistances across A-B and C-D are $30\\,\\Omega$ and $70\\,\\Omega$ respectively. The distance to the shorted position from A is",
+      "image": "images/current-electricity/ohms-law-q17.png",
+      "options": [
+        {
+          "text": "1 km"
+        },
+        {
+          "text": "1.2 km"
+        },
+        {
+          "text": "1.7 km"
+        },
+        {
+          "text": "2 km"
+        },
+        {
+          "text": "3 km"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Resistance is proportional to distance: x/4 = 30/(30+70), so x = 1.2 km. (The printed answer key says 2 km, which appears to be wrong.)"
+    },
+    {
+      "id": "physics-current-ohms-law-q18",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 1999,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The ratio $\\frac{V}{V_0}$ for the given voltage divider circuit is equal to",
+      "image": "images/current-electricity/ohms-law-q18.png",
+      "options": [
+        {
+          "text": "$\\frac16$"
+        },
+        {
+          "text": "$\\frac15$"
+        },
+        {
+          "text": "$\\frac14$"
+        },
+        {
+          "text": "$\\frac13$"
+        },
+        {
+          "text": "$\\frac12$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q19",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A uniform wire is cut into three equal pieces A, B and C which are connected as shown. If the ammeter $A_2$ reads 1.2 A then the reading of the ammeter $A_1$ will be",
+      "image": "images/current-electricity/ohms-law-q19.png",
+      "options": [
+        {
+          "text": "0.3 A"
+        },
+        {
+          "text": "0.4 A"
+        },
+        {
+          "text": "0.6 A"
+        },
+        {
+          "text": "0.8 A"
+        },
+        {
+          "text": "1.0 A"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q20",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "All the components shown in the circuit are ideal, and the point X is grounded. A centre-zero voltmeter V is used to measure the voltages at A and B by connecting its free end to A and B respectively. The corresponding readings will be",
+      "image": "images/current-electricity/ohms-law-q20.png",
+      "options": [
+        {
+          "text": "5 V, 2 V"
+        },
+        {
+          "text": "5 V, -2 V"
+        },
+        {
+          "text": "7 V, 1 V"
+        },
+        {
+          "text": "7 V, -1 V"
+        },
+        {
+          "text": "8 V, 1 V"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q21",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "$\\frac{V}{V_0}$ of the voltage divider shown is",
+      "image": "images/current-electricity/ohms-law-q21.png",
+      "options": [
+        {
+          "text": "$\\frac23$"
+        },
+        {
+          "text": "$\\frac34$"
+        },
+        {
+          "text": "$\\frac45$"
+        },
+        {
+          "text": "$\\frac15$"
+        },
+        {
+          "text": "$\\frac25$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q22",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2000,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "In the circuit shown, V represents an ideal centre-zero voltmeter. R is a variable resistor whose value can be varied from 0 to $10{,}000\\,\\Omega$. As R decreases from $10{,}000\\,\\Omega$ to zero, the voltmeter reading will vary approximately from",
+      "image": "images/current-electricity/ohms-law-q22.png",
+      "options": [
+        {
+          "text": "-7.5 V to 2.5 V"
+        },
+        {
+          "text": "7.5 V to 10 V"
+        },
+        {
+          "text": "-2.5 V to 2.5 V"
+        },
+        {
+          "text": "-2.5 V to 2.5 V"
+        },
+        {
+          "text": "2.5 V to 0"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q23",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2001,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The equivalent resistance between X and Y in the network of resistances shown is",
+      "image": "images/current-electricity/ohms-law-q23.png",
+      "options": [
+        {
+          "text": "$r$"
+        },
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$2R$"
+        },
+        {
+          "text": "$2R+r$"
+        },
+        {
+          "text": "$4R+r$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q24",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2001,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Consider the two circuit diagrams. $V_1$ and $V_2$ are voltmeter readings and $I_1$ and $I_2$ are ammeter readings. If the meters are ideal and the internal resistances of the cells are negligible, which of the following is true?",
+      "image": "images/current-electricity/ohms-law-q24.png",
+      "options": [
+        {
+          "text": "$V_2=V_1$ and $I_2>I_1$"
+        },
+        {
+          "text": "$V_2=V_1$ and $I_2<I_1$"
+        },
+        {
+          "text": "$V_2>V_1$ and $I_2=I_1$"
+        },
+        {
+          "text": "$V_2>V_1$ and $I_2<I_1$"
+        },
+        {
+          "text": "$V_2=V_1$ and $I_2=I_1$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q25",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2001,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A circuit contains a $75\\,\\Omega$ resistor and unknown resistor(s) in a box B as shown. The internal resistance of the battery is negligible. If the voltage across the $75\\,\\Omega$ resistor is 9 V, which of the following represents the unknown resistor(s)?",
+      "image": "images/current-electricity/ohms-law-q25.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q26",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2003,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Three identical straight metal wires are subjected to the following changes separately: (A) the length is increased by stretching, (B) the temperature is increased, (C) the wire is coiled into a solenoid. Which will cause an increase in the resistance of the wire?",
+      "options": [
+        {
+          "text": "(A) only"
+        },
+        {
+          "text": "(B) only"
+        },
+        {
+          "text": "(C) only"
+        },
+        {
+          "text": "(A) and (B) only"
+        },
+        {
+          "text": "all (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q27",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2003,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The battery in the circuit has no internal resistance. The values of V, I and R respectively are",
+      "image": "images/current-electricity/ohms-law-q27.png",
+      "options": [
+        {
+          "text": "20 V, 1 A and 1$0\\,\\Omega$"
+        },
+        {
+          "text": "20 V, 1 A and 2$0\\,\\Omega$"
+        },
+        {
+          "text": "40 V, 1 A and 2$0\\,\\Omega$"
+        },
+        {
+          "text": "40 V, 2 A and 2$0\\,\\Omega$"
+        },
+        {
+          "text": "40 V, 2 A and 4$0\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q28",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2003,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "In the figure, X is a resistor and Y is a torch bulb. When $I_X=I_Y=2$ mA, $V_X=V_Y=0.3$ V. When $I_X=I_Y=40$ mA the filament of the bulb glows. The possible voltmeter readings are",
+      "image": "images/current-electricity/ohms-law-q28.png",
+      "options": [
+        {
+          "text": "$V_X=6.0$ V and $V_Y=3.0$ V"
+        },
+        {
+          "text": "$V_X=6.0$ V and $V_Y=6.0$ V"
+        },
+        {
+          "text": "$V_X=6.0$ V and $V_Y=9.0$ V"
+        },
+        {
+          "text": "$V_X=3.0$ V and $V_Y=9.0$ V"
+        },
+        {
+          "text": "$V_X=3.0$ V and $V_Y=6.0$ V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q29",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "If the internal resistance of the cell in the circuit shown is negligible, the current I can be increased to 3I by connecting another resistor of value",
+      "image": "images/current-electricity/ohms-law-q29.png",
+      "options": [
+        {
+          "text": "R in series with R"
+        },
+        {
+          "text": "2R in series with R"
+        },
+        {
+          "text": "R in parallel with R"
+        },
+        {
+          "text": "2R in parallel with R"
+        },
+        {
+          "text": "$\\frac{R}{2}$ in parallel with R"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q30",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2004,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Two wires of equal cross-sectional areas, lengths $l$ and $2l$ and resistivities $\\rho_1$ and $\\rho_2$ are connected end to end to form a composite wire. The effective resistivity of the composite wire is",
+      "image": "images/current-electricity/ohms-law-q30.png",
+      "options": [
+        {
+          "text": "$\\frac{\\rho_1+\\rho_2}{2}$"
+        },
+        {
+          "text": "$\\frac{\\rho_1-\\rho_2}{\\rho_1+\\rho_2}$"
+        },
+        {
+          "text": "$\\rho_1-\\rho_2$"
+        },
+        {
+          "text": "$\\frac{\\rho_1\\rho_2}{\\rho_1+\\rho_2}$"
+        },
+        {
+          "text": "$\\frac{\\rho_1+2\\rho_2}{3}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q31",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The figure shows three identical bulbs lit by a battery with zero internal resistance. The ammeter has negligible internal resistance. If the filament of one bulb breaks,",
+      "image": "images/current-electricity/ohms-law-q31.png",
+      "options": [
+        {
+          "text": "ammeter reading decreases and brightness of each remaining bulb increases"
+        },
+        {
+          "text": "ammeter reading decreases and brightness of each remaining bulb decreases"
+        },
+        {
+          "text": "ammeter reading increases and brightness of each remaining bulb increases"
+        },
+        {
+          "text": "ammeter reading increases and brightness of each remaining bulb decreases"
+        },
+        {
+          "text": "ammeter reading decreases and brightness of each remaining bulb remains the same"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q32",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Six resistors each of value $50\\,\\Omega$ are connected as shown. The 10 V battery has negligible internal resistance. The potential difference between P and Q is",
+      "image": "images/current-electricity/ohms-law-q32.png",
+      "options": [
+        {
+          "text": "0.5 V"
+        },
+        {
+          "text": "2.5 V"
+        },
+        {
+          "text": "5.0 V"
+        },
+        {
+          "text": "7.5 V"
+        },
+        {
+          "text": "10 V"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q33",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The potential divider circuit shown is powered by a 30 V d.c. supply of negligible internal resistance. The potential difference across P and Q is 5 V. The value of R is",
+      "image": "images/current-electricity/ohms-law-q33.png",
+      "options": [
+        {
+          "text": "1$0\\,\\Omega$"
+        },
+        {
+          "text": "1$2\\,\\Omega$"
+        },
+        {
+          "text": "1$6\\,\\Omega$"
+        },
+        {
+          "text": "1$6\\,\\Omega$"
+        },
+        {
+          "text": "2$8\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q34",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2005,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A thick wire A and a thin wire B of the same material and length are connected to a battery as shown. (A) Both have the same resistance. (B) Drift velocity of electrons in A is smaller than in B. (C) Free electron densities in A and B are different. Of these statements,",
+      "image": "images/current-electricity/ohms-law-q34.png",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q35",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A long uniform wire of resistance R is cut into n pieces of equal length. These are bundled together to make a composite wire of length equal to that of a piece. The resistance of the composite wire is",
+      "options": [
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$nR$"
+        },
+        {
+          "text": "$n^2R$"
+        },
+        {
+          "text": "$\\frac{R}{n}$"
+        },
+        {
+          "text": "$\\frac{R}{n^2}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q36",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The resistance across XY of the network shown is",
+      "image": "images/current-electricity/ohms-law-q36.png",
+      "options": [
+        {
+          "text": "$2R$"
+        },
+        {
+          "text": "$\\frac32R$"
+        },
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$\\frac25R$"
+        },
+        {
+          "text": "$\\frac{3}{10}R$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q37",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "In the circuit shown the cell E and ammeter A have negligible internal resistance. When a voltmeter of internal resistance $2000\\,\\Omega$ is connected across XY,",
+      "image": "images/current-electricity/ohms-law-q37.png",
+      "options": [
+        {
+          "text": "the voltage across XY drops and the ammeter reading decreases"
+        },
+        {
+          "text": "the voltage across PQ increases and the ammeter reading drops"
+        },
+        {
+          "text": "the voltages across XY and PQ remain the same"
+        },
+        {
+          "text": "both the voltage across PQ and the ammeter reading increase"
+        },
+        {
+          "text": "the voltage across PQ remains the same and the ammeter reading increases"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q38",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2006,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Three fixed resistors and a variable resistor which can be varied from 0 to R are connected as shown. The maximum voltage that can be obtained across XY is",
+      "image": "images/current-electricity/ohms-law-q38.png",
+      "options": [
+        {
+          "text": "$\\frac15V_0$"
+        },
+        {
+          "text": "$\\frac13V_0$"
+        },
+        {
+          "text": "$\\frac25V_0$"
+        },
+        {
+          "text": "$\\frac23V_0$"
+        },
+        {
+          "text": "$\\frac45V_0$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q39",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A wire of resistance R and length $l$ is used to form another wire of length $2l$ without changing its volume. The resistance of the new wire is",
+      "options": [
+        {
+          "text": "$4R$"
+        },
+        {
+          "text": "$3R$"
+        },
+        {
+          "text": "$2R$"
+        },
+        {
+          "text": "$R$"
+        },
+        {
+          "text": "$\\frac R2$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q40",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "When the value of $R_2$ in the figure is varied from 0 to infinity, the variation of V with $R_2$ is best represented by",
+      "image": "images/current-electricity/ohms-law-q40.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q41",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "If the currents passing through the networks in figures (a) and (b) are $I_1$ and $I_2$ respectively, then $\\frac{I_2}{I_1}$ is (neglect the internal resistance of the cell)",
+      "image": "images/current-electricity/ohms-law-q41.png",
+      "options": [
+        {
+          "text": "$\\frac43$"
+        },
+        {
+          "text": "$\\frac53$"
+        },
+        {
+          "text": "$\\frac74$"
+        },
+        {
+          "text": "$\\frac65$"
+        },
+        {
+          "text": "$2$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q42",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2007,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The internal resistance of the battery is zero. $R_0$ is adjusted until the voltage across it becomes 5 V. The equivalent resistance of the part of the network to the right of XY is",
+      "image": "images/current-electricity/ohms-law-q42.png",
+      "options": [
+        {
+          "text": "$R_0$"
+        },
+        {
+          "text": "$R_0+R_1$"
+        },
+        {
+          "text": "$\\frac{R_0R_1}{R_1-R_0}$"
+        },
+        {
+          "text": "$\\frac{R_0R_1}{R_1+R_0}$"
+        },
+        {
+          "text": "$R_1$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q43",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The two lowest values of resistance that can be obtained by combining four $1\\,\\Omega$ resistors are",
+      "options": [
+        {
+          "text": "0.2$5\\,\\Omega$ and 1.$0\\,\\Omega$"
+        },
+        {
+          "text": "0.2$5\\,\\Omega$ and 1.3$3\\,\\Omega$"
+        },
+        {
+          "text": "$1\\,\\Omega$ and $2\\,\\Omega$"
+        },
+        {
+          "text": "1.$2\\,\\Omega$ and 2.6$6\\,\\Omega$"
+        },
+        {
+          "text": "1.3$3\\,\\Omega$ and 2.$5\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Flawed question: the two lowest values are 0.25 Ω and 0.4 Ω, which is not among the options. The printed key says \"all\". Option 1 is only a placeholder."
+    },
+    {
+      "id": "physics-current-ohms-law-q44",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2008,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "E is the e.m.f. of a cell of negligible internal resistance, $R_1, R_2, R_4$ are finite resistances and V is an ideal voltmeter connected as shown. Which option correctly gives the readings of V when $R_3=0$ and when $R_3\\to\\infty$?",
+      "image": "images/current-electricity/ohms-law-q44.png",
+      "options": [
+        {
+          "text": "0 ; $\\left(R_4+\\frac{R_1R_2}{R_1+R_2}\\right)E$"
+        },
+        {
+          "text": "$\\frac{R_1E}{R_1+R_4}$ ; $\\frac{R_4E}{R_1+R_4}$"
+        },
+        {
+          "text": "0 ; $\\frac{R_1E}{R_1+R_4}$"
+        },
+        {
+          "text": "$\\frac{(R_1+R_2)E}{R_1+R_4}$ ; $\\frac{R_1E}{R_1+R_4}$"
+        },
+        {
+          "text": "0 ; $\\left(R_4+\\frac{R_1R_2}{R_1+R_2}\\right)E$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q45",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A uniform copper wire of cross-sectional area $10^{-7}$ m$^2$ carries 1.6 A. There are $10^{29}$ free electrons per m$^3$ of copper. The drift velocity of electrons is (electron charge $1.6\\times10^{-19}$ C)",
+      "options": [
+        {
+          "text": "1.0 mm s$^{-1}$"
+        },
+        {
+          "text": "1.6 mm s$^{-1}$"
+        },
+        {
+          "text": "2.0 mm s$^{-1}$"
+        },
+        {
+          "text": "10.0 mm s$^{-1}$"
+        },
+        {
+          "text": "20.0 mm s$^{-1}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-current-ohms-law-q46",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Figure 2 shows the variation of the current I through the battery with $R_3$ for the circuit in Figure 1. The values of $R_1$ and $R_2$ are respectively",
+      "image": "images/current-electricity/ohms-law-q46.png",
+      "options": [
+        {
+          "text": "$1\\,\\Omega$, $2\\,\\Omega$"
+        },
+        {
+          "text": "$1\\,\\Omega$, $3\\,\\Omega$"
+        },
+        {
+          "text": "$2\\,\\Omega$, $4\\,\\Omega$"
+        },
+        {
+          "text": "$2\\,\\Omega$, $6\\,\\Omega$"
+        },
+        {
+          "text": "$4\\,\\Omega$, $8\\,\\Omega$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q47",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2009,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A 6 km long underground cable AB consists of two parallel wires of the same dimensions. A short circuit has occurred between them at one point. The resistance measured between the wires at end A is 3 k$\\Omega$, and at end B is 5 k$\\Omega$. The distance to the fault from A is",
+      "options": [
+        {
+          "text": "1.80 km"
+        },
+        {
+          "text": "2.25 km"
+        },
+        {
+          "text": "3.60 km"
+        },
+        {
+          "text": "3.75 km"
+        },
+        {
+          "text": "4.50 km"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q48",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A platinum coil has a resistance of $50\\,\\Omega$ at 0 °C. In melting lead its resistance is $115\\,\\Omega$. The temperature coefficient of resistivity of platinum is $4.0\\times10^{-3}$ °C$^{-1}$. The melting point of lead is",
+      "options": [
+        {
+          "text": "225 °C"
+        },
+        {
+          "text": "325 °C"
+        },
+        {
+          "text": "475 °C"
+        },
+        {
+          "text": "575 °C"
+        },
+        {
+          "text": "598 °C"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q49",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The equivalent resistance across points A and B of the network shown is",
+      "image": "images/current-electricity/ohms-law-q49.png",
+      "options": [
+        {
+          "text": "$\\frac13R$"
+        },
+        {
+          "text": "$\\frac12R$"
+        },
+        {
+          "text": "$\\frac{7}{12}R$"
+        },
+        {
+          "text": "$\\frac34R$"
+        },
+        {
+          "text": "$R$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q50",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2010,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The effective resistances 'seen by' the voltage source V when connected across AC and across BD are respectively",
+      "image": "images/current-electricity/ohms-law-q50.png",
+      "options": [
+        {
+          "text": "$\\frac{5R}{2}$ and $R$"
+        },
+        {
+          "text": "$R$ and 0"
+        },
+        {
+          "text": "$\\frac{5R}{2}$ and $\\infty$"
+        },
+        {
+          "text": "$R$ and $3R$"
+        },
+        {
+          "text": "$R$ and $\\infty$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q51",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2011,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "$V_0$ is the voltage of a battery with negligible internal resistance. The variation of V with $R_2$ is best represented by",
+      "image": "images/current-electricity/ohms-law-q51.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q52",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2012 N",
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Two copper wires have the same volume, but wire 2 is 20% longer than wire 1. The ratio of the resistance of wire 2 to that of wire 1 is",
+      "options": [
+        {
+          "text": "0.83"
+        },
+        {
+          "text": "0.91"
+        },
+        {
+          "text": "1.11"
+        },
+        {
+          "text": "1.20"
+        },
+        {
+          "text": "1.44"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "At constant volume R is proportional to length squared, so the ratio is 1.2^2 = 1.44. (The printed answer key says 1.11, which appears to be wrong.)"
+    },
+    {
+      "id": "physics-current-ohms-law-q53",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2012 N",
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A metal wire has resistances $R_1$ and $R_2$ at temperatures $\\theta_1$ and $\\theta_2$ respectively. The temperature coefficient of resistivity of the metal is",
+      "options": [
+        {
+          "text": "$\\frac{\\theta_1-\\theta_2}{R_1-R_2}$"
+        },
+        {
+          "text": "$\\frac{R_1-R_2}{\\theta_1-\\theta_2}$"
+        },
+        {
+          "text": "$\\frac{R_1-R_2}{(\\theta_1-\\theta_2)(R_1+R_2)}$"
+        },
+        {
+          "text": "$\\frac{R_1-R_2}{R_2\\theta_1-R_1\\theta_2}$"
+        },
+        {
+          "text": "$\\frac{R_2\\theta_1-R_1\\theta_2}{R_1-R_2}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q54",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": "2012 N",
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "PQ is a $1000\\,\\Omega$ variable resistor and the resistance between P and X varies linearly as X moves from P to Q. As X moves from P to Q, the variation of the ammeter reading I is best represented by",
+      "image": "images/current-electricity/ohms-law-q54.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-current-ohms-law-q55",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2013,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "A piece of uniform wire is stretched gradually. Which curve correctly shows the variation of its resistance R with length $l$?",
+      "image": "images/current-electricity/ohms-law-q55.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-current-ohms-law-q56",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2013,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The network shown consists of identical resistors each of magnitude R. If R is $50\\,\\Omega$, the current drawn from the cell is",
+      "image": "images/current-electricity/ohms-law-q56.png",
+      "options": [
+        {
+          "text": "0.01 A"
+        },
+        {
+          "text": "0.1 A"
+        },
+        {
+          "text": "0.2 A"
+        },
+        {
+          "text": "0.5 A"
+        },
+        {
+          "text": "1.0 A"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q57",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2013,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "One terminal of voltmeter V is connected to point B. The voltages of all the other lettered points are measured by connecting the free terminal to them. The magnitudes of the possible readings are",
+      "image": "images/current-electricity/ohms-law-q57.png",
+      "options": [
+        {
+          "text": "0, 2 V, 8 V"
+        },
+        {
+          "text": "4 V, 6 V, 8 V, 12 V"
+        },
+        {
+          "text": "2 V, 4 V, 8 V"
+        },
+        {
+          "text": "0, 6 V, 8 V"
+        },
+        {
+          "text": "4 V, 8 V, 12 V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-current-ohms-law-q58",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2015,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "The current (in amperes) drawn from the battery in the given circuit is",
+      "image": "images/current-electricity/ohms-law-q58.png",
+      "options": [
+        {
+          "text": "$\\frac1R$"
+        },
+        {
+          "text": "$\\frac2R$"
+        },
+        {
+          "text": "$\\frac3R$"
+        },
+        {
+          "text": "$\\frac4R$"
+        },
+        {
+          "text": "$\\frac5R$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-current-ohms-law-q59",
+      "subject": "Physics",
+      "lesson": "Current Electricity",
+      "year": 2016,
+      "subtopic": "Ohm's law and combinations of resistances",
+      "question": "Nine identical wires, each of diameter $d$ and length $L$, are connected in parallel to form a single resistor. Its resistance equals that of a single wire of length L and diameter D of the same metal if D is",
+      "options": [
+        {
+          "text": "$\\frac d3$"
+        },
+        {
+          "text": "$3d$"
+        },
+        {
+          "text": "$6d$"
+        },
+        {
+          "text": "$9d$"
+        },
+        {
+          "text": "$18d$"
+        }
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}
