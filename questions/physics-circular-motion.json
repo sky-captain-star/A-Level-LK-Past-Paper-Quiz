@@ -1,0 +1,270 @@
+{
+  "questions": [
+    {
+      "id": "physics-circular-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Circular Motion",
+      "question": "A particle moving in a circle of radius 2 m at constant speed has a period of 2 s. Its acceleration towards the centre is",
+      "options": [
+        {
+          "text": "$\\frac12\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$2\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$8\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$2\\pi^2\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$8\\pi^2\\,\\mathrm{ms^{-2}}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-circular-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Circular Motion",
+      "question": "Particles A and B move in concentric circles of radii $R_A$ and $R_B$ with the same period. The ratio of the centripetal acceleration of A to that of B is",
+      "options": [
+        {
+          "text": "$\\frac{R_A}{R_B}$"
+        },
+        {
+          "text": "$\\frac{R_A^2}{R_B^2}$"
+        },
+        {
+          "text": "$\\frac{R_A^3}{R_B^3}$"
+        },
+        {
+          "text": "$\\frac{R_B}{R_A}$"
+        },
+        {
+          "text": "$\\frac{R_B^2}{R_A^2}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-circular-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Circular Motion",
+      "question": "A small mass on a rotating horizontal table starts to slip when the angular velocity is $\\omega$. If its distance from the centre is doubled, the minimum angular velocity at which it starts to slip is",
+      "options": [
+        {
+          "text": "$\\frac{\\omega}{\\sqrt2}$"
+        },
+        {
+          "text": "$\\frac{\\omega}{2}$"
+        },
+        {
+          "text": "$\\omega$"
+        },
+        {
+          "text": "$\\sqrt2\\omega$"
+        },
+        {
+          "text": "$2\\omega$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-circular-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Circular Motion",
+      "question": "A mass m is at rest on a uniformly rotating horizontal table. Observer A sits on the table and observer B stands on the floor. The total horizontal force on m is",
+      "image": "images/physics/circular/q04.png",
+      "options": [
+        {
+          "text": "zero according to A and towards the centre according to B"
+        },
+        {
+          "text": "zero according to A and away from the centre according to B"
+        },
+        {
+          "text": "zero according to both A and B"
+        },
+        {
+          "text": "towards the centre according to both A and B"
+        },
+        {
+          "text": "away from the centre according to both A and B"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-circular-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Circular Motion",
+      "question": "An object moves in a horizontal circle on the inner surface of a smooth conical vessel. The forces acting on it, as seen by a stationary observer, are",
+      "image": "images/physics/circular/q05.png",
+      "options": [
+        {
+          "text": "weight of the object only"
+        },
+        {
+          "text": "weight and the reaction force normal to the surface only"
+        },
+        {
+          "text": "weight and the reaction force normal to the surface only"
+        },
+        {
+          "text": "reaction force normal to the surface and centripetal force only"
+        },
+        {
+          "text": "centripetal force only"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-circular-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Circular Motion",
+      "question": "A child of mass 20 kg sits on a swing hung by two ropes, each 3 m long. The maximum speed is $3\\,\\mathrm{ms^{-1}}$. The maximum tension in each rope is",
+      "options": [
+        {
+          "text": "130 N"
+        },
+        {
+          "text": "160 N"
+        },
+        {
+          "text": "200 N"
+        },
+        {
+          "text": "260 N"
+        },
+        {
+          "text": "300 N"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-circular-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Circular Motion",
+      "question": "A toy car on an elastic string of unstretched length r moves in a horizontal circle of radius 2r with period T. It is speeded up until the radius is 3r. The string obeys Hooke's law. The new period is",
+      "image": "images/physics/circular/q07.png",
+      "options": [
+        {
+          "text": "$\\sqrt{\\frac32}T$"
+        },
+        {
+          "text": "$\\sqrt{\\frac43}T$"
+        },
+        {
+          "text": "T"
+        },
+        {
+          "text": "$\\frac{\\sqrt3}{2}T$"
+        },
+        {
+          "text": "$\\frac34T$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-circular-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Circular Motion",
+      "question": "Two equal masses joined by light strings move in horizontal circles of radii R and 2R with the same angular speed, with A, B and C in a line. $T_1$ and $T_2$ are the tensions in BC and AB. Then",
+      "image": "images/physics/circular/q08.png",
+      "options": [
+        {
+          "text": "$T_2=\\frac12T_1$"
+        },
+        {
+          "text": "$T_2=\\frac23T_1$"
+        },
+        {
+          "text": "$T_2=T_1$"
+        },
+        {
+          "text": "$T_2=\\frac32T_1$"
+        },
+        {
+          "text": "$T_2=2T_1$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-circular-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Circular Motion",
+      "question": "A mass m is held between two identical stretched springs fixed to the ends of a closed tube PQ. Which motions displace m towards P from the centre?<br>(A) Uniform acceleration of the horizontal tube in the direction PQ.<br>(B) Rotation of the horizontal tube about a vertical axis through Q.<br>(C) Vertical motion of the tube under gravity with Q below P.",
+      "image": "images/physics/circular/q16.png",
+      "options": [
+        {
+          "text": "(A) only"
+        },
+        {
+          "text": "(A) and (B) only"
+        },
+        {
+          "text": "(B) and (C) only"
+        },
+        {
+          "text": "(A) and (B) only"
+        },
+        {
+          "text": "All (A), (B) and (C)"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-circular-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Circular Motion",
+      "question": "A mass m on a light spring of unstretched length l and constant k moves in a horizontal circle of radius R with angular speed $\\omega$. Then",
+      "image": "images/physics/circular/q17.png",
+      "options": [
+        {
+          "text": "$\\omega=\\sqrt{\\frac km\\left(\\frac{R-l}{R}\\right)}$"
+        },
+        {
+          "text": "$\\omega=\\sqrt{\\frac km}$"
+        },
+        {
+          "text": "$\\omega=\\sqrt{\\frac km\\cdot\\frac lR}$"
+        },
+        {
+          "text": "$\\omega=\\sqrt{\\frac km\\left(1-\\frac Rl\\right)}$"
+        },
+        {
+          "text": "$\\omega=\\sqrt{\\frac km\\cdot\\frac Rl}$"
+        }
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

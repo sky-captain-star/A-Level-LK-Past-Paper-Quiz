@@ -1,0 +1,586 @@
+{
+  "questions": [
+    {
+      "id": "physics-work-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Work, Power and Energy",
+      "question": "An object starts from rest and moves with constant acceleration. Which graph best represents the variation of its kinetic energy E with distance d?",
+      "image": "images/physics/work/q01.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-work-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Work, Power and Energy",
+      "question": "If two objects collide in the absence of external forces, which statement is always true?",
+      "options": [
+        {
+          "text": "The momentum of each object remains unchanged"
+        },
+        {
+          "text": "The kinetic energy of each object remains unchanged"
+        },
+        {
+          "text": "The total momentum of object remains unchanged"
+        },
+        {
+          "text": "The total momentum of objects remains unchanged"
+        },
+        {
+          "text": "The direction of motion of each object remains unchanged"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-work-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Work, Power and Energy",
+      "question": "An electric motor pulls a 100 kg mass to a height of 30 m in 2 s. The minimum power needed is",
+      "options": [
+        {
+          "text": "2000 kW"
+        },
+        {
+          "text": "1000 kW"
+        },
+        {
+          "text": "200 kW"
+        },
+        {
+          "text": "100 kW"
+        },
+        {
+          "text": "10 kW"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-work-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Work, Power and Energy",
+      "question": "Objects of masses M and 2M are released from rest at heights 2h and h respectively. Neglecting air resistance, which is the same for both just before hitting the ground?",
+      "options": [
+        {
+          "text": "Speed"
+        },
+        {
+          "text": "Kinetic energy"
+        },
+        {
+          "text": "Time of travel"
+        },
+        {
+          "text": "Gravitational force acting on the masses"
+        },
+        {
+          "text": "Momentum"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-work-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Work, Power and Energy",
+      "question": "A particle falls freely from a height H. Which graph represents the variation of its total energy E with height h?",
+      "image": "images/physics/work/q05.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-work-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Work, Power and Energy",
+      "question": "Particles A and B have equal kinetic energies, and the velocity of B is four times that of A. The ratio $\\frac{\\text{momentum of A}}{\\text{momentum of B}}$ is",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "16"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-work-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Work, Power and Energy",
+      "question": "Particles A and B have equal momenta, and the velocity of B is four times that of A. The ratio $\\frac{\\text{kinetic energy of A}}{\\text{kinetic energy of B}}$ is",
+      "options": [
+        {
+          "text": "1/4"
+        },
+        {
+          "text": "1/2"
+        },
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-work-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Work, Power and Energy",
+      "question": "A cricket ball leaves the bat at $45^\\circ$ to the horizontal with kinetic energy k. Neglecting air resistance, its kinetic energy at the top of its flight is",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac{k}{4}$"
+        },
+        {
+          "text": "$\\frac{k}{2}$"
+        },
+        {
+          "text": "$\\frac{k}{\\sqrt2}$"
+        },
+        {
+          "text": "k"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-work-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Work, Power and Energy",
+      "question": "Consider the following statements.<br>(A) If the kinetic energy of a particle is constant, its momentum should also be constant.<br>(B) If the momentum of a particle is constant, its kinetic energy should also be constant.<br>(C) If the momentum of a particle varies linearly with time, its kinetic energy should also vary linearly with time.<br>Of the above statements,",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-work-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Work, Power and Energy",
+      "question": "The electric power generation capacity of Sri Lanka is about 2.1 GW. If this is generated by converting mass into energy, how much mass per second must be converted? ($c=3\\times10^8\\,\\mathrm{ms^{-1}}$)",
+      "options": [
+        {
+          "text": "0.023 mg/s"
+        },
+        {
+          "text": "23 g/s"
+        },
+        {
+          "text": "2.3 kg/s"
+        },
+        {
+          "text": "6.9 kg/s"
+        },
+        {
+          "text": "47.61 kg/s"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-work-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Work, Power and Energy",
+      "question": "An object of mass m passes point X with velocity v and rises up a frictionless incline to height h. A second object of mass $\\frac m2$ passes X with velocity $\\frac v2$. It rises to a height of",
+      "image": "images/physics/work/q11.png",
+      "options": [
+        {
+          "text": "$\\frac h8$"
+        },
+        {
+          "text": "$\\frac h4$"
+        },
+        {
+          "text": "$\\frac h2$"
+        },
+        {
+          "text": "h"
+        },
+        {
+          "text": "2h"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-work-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Work, Power and Energy",
+      "question": "Object A of mass m and velocity u makes a perfectly elastic collision with an identical object B at rest. After the collision the velocities of A and B are",
+      "image": "images/physics/work/q12.png",
+      "options": [
+        {
+          "text": "0, and u along +x"
+        },
+        {
+          "text": "$\\frac u2$ along +x, and $\\frac u2$ along +x"
+        },
+        {
+          "text": "$\\frac u2$ along -x, and $\\frac u2$ along +x"
+        },
+        {
+          "text": "u along -x, and 0"
+        },
+        {
+          "text": "0, and $\\frac u2$ along +x"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-work-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Work, Power and Energy",
+      "question": "A block of mass m slides down an inclined plane at constant speed from height h. The energy dissipated by friction when it reaches the bottom is",
+      "image": "images/physics/work/q13.png",
+      "options": [
+        {
+          "text": "$\\frac{mgh}{\\cos\\theta}$"
+        },
+        {
+          "text": "$\\frac{mgh}{\\sin\\theta}$"
+        },
+        {
+          "text": "$mgh\\tan\\theta$"
+        },
+        {
+          "text": "$mgh$"
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-work-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Work, Power and Energy",
+      "question": "A 6 kg ball is released from rest at A on a smooth track ABCD. The portion DE is rough. If the ball climbs to a vertical height of 3 m along the rough surface, the energy lost to friction is",
+      "image": "images/physics/work/q14.png",
+      "options": [
+        {
+          "text": "240 J"
+        },
+        {
+          "text": "180 J"
+        },
+        {
+          "text": "120 J"
+        },
+        {
+          "text": "60 J"
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-work-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Work, Power and Energy",
+      "question": "A trolley moves with constant velocity. Men A, B and C pull strings with tensions $T_1,T_2,T_3$ as shown. When the trolley moves a distance L, the work done by A, B and C is",
+      "image": "images/physics/work/q15.png",
+      "options": [
+        {
+          "text": "A: $T_1L$, B: $T_2L$, C: $T_3L$"
+        },
+        {
+          "text": "A: $-T_1L$, B: $T_2L$, C: $0$"
+        },
+        {
+          "text": "A: $T_1L$, B: $-T_2L$, C: $0$"
+        },
+        {
+          "text": "A: $T_1L$, B: $T_2L$, C: $0$"
+        },
+        {
+          "text": "A: $0$, B: $0$, C: $0$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-work-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Work, Power and Energy",
+      "question": "A 0.1 kg ball thrown vertically upward in a vacuum reaches 5.0 m. Thrown with the same velocity in air it reaches 2.0 m. The average resistive force of the air is",
+      "options": [
+        {
+          "text": "1.5 N"
+        },
+        {
+          "text": "1.25 N"
+        },
+        {
+          "text": "1.0 N"
+        },
+        {
+          "text": "0.75 N"
+        },
+        {
+          "text": "0.5 N"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-work-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Work, Power and Energy",
+      "question": "The graph shows the force F on an object moving along the x axis from x = -5 to x = 5. The work done on the object by the force is",
+      "image": "images/physics/work/q17.png",
+      "options": [
+        {
+          "text": "10 J"
+        },
+        {
+          "text": "30 J"
+        },
+        {
+          "text": "40 J"
+        },
+        {
+          "text": "50 J"
+        },
+        {
+          "text": "100 J"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-work-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2011,
+      "subtopic": "Work, Power and Energy",
+      "question": "A particle of mass $m_1$ moving with speed u in the +x direction collides elastically with a particle of mass $m_2$ at rest. Which statement about the motion after the collision is incorrect?",
+      "options": [
+        {
+          "text": "If $m_1<m_2$, $m_1$ moves in -x and $m_2$ in +x"
+        },
+        {
+          "text": "If $m_1>m_2$, both move in +x"
+        },
+        {
+          "text": "$m_1$ and $m_2$ move together as a single mass with a speed lower than u in +x"
+        },
+        {
+          "text": "The speed of $m_1$ is lower than u unless $m_2$ is infinitely large"
+        },
+        {
+          "text": "If $m_1=m_2$, the speed of $m_2$ is u"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-work-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Work, Power and Energy",
+      "question": "Spheres A (mass m) and B (mass 3m) hang from strings of equal length. A is raised to height h and released. It collides with B and they stick together. The maximum height the composite body reaches is",
+      "image": "images/physics/work/q19.png",
+      "options": [
+        {
+          "text": "$\\frac{h}{16}$"
+        },
+        {
+          "text": "$\\frac h8$"
+        },
+        {
+          "text": "$\\frac h4$"
+        },
+        {
+          "text": "$\\frac h3$"
+        },
+        {
+          "text": "$\\frac h2$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-work-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Work, Power and Energy",
+      "question": "If the mean output pressure of the heart is $1.2\\times10^4$ Pa and the mean blood flow rate is $5.0\\times10^{-3}\\,\\mathrm{m^3}$ per minute, the mean power output of the heart is",
+      "options": [
+        {
+          "text": "0.5 W"
+        },
+        {
+          "text": "1.0 W"
+        },
+        {
+          "text": "1.5 W"
+        },
+        {
+          "text": "2.0 W"
+        },
+        {
+          "text": "2.5 W"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-work-q21",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Work, Power and Energy",
+      "question": "Body A of mass 2M rests on a smooth horizontal surface and block B of mass M slides from rest down its smooth surface from height h. When B leaves A, the speed v of A is",
+      "image": "images/physics/work/q21.png",
+      "options": [
+        {
+          "text": "$\\sqrt{2gh}$"
+        },
+        {
+          "text": "$\\sqrt{gh}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{gh}{2}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{gh}{3}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{gh}{5}}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-work-q22",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Work, Power and Energy",
+      "question": "An elevator of weight 5000 N carrying a load of 5000 N rises at constant velocity from the 2nd to the 12th floor in 20 s. Each floor is 4 m high. If 80% of the motor's power is used to lift them, the power of the motor is",
+      "options": [
+        {
+          "text": "20 kW"
+        },
+        {
+          "text": "25 kW"
+        },
+        {
+          "text": "40 kW"
+        },
+        {
+          "text": "60 kW"
+        },
+        {
+          "text": "1000 kW"
+        }
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

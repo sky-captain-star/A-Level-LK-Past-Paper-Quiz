@@ -1,0 +1,1015 @@
+{
+  "questions": [
+    {
+      "id": "physics-rotation-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Rotational Motion",
+      "question": "A hammer is swung with the same angular acceleration about points A, B and C as shown. If the torques required are T<sub>A</sub>, T<sub>B</sub> and T<sub>C</sub>, then",
+      "image": "images/physics/rotation/q01.png",
+      "options": [
+        {
+          "text": "$T_A>T_B>T_C$"
+        },
+        {
+          "text": "$T_A>T_C>T_B$"
+        },
+        {
+          "text": "$T_C>T_B>T_A$"
+        },
+        {
+          "text": "$T_A=T_C<T_B$"
+        },
+        {
+          "text": "$T_A=T_B=T_C$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rotation-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Rotational Motion",
+      "question": "A flywheel of moment of inertia $2\\,\\mathrm{kg\\,m^2}$ is brought to rest in 20 s by a constant couple of 20 Nm. Its initial angular velocity in $\\mathrm{rad\\,s^{-1}}$ is",
+      "options": [
+        {
+          "text": "50"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "400"
+        },
+        {
+          "text": "800"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Rotational Motion",
+      "question": "The product angular acceleration × time has the dimensions of",
+      "options": [
+        {
+          "text": "angular displacement"
+        },
+        {
+          "text": "angular velocity"
+        },
+        {
+          "text": "torque"
+        },
+        {
+          "text": "moment of inertia"
+        },
+        {
+          "text": "work"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Rotational Motion",
+      "question": "Stars may form when huge rotating masses contract to small volumes. How do the moment of inertia and angular velocity change?",
+      "options": [
+        {
+          "text": "Moment of inertia decreases; angular velocity decreases"
+        },
+        {
+          "text": "Moment of inertia decreases; angular velocity increases"
+        },
+        {
+          "text": "Moment of inertia increases; angular velocity decreases"
+        },
+        {
+          "text": "Moment of inertia increases; angular velocity increases"
+        },
+        {
+          "text": "Moment of inertia decreases; angular velocity unchanged"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Rotational Motion",
+      "question": "A wheel rotating at 600 revolutions per minute comes to rest in 20 s. The angular retardation in $\\mathrm{rad\\,s^{-2}}$ is",
+      "options": [
+        {
+          "text": "$60\\pi$"
+        },
+        {
+          "text": "$30\\pi$"
+        },
+        {
+          "text": "$10\\pi$"
+        },
+        {
+          "text": "$\\pi$"
+        },
+        {
+          "text": "$\\pi/2$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Rotational Motion",
+      "question": "Angular velocity has the dimensions of",
+      "options": [
+        {
+          "text": "$LT^{-1}$"
+        },
+        {
+          "text": "$T^{-1}$"
+        },
+        {
+          "text": "$LT^{-2}$"
+        },
+        {
+          "text": "$T$"
+        },
+        {
+          "text": "$L^{-1}T^{-1}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Rotational Motion",
+      "question": "The angular momentum of a system is<br>(A) conserved only when the resultant force on it is zero<br>(B) in the same direction as its angular velocity<br>(C) independent of the mass distribution of the system<br>Of the above statements,",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Rotational Motion",
+      "question": "A ring, a disc and a sphere of the same mass and radius ($I_R>I_D>I_S$) roll without slipping down an inclined plane from a given height, taking times $t_r,t_d,t_s$. Then",
+      "options": [
+        {
+          "text": "$t_r<t_d<t_s$"
+        },
+        {
+          "text": "$t_r=t_d=t_s$"
+        },
+        {
+          "text": "$t_r>t_d>t_s$"
+        },
+        {
+          "text": "$t_r>t_d=t_s$"
+        },
+        {
+          "text": "$t_r>t_d<t_s$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Rotational Motion",
+      "question": "A motor accelerates a flywheel of moment of inertia $9\\,\\mathrm{kg\\,m^2}$ from rest to 600 revolutions per minute. Neglecting friction, the work done on the flywheel is",
+      "options": [
+        {
+          "text": "$900\\pi^2$ J"
+        },
+        {
+          "text": "$1800\\pi^2$ J"
+        },
+        {
+          "text": "$3600\\pi^2$ J"
+        },
+        {
+          "text": "$4000\\pi^2$ J"
+        },
+        {
+          "text": "$6000\\pi^2$ J"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Rotational Motion",
+      "question": "Five identical uniform rods of length l and mass m, some bent as shown, are accelerated from rest about a vertical axis to angular speed $\\omega_0$. Which arrangement requires the most energy?",
+      "image": "images/physics/rotation/q10.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rotation-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Rotational Motion",
+      "question": "Uniform rods A and B of the same dimensions but densities $d_A$ and $d_B$ rotate as shown with the same rotational kinetic energy. The ratio of the angular momentum of A to that of B is",
+      "image": "images/physics/rotation/q11.png",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "$\\frac{d_A}{d_B}$"
+        },
+        {
+          "text": "$\\left(\\frac{d_A}{d_B}\\right)^2$"
+        },
+        {
+          "text": "$\\left(\\frac{d_A}{d_B}\\right)^{1/2}$"
+        },
+        {
+          "text": "$\\left(\\frac{d_A}{d_B}\\right)^{3/2}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Rotational Motion",
+      "question": "Three wheels A, B and C of the same mass and external radius are released from rest together and roll without slipping down an incline. The order in which they reach the bottom is",
+      "image": "images/physics/rotation/q12.png",
+      "options": [
+        {
+          "text": "A, B, C"
+        },
+        {
+          "text": "B, C, A"
+        },
+        {
+          "text": "C, A, B"
+        },
+        {
+          "text": "B, A, C"
+        },
+        {
+          "text": "A, C, B"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Rotational Motion",
+      "question": "A uniform disc of mass M and radius R ($I=\\frac12MR^2$) rotates with angular speed $\\omega$. A ball of clay of mass $\\frac M8$ is placed gently on its edge and sticks. The new angular speed is",
+      "options": [
+        {
+          "text": "$\\frac25\\omega$"
+        },
+        {
+          "text": "$\\frac89\\omega$"
+        },
+        {
+          "text": "$\\frac45\\omega$"
+        },
+        {
+          "text": "$\\omega$"
+        },
+        {
+          "text": "$\\frac\\omega5$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Rotational Motion",
+      "question": "A disc-shaped pin wheel firework rotates about the Z axis on a smooth floor due to a constant reaction force from burning. With $I=\\frac12mr^2$, where m, r, $\\omega$ and $\\alpha$ are the mass, radius, angular velocity and angular acceleration at an instant,",
+      "image": "images/physics/rotation/q14.png",
+      "options": [
+        {
+          "text": "$mr\\alpha$ is constant"
+        },
+        {
+          "text": "$mr^2\\alpha$ is constant"
+        },
+        {
+          "text": "$r\\omega$ is constant"
+        },
+        {
+          "text": "$mr^2\\omega$ is constant"
+        },
+        {
+          "text": "$mr^2\\omega^2$ is constant"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rotation-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Rotational Motion",
+      "question": "Uniform disks A and B of the same material and equal mass are isolated in outer space. A has a larger radius than B.<br>(A) A takes longer than B to gain a given speed under an external force through its centre.<br>(B) B takes longer than A to gain a given angular speed.<br>(C) B has a higher rotational inertia about its axis than A.<br>Of the above statements,",
+      "image": "images/physics/rotation/q15.png",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are false"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rotation-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Rotational Motion",
+      "question": "A sphere takes time t to roll down a rough plane from rest. If the plane is made frictionless, the time it takes to slip down will be",
+      "options": [
+        {
+          "text": "t"
+        },
+        {
+          "text": "higher than t"
+        },
+        {
+          "text": "lower than t"
+        },
+        {
+          "text": "determined by the mass of the sphere"
+        },
+        {
+          "text": "determined by the radius of the sphere"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Rotational Motion",
+      "question": "A child on a rotating chair has angular speed $\\omega$ and total moment of inertia $2\\,\\mathrm{kg\\,m^2}$. The child catches a falling thin horizontal ring of mass 4 kg and diameter 1 m with no angular momentum. The final angular velocity of the system is",
+      "image": "images/physics/rotation/q17.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac23\\omega$"
+        },
+        {
+          "text": "$\\omega$"
+        },
+        {
+          "text": "$\\sqrt{\\frac23}\\omega$"
+        },
+        {
+          "text": "$\\sqrt{\\frac13}\\omega$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Rotational Motion",
+      "question": "A decoration has four independently rotating sets of lanterns P, Q, R and S on a rotating central pole. Which mode of rotation gives the best stability?",
+      "image": "images/physics/rotation/q18.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Rotational Motion",
+      "question": "A bicycle wheel spinning with large angular velocity on axle AB is hung by a string at A and held at B. When released from end B,",
+      "image": "images/physics/rotation/q19.png",
+      "options": [
+        {
+          "text": "B falls and the axle becomes vertical"
+        },
+        {
+          "text": "The direction of AB remains unchanged"
+        },
+        {
+          "text": "The axle rotates about the vertical axis through A while AB remains approximately horizontal"
+        },
+        {
+          "text": "B falls and the wheel oscillates like a pendulum"
+        },
+        {
+          "text": "B moves up first, then falls and oscillates like a pendulum"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Rotational Motion",
+      "question": "The moment of inertia of a spinning star drops to $\\frac13$ of its initial value due to contraction. The ratio of new to initial rotational kinetic energy is",
+      "options": [
+        {
+          "text": "$\\frac19$"
+        },
+        {
+          "text": "$\\frac13$"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "27"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q21",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Rotational Motion",
+      "question": "The part XBYA has been removed from a uniform square plate. If $I_A,I_B,I_C$ are the moments of inertia about perpendicular axes through A, B and C, then",
+      "image": "images/physics/rotation/q21.png",
+      "options": [
+        {
+          "text": "$I_A=I_B=I_C$"
+        },
+        {
+          "text": "$I_A=I_B>I_C$"
+        },
+        {
+          "text": "$I_A>I_B>I_C$"
+        },
+        {
+          "text": "$I_A>I_C>I_B$"
+        },
+        {
+          "text": "$I_A<I_C<I_B$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q22",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Rotational Motion",
+      "question": "A mass m on a frictionless surface is tied by a string of length l to a point on a cylindrical pillar of radius R and given velocity u perpendicular to the string. Its angular velocity about the pillar's axis when it hits the pillar is",
+      "image": "images/physics/rotation/q22.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac uR$"
+        },
+        {
+          "text": "$\\frac ul$"
+        },
+        {
+          "text": "$\\frac{u}{\\sqrt{R^2+l^2}}$"
+        },
+        {
+          "text": "$\\frac{2u}{R}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rotation-q23",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Rotational Motion",
+      "question": "The angular velocity of an object varies with time as shown. The variation of angular displacement $\\theta$ with time is best represented by",
+      "image": "images/physics/rotation/q23.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rotation-q24",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Rotational Motion",
+      "question": "Stars A and B of uniform density have equal radii. A has twice the mass of B and spins three times faster. The ratio of the angular momentum of A to that of B is",
+      "options": [
+        {
+          "text": "$\\frac16$"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "18"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q25",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Rotational Motion",
+      "question": "A disc of radius 0.5 m rolls without slipping with angular speed $12\\,\\mathrm{rad\\,s^{-1}}$. The speeds of points P (top) and Q (contact point) relative to the earth are",
+      "image": "images/physics/rotation/q25.png",
+      "options": [
+        {
+          "text": "P: $6\\,\\mathrm{ms^{-1}}$, Q: $6\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "P: $6\\,\\mathrm{ms^{-1}}$, Q: $3\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "P: $6\\,\\mathrm{ms^{-1}}$, Q: $0\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "P: $12\\,\\mathrm{ms^{-1}}$, Q: $6\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "P: $12\\,\\mathrm{ms^{-1}}$, Q: $0\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rotation-q26",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Rotational Motion",
+      "question": "If $I_A,I_B,I_C$ are the moments of inertia of a uniform cylindrical rod about axes A, B and C shown, then",
+      "image": "images/physics/rotation/q26.png",
+      "options": [
+        {
+          "text": "$I_A>I_B>I_C$"
+        },
+        {
+          "text": "$I_A<I_B<I_C$"
+        },
+        {
+          "text": "$I_B=I_C<I_A$"
+        },
+        {
+          "text": "$I_A=I_B=I_C$"
+        },
+        {
+          "text": "$I_B>I_C>I_A$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q27",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": "2011 NS",
+      "subtopic": "Rotational Motion",
+      "question": "A space shuttle B ($I_2,\\omega_2$) joins a space station A ($I_1,\\omega_1$) along their common axis. The angular speed of the system afterwards is",
+      "image": "images/physics/rotation/q27.png",
+      "options": [
+        {
+          "text": "$\\omega_1+\\omega_2$"
+        },
+        {
+          "text": "$I_1\\omega_1+I_2\\omega_2$"
+        },
+        {
+          "text": "$\\frac{I_1\\omega_1-I_2\\omega_2}{I_1+I_2}$"
+        },
+        {
+          "text": "$\\frac{I_1\\omega_1+I_2\\omega_2}{I_1+I_2}$"
+        },
+        {
+          "text": "$\\frac{I_1\\omega_1+I_2\\omega_2}{I_1-I_2}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q28",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": "2011 NS",
+      "subtopic": "Rotational Motion",
+      "question": "Objects of equal mass: A is a solid cylinder of radius R, B a thin hollow cylinder of radius R, and C a solid cube of side 2R. For moments of inertia about the axes shown,",
+      "image": "images/physics/rotation/q28.png",
+      "options": [
+        {
+          "text": "$I_B<I_C<I_A$"
+        },
+        {
+          "text": "$I_B>I_C>I_A$"
+        },
+        {
+          "text": "$I_B>I_C<I_A$"
+        },
+        {
+          "text": "$I_A=I_B<I_C$"
+        },
+        {
+          "text": "$I_B>I_A=I_C$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q29",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Rotational Motion",
+      "question": "A satellite moves in an elliptical orbit about the earth. If its speed at A is u, its speed at B is",
+      "image": "images/physics/rotation/q29.png",
+      "options": [
+        {
+          "text": "$\\frac u8$"
+        },
+        {
+          "text": "$\\frac u4$"
+        },
+        {
+          "text": "u"
+        },
+        {
+          "text": "2u"
+        },
+        {
+          "text": "4u"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rotation-q30",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Rotational Motion",
+      "question": "A grain of sand is stuck on a tyre of radius R at distance r from the centre. It detaches when the angular speed is $\\omega$. The horizontal component of its velocity relative to the vehicle immediately afterwards lies between",
+      "options": [
+        {
+          "text": "0 and $(R-r)\\omega$"
+        },
+        {
+          "text": "0 and $(r+R)\\omega$"
+        },
+        {
+          "text": "0 and $r\\omega$"
+        },
+        {
+          "text": "$-r\\omega$ and $r\\omega$"
+        },
+        {
+          "text": "$(R-r)\\omega$ and $(r+R)\\omega$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q31",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Rotational Motion",
+      "question": "Wheels A ($I_1,\\omega_1$) and B ($I_2,\\omega_2$) rotating the same way on a common axis are pressed together until they rotate without slipping with angular speed $\\omega$. Then",
+      "image": "images/physics/rotation/q31.png",
+      "options": [
+        {
+          "text": "$\\omega=\\frac{\\omega_1+\\omega_2}{2}$"
+        },
+        {
+          "text": "$\\omega=\\frac{I_1\\omega_1+I_2\\omega_2}{I_1-I_2}$"
+        },
+        {
+          "text": "$\\omega=\\sqrt{\\omega_1\\omega_2}$"
+        },
+        {
+          "text": "$\\omega=\\frac{I_1\\omega_1+I_2\\omega_2}{I_1+I_2}$"
+        },
+        {
+          "text": "$\\omega=\\frac{I_1\\omega_1^2+I_2\\omega_2^2}{\\omega_1^2+\\omega_2^2}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-rotation-q32",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Rotational Motion",
+      "question": "A thin ring of mass M and radius R rotates with angular velocity $\\omega$. Two small masses m are attached gently at opposite ends of a diameter. The new angular velocity is",
+      "options": [
+        {
+          "text": "$\\frac{\\omega M}{M+2m}$"
+        },
+        {
+          "text": "$\\frac{\\omega(M+2m)}{M}$"
+        },
+        {
+          "text": "$\\frac{\\omega M}{M+m}$"
+        },
+        {
+          "text": "$\\frac{\\omega(M-2m)}{M+2m}$"
+        },
+        {
+          "text": "$\\frac{\\omega(M+m)}{M}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-rotation-q33",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Rotational Motion",
+      "question": "The upper stone of a grinder is turned by a horizontal force F on a handle at distance r from the axis, always along the direction of motion. With period of rotation T, the power expended is",
+      "image": "images/physics/rotation/q33.png",
+      "options": [
+        {
+          "text": "$\\frac{\\pi rF}{T}$"
+        },
+        {
+          "text": "$\\frac{2\\pi rF}{T}$"
+        },
+        {
+          "text": "$\\frac{rF}{T}$"
+        },
+        {
+          "text": "$\\frac{F}{\\pi r^2T}$"
+        },
+        {
+          "text": "$\\pi r^2FT$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q34",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Rotational Motion",
+      "question": "A wheel rolls from rest without slipping down an incline. Which graph best represents the speed of a point P on its rim relative to the earth? (P touches the incline at t = 0.)",
+      "image": "images/physics/rotation/q34.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-rotation-q35",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Rotational Motion",
+      "question": "The angular acceleration of a wheel starting from rest varies with time as in figure (a). The variation of its angular velocity is best represented by",
+      "image": "images/physics/rotation/q35.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q36",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Rotational Motion",
+      "question": "A child stands at x = -R on a merry-go-round rotating freely with angular velocity $\\omega_0$, then moves along a diameter to x = +R. The variation of $\\omega$ with x is best represented by",
+      "image": "images/physics/rotation/q36.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-rotation-q37",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Rotational Motion",
+      "question": "A uniform disc ($I=\\frac{mr^2}{2}$) rolls without slipping with velocity v and climbs a ramp. The maximum height its centre of mass climbs is",
+      "image": "images/physics/rotation/q37.png",
+      "options": [
+        {
+          "text": "$\\frac{v^2}{2g}$"
+        },
+        {
+          "text": "$\\frac{3v^2}{2g}$"
+        },
+        {
+          "text": "$\\frac{3v^2}{4g}$"
+        },
+        {
+          "text": "$\\frac{v^2}{g}$"
+        },
+        {
+          "text": "$\\frac{2v^2}{g}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-rotation-q38",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Rotational Motion",
+      "question": "A boy on a smooth turntable with a weight in each extended hand rotates with $\\omega_0$. When he draws his hands in, the angular velocity becomes $\\omega_1$. With $I_0,I_1$ the corresponding moments of inertia,",
+      "options": [
+        {
+          "text": "$\\omega_0>\\omega_1$, $I_0>I_1$, $\\omega_0I_0>\\omega_1I_1$"
+        },
+        {
+          "text": "$\\omega_0<\\omega_1$, $I_0>I_1$, $\\omega_0I_0<\\omega_1I_1$"
+        },
+        {
+          "text": "$\\omega_0<\\omega_1$, $I_0>I_1$, $\\omega_0I_0=\\omega_1I_1$"
+        },
+        {
+          "text": "$\\omega_0>\\omega_1$, $I_0<I_1$, $\\omega_0I_0=\\omega_1I_1$"
+        },
+        {
+          "text": "$\\omega_0=\\omega_1$, $I_0=I_1$, $\\omega_0I_0=\\omega_1I_1$"
+        }
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "questions": [
+    {
+      "id": "physics-friction-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Friction",
+      "question": "Block A (4 N) rests on block B (12 N) on floor F. A is tied to the wall by a light inextensible rod. The coefficient of static friction between A and B and between B and F is $\\frac14$. The minimum force P needed to drag B to the left is",
+      "image": "images/physics/friction/q01.png",
+      "options": [
+        {
+          "text": "1 N"
+        },
+        {
+          "text": "2 N"
+        },
+        {
+          "text": "3 N"
+        },
+        {
+          "text": "4 N"
+        },
+        {
+          "text": "5 N"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-friction-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Friction",
+      "question": "A wooden block B of mass m is held against the side of a trolley A. The coefficient of static friction between them is $\\mu$. The minimum acceleration of the trolley needed to stop the block sliding down is",
+      "image": "images/physics/friction/q02.png",
+      "options": [
+        {
+          "text": "$\\frac{g}{\\mu}$ to the right"
+        },
+        {
+          "text": "$g$ to the right"
+        },
+        {
+          "text": "$\\frac{g}{\\mu}$ to the left"
+        },
+        {
+          "text": "$\\mu g$ to the right"
+        },
+        {
+          "text": "$\\frac{mg}{\\mu}$ to the right"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-friction-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Friction",
+      "question": "A box is dropped at t = 0 vertically on to a conveyor belt moving horizontally at constant speed. It attains the belt's velocity at $t_0$. Which curve best represents the frictional force on the box with time?",
+      "image": "images/physics/friction/q03.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-friction-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Friction",
+      "question": "A block rests on an inclined plane whose inclination $\\theta$ can be varied. Which graph shows the variation of the frictional force F with $\\theta$?",
+      "image": "images/physics/friction/q04.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-friction-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Friction",
+      "question": "A force P is applied as shown on a 2 kg object on a horizontal surface with coefficient of kinetic friction 0.5. If the object moves with uniform velocity, the normal force R is",
+      "image": "images/physics/friction/q05.png",
+      "options": [
+        {
+          "text": "10 N"
+        },
+        {
+          "text": "$10\\sqrt2$ N"
+        },
+        {
+          "text": "20 N"
+        },
+        {
+          "text": "$20\\sqrt2$ N"
+        },
+        {
+          "text": "40 N"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-friction-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Friction",
+      "question": "An object on a horizontal table is pulled by a horizontal force F increasing uniformly from zero. The frictional force f is best represented by",
+      "image": "images/physics/friction/q06.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-friction-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Friction",
+      "question": "Which figure shows the directions of the frictional forces on the two tyres of a bicycle when it is pedalled on a rough surface?",
+      "image": "images/physics/friction/q07.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-friction-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Friction",
+      "question": "A 5 kg box is on a horizontal surface with coefficient of static friction 0.3. A horizontal force of 10 N is applied. The frictional force on the box is",
+      "options": [
+        {
+          "text": "1.5 N"
+        },
+        {
+          "text": "3 N"
+        },
+        {
+          "text": "4.5 N"
+        },
+        {
+          "text": "10 N"
+        },
+        {
+          "text": "15 N"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-friction-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Friction",
+      "question": "A box rests on the floor of an elevator. The minimum forces needed to slide it when the elevator is stationary, accelerating upward and accelerating downward are $F_1,F_2,F_3$. Then",
+      "options": [
+        {
+          "text": "$F_2>F_1>F_3$"
+        },
+        {
+          "text": "$F_1>F_2>F_3$"
+        },
+        {
+          "text": "$F_3>F_2>F_1$"
+        },
+        {
+          "text": "$F_1>F_3>F_2$"
+        },
+        {
+          "text": "$F_1=F_2=F_3$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-friction-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Friction",
+      "question": "A horizontal force F applied to a box on a horizontal surface varies with time as shown. Which graphs show possible variations of the frictional force $F_f$ with time?",
+      "image": "images/physics/friction/q10.png",
+      "options": [
+        {
+          "text": "(A) only"
+        },
+        {
+          "text": "(B) only"
+        },
+        {
+          "text": "(D) only"
+        },
+        {
+          "text": "(B) and (D) only"
+        },
+        {
+          "text": "(A) and (C) only"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-friction-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Friction",
+      "question": "A 50 kg box is on the horizontal bed of a lorry, with coefficient of static friction 0.8. The maximum acceleration of the lorry without the box sliding is",
+      "image": "images/physics/friction/q11.png",
+      "options": [
+        {
+          "text": "$2\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$4\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$8\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$10\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$12\\,\\mathrm{ms^{-2}}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-friction-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2011,
+      "subtopic": "Friction",
+      "question": "Two identical wedges of mass m stand on a floor and a cube of mass M rests on them. There is no friction between cube and wedges; the coefficient of static friction between wedges and floor is $\\mu$. The largest M that can be supported without moving the wedges is",
+      "image": "images/physics/friction/q12.png",
+      "options": [
+        {
+          "text": "$\\frac{\\mu m}{\\sqrt2}$"
+        },
+        {
+          "text": "$\\frac{\\mu m}{1-\\mu}$"
+        },
+        {
+          "text": "$\\frac{2\\mu m}{1-\\mu}$"
+        },
+        {
+          "text": "$(1-\\mu)m$"
+        },
+        {
+          "text": "$\\sqrt2(1-\\mu)m$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-friction-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Friction",
+      "question": "A box on a rough table is pulled by a variable horizontal force F. The resultant force R exerted by the surface on the box makes angle $\\theta$ with the horizontal. The variation of $\\theta$ with F is best represented by",
+      "image": "images/physics/friction/q13.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-friction-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Friction",
+      "question": "A block of mass m is at rest relative to a truck bed while the truck has constant horizontal acceleration a. The coefficient of static friction is $\\mu$. The frictional force on the mass is",
+      "options": [
+        {
+          "text": "$ma$"
+        },
+        {
+          "text": "$\\mu ma$"
+        },
+        {
+          "text": "$\\mu m(g+a)$"
+        },
+        {
+          "text": "$\\mu m(g-a)$"
+        },
+        {
+          "text": "$mg$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-friction-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Friction",
+      "question": "In vehicle A only the front wheels are driven and in vehicle B only the rear wheels. Which diagram shows the frictional forces on the wheels by the ground when both travel forward?",
+      "image": "images/physics/friction/q15.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

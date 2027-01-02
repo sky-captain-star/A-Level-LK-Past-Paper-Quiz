@@ -1,0 +1,811 @@
+{
+  "questions": [
+    {
+      "id": "physics-equilibrium-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Which of the following diagrams shows the addition of the two vectors 8 N and 6 N?",
+      "image": "images/physics/equilibrium/q01.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Which of the following sets of forces never produces a zero resultant?",
+      "options": [
+        {
+          "text": "5 N, 5 N, 5 N"
+        },
+        {
+          "text": "5 N, 5 N, 10 N"
+        },
+        {
+          "text": "5 N, 10 N, 10 N"
+        },
+        {
+          "text": "10 N, 10 N, 20 N"
+        },
+        {
+          "text": "5 N, 10 N, 20 N"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-equilibrium-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A child of weight W hangs at rest from the ends of a light inextensible rope as shown. If the weight of the spring balance S is negligible, the reading on its scale is",
+      "image": "images/physics/equilibrium/q03.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac{W}{4}$"
+        },
+        {
+          "text": "$\\frac{W}{2}$"
+        },
+        {
+          "text": "W"
+        },
+        {
+          "text": "2W"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A uniform rod rests horizontally on two supports X and Y. The lengths PQ, QR, RS and ST are equal. As Y moves from S to T, with X stationary, the reaction on the rod due to X",
+      "image": "images/physics/equilibrium/q04.png",
+      "options": [
+        {
+          "text": "decreases and that due to Y increases"
+        },
+        {
+          "text": "increases and that due to Y decreases"
+        },
+        {
+          "text": "increases and that due to Y also increases"
+        },
+        {
+          "text": "decreases and that due to Y also decreases"
+        },
+        {
+          "text": "remains equal to that due to Y"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-equilibrium-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Two spring scales of negligible mass are connected together and a 10 kg mass is hung as shown. Which statement is true?",
+      "image": "images/physics/equilibrium/q05.png",
+      "options": [
+        {
+          "text": "Each scale will read 5 kg"
+        },
+        {
+          "text": "Each scale will read 10 kg"
+        },
+        {
+          "text": "The bottom scale will read 10 kg and the top one zero"
+        },
+        {
+          "text": "The top scale will read 10 kg and the bottom one zero"
+        },
+        {
+          "text": "Each reads between zero and 10 kg and the two readings add to 10 kg"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-equilibrium-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A system of coplanar forces acts on a rigid body. The resultant moment of the forces about a certain point on the body is zero.<br>(A) The resultant moment about any other point on the body is always zero.<br>(B) The body must be in equilibrium.<br>(C) The resultant force on the body must be zero.<br>Of the above statements,",
+      "options": [
+        {
+          "text": "all A, B and C are false"
+        },
+        {
+          "text": "only A is true"
+        },
+        {
+          "text": "only B is true"
+        },
+        {
+          "text": "only C is true"
+        },
+        {
+          "text": "only A and B are true"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-equilibrium-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A man of weight 500 N standing on a platform P, supported by two light strings passing over two light smooth pulleys A and B, supports himself by pulling the string as shown. If the weight of the platform is 1000 N, the force exerted by the man on the string to keep the platform is",
+      "image": "images/physics/equilibrium/q07.png",
+      "options": [
+        {
+          "text": "1000 N"
+        },
+        {
+          "text": "800 N"
+        },
+        {
+          "text": "500 N"
+        },
+        {
+          "text": "400 N"
+        },
+        {
+          "text": "375 N"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-equilibrium-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Which of the following groups of forces acting on a body cannot have a zero resultant force?",
+      "options": [
+        {
+          "text": "2 N, 2 N, 2 N"
+        },
+        {
+          "text": "2 N, 3 N, 4 N"
+        },
+        {
+          "text": "1 N, 2 N, 2 N"
+        },
+        {
+          "text": "1 N, 1 N, 2 N"
+        },
+        {
+          "text": "1 N, 2 N, 4 N"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-equilibrium-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Two boys pull a bucket of water from a well as shown. Which graph correctly represents the variation of the tension T in the string with the angle $\\theta$?",
+      "image": "images/physics/equilibrium/q09.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-equilibrium-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Equilibrium of Forces",
+      "question": "The force F shown in the figure can be obtained by adding the forces $F_1$ and $F_2$ in",
+      "image": "images/physics/equilibrium/q10.png",
+      "options": [
+        {
+          "text": "A only"
+        },
+        {
+          "text": "B only"
+        },
+        {
+          "text": "C only"
+        },
+        {
+          "text": "A and B only"
+        },
+        {
+          "text": "all A, B and C"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-equilibrium-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A light string passing over a smooth pulley carries a spring balance of mass 1 kg and two weights of masses 1 kg and 2 kg as shown. The reading on the balance will be",
+      "image": "images/physics/equilibrium/q11.png",
+      "options": [
+        {
+          "text": "zero"
+        },
+        {
+          "text": "1 kg"
+        },
+        {
+          "text": "2 kg"
+        },
+        {
+          "text": "3 kg"
+        },
+        {
+          "text": "4 kg"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-equilibrium-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Four coplanar forces A, B, C and D (drawn to scale) act on a point object O. The resultant force R on O is most likely to be along the direction shown in",
+      "image": "images/physics/equilibrium/q12.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-equilibrium-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Equilibrium of Forces",
+      "question": "An object of mass m hung by a string is kept in equilibrium by a horizontal force F as shown. The magnitude of F is",
+      "image": "images/physics/equilibrium/q13.png",
+      "options": [
+        {
+          "text": "$mg\\tan\\theta$"
+        },
+        {
+          "text": "$mg\\sin\\theta$"
+        },
+        {
+          "text": "$mg$"
+        },
+        {
+          "text": "$mg\\cos\\theta$"
+        },
+        {
+          "text": "$mg/\\tan\\theta$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-equilibrium-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Two equal masses A and B are attached to a light inextensible string passing over a smooth light pulley. B is moved down, held stationary and then released. Which statement about the subsequent motion of B is correct?",
+      "image": "images/physics/equilibrium/q14.png",
+      "options": [
+        {
+          "text": "B will move back to the original position"
+        },
+        {
+          "text": "B will move back to the original position"
+        },
+        {
+          "text": "B will stay stationary"
+        },
+        {
+          "text": "B will start to move downwards"
+        },
+        {
+          "text": "B will start to move upwards"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A weight W is hung on a tightly fixed rope as shown. The tension in the rope is",
+      "image": "images/physics/equilibrium/q15.png",
+      "options": [
+        {
+          "text": "approximately W"
+        },
+        {
+          "text": "approximately $\\frac{W}{2}$"
+        },
+        {
+          "text": "less than $\\frac{W}{2}$"
+        },
+        {
+          "text": "between $\\frac{W}{2}$ and W"
+        },
+        {
+          "text": "much greater than W"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-equilibrium-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A uniform bar of mass M is suspended from its midpoint by a spring balance. Masses $m_1$ and $m_2$ ($m_1>m_2$) are placed at its two ends, and a wedge supports the end B to keep it horizontal. The reading of the spring balance is",
+      "image": "images/physics/equilibrium/q16.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$m_1g$"
+        },
+        {
+          "text": "$(M+m_1)g$"
+        },
+        {
+          "text": "$(M+2m_1)g$"
+        },
+        {
+          "text": "$(M+m_1+m_2)g$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-equilibrium-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A bird of mass m sits on a tightly stretched telegraph wire. The additional tension produced by the bird in the wire is",
+      "image": "images/physics/equilibrium/q17.png",
+      "options": [
+        {
+          "text": "zero"
+        },
+        {
+          "text": "less than mg"
+        },
+        {
+          "text": "more than mg"
+        },
+        {
+          "text": "equal to mg"
+        },
+        {
+          "text": "equal to mg/2"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Three masses A, B and C hang from horizontal crossbars of negligible mass as shown. If A has mass 6 kg, the masses of B and C respectively are",
+      "image": "images/physics/equilibrium/q18.png",
+      "options": [
+        {
+          "text": "1.0 kg ; 1.0 kg"
+        },
+        {
+          "text": "1.5 kg ; 0.5 kg"
+        },
+        {
+          "text": "3.0 kg ; 1.0 kg"
+        },
+        {
+          "text": "0.5 kg ; 1.5 kg"
+        },
+        {
+          "text": "1.5 kg ; 1.0 kg"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-equilibrium-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A man tries to hold a bull tied to a rope. The force at X on the bull's leg is $F_L$ and that on the ground is $F_G$. The force at Y on the rope is $F_R$ and that on the man's hand is $F_H$. The forces are correctly represented by",
+      "image": "images/physics/equilibrium/q19.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-equilibrium-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A book A is placed on a box B which rests on the floor. Figure 2 shows the free body diagram of the box, with forces P, Q and R. Which statement is true?",
+      "image": "images/physics/equilibrium/q20.png",
+      "options": [
+        {
+          "text": "Q > P + R"
+        },
+        {
+          "text": "The force on the floor exerted by the box is P"
+        },
+        {
+          "text": "The force on the floor exerted by the box is Q"
+        },
+        {
+          "text": "The force exerted on the box by the book is R"
+        },
+        {
+          "text": "Q < P + R"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-equilibrium-q21",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A circular coin of radius R and mass M touches a step of height R as shown. The minimum horizontal force F required to pull the coin over the step is",
+      "image": "images/physics/equilibrium/q21.png",
+      "options": [
+        {
+          "text": "$\\frac{Mg}{2}$"
+        },
+        {
+          "text": "$\\frac{Mg}{\\sqrt{2}}$"
+        },
+        {
+          "text": "$Mg$"
+        },
+        {
+          "text": "$\\sqrt{2}Mg$"
+        },
+        {
+          "text": "$2Mg$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q22",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Forces $F_1$ to $F_8$, drawn to scale, act on a point object O as shown. Their resultant is along",
+      "image": "images/physics/equilibrium/q22.png",
+      "options": [
+        {
+          "text": "$\\overrightarrow{OA}$"
+        },
+        {
+          "text": "$\\overrightarrow{OB}$"
+        },
+        {
+          "text": "$\\overrightarrow{OC}$"
+        },
+        {
+          "text": "$\\overrightarrow{OD}$"
+        },
+        {
+          "text": "$\\overrightarrow{OE}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q23",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Figures A, B, C and D show four ways in which a light spring balance can be loaded with a weight of 100 N using frictionless pulleys. The balance readings for A, B, C and D are",
+      "image": "images/physics/equilibrium/q23.png",
+      "options": [
+        {
+          "text": "100 N, 100 N, 100 N, 100 N"
+        },
+        {
+          "text": "100 N, 0, 200 N, 100 N"
+        },
+        {
+          "text": "100 N, 100 N, 100 N, 200 N"
+        },
+        {
+          "text": "100 N, 0, 200 N, 200 N"
+        },
+        {
+          "text": "100 N, 100 N, 200 N, 200 N"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-equilibrium-q24",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A painter could use a platform, a pulley and a light rope in two ways, A and B. The total weight of painter and platform is 400 N. The tensions in the rope in A and B are",
+      "image": "images/physics/equilibrium/q24.png",
+      "options": [
+        {
+          "text": "A: 400 N, B: 400 N"
+        },
+        {
+          "text": "A: 400 N, B: 200 N"
+        },
+        {
+          "text": "A: 200 N, B: 400 N"
+        },
+        {
+          "text": "A: 200 N, B: 200 N"
+        },
+        {
+          "text": "A: 100 N, B: 200 N"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q25",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Coplanar forces OA, OB, OC, OD, OE and OF act on an object as shown, with OA = 2 OD and OE = 2 OB. The resultant force is most likely to be",
+      "image": "images/physics/equilibrium/q25.png",
+      "options": [
+        {
+          "text": "along OC"
+        },
+        {
+          "text": "along OE"
+        },
+        {
+          "text": "along OF"
+        },
+        {
+          "text": "along OA"
+        },
+        {
+          "text": "zero"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q26",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2011,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A thin disc can rotate about an axis through its centre O perpendicular to its plane. Five coplanar forces (1 to 5) of equal magnitude act as shown.<br>(A) Maximum torque is produced by force 2.<br>(B) The disc will rotate clockwise due to the resultant torque.<br>(C) If the forces are doubled, the torque is also doubled.<br>Of the above statements,",
+      "image": "images/physics/equilibrium/q26.png",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (C) is true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-equilibrium-q27",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A man of mass 60 kg stands on a uniform rafter of mass 20 kg hung horizontally by two identical ropes. What is the minimum tension each rope should withstand so that the man can move safely between A and B?",
+      "image": "images/physics/equilibrium/q27.png",
+      "options": [
+        {
+          "text": "100 N"
+        },
+        {
+          "text": "400 N"
+        },
+        {
+          "text": "600 N"
+        },
+        {
+          "text": "700 N"
+        },
+        {
+          "text": "800 N"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-equilibrium-q28",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Equilibrium of Forces",
+      "question": "Three coplanar forces of 20 N, $40\\sqrt{2}$ N and $30\\sqrt{2}$ N act on a particle at the origin O as shown. The vector representing the force needed to keep the particle stationary is",
+      "image": "images/physics/equilibrium/q28.png",
+      "options": [
+        {
+          "text": "OA"
+        },
+        {
+          "text": "OB"
+        },
+        {
+          "text": "OC"
+        },
+        {
+          "text": "OD"
+        },
+        {
+          "text": "OE"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-equilibrium-q29",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A bull fastened to a strong tree with a rope tries to eat a nearby coconut plant. The free-body diagram of the bull is correctly represented by",
+      "image": "images/physics/equilibrium/q29.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-equilibrium-q30",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Equilibrium of Forces",
+      "question": "A pulley arrangement exerts a force on a patient's leg through a traction device D. The pulleys are frictionless and the system is in equilibrium. If the horizontal force on the leg by D is 80 N, the hanging mass m is ($\\cos30^\\circ=\\frac{\\sqrt3}{2}$)",
+      "image": "images/physics/equilibrium/q30.png",
+      "options": [
+        {
+          "text": "$\\frac{4}{\\sqrt3}$ kg"
+        },
+        {
+          "text": "4 kg"
+        },
+        {
+          "text": "$\\frac{8}{\\sqrt3}$ kg"
+        },
+        {
+          "text": "8 kg"
+        },
+        {
+          "text": "$8\\sqrt2$ kg"
+        }
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

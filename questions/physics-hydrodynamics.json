@@ -1,0 +1,460 @@
+{
+  "questions": [
+    {
+      "id": "physics-hydrodynamics-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Hydrodynamics",
+      "question": "A student blows air horizontally over a strip of paper held below his lower lip. With area A, mass m and air density $\\rho$, the speed needed to keep the strip horizontal is",
+      "options": [
+        {
+          "text": "$\\left(\\frac{2mg}{\\rho A}\\right)^{1/2}$"
+        },
+        {
+          "text": "$\\left(\\frac{mg}{\\rho A}\\right)^{1/2}$"
+        },
+        {
+          "text": "$\\left(\\frac{mg}{2\\rho A}\\right)^{1/2}$"
+        },
+        {
+          "text": "$\\left(\\frac{3mg}{\\rho A}\\right)^{1/2}$"
+        },
+        {
+          "text": "$\\left(\\frac{mg}{3\\rho A}\\right)^{1/2}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrodynamics-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Hydrodynamics",
+      "question": "A river of constant breadth flows steadily except that in one region the flow is slower. Which curve best represents the variation of depth d along the river?",
+      "image": "images/physics/hydrodynamics/q02.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrodynamics-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Hydrodynamics",
+      "question": "Which one of the following cannot be explained using Bernoulli's principle?",
+      "options": [
+        {
+          "text": "Curving of the path of a spinning ball in air"
+        },
+        {
+          "text": "Upward lift on an aeroplane"
+        },
+        {
+          "text": "Action of a spray pump"
+        },
+        {
+          "text": "Motion of a rocket in space"
+        },
+        {
+          "text": "Rise of smoke through a tall chimney"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrodynamics-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Hydrodynamics",
+      "question": "Air flows through tube PQ at a constant rate. Two ping-pong balls are levitated above vertical tubes X and Y at heights $h_x$ and $h_y$. Which statement is true?",
+      "image": "images/physics/hydrodynamics/q04.png",
+      "options": [
+        {
+          "text": "If air flows from P to Q, $h_x>h_y$"
+        },
+        {
+          "text": "If air flows from P to Q, $h_x=h_y$"
+        },
+        {
+          "text": "If air flows from P to Q, $h_x<h_y$"
+        },
+        {
+          "text": "If air flows from Q to P, $h_x>h_y$"
+        },
+        {
+          "text": "If air flows from Q to P, $h_x<h_y$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrodynamics-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Hydrodynamics",
+      "question": "A non-viscous, incompressible fluid of density $\\rho$ flows through a pipe at speed v. Manometers A and B read $P_1$ and $P_2$. The speed v is",
+      "image": "images/physics/hydrodynamics/q05.png",
+      "options": [
+        {
+          "text": "$\\sqrt{\\frac{2(P_2-P_1)}{\\rho}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{2(P_1-P_2)}{\\rho}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{2(P_1+P_2)}{\\rho}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{P_2-P_1}{\\rho}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{P_1-P_2}{\\rho}}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrodynamics-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Hydrodynamics",
+      "question": "Wind blows over an underground cave with openings A and B, where air pressures and velocities are $P_A,V_A$ and $P_B,V_B$.",
+      "image": "images/physics/hydrodynamics/q06.png",
+      "options": [
+        {
+          "text": "$V_A>V_B$ and $P_A>P_B$, so air circulates from A to B"
+        },
+        {
+          "text": "$V_A>V_B$ and $P_A>P_B$, so air circulates from A to B"
+        },
+        {
+          "text": "$V_A>V_B$ and $P_A>P_B$, so air circulates from A to B"
+        },
+        {
+          "text": "$V_A>V_B$ and $P_A>P_B$, so air circulates from B to A"
+        },
+        {
+          "text": "$P_A$ and $P_B$ are the same, so air does not circulate"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrodynamics-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Hydrodynamics",
+      "question": "Water enters a system with manometer tubes A, B, C and D at X at constant rate and leaves at Y. The water heights $H_A,H_B,H_C,H_D$ satisfy",
+      "image": "images/physics/hydrodynamics/q07.png",
+      "options": [
+        {
+          "text": "$H_A=H_B=H_C=H_D$"
+        },
+        {
+          "text": "$H_C>H_A>H_D>H_B$"
+        },
+        {
+          "text": "$H_B>H_D>H_C>H_A$"
+        },
+        {
+          "text": "$H_D>H_C>H_A>H_B$"
+        },
+        {
+          "text": "$H_B>H_D>H_A>H_C$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrodynamics-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Hydrodynamics",
+      "question": "A non-viscous, incompressible fluid flows through a tube of varying cross-section. The variation of pressure P along the axis OX is best represented by",
+      "image": "images/physics/hydrodynamics/q08.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrodynamics-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Hydrodynamics",
+      "question": "Water drains through an opening of area $A_1$ in a container of cross-section $A_2$. Not ignoring the motion of the surface, the speed u of the draining water is",
+      "image": "images/physics/hydrodynamics/q09.png",
+      "options": [
+        {
+          "text": "$\\sqrt{\\frac{2gh}{1-A_1^2/A_2^2}}$"
+        },
+        {
+          "text": "$\\sqrt{2gh}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{gh}{A_1^2/A_2^2+1}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{2gh}{A_1^2/A_2^2-1}}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{gh}{A_1^2/A_2^2-1}}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrodynamics-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Hydrodynamics",
+      "question": "Air (density $1.3\\,\\mathrm{kg\\,m^{-3}}$) blows past two burrow openings A and B at the same level at $8$ and $2\\,\\mathrm{ms^{-1}}$. The pressure difference and direction of air movement in the burrow are",
+      "image": "images/physics/hydrodynamics/q10.png",
+      "options": [
+        {
+          "text": "78 Pa, from B to A"
+        },
+        {
+          "text": "78 Pa, from A to B"
+        },
+        {
+          "text": "39 Pa, from B to A"
+        },
+        {
+          "text": "39 Pa, from A to B"
+        },
+        {
+          "text": "3.9 Pa, from B to A"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrodynamics-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Hydrodynamics",
+      "question": "A non-viscous fluid of density d flows through a horizontal pipe of varying cross-section. If the pressure is P where the speed is u, the pressure where the speed is 3u is",
+      "image": "images/physics/hydrodynamics/q11.png",
+      "options": [
+        {
+          "text": "$P-3du^2$"
+        },
+        {
+          "text": "$P-4du^2$"
+        },
+        {
+          "text": "$P+4du^2$"
+        },
+        {
+          "text": "$P+8du^2$"
+        },
+        {
+          "text": "$P-8du^2$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrodynamics-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Hydrodynamics",
+      "question": "A non-viscous, incompressible fluid flows steadily through the pipe shown. The variation of flow speed along the tube from A to F is best represented by",
+      "image": "images/physics/hydrodynamics/q12.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrodynamics-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Hydrodynamics",
+      "question": "A major artery of cross-section $1.0\\,\\mathrm{cm^2}$ branches into 18 smaller arteries, each $0.4\\,\\mathrm{cm^2}$, carrying equal volumes. The ratio of blood speed in the major artery to that in a smaller one is",
+      "options": [
+        {
+          "text": "3.6"
+        },
+        {
+          "text": "4.0"
+        },
+        {
+          "text": "7.2"
+        },
+        {
+          "text": "8.4"
+        },
+        {
+          "text": "4.5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrodynamics-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Hydrodynamics",
+      "question": "A large bent metal sheet is held upright by four stretched ropes with equal tensions in still air. When wind blows through the sheet in the direction XY,",
+      "image": "images/physics/hydrodynamics/q14.png",
+      "options": [
+        {
+          "text": "$T_A<T_B$ and $T_D<T_C$"
+        },
+        {
+          "text": "$T_A>T_B$ and $T_D>T_C$"
+        },
+        {
+          "text": "$T_A=T_B$ and $T_C=T_D$"
+        },
+        {
+          "text": "$T_A>T_B$ and $T_C>T_D$"
+        },
+        {
+          "text": "$T_A<T_B$ and $T_C<T_D$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrodynamics-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Hydrodynamics",
+      "question": "A very wide tank holds two immiscible liquids of densities $d_1>d_2$ and heights $h_1,h_2$. The speed of efflux from a small hole near the bottom is",
+      "image": "images/physics/hydrodynamics/q15.png",
+      "options": [
+        {
+          "text": "$\\sqrt{2gh_1}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{2gh_1d_1}{d_2}}$"
+        },
+        {
+          "text": "$\\sqrt{2g(h_1+h_2)}$"
+        },
+        {
+          "text": "$\\sqrt{2g\\left(\\frac{d_1}{d_2}h_1+h_2\\right)}$"
+        },
+        {
+          "text": "$\\sqrt{2g\\left(h_1+\\frac{d_2}{d_1}h_2\\right)}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrodynamics-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Hydrodynamics",
+      "question": "Which of the phenomena (A) to (D) shown can be explained using Bernoulli's theorem?",
+      "image": "images/physics/hydrodynamics/q16.png",
+      "options": [
+        {
+          "text": "A and D only"
+        },
+        {
+          "text": "B and D only"
+        },
+        {
+          "text": "C and D only"
+        },
+        {
+          "text": "B, C and D only"
+        },
+        {
+          "text": "All A, B, C and D"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrodynamics-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Hydrodynamics",
+      "question": "Objects A, B and a sphere C of equal mass are mounted on thin rods in a stream of air along x. The forces $F_A,F_B,F_C$ on the rods, in ascending order, are",
+      "image": "images/physics/hydrodynamics/q17.png",
+      "options": [
+        {
+          "text": "$F_B,F_A,F_C$"
+        },
+        {
+          "text": "$F_B,F_C,F_A$"
+        },
+        {
+          "text": "$F_C,F_A,F_B$"
+        },
+        {
+          "text": "$F_A,F_C,F_B$"
+        },
+        {
+          "text": "$F_C,F_B,F_A$"
+        }
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

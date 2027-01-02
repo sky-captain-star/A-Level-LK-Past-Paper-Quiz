@@ -1,0 +1,1047 @@
+{
+  "questions": [
+    {
+      "id": "physics-hydrostatics-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Hydrostatics",
+      "question": "A block of ice floats on sea water with 1 cm above the water. If the densities of ice and sea water are $920$ and $1030\\,\\mathrm{kg\\,m^{-3}}$, the total thickness of the block is",
+      "options": [
+        {
+          "text": "10.3 cm"
+        },
+        {
+          "text": "9.4 cm"
+        },
+        {
+          "text": "4.7 cm"
+        },
+        {
+          "text": "2.0 cm"
+        },
+        {
+          "text": "1.0 cm"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Hydrostatics",
+      "question": "A vessel of liquid of density $\\rho_1$ is on a weighing scale. A piece of metal of mass m and density $\\rho_2$, held by a string, is immersed without touching the vessel. If the string is cut, the scale reading will be",
+      "image": "images/physics/hydrostatics/q02.png",
+      "options": [
+        {
+          "text": "$mg\\left(1+\\frac{\\rho_1}{\\rho_2}\\right)$"
+        },
+        {
+          "text": "$mg\\left(1-\\frac{\\rho_1}{\\rho_2}\\right)$"
+        },
+        {
+          "text": "$mg\\left(1+\\frac{\\rho_2}{\\rho_1}\\right)$"
+        },
+        {
+          "text": "$mg\\left(1-\\frac{\\rho_2}{\\rho_1}\\right)$"
+        },
+        {
+          "text": "mg"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Hydrostatics",
+      "question": "The diagram shows a mercury barometer. The point in the mercury column at which the pressure is 500 mm of Hg is",
+      "image": "images/physics/hydrostatics/q03.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "B"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrostatics-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Hydrostatics",
+      "question": "A measuring cylinder contains $60\\,\\mathrm{cm^3}$ of oil at $0^\\circ$C. A piece of ice dropped in sinks completely and the level rises to $90\\,\\mathrm{cm^3}$. When the ice melts the level falls to $87\\,\\mathrm{cm^3}$. The relative density of ice is",
+      "options": [
+        {
+          "text": "0.80"
+        },
+        {
+          "text": "0.85"
+        },
+        {
+          "text": "0.90"
+        },
+        {
+          "text": "0.95"
+        },
+        {
+          "text": "0.98"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrostatics-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Hydrostatics",
+      "question": "A thin polythene bag containing $10^{-4}\\,\\mathrm{m^3}$ of water with no air is lowered by a string into a water bath (density $10^3\\,\\mathrm{kg\\,m^{-3}}$). The tension in the string is",
+      "image": "images/physics/hydrostatics/q05.png",
+      "options": [
+        {
+          "text": "2 N"
+        },
+        {
+          "text": "1.5 N"
+        },
+        {
+          "text": "1 N"
+        },
+        {
+          "text": "0.5 N"
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrostatics-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Hydrostatics",
+      "question": "A J-tube sealed at both ends contains liquid of density $\\rho$. The broad arm has twice the cross-sectional area of the narrow arm. With trapped air pressures $P_1$ and $P_2$, $P_1$ equals",
+      "image": "images/physics/hydrostatics/q06.png",
+      "options": [
+        {
+          "text": "$P_2$"
+        },
+        {
+          "text": "$P_2+h\\rho g$"
+        },
+        {
+          "text": "$P_2-h\\rho g$"
+        },
+        {
+          "text": "$P_2+2h\\rho g$"
+        },
+        {
+          "text": "$P_2+\\frac12h\\rho g$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Hydrostatics",
+      "question": "An air bubble released from the bed of a deep sea moves upwards. Which graph best represents the variation of its speed with time?",
+      "image": "images/physics/hydrostatics/q07.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Hydrostatics",
+      "question": "A cork is tied to the bottom of a container of water by a light string. The container is accelerated horizontally to the left. Which diagram best shows the water surface and the string?",
+      "image": "images/physics/hydrostatics/q08.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrostatics-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Hydrostatics",
+      "question": "A thin uniform rod AB of density $\\rho$ is hinged at A inside a vessel of liquid of density $\\sigma$. In equilibrium one fifth of the rod projects above the liquid. The ratio $\\rho/\\sigma$ is",
+      "image": "images/physics/hydrostatics/q09.png",
+      "options": [
+        {
+          "text": "$\\frac{16}{25}$"
+        },
+        {
+          "text": "$\\frac9{25}$"
+        },
+        {
+          "text": "$\\frac8{25}$"
+        },
+        {
+          "text": "$\\frac4{25}$"
+        },
+        {
+          "text": "$\\frac1{25}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Hydrostatics",
+      "question": "Three hollow objects, two with openings closed with soft rubber R and one without an opening, just float inside bottles of water. Excess pressure is applied to the air above the water. The objects in A, B and C respectively",
+      "image": "images/physics/hydrostatics/q10.png",
+      "options": [
+        {
+          "text": "remain stationary; remain stationary; remain stationary"
+        },
+        {
+          "text": "move up; move up; move down"
+        },
+        {
+          "text": "move down; move down; move down"
+        },
+        {
+          "text": "move down; move down; remain stationary"
+        },
+        {
+          "text": "move up; move up; move up"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrostatics-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Hydrostatics",
+      "question": "A metal sphere floats at the interface of oil ($800\\,\\mathrm{kg\\,m^{-3}}$) and mercury ($13\\,600\\,\\mathrm{kg\\,m^{-3}}$), half in each. The density of the metal in $\\mathrm{kg\\,m^{-3}}$ is",
+      "options": [
+        {
+          "text": "1000"
+        },
+        {
+          "text": "1700"
+        },
+        {
+          "text": "4800"
+        },
+        {
+          "text": "7200"
+        },
+        {
+          "text": "12 800"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrostatics-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Hydrostatics",
+      "question": "A crown of mass 1.4 kg has an apparent weight of 1.3 kg when fully submerged in water. The mean density of its material in $\\mathrm{kg\\,m^{-3}}$ is",
+      "options": [
+        {
+          "text": "$1.1\\times10^3$"
+        },
+        {
+          "text": "$1.3\\times10^3$"
+        },
+        {
+          "text": "$1.4\\times10^3$"
+        },
+        {
+          "text": "$1.4\\times10^4$"
+        },
+        {
+          "text": "$2.7\\times10^4$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrostatics-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Hydrostatics",
+      "question": "A tube of length l and cross-section a is fitted to a vessel of height L and bottom area A, both filled with liquid of density $\\rho$. The force on the bottom of the vessel due to the liquid is",
+      "image": "images/physics/hydrostatics/q13.png",
+      "options": [
+        {
+          "text": "$A(L+l)\\rho g$"
+        },
+        {
+          "text": "$(A-a)L\\rho g+a(L+l)\\rho g$"
+        },
+        {
+          "text": "$AL\\rho g$"
+        },
+        {
+          "text": "$a(L+l)\\rho g$"
+        },
+        {
+          "text": "$(AL+al)\\rho g$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Hydrostatics",
+      "question": "A thin-walled cylinder of height 4h containing water to height h floats with half its height below water. To float it with almost its entire height under water, the water level inside must be raised from h to",
+      "image": "images/physics/hydrostatics/q14.png",
+      "options": [
+        {
+          "text": "$\\frac43h$"
+        },
+        {
+          "text": "2h"
+        },
+        {
+          "text": "$\\frac83h$"
+        },
+        {
+          "text": "3h"
+        },
+        {
+          "text": "$\\frac72h$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrostatics-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Hydrostatics",
+      "question": "A beaker of water is on a compression balance. At t = 0 a solid object is immersed just beneath the water level as shown. Which graph best shows the balance reading S?",
+      "image": "images/physics/hydrostatics/q15.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Hydrostatics",
+      "question": "A uniform cylinder of weight 6 N floats vertically with $\\frac14$ of its height above the liquid. The minimum vertical force needed to immerse it fully is",
+      "options": [
+        {
+          "text": "1.5 N"
+        },
+        {
+          "text": "2 N"
+        },
+        {
+          "text": "3 N"
+        },
+        {
+          "text": "4 N"
+        },
+        {
+          "text": "12 N"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Hydrostatics",
+      "question": "When a soda bottle is opened, gas bubbles rise with initial acceleration a. When the bottle falls freely, relative to the bottle the bubbles",
+      "options": [
+        {
+          "text": "will rise with the same acceleration a"
+        },
+        {
+          "text": "will rise with an acceleration of (a + g)"
+        },
+        {
+          "text": "will move down with an acceleration a"
+        },
+        {
+          "text": "will remain stationary"
+        },
+        {
+          "text": "will move down with an acceleration a"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrostatics-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Hydrostatics",
+      "question": "A uniform cylinder of cross-section A and mass m floats in water of density d. When the vessel is raised with constant acceleration a, the submerged height of the cylinder will",
+      "image": "images/physics/hydrostatics/q18.png",
+      "options": [
+        {
+          "text": "increase by $\\frac{ma}{Adg}$"
+        },
+        {
+          "text": "decrease by $\\frac{ma}{Adg}$"
+        },
+        {
+          "text": "increase by $\\frac{m(g-a)}{Adg}$"
+        },
+        {
+          "text": "decrease by $\\frac{m(g-a)}{Adg}$"
+        },
+        {
+          "text": "remain unchanged"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrostatics-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Hydrostatics",
+      "question": "A rocket carries $1.8\\times10^4$ kg of liquid oxygen in a vertical tank of cross-section $3.0\\,\\mathrm{m^2}$ and lifts off with acceleration $2.0\\,\\mathrm{ms^{-2}}$. The pressure on the bottom of the tank at lift-off in $\\mathrm{N\\,m^{-2}}$ is",
+      "options": [
+        {
+          "text": "$1.2\\times10^3$"
+        },
+        {
+          "text": "$7.2\\times10^3$"
+        },
+        {
+          "text": "$1.2\\times10^4$"
+        },
+        {
+          "text": "$6.0\\times10^4$"
+        },
+        {
+          "text": "$7.2\\times10^4$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrostatics-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Hydrostatics",
+      "question": "A U-tube of limb separation l containing liquid is accelerated horizontally with acceleration a. The difference in liquid heights in the limbs is",
+      "image": "images/physics/hydrostatics/q20.png",
+      "options": [
+        {
+          "text": "$\\frac{la}{g}$"
+        },
+        {
+          "text": "$\\frac{lg}{a}$"
+        },
+        {
+          "text": "$\\frac{l(g+a)}{a}$"
+        },
+        {
+          "text": "$\\frac{lg}{a+g}$"
+        },
+        {
+          "text": "$\\frac{l(g+a)}{g}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q21",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Hydrostatics",
+      "question": "A steel bowl floats in water. Water is poured slowly into it. Which figure shows its position at the verge of sinking?",
+      "image": "images/physics/hydrostatics/q21.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q22",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Hydrostatics",
+      "question": "A cork is tied to the bottom of a water beaker, which is then rotated at constant angular speed about its vertical axis. Which figure shows the position of the cork?",
+      "image": "images/physics/hydrostatics/q22.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrostatics-q23",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Hydrostatics",
+      "question": "A beaker contains immiscible liquids of densities $d_1$ and $d_2$. Spheres A, B and C of densities $d_A,d_B,d_C$ are released from the bottom. If $d_1>d_B<d_A<d_2<d_C$, then",
+      "image": "images/physics/hydrostatics/q23.png",
+      "options": [
+        {
+          "text": "sphere C will reach surface XY and come to rest"
+        },
+        {
+          "text": "all spheres will reach surface XY and come to rest"
+        },
+        {
+          "text": "none of the spheres will move up"
+        },
+        {
+          "text": "spheres A and B will reach surface XY and come to rest"
+        },
+        {
+          "text": "sphere C will stay at the bottom"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrostatics-q24",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Hydrostatics",
+      "question": "A light rod carrying object X and mass M balances as in figure A, and as in figure B when X is immersed in water of density d. The density of the material of X is",
+      "image": "images/physics/hydrostatics/q24.png",
+      "options": [
+        {
+          "text": "$\\frac{L_1}{L_1-L_2}d$"
+        },
+        {
+          "text": "$\\frac{L_1}{L_2}d$"
+        },
+        {
+          "text": "$\\frac{L_1}{L_1+L_2}d$"
+        },
+        {
+          "text": "$\\frac{L_1-L_2}{L_1}d$"
+        },
+        {
+          "text": "$\\frac{L_2}{L_1}d$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q25",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Hydrostatics",
+      "question": "Cubes A and B of the same size float with half of A and a quarter of B above water. If B is placed on A, which gives the correct positions?",
+      "image": "images/physics/hydrostatics/q25.png",
+      "options": [
+        {
+          "text": "A: 3/4 under water; B: completely above water"
+        },
+        {
+          "text": "A: completely submerged; B: completely above water"
+        },
+        {
+          "text": "A: completely submerged; B: 1/4 under water"
+        },
+        {
+          "text": "A: completely submerged; B: 1/2 under water"
+        },
+        {
+          "text": "A: completely submerged; B: 3/4 under water"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrostatics-q26",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Hydrostatics",
+      "question": "A 10 N force on piston P (area $2\\,\\mathrm{cm^2}$) of a hydraulic system gives force $F_1$ on piston Q (area $4\\,\\mathrm{cm^2}$). The liquid then solidifies into a block that moves freely, and the force on Q becomes $F_2$. $F_1$ and $F_2$ are",
+      "image": "images/physics/hydrostatics/q26.png",
+      "options": [
+        {
+          "text": "20 N, 20 N"
+        },
+        {
+          "text": "20 N, 10 N"
+        },
+        {
+          "text": "5 N, 10 N"
+        },
+        {
+          "text": "5 N, 20 N"
+        },
+        {
+          "text": "20 N, 5 N"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q27",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Hydrostatics",
+      "question": "A metal cylinder of mass m on spring balance A is lowered steadily into a container of water of mass M on scale B until it rests on the bottom. The variation of the readings of A and B with time is best represented by",
+      "image": "images/physics/hydrostatics/q27.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q28",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Hydrostatics",
+      "question": "A metal block held below water is released and falls to the bottom.<br>(A) The block gradually loses gravitational potential energy as it falls.<br>(B) Although the water level does not change, the water gains gravitational potential energy.<br>(C) Without water, the kinetic energy of the block at A would be less than with water.<br>Of the above statements,",
+      "image": "images/physics/hydrostatics/q28.png",
+      "options": [
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q33",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Hydrostatics",
+      "question": "A sphere of mass M and volume V floats in bubbly water because air bubbles of volume $u_0$ attach to it. If $d_w$ is the density of water and n the minimum number of bubbles needed, then",
+      "image": "images/physics/hydrostatics/q33.png",
+      "options": [
+        {
+          "text": "$n=\\frac{M-Vd_w}{u_0d_w}$"
+        },
+        {
+          "text": "$n>\\frac{M-Vd_w}{u_0d_w}$"
+        },
+        {
+          "text": "$n<\\frac{M-Vd_w}{u_0d_w}$"
+        },
+        {
+          "text": "$n>\\frac{u_0d_w}{M-Vd_w}$"
+        },
+        {
+          "text": "$n<\\frac{u_0d_w}{M-Vd_w}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q34",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Hydrostatics",
+      "question": "A wooden cube floats in a beaker of water. At t = 0 the beaker starts moving downward with constant acceleration. The variation of the immersed volume V with time is best represented by",
+      "image": "images/physics/hydrostatics/q34.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q35",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": "2011 NS",
+      "subtopic": "Hydrostatics",
+      "question": "A thin-walled container of volume V and mass $M_0$ holds n glass and steel balls, x of them glass. With $M_s$ and $M_g$ the masses of a steel and a glass ball, the effective density is",
+      "options": [
+        {
+          "text": "$\\frac{nM_s+xM_g+M_0}{nV}$"
+        },
+        {
+          "text": "$\\frac{M_x+(n-x)M_s}{V}$"
+        },
+        {
+          "text": "$\\frac{xM_g+(n-x)M_s+M_0}{nV}$"
+        },
+        {
+          "text": "$\\frac{xM_g+(n-x)(M_s+M_0)}{V}$"
+        },
+        {
+          "text": "$\\frac{xM_g+(n-x)M_s+M_0}{V}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-hydrostatics-q36",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2011,
+      "subtopic": "Hydrostatics",
+      "question": "Hare's apparatus compares the densities of liquids A and B. The experiment is repeated with the limbs repositioned. Which figure correctly shows the liquid columns?",
+      "image": "images/physics/hydrostatics/q36.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q37",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Hydrostatics",
+      "question": "Equal masses of three liquids of densities $d_1,d_2,d_3$ are mixed with no change in volume. The density of the mixture is",
+      "options": [
+        {
+          "text": "$\\frac{d_1+d_2+d_3}{3}$"
+        },
+        {
+          "text": "$\\frac{d_1d_2d_3}{3}$"
+        },
+        {
+          "text": "$\\frac{3d_1d_2d_3}{d_1d_2+d_2d_3+d_3d_1}$"
+        },
+        {
+          "text": "$\\frac{d_1d_2+d_2d_3+d_3d_1}{3}$"
+        },
+        {
+          "text": "$\\frac{d_1d_2d_3}{d_1d_2+d_2d_3+d_3d_1}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-hydrostatics-q38",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Hydrostatics",
+      "question": "A composite sphere has an inner sphere of radius $r_1$ and density $d_1$, the rest (outer radius $r_2$) having density $d_2$. If it floats fully immersed in a liquid of density $d_3$, then",
+      "image": "images/physics/hydrostatics/q38.png",
+      "options": [
+        {
+          "text": "$r_2^3d_3=r_1^3d_1+r_2^3d_2-r_1^3d_2$"
+        },
+        {
+          "text": "$r_1^3d_1=r_2^3d_2-r_2^3d_3+r_1^3d_2$"
+        },
+        {
+          "text": "$r_2^2d_2=r_1^2d_1+r_2^2d_1-r_2^2d_2$"
+        },
+        {
+          "text": "$r_2^2d_3=r_1^2d_1+r_2^2d_2-r_1^2d_2$"
+        },
+        {
+          "text": "$r_2^3d_2=r_1^3d_1+r_1^3d_3-r_1^3d_2$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q39",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Hydrostatics",
+      "question": "A solid plastic cube of mass M and side 2x floats with half its side submerged. It is made into a hollow cube of mass M with external side 8x. The depth to which it submerges is",
+      "image": "images/physics/hydrostatics/q39.png",
+      "options": [
+        {
+          "text": "$\\frac x2$"
+        },
+        {
+          "text": "$\\frac x4$"
+        },
+        {
+          "text": "$\\frac x8$"
+        },
+        {
+          "text": "$\\frac x{16}$"
+        },
+        {
+          "text": "$\\frac x{32}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-hydrostatics-q40",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Hydrostatics",
+      "question": "A cylinder holds two immiscible liquids of heights $h_1$ and $h_2$. A tap at the bottom is opened and the liquids drain slowly at a constant volume rate. The pressure at the bottom varies with time as",
+      "image": "images/physics/hydrostatics/q40.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q41",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Hydrostatics",
+      "question": "A vessel of height $h_0$ and mass M holding mass m of oil (density $\\rho_{oil}$) floats in water (density $\\rho_w$) with height $h_1$ submerged. Oil is replaced by an equal volume of water. If V is the maximum volume replaceable while still floating and $V_0$ the initial oil volume, then $V/V_0$ is",
+      "image": "images/physics/hydrostatics/q41.png",
+      "options": [
+        {
+          "text": "$\\frac{(h_0-h_1)(M+m)\\rho_{oil}}{h_1m(\\rho_w-\\rho_{oil})}$"
+        },
+        {
+          "text": "$\\frac{h_0(M-m)\\rho_{oil}}{h_1m(\\rho_w-\\rho_{oil})}$"
+        },
+        {
+          "text": "$\\frac{h_1\\rho_w}{h_0\\rho_{oil}}$"
+        },
+        {
+          "text": "$\\frac{(h_0-h_1)(M+m)\\rho_{oil}}{h_0m(\\rho_w+\\rho_{oil})}$"
+        },
+        {
+          "text": "$\\frac{h_0(M+m)\\rho_{oil}}{M(h_0+h_1)(\\rho_w+\\rho_{oil})}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-hydrostatics-q42",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Hydrostatics",
+      "question": "A truncated sphere of radius R is fixed to the bottom of a tank, its centre at height l. The tank is slowly filled. The variation of the upward force of the water with water height h is best represented by",
+      "image": "images/physics/hydrostatics/q42.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-hydrostatics-q43",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Hydrostatics",
+      "question": "Orange seeds at the bottom of $500\\,\\mathrm{cm^3}$ of orange solution (density $1000\\,\\mathrm{kg\\,m^{-3}}$) just begin to float when 10 g of sugar is dissolved, with no change in volume. The density of the seeds in $\\mathrm{kg\\,m^{-3}}$ is about",
+      "options": [
+        {
+          "text": "1020"
+        },
+        {
+          "text": "1040"
+        },
+        {
+          "text": "1060"
+        },
+        {
+          "text": "1080"
+        },
+        {
+          "text": "1100"
+        }
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

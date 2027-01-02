@@ -1,0 +1,1128 @@
+{
+  "questions": [
+    {
+      "id": "physics-newton-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A rail car of mass 5M rests on a smooth horizontal track. An engine of mass 3M moving at $8\\,\\mathrm{ms^{-1}}$ collides and couples with it. The speed of the engine after the impact is",
+      "options": [
+        {
+          "text": "$1.6\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$3\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$4.8\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$5\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$8\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-newton-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "An astronaut of mass m is launched from the surface of the moon in a spacecraft with an initial vertical acceleration of $5g'$, where $g'$ is the acceleration of free fall on the moon. The vertical reaction of the spacecraft on the astronaut is",
+      "options": [
+        {
+          "text": "zero"
+        },
+        {
+          "text": "$mg'$"
+        },
+        {
+          "text": "$4mg'$"
+        },
+        {
+          "text": "$5mg'$"
+        },
+        {
+          "text": "$6mg'$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A mass suspended by a light spring from the ceiling of a stationary lift gives an extension $x_0$. The lift then moves downwards with velocity varying as shown. The variation of the extension x with time is best represented by",
+      "image": "images/physics/newton/q03.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-newton-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "An object of mass m moving with speed V along the x-axis suddenly breaks into two identical pieces. One piece moves along the positive y direction with speed V. Which diagram best shows the direction of motion of the other piece?",
+      "image": "images/physics/newton/q04.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-newton-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A child on an iron trolley, placed on a smooth track, holds a strong magnet in front of it as shown. Which statement is true?",
+      "image": "images/physics/newton/q05.png",
+      "options": [
+        {
+          "text": "It moves with a uniform speed"
+        },
+        {
+          "text": "It moves with a uniform acceleration"
+        },
+        {
+          "text": "It accelerates initially and then moves with a uniform speed"
+        },
+        {
+          "text": "On viewing, stars will appear brighter on the moon than on the earth"
+        },
+        {
+          "text": "The surface of the moon is bound to get more meteorite hits than the earth"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "An object of mass 5 kg is subjected to a resultant force F which varies with time as shown. The momentum gained by the object in the 10 s is",
+      "image": "images/physics/newton/q06.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "5 N s"
+        },
+        {
+          "text": "40 N s"
+        },
+        {
+          "text": "50 N s"
+        },
+        {
+          "text": "60 N s"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A 0.4 kg mass is suspended from a light spring and a 0.2 kg mass hangs from it by a thread. When in equilibrium the thread is burnt. The initial acceleration of the 0.4 kg mass is",
+      "image": "images/physics/newton/q07.png",
+      "options": [
+        {
+          "text": "$\\frac{10}{3}\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$5\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$\\frac{20}{3}\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$10\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$20\\,\\mathrm{ms^{-2}}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-newton-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "The velocity-time curve of a particle of mass m moving along a straight line is shown.<br>(A) The particle returns to the motion.<br>(B) The acceleration of the particle does not change direction during the motion.<br>(C) At $t=t_0$ the impulse acting on the particle is infinite.<br>Of the above statements,",
+      "image": "images/physics/newton/q08.png",
+      "options": [
+        {
+          "text": "only A is true"
+        },
+        {
+          "text": "only B is true"
+        },
+        {
+          "text": "only C is true"
+        },
+        {
+          "text": "only A and B are true"
+        },
+        {
+          "text": "all A, B and C are true"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "When two objects A and B collide, in which diagram are the action ($F_A$) and reaction ($F_R$) forces correctly marked?",
+      "image": "images/physics/newton/q09.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A light compressed spring S is between two masses held together by a string T. When the string is cut, the 1 kg mass moves off at $20\\,\\mathrm{ms^{-1}}$. The velocity of the 10 kg mass is",
+      "image": "images/physics/newton/q10.png",
+      "options": [
+        {
+          "text": "$20\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$10\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$2\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$\\frac{20}{11}\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$1\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A force F varying with time as shown is applied to a wagon of mass 10 000 kg, initially at rest on frictionless rails. After 100 s the speed of the wagon in $\\mathrm{ms^{-1}}$ is",
+      "image": "images/physics/newton/q11.png",
+      "options": [
+        {
+          "text": "1.25"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "7.5"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "15"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-newton-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A particle A moving on a smooth horizontal table collides with a particle B at rest. The initial momentum of A is $p_0$. Which curves best represent the momenta of the particles with time?",
+      "image": "images/physics/newton/q12.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A $5\\times10^{-2}$ kg lump of clay moving horizontally to the left at $10\\,\\mathrm{ms^{-1}}$ strikes a $6\\times10^{-2}$ kg lump moving horizontally to the right at $12\\,\\mathrm{ms^{-1}}$. They stick together. The velocity of the composite object is",
+      "options": [
+        {
+          "text": "$0\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$1\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$2\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$11\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$22\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A body of mass 5 kg is subjected to a force F varying with time as shown. The impulse on the body is",
+      "image": "images/physics/newton/q14.png",
+      "options": [
+        {
+          "text": "350 N s"
+        },
+        {
+          "text": "80 N s"
+        },
+        {
+          "text": "70 N s"
+        },
+        {
+          "text": "40 N s"
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A railway wagon of mass 1000 kg and length 11 m is at rest on a frictionless track. A man of mass 100 kg walks from one end of it to the other. The distance through which the wagon moves is",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "$\\frac{1}{10}$ m"
+        },
+        {
+          "text": "$\\frac{1}{11}$ m"
+        },
+        {
+          "text": "1 m"
+        },
+        {
+          "text": "11 m"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Forces $F_1=10$ N and $F_2=9$ N are applied simultaneously to a stationary object at t = 0 as shown. $F_2$ is suddenly increased to 10 N at $t=t_1$ and $F_1$ is removed at $t=2t_1$. Which graph best represents the velocity of the object with time?",
+      "image": "images/physics/newton/q16.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Blocks P and Q of masses $m_1$ and $m_2$ ($m_2>m_1$) on a smooth table are attached to the ends of a compressed light spring and held by a string. When the string is cut,<br>(A) the total momentum of the system is zero<br>(B) the forces exerted by the spring on the blocks are equal in magnitude<br>(C) initially block P moves faster than Q<br>Of the above statements,",
+      "image": "images/physics/newton/q17.png",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Blocks A (2 kg) and B (1 kg) are in contact on a frictionless table. When a horizontal force F is applied on A, the force exerted by B on A is 1 N. If the same force is instead applied to B in the opposite direction, the force exerted by A on B is",
+      "image": "images/physics/newton/q18.png",
+      "options": [
+        {
+          "text": "0.5 N"
+        },
+        {
+          "text": "1 N"
+        },
+        {
+          "text": "2 N"
+        },
+        {
+          "text": "4 N"
+        },
+        {
+          "text": "5 N"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Which of the following objects of mass M has the greatest acceleration?",
+      "image": "images/physics/newton/q19.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "The figure shows how the mass m of fuel in a rocket decreases with time as it moves vertically away from the earth. Neglecting air resistance and with constant thrust, which graph best represents the velocity of the rocket with time?",
+      "image": "images/physics/newton/q20.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q21",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Two masses joined by a light string are pulled along a smooth horizontal table as shown. The tension in the string joining them is",
+      "image": "images/physics/newton/q21.png",
+      "options": [
+        {
+          "text": "4 N"
+        },
+        {
+          "text": "8 N"
+        },
+        {
+          "text": "12 N"
+        },
+        {
+          "text": "20 N"
+        },
+        {
+          "text": "30 N"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-newton-q22",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Masses m and 4m on a smooth table are compressed against a spring. When released, their speeds $V_A$ and $V_B$ are related by",
+      "image": "images/physics/newton/q22.png",
+      "options": [
+        {
+          "text": "$V_A=V_B$"
+        },
+        {
+          "text": "$V_A=2V_B$"
+        },
+        {
+          "text": "$V_A=4V_B$"
+        },
+        {
+          "text": "$2V_A=V_B$"
+        },
+        {
+          "text": "$4V_A=V_B$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q23",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A golf ball of mass 0.05 kg leaves with a velocity of $70\\,\\mathrm{ms^{-1}}$ after being struck by a club. The contact time is $5\\times10^{-4}$ s. The mean force applied on the ball is",
+      "options": [
+        {
+          "text": "$5.0\\times10^5$ N"
+        },
+        {
+          "text": "$2.5\\times10^5$ N"
+        },
+        {
+          "text": "$7.0\\times10^3$ N"
+        },
+        {
+          "text": "$1.4\\times10^3$ N"
+        },
+        {
+          "text": "$1.2\\times10^3$ N"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q24",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Two boys of identical masses stand on identical trolleys A and B at rest on a frictionless surface. The boy on A throws a ball of mass m horizontally with velocity V relative to the earth and the boy on B catches it. With M as shown in the choices, the final velocities of A and B are",
+      "image": "images/physics/newton/q24.png",
+      "options": [
+        {
+          "text": "$-\\frac{mV}{M}$ and $-\\frac{mV}{M+m}$"
+        },
+        {
+          "text": "$-\\frac{mV}{M+m}$ and $\\frac{mV}{M+m}$"
+        },
+        {
+          "text": "$-\\frac{mV}{M}$ and $\\frac{mV}{M+m}$"
+        },
+        {
+          "text": "$-\\frac{mV}{M-m}$ and $\\frac{mV}{M+m}$"
+        },
+        {
+          "text": "-V and V"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q25",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A horizontal force of 10 N is applied for 10 ms on a body on a smooth horizontal table. The change in momentum of the body in SI units is",
+      "options": [
+        {
+          "text": "$10^{-2}$"
+        },
+        {
+          "text": "0.1"
+        },
+        {
+          "text": "1.0"
+        },
+        {
+          "text": "$10^2$"
+        },
+        {
+          "text": "$10^3$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-newton-q26",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Boys A and B on horizontal ice move apart by pushing each other. The weight of A is twice that of B. By the time A has moved 4 m, the distance moved by B is",
+      "image": "images/physics/newton/q26.png",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "2 m"
+        },
+        {
+          "text": "4 m"
+        },
+        {
+          "text": "8 m"
+        },
+        {
+          "text": "12 m"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q27",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A large airplane accelerates uniformly from 500 to 505 km/h, a car from 50 to 55 km/h and a bicycle from 5 to 10 km/h, all in the same time.<br>(A) All move forward with the same acceleration.<br>(B) All travel the same distance in that time.<br>(C) The accelerating force on each is the same.<br>Of the above statements,",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (B) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-newton-q28",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Consider the following statements about action and reaction forces.<br>(A) They are equal in magnitude.<br>(B) They act on the same object.<br>(C) They are opposite in direction.<br>Of the above statements,",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (A) and (C) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q29",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "In figure (A), blocks of weight 100 N and 400 N are connected by a light string over a frictionless pulley. In figure (B), the heavier block is replaced by a downward pull of 400 N. The accelerations of the 100 N block in the two cases are",
+      "image": "images/physics/newton/q29.png",
+      "options": [
+        {
+          "text": "$0.6\\,\\mathrm{ms^{-2}}$ and $3\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$6\\,\\mathrm{ms^{-2}}$ and $6\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$10\\,\\mathrm{ms^{-2}}$ and $10\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$6\\,\\mathrm{ms^{-2}}$ and $40\\,\\mathrm{ms^{-2}}$"
+        },
+        {
+          "text": "$6\\,\\mathrm{ms^{-2}}$ and $30\\,\\mathrm{ms^{-2}}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q30",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "The figure shows the force F exerted by the floor on a person's feet when jumping vertically. F rises from the weight 650 N to 1430 N in 0.3 s, stays constant for 0.1 s, then drops to zero. The speed at which the person leaves the floor is",
+      "image": "images/physics/newton/q30.png",
+      "options": [
+        {
+          "text": "$1\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$1.5\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$2\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$3\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$10\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q31",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Masses M and m on a frictionless surface are connected by a light spring, compressed and released. If the initial acceleration of m is a, that of M at that moment is",
+      "image": "images/physics/newton/q31.png",
+      "options": [
+        {
+          "text": "$\\frac{ma}{M+m}$"
+        },
+        {
+          "text": "$\\frac{Ma}{M+m}$"
+        },
+        {
+          "text": "$\\frac{ma}{M}$"
+        },
+        {
+          "text": "$\\frac{Ma}{m}$"
+        },
+        {
+          "text": "$\\frac{(M+m)a}{m}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q32",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A cricket ball of mass 0.15 kg travelling at $20\\,\\mathrm{ms^{-1}}$ is hit by a bat with a force varying as shown. If it bounces back in the opposite direction, its speed just after being hit is",
+      "image": "images/physics/newton/q32.png",
+      "options": [
+        {
+          "text": "$20\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$25\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$65\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$70\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$110\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-newton-q33",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2010,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A shell aimed at a target 2000 m away explodes in flight into pieces A and B, A having twice the mass of B. Both land at the same moment in the same vertical plane. If A lands 1800 m from the gun towards the target, B lands at",
+      "options": [
+        {
+          "text": "1600 m"
+        },
+        {
+          "text": "2200 m"
+        },
+        {
+          "text": "2400 m"
+        },
+        {
+          "text": "2600 m"
+        },
+        {
+          "text": "2800 m"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q34",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": "2011 NS",
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A block of mass m is on a wedge of mass M on a horizontal plane. Of the forces marked in the diagram, which could be action-reaction pairs?",
+      "image": "images/physics/newton/q34.png",
+      "options": [
+        {
+          "text": "E and C, F and G"
+        },
+        {
+          "text": "E and D, B and A"
+        },
+        {
+          "text": "E and D, B and H"
+        },
+        {
+          "text": "E and C, B and A"
+        },
+        {
+          "text": "E and C, B and H"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q35",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A ball of mass 0.5 kg at rest is struck by a bat with a force varying as shown. The speed of the ball when it leaves the bat is",
+      "image": "images/physics/newton/q35.png",
+      "options": [
+        {
+          "text": "$10\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$8\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$6\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$4\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$2\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q36",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A heavy roller of mass 500 kg moving at a constant $1\\,\\mathrm{ms^{-1}}$ is stopped in 0.5 s on hitting a smooth vertical wall. The horizontal force exerted by the roller on the wall is",
+      "image": "images/physics/newton/q36.png",
+      "options": [
+        {
+          "text": "5000 N"
+        },
+        {
+          "text": "3000 N"
+        },
+        {
+          "text": "2000 N"
+        },
+        {
+          "text": "1000 N"
+        },
+        {
+          "text": "500 N"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-newton-q37",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2014,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "An object at rest at O explodes into three parts. The positions of the parts at a certain instant are A, B and C. If the part at A has mass 6 g, the mass of the object before the explosion (in grams) is",
+      "image": "images/physics/newton/q37.png",
+      "options": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "18"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q38",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A gymnast of mass 50 kg lands vertically at $6\\,\\mathrm{ms^{-1}}$ and, bending his knees, comes to a complete stop in 0.2 s. The average force exerted on him by the ground in this time is",
+      "options": [
+        {
+          "text": "30 N"
+        },
+        {
+          "text": "300 N"
+        },
+        {
+          "text": "1500 N"
+        },
+        {
+          "text": "1800 N"
+        },
+        {
+          "text": "3000 N"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-newton-q39",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "A uniform strip of length L and mass M lies on a table with part extending beyond the edge; its centre of gravity G is $x_0$ from the edge. A block of mass m at the left end is given speed v along the strip. The coefficient of kinetic friction is $\\mu$. The minimum speed that topples the strip is",
+      "image": "images/physics/newton/q39.png",
+      "options": [
+        {
+          "text": "$\\sqrt{2\\mu g\\left(x_0+\\frac{L}{2}+\\frac{Mx_0}{m}\\right)}$"
+        },
+        {
+          "text": "$\\sqrt{\\mu g\\left(\\frac{L}{4}+\\frac{Mx_0}{m}\\right)}$"
+        },
+        {
+          "text": "$\\sqrt{2\\mu g\\left(x_0+\\frac{L}{2}+\\frac{mx_0}{M}\\right)}$"
+        },
+        {
+          "text": "$\\sqrt{\\frac{\\mu gMx_0L}{\\frac{L}{2}+x_0}}$"
+        },
+        {
+          "text": "$\\sqrt{2\\mu g\\left(\\frac{x_0}{2}+\\frac{ML}{m}\\right)}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-newton-q40",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "An object falling vertically suddenly explodes into four pieces. Which diagram shows possible directions of motion of the pieces immediately afterwards?",
+      "image": "images/physics/newton/q40.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q41",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Two children of masses $m_1$ and $m_2$ stand on a uniform rod balanced at its centre O. They start moving at constant speeds while the rod stays horizontal.<br>(A) They should always move in opposite directions.<br>(B) Their total linear momentum should always be zero.<br>(C) The moment of one child about O should always be equal and opposite to that of the other.<br>Of the above statements,",
+      "image": "images/physics/newton/q41.png",
+      "options": [
+        {
+          "text": "only A is true"
+        },
+        {
+          "text": "only B is true"
+        },
+        {
+          "text": "only A and B are true"
+        },
+        {
+          "text": "only B and C are true"
+        },
+        {
+          "text": "all A, B and C are true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-newton-q42",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Newton's Laws and Momentum",
+      "question": "Blocks of mass 2m and m are in contact on a smooth surface and a horizontal force F is applied to the 2m block. Which figure shows the forces on the two blocks correctly?",
+      "image": "images/physics/newton/q42.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

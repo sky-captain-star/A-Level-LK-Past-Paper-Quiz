@@ -1,0 +1,544 @@
+{
+  "questions": [
+    {
+      "id": "physics-gravity-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Centre of Gravity",
+      "question": "A thin plate of irregular shape is suspended freely from point A (figure i) and then from point B (figure ii). The centre of gravity of the plate is most likely at",
+      "image": "images/physics/gravity/q01.png",
+      "options": [
+        {
+          "text": "P"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Centre of Gravity",
+      "question": "The figure is a cross-section of a toy on a horizontal table which always returns to the upright position when released. Its centre of gravity is most likely at",
+      "image": "images/physics/gravity/q02.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Centre of Gravity",
+      "question": "A person bends over and touches his toes as shown. His centre of gravity is most likely at",
+      "image": "images/physics/gravity/q03.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-gravity-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Centre of Gravity",
+      "question": "The centre of gravity of a uniform sheet of cardboard in fig (a) is at $(x_0, y_0)$. The cardboard is folded along OP as in fig (b). The centre of gravity $(x, y)$ of the folded cardboard satisfies",
+      "image": "images/physics/gravity/q04.png",
+      "options": [
+        {
+          "text": "$x=x_0;\\ y=y_0$"
+        },
+        {
+          "text": "$x<x_0;\\ y<y_0$"
+        },
+        {
+          "text": "$x>x_0;\\ y>y_0$"
+        },
+        {
+          "text": "$x>x_0;\\ y<y_0$"
+        },
+        {
+          "text": "$x<x_0;\\ y>y_0$"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Centre of Gravity",
+      "question": "When the H-shaped body shown is hung from B, point D is directly below B. When hung from E, point C is directly below E. The centre of gravity is most likely at",
+      "image": "images/physics/gravity/q05.png",
+      "options": [
+        {
+          "text": "E"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Centre of Gravity",
+      "question": "A water ($\\mathrm{H_2O}$) molecule has the shape shown. Its centre of gravity is most likely at",
+      "image": "images/physics/gravity/q06.png",
+      "options": [
+        {
+          "text": "P"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1998,
+      "subtopic": "Centre of Gravity",
+      "question": "A uniform wire is bent as shown. The centre of gravity of the whole wire is most likely at",
+      "image": "images/physics/gravity/q07.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-gravity-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Centre of Gravity",
+      "question": "The centre of gravity of the object shown is most likely at",
+      "image": "images/physics/gravity/q08.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-gravity-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Centre of Gravity",
+      "question": "The frame shown is made from a uniform wire. Its centre of gravity is most likely at",
+      "image": "images/physics/gravity/q09.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Centre of Gravity",
+      "question": "A uniform circular plate of radius 2R has a circular hole of radius R cut out as shown. The centre of gravity of the plate with the hole is most likely at",
+      "image": "images/physics/gravity/q10.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-gravity-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Centre of Gravity",
+      "question": "A piece of metal in the shape of the letter E is cut from a uniform sheet. Its centre of gravity is most likely at",
+      "image": "images/physics/gravity/q11.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-gravity-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Centre of Gravity",
+      "question": "Identical E-shaped laminae are pivoted vertically at X, and G is the centre of gravity. Which of the states shown are positions of stable equilibrium?",
+      "image": "images/physics/gravity/q12.png",
+      "options": [
+        {
+          "text": "(A) and (C) only"
+        },
+        {
+          "text": "(A) and (B) only"
+        },
+        {
+          "text": "(C) and (D) only"
+        },
+        {
+          "text": "(B), (C) and (D) only"
+        },
+        {
+          "text": "(B), (C) and (D) only"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-gravity-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Centre of Gravity",
+      "question": "A frame is made by joining three uniform rods P, Q and R of identical dimensions. P and R have the same mass and Q is twice as heavy as each. When the frame is suspended freely from X, its equilibrium position is most likely",
+      "image": "images/physics/gravity/q13.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-gravity-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2005,
+      "subtopic": "Centre of Gravity",
+      "question": "Three identical uniform books are placed on each other as shown. The centre of gravity of the set of books is likely at",
+      "image": "images/physics/gravity/q14.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-gravity-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Centre of Gravity",
+      "question": "A toy child figure made of thin metal sheet holds a section of a thin ring carrying two identical heavy metal balls. If the toy can be balanced in stable equilibrium on the toe, the centre of gravity of the system is most probably close to",
+      "image": "images/physics/gravity/q15.png",
+      "options": [
+        {
+          "text": "P"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-gravity-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Centre of Gravity",
+      "question": "Water droplets drip at a constant rate from a tap. The centre of gravity of the system of drops in the air is most likely at",
+      "image": "images/physics/gravity/q16.png",
+      "options": [
+        {
+          "text": "P"
+        },
+        {
+          "text": "Q"
+        },
+        {
+          "text": "R"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "T"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-gravity-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Centre of Gravity",
+      "question": "Two identical uniform bricks of length L are stacked on a table without toppling. The respective maximum possible values of $l_1$ and $l_2$ are",
+      "image": "images/physics/gravity/q17.png",
+      "options": [
+        {
+          "text": "$\\frac{L}{2},\\frac{L}{4}$"
+        },
+        {
+          "text": "$\\frac{L}{2},\\frac{L}{6}$"
+        },
+        {
+          "text": "$\\frac{L}{2},\\frac{L}{8}$"
+        },
+        {
+          "text": "$\\frac{L}{4},\\frac{L}{4}$"
+        },
+        {
+          "text": "$\\frac{L}{4},\\frac{L}{6}$"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-gravity-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Centre of Gravity",
+      "question": "The figure shows a thin uniform L-shaped metal sheet. Its centre of gravity is most likely at",
+      "image": "images/physics/gravity/q18.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-gravity-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Centre of Gravity",
+      "question": "A pencil is held vertical on its tip on a frictionless table. When it is allowed to fall towards the +x direction, the path of its centre of gravity is best represented by",
+      "image": "images/physics/gravity/q19.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-gravity-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Centre of Gravity",
+      "question": "A rod XY rests between two smooth boards PQ and QR inclined to the horizontal, with angle PQR = $90^\\circ$. The centre of gravity of the rod is most likely at",
+      "image": "images/physics/gravity/q20.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

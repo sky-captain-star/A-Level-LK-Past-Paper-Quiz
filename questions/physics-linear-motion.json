@@ -1,0 +1,806 @@
+{
+  "questions": [
+    {
+      "id": "physics-motion-q01",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Linear Motion",
+      "question": "An object is projected upwards with a velocity of $100\\,\\mathrm{ms^{-1}}$ from the ground. If air resistance is neglected, it will strike the ground in",
+      "options": [
+        {
+          "text": "5 s"
+        },
+        {
+          "text": "10 s"
+        },
+        {
+          "text": "15 s"
+        },
+        {
+          "text": "20 s"
+        },
+        {
+          "text": "25 s"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-motion-q02",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1992,
+      "subtopic": "Linear Motion",
+      "question": "Consider the following statements about the motion of a particle.<br>A. The velocity of a particle cannot be reversed without changing the direction of its acceleration.<br>B. When a particle is projected vertically downwards with a very large initial velocity, its acceleration will exceed the acceleration due to gravity.<br>C. When the acceleration of a particle is zero it must necessarily be at rest.<br>Of the above statements,",
+      "options": [
+        {
+          "text": "Only A and B are true"
+        },
+        {
+          "text": "Only B and C are true"
+        },
+        {
+          "text": "Only A and C are true"
+        },
+        {
+          "text": "All A, B and C are true"
+        },
+        {
+          "text": "All A, B and C are false"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q03",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Linear Motion",
+      "question": "An object is dropped from a helicopter which is moving horizontally at a constant velocity of $45\\,\\mathrm{ms^{-1}}$, 180 m above the ground. The time taken for the object to reach the ground is",
+      "options": [
+        {
+          "text": "3 s"
+        },
+        {
+          "text": "4 s"
+        },
+        {
+          "text": "5 s"
+        },
+        {
+          "text": "6 s"
+        },
+        {
+          "text": "12 s"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-motion-q04",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1993,
+      "subtopic": "Linear Motion",
+      "question": "The figure shows the velocity-time graph for a particle which starts from rest and moves along the X direction. According to this graph:<br>(A) the particle comes to rest only at time $t=t_3$<br>(B) the particle returns to its original position at time $t=t_3$<br>(C) the particle accelerates only during the time interval $0$ to $t_1$<br>Of the above statements,",
+      "image": "images/physics/motion/q04.png",
+      "options": [
+        {
+          "text": "Only (A) is true"
+        },
+        {
+          "text": "Only (B) is true"
+        },
+        {
+          "text": "Only (A) and (C) are true"
+        },
+        {
+          "text": "Only (A) and (B) are true"
+        },
+        {
+          "text": "All (A), (B) and (C) are true"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q05",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1994,
+      "subtopic": "Linear Motion",
+      "question": "An object dropped from a height $h$ bounces back from the floor to a height $h/2$. Which of the following velocity-time graphs best represents the motion of the object?",
+      "image": "images/physics/motion/q05.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-motion-q06",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1995,
+      "subtopic": "Linear Motion",
+      "question": "A bird flying at a height of 40 m with a speed of $10\\,\\mathrm{ms^{-1}}$ drops a small fruit from its mouth. If free fall is assumed, the speed of the fruit just before it reaches the ground is",
+      "options": [
+        {
+          "text": "$10\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$15\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$20\\sqrt{2}\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$25\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$30\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q07",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Linear Motion",
+      "question": "The figure shows five displacement-time curves for five different objects. The object which has an acceleration in the direction of its motion is represented by",
+      "image": "images/physics/motion/q07.png",
+      "options": [
+        {
+          "text": "A"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "E"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q08",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1996,
+      "subtopic": "Linear Motion",
+      "question": "The figure shows velocity-time curves of three particles A, B and C moving along a straight line. If at t = 0 all the particles are together at a certain point on the line, then at t = 10 s",
+      "image": "images/physics/motion/q08.png",
+      "options": [
+        {
+          "text": "particles A and B meet again"
+        },
+        {
+          "text": "particles B and C meet again"
+        },
+        {
+          "text": "particles C and A meet again"
+        },
+        {
+          "text": "particles A, B and C all meet again"
+        },
+        {
+          "text": "none of the particles meet again"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-motion-q09",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1997,
+      "subtopic": "Linear Motion",
+      "question": "Which of the following velocity-time curves correctly corresponds to the displacement-time curve shown in the figure?",
+      "image": "images/physics/motion/q09.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-motion-q10",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Linear Motion",
+      "question": "Which of the following graphs best represents the variation of velocity with time for an object being brought to rest by a constant resultant force?",
+      "image": "images/physics/motion/q10.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-motion-q11",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Linear Motion",
+      "question": "The distances travelled by an object falling freely from rest during the first, second and third seconds are in the ratio",
+      "options": [
+        {
+          "text": "1 : 2 : 3"
+        },
+        {
+          "text": "1 : 4 : 9"
+        },
+        {
+          "text": "1 : 2 : 9"
+        },
+        {
+          "text": "1 : 1 : 1"
+        },
+        {
+          "text": "1 : 3 : 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q12",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 1999,
+      "subtopic": "Linear Motion",
+      "question": "When two objects A and B move with uniform speeds towards each other along a straight line, they get 5 m closer every second. If they move in the same direction with the original speeds, they get 1 m closer every second. The speeds of A and B are respectively",
+      "options": [
+        {
+          "text": "$5\\,\\mathrm{ms^{-1}}$ and $4\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$5\\,\\mathrm{ms^{-1}}$ and $10\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$3\\,\\mathrm{ms^{-1}}$ and $2\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$3\\,\\mathrm{ms^{-1}}$ and $1\\,\\mathrm{ms^{-1}}$"
+        },
+        {
+          "text": "$2\\,\\mathrm{ms^{-1}}$ and $1\\,\\mathrm{ms^{-1}}$"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-motion-q13",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2000,
+      "subtopic": "Linear Motion",
+      "question": "The displacement of a particle measured along the x-axis is shown against time in the figure. The magnitude of the velocity of the particle is largest when it travels from",
+      "image": "images/physics/motion/q13.png",
+      "options": [
+        {
+          "text": "A to B"
+        },
+        {
+          "text": "B to C"
+        },
+        {
+          "text": "C to D"
+        },
+        {
+          "text": "D to E"
+        },
+        {
+          "text": "E to F"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-motion-q14",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2001,
+      "subtopic": "Linear Motion",
+      "question": "The displacement-time curve of an object is shown in the figure. The corresponding velocity-time curve is best represented by",
+      "image": "images/physics/motion/q14.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q15",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2002,
+      "subtopic": "Linear Motion",
+      "question": "The graph shown represents the velocity-time curve for an object. The corresponding displacement-time curve is best represented by",
+      "image": "images/physics/motion/q15.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-motion-q16",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Linear Motion",
+      "question": "The graph shown represents the velocity-time curve for an object. The corresponding displacement-time curve is best represented by",
+      "image": "images/physics/motion/q16.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-motion-q17",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2003,
+      "subtopic": "Linear Motion",
+      "question": "In which of the velocity-time graphs would the average velocity between $t_1$ and $t_2$ equal the average of the velocities at the ends A and B of the interval?",
+      "image": "images/physics/motion/q17.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q18",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2004,
+      "subtopic": "Linear Motion",
+      "question": "A particle P moving with a uniform velocity of $4\\,\\mathrm{ms^{-1}}$ along the x-axis passes the origin O at t = 0. A second particle Q moving in the same direction with a uniform velocity of $5\\,\\mathrm{ms^{-1}}$ passes O at t = 1 s. Q will reach P when they have travelled a distance of",
+      "options": [
+        {
+          "text": "10 m from the origin"
+        },
+        {
+          "text": "16 m from the origin"
+        },
+        {
+          "text": "20 m from the origin"
+        },
+        {
+          "text": "25 m from the origin"
+        },
+        {
+          "text": "30 m from the origin"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-motion-q19",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Linear Motion",
+      "question": "A person A standing on a trolley moving with constant speed V on a straight horizontal track drops an object as shown. B is an observer standing on the ground. If air resistance is negligible, the paths of the object as observed by A and B are represented by",
+      "image": "images/physics/motion/q19.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "physics-motion-q20",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2006,
+      "subtopic": "Linear Motion",
+      "question": "A stone is thrown at an angle to the horizontal in the direction shown. Ignoring air resistance, which graphs best represent the variation of $v_x$ and $v_y$ with $t$?",
+      "image": "images/physics/motion/q20.png",
+      "options": [
+        {
+          "text": "$v_x$: II, $v_y$: III"
+        },
+        {
+          "text": "$v_x$: II, $v_y$: I"
+        },
+        {
+          "text": "$v_x$: I, $v_y$: IV"
+        },
+        {
+          "text": "$v_x$: II, $v_y$: IV"
+        },
+        {
+          "text": "$v_x$: II, $v_y$: II"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-motion-q21",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2007,
+      "subtopic": "Linear Motion",
+      "question": "A ball B is projected horizontally with speed v and a ball A is dropped from rest at the same instant, as shown. Neglecting air resistance, which statement is true?",
+      "image": "images/physics/motion/q21.png",
+      "options": [
+        {
+          "text": "A reaches the ground first with a higher speed than B"
+        },
+        {
+          "text": "B reaches the ground first with a higher speed than A"
+        },
+        {
+          "text": "A reaches the ground first with a lower speed than B"
+        },
+        {
+          "text": "Both reach the ground at the same instant with the same speed"
+        },
+        {
+          "text": "Both reach the ground at the same instant, but B with a higher speed than A"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q22",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2008,
+      "subtopic": "Linear Motion",
+      "question": "The figure shows a displacement-time curve for a particle.<br>(A) During $t_0$ to $t_1$ it moves with constant acceleration and during $t_2$ to $t_3$ with constant velocity.<br>(B) The particle comes to rest at time $t_4$.<br>(C) During $t_0$ to $t_4$ the total distance travelled equals the area under the $s$-$t$ curve.<br>Of the above statements,",
+      "image": "images/physics/motion/q22.png",
+      "options": [
+        {
+          "text": "only (A) is true"
+        },
+        {
+          "text": "only (A) and (B) are true"
+        },
+        {
+          "text": "only (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are true"
+        },
+        {
+          "text": "all (A), (B) and (C) are false"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q23",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2009,
+      "subtopic": "Linear Motion",
+      "question": "A person simultaneously drops one object and throws another vertically downwards from the same height. Which graph best represents the velocity-time curves? (A: dropped, B: thrown)",
+      "image": "images/physics/motion/q23.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-motion-q24",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": "2011 NS",
+      "subtopic": "Linear Motion",
+      "question": "The velocity-time curve of a particle is shown in the figure. The corresponding displacement-time curve would be",
+      "image": "images/physics/motion/q24.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q25",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": "Unknown",
+      "subtopic": "Linear Motion",
+      "question": "An object starts falling freely from rest at t = 0 and is photographed at t = 0 and at the end of each second. Which diagram correctly shows its location? (d is the distance travelled.)",
+      "image": "images/physics/motion/q25.png",
+      "options": [
+        {
+          "text": "Diagram 1"
+        },
+        {
+          "text": "Diagram 2"
+        },
+        {
+          "text": "Diagram 3"
+        },
+        {
+          "text": "Diagram 4"
+        },
+        {
+          "text": "Diagram 5"
+        }
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "physics-motion-q26",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2012,
+      "subtopic": "Linear Motion",
+      "question": "The variation of the velocity of a particle with time is shown in the figure. The corresponding displacement-time curve is best represented by",
+      "image": "images/physics/motion/q26.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q27",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2013,
+      "subtopic": "Linear Motion",
+      "question": "An object is projected under gravity with velocity $v$ at an angle $\\theta$ to the horizontal. Which graph correctly shows the variation of the horizontal ($v_H$) and vertical ($v_V$) velocity components with time?",
+      "image": "images/physics/motion/q27.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 4
+    },
+    {
+      "id": "physics-motion-q28",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Linear Motion",
+      "question": "A ball is dropped from a height of 1.8 m onto a rigid surface and the collision is perfectly elastic. If the ball continues to bounce, its motion is",
+      "options": [
+        {
+          "text": "simple harmonic with a period of 1.2 s"
+        },
+        {
+          "text": "not simple harmonic but periodic with a period of 0.6 s"
+        },
+        {
+          "text": "not simple harmonic but periodic with a period of 1.2 s"
+        },
+        {
+          "text": "simple harmonic with a period of 0.6 s"
+        },
+        {
+          "text": "simple harmonic with a period of 2.4 s"
+        }
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "physics-motion-q29",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2015,
+      "subtopic": "Linear Motion",
+      "question": "If the velocity of an object varies with time as shown in figure (a), the corresponding variation of displacement with time is best represented by",
+      "image": "images/physics/motion/q29.png",
+      "options": [
+        {
+          "text": "Graph 1"
+        },
+        {
+          "text": "Graph 2"
+        },
+        {
+          "text": "Graph 3"
+        },
+        {
+          "text": "Graph 4"
+        },
+        {
+          "text": "Graph 5"
+        }
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "physics-motion-q30",
+      "subject": "Physics",
+      "lesson": "Mechanics",
+      "year": 2016,
+      "subtopic": "Linear Motion",
+      "question": "The two straight lines in the displacement-time graph represent the motions of objects A and B, which start at $t=0$ and move in the positive x-direction. Which statement is true?",
+      "image": "images/physics/motion/q30.png",
+      "options": [
+        {
+          "text": "A has travelled for a longer time than B"
+        },
+        {
+          "text": "When $t=t_0$, B has made a greater displacement than A"
+        },
+        {
+          "text": "A has a greater velocity than B"
+        },
+        {
+          "text": "A has a greater acceleration than B"
+        },
+        {
+          "text": "Both have the same velocity where the two lines cross"
+        }
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}
