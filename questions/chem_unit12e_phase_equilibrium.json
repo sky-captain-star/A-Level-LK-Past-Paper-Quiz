@@ -1,0 +1,1741 @@
+{
+  "questions": [
+    {
+      "id": "chem-u12-fdrl-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The vapour pressures of pure benzene and pure nitrobenzene at room temperature are P°₁ and P°₂ respectively. If a mixture of benzene and nitrobenzene containing X₁ and X₂ mole fractions respectively is allowed to reach equilibrium with the vapour, what is the mole fraction of nitrobenzene in this vapour?",
+      "options": [
+        {
+          "text": "P°₂X₂/(X₁ + X₂)"
+        },
+        {
+          "text": "X₂P°₁/(P°₁ + P°₂)"
+        },
+        {
+          "text": "X₂P°₂/(X₁P°₁ + X₂P°₂)"
+        },
+        {
+          "text": "P°₂/(X₁ + X₂)"
+        },
+        {
+          "text": "X₂(P°₁ − P°₂)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1983-28. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: A mixture of chloroform and acetone forms a constant boiling mixture.\nStatement 2: Intermolecular forces in each of the compounds are equal.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1983-50. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following equations expresses Raoult's Law?",
+      "options": [
+        {
+          "text": "(P°A − PA)/PA = 1 − XA"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XA"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XB"
+        },
+        {
+          "text": "(P°B − PB)/P°B = 1 − XA"
+        },
+        {
+          "text": "(P°A − PB)/P°B = XA"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Book key 1; the printed denominators are hard to read and options 3 also looks valid. Please verify. Paper code 1990S-11. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The two miscible solvents A and B form ideal solutions. At a certain temperature, the vapour pressures of the pure solvents are, respectively, 60 mm Hg and 120 mm Hg. At the same temperature, what would be the total vapour pressure of a solution in which the A : B mole ratio is 1 : 3?",
+      "options": [
+        {
+          "text": "75 mm Hg"
+        },
+        {
+          "text": "90 mm Hg"
+        },
+        {
+          "text": "100 mm Hg"
+        },
+        {
+          "text": "105 mm Hg"
+        },
+        {
+          "text": "The correct answer is not given."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1991-8. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Arrack contains about 30% ethanol, by weight. Arrack and water are mixed in ratio 1 : 2 by volume. Which of the following statements / statement concerning this mixture are / is true?\na) At a given temperature, the total vapour pressure of the mixture is higher than the vapour pressure of water at the same temperature.\nb) Drinking this mixture is harmful for the body.\nc) The mole fraction of H₂O in the mixture is greater than the mole fraction of H₂O in water.\nd) The mole fraction of C₂H₅OH in arrack is less than the mole fraction of C₂H₅OH in the mixture.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1991-32. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The mole fraction of the solute of a binary system consisting of two volatile components is,",
+      "options": [
+        {
+          "text": "(P°solute − Psolute)/P°solvent"
+        },
+        {
+          "text": "(P°solvent − Psolvent)/Psolvent"
+        },
+        {
+          "text": "(P°solvent − Psolute)/P°solvent"
+        },
+        {
+          "text": "(P°solvent − Psolvent)/P°solvent"
+        },
+        {
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1992-8. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: A mixture of C₆H₆ and C₆H₅CH₃ shows deviations from Raoult's Law.\nStatement 2: The –CH₃ group repels electrons.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1992-45. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following statements concerning mixtures consisting of C₂H₅Cl and C₂H₅Br is true?",
+      "options": [
+        {
+          "text": "When the concentration of C₂H₅Cl is high, the mixture shows positive deviations from Raoult's Law"
+        },
+        {
+          "text": "When the concentration of C₂H₅Br is high, the mixture shows positive deviations from Raoult's Law"
+        },
+        {
+          "text": "At a certain C₂H₅Cl concentration the total vapour pressure of the mixture is a maximum"
+        },
+        {
+          "text": "At a certain C₂H₅Br concentration, the total vapour pressure of the mixture is a minimum"
+        },
+        {
+          "text": "All of the above statements are incorrect"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1993-26. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following will correspond to the variation of the vapour pressure of the binary system consisting of C₆H₆ and C₆D₆? (D = Deuterium). P = vapour pressure of the system; X(C₆H₆) = benzene mole fraction.",
+      "image": "images/unit12/u12-fdrl-q09.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1994-14. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which equations/equation are/is in accord with Raoult's Law?\n(a) (P°A − PA)/PA = XB\n(b) (P°A − PA)/P°A = XB… (as printed in the figure of the scan)\n(c) (P°B − PB)/P°B = XA\n(d) P₁ = X₁P₁°",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Formulas (a) and (b) are hard to read in the scan; please verify. Paper code 1994-31. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1995,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following representations is most relevant to the variation of the vapour pressure of mixtures at CH₃COCH₃ and CHCl₃ at a given temperature? (N.B. The boiling point of CH₃COCH₃ = 56.1 °C; the boiling point of CHCl₃ = 61.7 °C)",
+      "image": "images/unit12/u12-fdrl-q11.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1995-13. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following statements concerning the system consisting of C₆H₅–CH₃ and CH₃OH is likely to be true?",
+      "options": [
+        {
+          "text": "This system obeys Raoult's Law"
+        },
+        {
+          "text": "The system shows positive deviation from Raoult's Law"
+        },
+        {
+          "text": "This is not a binary system"
+        },
+        {
+          "text": "This system shows negative deviations, only when the C₆H₅CH₃ mole fraction is high"
+        },
+        {
+          "text": "This system shows negative deviation only when the CH₃OH mole fraction is high"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1996-5. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The vapour pressure variation of the binary system consisting of CD₃CH₂OH and DCH₂CH₂CH₂OH",
+      "image": "images/unit12/u12-fdrl-q13.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1997-9. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following concerning Raoult's law is most appropriate?",
+      "options": [
+        {
+          "text": "(PA − P°A)/P°A = XB"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XA"
+        },
+        {
+          "text": "(P°A − PA)/PA = XB"
+        },
+        {
+          "text": "(P°A − PA)/PA = XA"
+        },
+        {
+          "text": "None of the above is in agreement with Raoult's law"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1998-57. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following statements is most likely to be correct?",
+      "options": [
+        {
+          "text": "CH₃OH and CH₃CH₂OH mixtures show positive deviations from Raoult's Law"
+        },
+        {
+          "text": "CH₃CH₂COCH₂CH₃ and CHBr₃ mixtures show negative deviations from Raoult's Law"
+        },
+        {
+          "text": "CH₃CH₂OH and C₆H₅CH₃ mixtures show negative deviations from Raoult's Law"
+        },
+        {
+          "text": "CH₃COOH and D₂O mixtures obey Raoult's Law"
+        },
+        {
+          "text": "C₆H₆ and C₆H₅CH₃ mixtures do not obey Raoult's Law"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1999-7. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: The boiling point of a mixture of H₂O and D₂O is always higher than the boiling points of the two pure liquids.\nStatement 2: Since the D isotope weighs twice as much as the H isotope the mixture does not behave ideally when it boils.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1999-43. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which of the following solution would be expected to obey Raoult's Law most closely? (D – deuterium)",
+      "options": [
+        {
+          "text": "benzene in toluene"
+        },
+        {
+          "text": "benzene in phenol"
+        },
+        {
+          "text": "ethanol in water"
+        },
+        {
+          "text": "H₂O in DCl"
+        },
+        {
+          "text": "H₂O in D₂O"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2000-54. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Liquid A and B form ideal solution with each other. One mole each of A and B are mixed in a bottle and the bottle is stopped. The vapour pressures of pure A and pure B under the condition of the experiment are 120 mm Hg and 140 mm Hg respectively. At equilibrium the mole fractions of A and B in the liquid phase are XA and XB respectively, the mole fraction A and B in the vapour phase are then YA and YB respectively.\nWhich of the following expression(s) is/are true?\n(a) XA = XB  (b) YB > YA  (c) XA > XB  (d) YA > YB",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2002-46. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: Water boiling in a kettle and its vapour form an equilibrium system.\nStatement 2: At a constant external pressure the temperature of any boiling liquid is constant.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Official key printed as '4/all'. Paper code 2002-56. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2003,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "When a non volatile solute is dissolved in a solvent the vapour pressure evolved by the solvent in the solution is reduced. The boiling point of such a solution is therefore higher than that of the pure solvent. The said lowering of vapour pressure as well as the resultant elevation of boiling point are examples of what are referred to as colligative properties. Colligative properties are defined as those properties which depend on the number of dissolved particles (such as molecules, atoms and ions) present in a given mass of solvent but not on their nature or structure.\nBased on the above passage and your knowledge of ionic solutions, answer the question given below. Which one of the following aqueous solutions will have the highest boiling point if in each case 0.1 mol of solute molecules is dissolved in 1 kilogram of water?",
+      "options": [
+        {
+          "text": "glucose solution"
+        },
+        {
+          "text": "oxalic acid solution"
+        },
+        {
+          "text": "sodium chloride solution"
+        },
+        {
+          "text": "sucrose solution"
+        },
+        {
+          "text": "barium hydroxide solution"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2003-60. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Two liquids A and B form ideal solutions with each other. The normal boiling point of pure A and pure B are 80 °C and 50 °C respectively, and their vapour pressure at room temperature are P°A and P°B respectively. An equimolar mixture of A and B is placed in an evacuated vessel and allowed to reach equilibrium at room temperature. At equilibrium the mole fraction of A and B in the liquid phase are XA and XB respectively, while their values in the vapour phase are YA and YB respectively. The partial vapour pressures of A and B in the equilibrium vapour phase are PA and PB respectively.\nWhich of the following expressions is/are correct?\n(a) XA > 0.5 > XB  (b) YA < 0.5 < YB  (c) YA > 0.5 > XB  (d) XA > 0.5 > YB",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2004-49. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which one of the following statements regarding ideal solutions of two volatile liquids is incorrect?",
+      "options": [
+        {
+          "text": "The standard boiling point of an ideal solution of a given composition is a constant."
+        },
+        {
+          "text": "When an ideal solution is distilled, its boiling point changes with time."
+        },
+        {
+          "text": "Ideal solutions can occur only over a limited range of compositions."
+        },
+        {
+          "text": "All ideal solutions obey Raoult's law."
+        },
+        {
+          "text": "The boiling point of an ideal solution lies between the boiling points of the two pure components."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2005-6. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "P, Q, R and S are respectively, pure water, an aqueous solution of sugar, a mixture of ether and water and a mixture of coconut oil and water. The correct order of the boiling points of P, Q, R and S is",
+      "options": [
+        {
+          "text": "P < Q < R < S"
+        },
+        {
+          "text": "R < S < Q < P"
+        },
+        {
+          "text": "R < S < P < Q"
+        },
+        {
+          "text": "Q < P < R < S"
+        },
+        {
+          "text": "P < S < Q < R"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2005-17. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "A and B are two liquids that give ideal solutions. A solution of A and B is in equilibrium with its vapour. XA and XB are the mole fractions of A and B respectively in the liquid phase while YA and YB are the corresponding values for the vapour phase. P°A, the vapour pressure of pure A, is larger than P°B, the vapour pressure of pure B.\n3a mol of A and 2a mol of B are placed in an evacuated vessel and an equilibrium between liquid and vapour phases results. Which one of the following is true for this system?",
+      "options": [
+        {
+          "text": "XA = 0.6 and XB = 0.4"
+        },
+        {
+          "text": "YA < XA and YB < XB"
+        },
+        {
+          "text": "XA < YA and XB < YB"
+        },
+        {
+          "text": "YA < XA and XB < YB"
+        },
+        {
+          "text": "XA < YA and YB < XB"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-39. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "A and B are two liquids that give ideal solutions. A solution of A and B is in equilibrium with its vapour. XA and XB are the mole fractions of A and B respectively in the liquid phase while YA and YB are the corresponding values for the vapour phase. P°A, the vapour pressure of pure A, is larger than P°B, the vapour pressure of pure B.\nWhich one of the following statements is not true for any binary solution of A and B?",
+      "options": [
+        {
+          "text": "The partial vapour pressure of A decreases as XB increases"
+        },
+        {
+          "text": "The partial vapour pressure of B decreases as XA increases"
+        },
+        {
+          "text": "For a given XB, the total vapour pressure is higher than either P°A or P°B"
+        },
+        {
+          "text": "The total vapour pressure increases as XA increases."
+        },
+        {
+          "text": "The total vapour pressure decreases as XB increases."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2006-40. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Consider the above cell (Ag | AgNO₃ (1.0 mol dm⁻³) and Cu | Cu(NO₃)₂ (1.0 mol dm⁻³) half cells connected by a NaNO₃ salt bridge; Cu²⁺(aq) + 2e → Cu(s), E° = +0.34 V; Ag⁺(aq) + e → Ag(s), E° = +0.80 V) at 25 °C. Which of the following statements is/are true when a current is drawn from the cell?\na) The cell potential remains constant at 0.46 V\nb) The cell cathode is Cu and the anode is Ag.\nc) Positive ions move to the cathode compartment and negative ions move to the anode compartment.\nd) Electrons move from Cu electrode to the Ag electrode, in the external circuit.",
+      "image": "images/unit12/u12-fdrl-q26.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "This electrochemistry item is printed in the Raoult's-law section of the book; the book key 5 seems inconsistent with statements (c) and (d), please verify. Paper code 2007-43. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The two volatile solvents A and B mix in all proportions forming ideal solution. At a given temperature the vapour pressures of pure solvents of A and B are P°A and P°B respectively and at the same temperature the mole fractions of A and B in solution are XA and XB respectively. The partial pressures of A and B in the vapour phase in equilibrium with the solutions are PA and PB respectively. Which one of the following mathematical expressions is correct for the above system?",
+      "options": [
+        {
+          "text": "(P°A − PA)/P°B = XB"
+        },
+        {
+          "text": "(P°B − PB)/P°B = XA"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XB"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XA"
+        },
+        {
+          "text": "(P°B − PB)/P°B = 1 − XA"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Formulas are hard to read in the scan and option 3 also looks valid; please verify. Paper code 2010-34. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The two pure liquids A and B that form ideal solutions when mixed in all proportions, exist in equilibrium with their vapours in a closed vessel. At a certain temperature, the mole fractions of A and B in the liquid phase are XA and XB respectively, and the partial vapour pressures of A and B in the vapour phase that is in equilibrium with the liquid are PA and PB respectively. The vapour pressures of pure A and pure B at that temperature are P°A and P°B respectively. The mole fraction of A in the vapour phase is,",
+      "options": [
+        {
+          "text": "(P°A − P°B)/P°A"
+        },
+        {
+          "text": "(P°B − PB)/P°B"
+        },
+        {
+          "text": "P°AXA/(XA + XB)"
+        },
+        {
+          "text": "P°AXA/(P°AXA + P°BXB)"
+        },
+        {
+          "text": "P°BXB/(PA + PB)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Options 1, 2 and 5 were hard to read in the scan; please verify. Paper code 2011-25. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2012,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "An ideal solution is prepared by mixing two miscible pure liquids. Which of the following statements are true regarding the above?\na) The enthalpy change during mixing is zero.\nb) Raoult's Law cannot be applied to the above ideal solution.\nc) The vapour pressure of the solution is equal to the sum of the partial pressures of the two liquids.\nd) The vapour pressure of the solution varies linearly with the mole fraction of each of the liquids.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2012-35. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2012,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: Enthalpy of mixing of an ideal solution is zero.\nStatement 2: Attraction forces amongst different types of molecules and attraction forces amongst the same types of molecules are equal in an ideal solution.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2012-44. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q31",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Volatile liquids A and B form an ideal solution when mixed. It was observed that the pressure of the vapour phase, which is in equilibrium with the liquid phase was doubled when the composition in the liquid phase was changed from XA = 0.2, XB = 0.8 to XA = 0.6 and XB = 0.4. The system was maintained at a constant temperature during the above process. The saturated vapour pressures of A and B at the temperature are P°A and P°B. Which of the following relationships is correct?",
+      "options": [
+        {
+          "text": "P°A/P°B = 6"
+        },
+        {
+          "text": "P°A + P°B = 1/2"
+        },
+        {
+          "text": "P°A/P°B = 4/3"
+        },
+        {
+          "text": "P°A/P°B = 3/4"
+        },
+        {
+          "text": "P°A/P°B = 1/6"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Options 1 and 2 were hard to read in the scan; option 1 is the value that follows from the data. Paper code 2013-15. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q32",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The variation of vapour pressure (P) with composition of a mixture of two miscible liquids A and B is shown in the figure. Which of the following answers is true about the intermolecular attractive forces?",
+      "image": "images/unit12/u12-fdrl-q32.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2013-16. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q33",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Shown below is the constant temperature phase diagram of A and B, which form an ideal solution. Which of the following statement is/are true?\na) The boiling point of compound A is higher than the boiling point of compound B\nb) The vapour phase and liquid phase exist in equilibrium in the region Q\nc) Only the vapour phase exists in the region P\nd) Only the liquid phase exists in the region R",
+      "image": "images/unit12/u12-fdrl-q33.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2013-33. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q34",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The vapour pressure of benzene at 25 °C is 12.5 kPa. When an unknown non-volatile substance was dissolved in 100 cm³ of benzene at this temperature, the vapour pressure of the solution was found to be 11.25 kPa. The mole fraction of the unknown substance in the above solution is,",
+      "options": [
+        {
+          "text": "0.05"
+        },
+        {
+          "text": "0.10"
+        },
+        {
+          "text": "0.50"
+        },
+        {
+          "text": "0.90"
+        },
+        {
+          "text": "0.95"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2016-15. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q35",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "The phase diagram of an element is shown in the figure. Which of the following statements is false with regard to the phase diagram of this element?",
+      "image": "images/unit12/u12-fdrl-q35.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2017-30. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-fdrl-q36",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2018,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Liquids A and B form an ideal solution. Consider a mixture of liquids A and B in equilibrium with the vapour in a closed rigid container at constant temperature. P°A and P°B respectively are the saturated vapour pressures of A and B while P is the total pressure of the container and X^g_A is the mole fraction of A in the vapour phase. Which of the following is correct about this system?",
+      "image": "images/unit12/u12-fdrl-q36.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2018-10. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-fdrl-q37",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Volatile liquids A and B having saturated vapour pressures P°A and P°B (P°A ≠ P°B) form an ideal solution. A mixture of the liquids A and B is in equilibrium with their vapour phase, in a closed rigid container. When the volume of the container is increased and the equilibrium is re-established at the same temperature, which of the following statement/statements is/are correct?\na) While some amount of A and B go to the gas phase; the composition of the liquid phase remains unchanged.\nb) While some amount of A and B go to the gas phase; the composition of the gas phase remains unchanged.\nc) While some amount of A and B go to the gas phase; the composition of the liquid phase changes.\nd) While some amount of A and B go to the gas phase; the composition of the gas phase changes.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2019-38. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q38",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "A binary liquid mixture prepared by mixing two liquids in a closed evacuated container at a given temperature shows a negative deviation from Raoult's Law. Which of the following statement/s is/are correct for this system?\na) Total vapour pressure of the mixture is less than the expected total vapour pressure should it behave as an ideal mixture\nb) Heat is released when the mixture is formed.\nc) Number of molecules in the vapour phase of the mixture is greater than the expected number of molecules should it behave as an ideal mixture.\nd) Heat is absorbed when the mixture is formed.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2020-35. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-fdrl-q39",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: Essential oils can be extracted from plants by steam distillation at a temperature below 100 °C.\nStatement 2: At the temperature at which a mixture of an essential oil and water boils, the total vapour pressure of the system is less than the atmospheric pressure.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2020-43. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q40",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which of the following is correct regarding water and aqueous solutions at a given temperature?",
+      "options": [
+        {
+          "text": "The solubility of a polar gas in water is lower than the solubility of a non polar gas in water."
+        },
+        {
+          "text": "Any gas undergoes ionization in an aqueous solution."
+        },
+        {
+          "text": "The solubility of a gas in water is proportional to its pressure."
+        },
+        {
+          "text": "Boiling point of water decreases with increasing pressure."
+        },
+        {
+          "text": "The temperature of the triple point of water increases with increasing pressure."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2021-28. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-fdrl-q41",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Which of the following statements is/are correct regarding the phase diagram of a pure substance given above?\na) The number of molecules in a unit volume is always higher in the gas phase than in the liquid phase.\nb) The liquid phase and the gas phase never co-exist at the same temperature.\nc) The solid phase and the gas phase never co-exist at the same pressure.\nd) When the system is at the triple point, the rate at which the gas is converted to the liquid is equal to the rate at which the liquid is converted to the gas.",
+      "image": "images/unit12/u12-fdrl-q41.png",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2021-39. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-fdrl-q42",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Fractional distillation and Raoult's law",
+      "question": "Statement 1: The enthalpy change would be zero when an ideal binary liquid mixture is formed by two completely miscible liquids at a given temperature.\nStatement 2: At a given temperature, all intermolecular forces that exist in an ideal binary liquid mixture are equal.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Book key 5; this looks inconsistent with the chemistry (both statements read as true), please verify. Paper code 2022-46. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-distrib-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Distribution coefficient",
+      "question": "An organic compound A is more soluble in CCl₄ than in water, and the relevant distribution coefficient is 4. 1.000 g of A was dissolved in 100 ml of water, and this aqueous solution was successively extracted three times using 100 ml portions of CCl₄ each time. The total mass of A extracted into CCl₄ is,",
+      "options": [
+        {
+          "text": "3/4 g"
+        },
+        {
+          "text": "3/5 g"
+        },
+        {
+          "text": "63/64 g"
+        },
+        {
+          "text": "124/125 g"
+        },
+        {
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Option 4 was printed as 126/125 in the scan; 124/125 follows from the data. Paper code 1990S-21. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-distrib-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Distribution coefficient",
+      "question": "An organic compound is more soluble in CCl₄ than in water, and the relevant distribution coefficient is 4. A sample of volume 100 cm³ of an aqueous solution of this organic compound contains 3.00 g of the organic compound. This sample was extracted successively with two 25 cm³ portions of CCl₄. How much of the organic compound is present in the 100 cm³ of the aqueous solution that is obtained finally?",
+      "options": [
+        {
+          "text": "1.50 g"
+        },
+        {
+          "text": "1.25 g"
+        },
+        {
+          "text": "1.00 g"
+        },
+        {
+          "text": "0.75 g"
+        },
+        {
+          "text": "0.33 g"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1996-58. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-distrib-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Distribution coefficient",
+      "question": "Two liquids A and B form ideal solutions with each other. The normal boiling point of pure A and pure B are 80 °C and 50 °C respectively, and their vapour pressure at room temperature are P°A and P°B respectively. An equimolar mixture of A and B is placed in an evacuated vessel and allowed to reach equilibrium at room temperature. At equilibrium the mole fraction of A and B in the liquid phase are XA and XB respectively, while their values in the vapour phase are YA and YB respectively. The partial vapour pressures of A and B in the equilibrium vapour phase are PA and PB respectively.\nWhich of the following expressions is/are correct?\n(a) PA > PB  (b) PB > PA  (c) PA + PB > P°A  (d) PA + PB − P°B > 0",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2004-50. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-distrib-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Distribution coefficient",
+      "question": "The partition coefficient for the distribution of compound S between two immiscible liquids A and B is 49. S is more soluble in A than in B. 100 cm³ of B containing 1.0 × 10⁻⁴ mol of S was shaken with 100 cm³ of pure A. The percentage of S extracted into A from B is,",
+      "options": [
+        {
+          "text": "1%"
+        },
+        {
+          "text": "2%"
+        },
+        {
+          "text": "49%"
+        },
+        {
+          "text": "98%"
+        },
+        {
+          "text": "99%"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2007-11. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-distrib-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Distribution coefficient",
+      "question": "The partition coefficient of compound A between CHCl₃ and water is 9 with A more soluble in CHCl₃. 100 cm³ of an aqueous solution of A initially contains 2.00 g of A. The total mass of A extracted into CHCl₃ when the solution A extracted twice with two 100 cm³ portions of CHCl₃ is,",
+      "options": [
+        {
+          "text": "1.80 g"
+        },
+        {
+          "text": "0.198 g"
+        },
+        {
+          "text": "1.89 g"
+        },
+        {
+          "text": "1.09 g"
+        },
+        {
+          "text": "1.98 g"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2008-8. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-distrib-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Distribution coefficient",
+      "question": "Which of the following statements is incorrect?",
+      "options": [
+        {
+          "text": "Fractional distillation is used in refining petroleum"
+        },
+        {
+          "text": "Raoult's law can be used to explain the process of fractional distillation."
+        },
+        {
+          "text": "Steam distillation is used to extract citronella oil."
+        },
+        {
+          "text": "Raoult's law can be used to explain the process of steam distillation."
+        },
+        {
+          "text": "A binary mixture of pure liquids A and B shows a negative deviation from Raoult's law when the strength of molecular interactions A–A < A–B and B–B < A–B."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Option 5 was hard to read in the scan. Paper code 2008-33. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-distrib-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Distribution coefficient",
+      "question": "A series of solutions of different concentrations of a substance, S was prepared in water. Each solution was then thoroughly shaken with chloroform and allowed to reach equilibrium. Substance S is more soluble in chloroform than in water, and it does not undergo any chemical reaction with water or chloroform.\nFor each of the above equilibria, the concentration of S in the organic phase (Y-axis) versus the concentration of S in the aqueous phase (X-axis) was plotted in order to investigate the distribution of S between two phases. Which of the following statements is true regarding the above graph?",
+      "options": [
+        {
+          "text": "The graph is not a straight line"
+        },
+        {
+          "text": "The slope of the graph is temperature dependent"
+        },
+        {
+          "text": "The slope of the graph increases with increasing concentration of S in the aqueous phase."
+        },
+        {
+          "text": "The slope of the graph decreases when the volume of the aqueous layer is decreased."
+        },
+        {
+          "text": "The graph does not go through the origin."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2010-39. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-distrib-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Distribution coefficient",
+      "question": "A series of solutions of different concentrations of a substance, S was prepared in water. Each solution was then thoroughly shaken with chloroform and allowed to reach equilibrium. Substance S is more soluble in chloroform than in water, and it does not undergo any chemical reaction with water or chloroform.\nThe partition coefficient of S between the two phases is P and P > 1. In any of the above equilibrium the volumes of aqueous and chloroform phases used are V_aq and V_or respectively and the masses of S initially present (before equilibrium) in aqueous phase and that remained after equilibrium in aqueous phase are m and x respectively. Which one of the following expressions represents x correctly?",
+      "options": [
+        {
+          "text": "mPV_or V_aq/(PV_or + V_aq)"
+        },
+        {
+          "text": "mV_aq/(PV_or + V_aq)"
+        },
+        {
+          "text": "(PV_or + V_aq)/(mV_aq)"
+        },
+        {
+          "text": "V_aq/(PV_or + V_aq)"
+        },
+        {
+          "text": "mV_or/(PV_or + V_aq)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Options were hard to read in the scan; please verify. Paper code 2010-40. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-distrib-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Distribution coefficient",
+      "question": "The following procedure was carried out at 298 K to determine the distribution coefficient KD of a monobasic organic acid between dichloromethane and water. 50.00 cm³ of a 0.20 mol dm⁻³ aqueous solution of acid were mixed vigorously with 10.00 cm³ of dichloromethane and the two layers were allowed to separate. Thereafter, the dichloromethane layer in the bottom of the flask was drained out. 10.00 cm³ of 0.02 mol dm⁻³ NaOH(aq) solution were required to neutralize the acid remaining in the aqueous layer. (Assume that the acid does not dimerize in the organic phase.) KD of the acid between dichloromethane and water at 298 K is,",
+      "options": [
+        {
+          "text": "0.05"
+        },
+        {
+          "text": "0.25"
+        },
+        {
+          "text": "4.00"
+        },
+        {
+          "text": "20.00"
+        },
+        {
+          "text": "245.00"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "The quantity titrated in the original is partly unclear; the book key is 5, please verify. Paper code 2020-27. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-distrib-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "Distribution coefficient",
+      "question": "The solute A present in volume V of an aqueous solution is extracted twice using 2V volume portions of a water immiscible organic solvent. The partition coefficient of A between the organic solvent and water [A]org/[A]aq = 4.0. The initial amount of A in the aqueous phase is a (mol). The amount of A remaining in the aqueous phase after the second extraction is,",
+      "options": [
+        {
+          "text": "a/2"
+        },
+        {
+          "text": "a/9"
+        },
+        {
+          "text": "a/18"
+        },
+        {
+          "text": "a/25"
+        },
+        {
+          "text": "a/81"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2021-15. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-distrib-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Distribution coefficient",
+      "question": "A 100.00 cm³ volume of 0.135 mol dm⁻³ aqueous solution of methylamine (CH₃NH₂) was shaken thoroughly with 75.00 cm³ of water immiscible organic solvent in a closed bottle at 25 °C, and allowed to reach equilibrium. When 50.00 cm³ of the aqueous layer was titrated with 0.200 mol dm⁻³ HCl solution, the end point was 15.00 cm³. No reaction occurs between methylamine and organic solvent. Which of the following is/are correct?\na) Partition coefficient KD of CH₃NH₂ between organic and aqueous layers is 1.67.\nb) Partition coefficient KD of CH₃NH₂ between organic and aqueous layers is 4.67.\nc) CH₃NH₂ is more soluble in the aqueous layer.\nd) CH₃NH₂ is more soluble in the organic layer.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2022-38. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-steam-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Steam distillation",
+      "question": "The saturated vapour pressure of a mixture of two immiscible liquids at its boiling temperature more correctly expressed by,",
+      "options": [
+        {
+          "text": "Dulong–Petit's law"
+        },
+        {
+          "text": "Raoult's law"
+        },
+        {
+          "text": "Dalton's law"
+        },
+        {
+          "text": "Graham's law"
+        },
+        {
+          "text": "none of the above"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Official key printed as '3/all'. Paper code 1981-21. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-steam-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Steam distillation",
+      "question": "Which of the following is not used as a raw material for the extraction of essential oils?",
+      "options": [
+        {
+          "text": "copra"
+        },
+        {
+          "text": "cinnamon leaves"
+        },
+        {
+          "text": "lime peel"
+        },
+        {
+          "text": "jasmine flowers"
+        },
+        {
+          "text": "cloves"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1983-27. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-steam-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Steam distillation",
+      "question": "Steam distillation,\na) is normally used for the separation of liquids which are soluble in water.\nb) takes place below 100 °C at atmospheric pressure.\nc) takes place when the total vapour pressure of the components of the mixture is equal to the atmospheric pressure.\nd) is used only to obtain essential oils.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1983-38. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-steam-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Steam distillation",
+      "question": "Which one of the following is most clearly connected with the basis of steam distillation?",
+      "options": [
+        {
+          "text": "Boyle's Law"
+        },
+        {
+          "text": "Charles' Law"
+        },
+        {
+          "text": "Dalton's Law of partial pressures"
+        },
+        {
+          "text": "Raoult's Law"
+        },
+        {
+          "text": "None of the above is closely connected with the basis of steam distillation."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1992-54. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-steam-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Steam distillation",
+      "question": "Statement 1: Cinnamon oil can be isolated by using steam distillation.\nStatement 2: The vapour pressure of cinnamon oil increases in the presence of water.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1994-47. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-steam-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1995,
+      "subtopic": "Steam distillation",
+      "question": "The boiling point of aniline is 140 °C. Under 1 atm pressure a mixture of aniline and water boils,",
+      "options": [
+        {
+          "text": "at 100 °C."
+        },
+        {
+          "text": "below 100 °C"
+        },
+        {
+          "text": "at 140 °C"
+        },
+        {
+          "text": "above 140 °C"
+        },
+        {
+          "text": "above 100 °C"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1995-14. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-steam-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Steam distillation",
+      "question": "Which one of the following equations could be most closely associated with the principle relevant to steam distillation?",
+      "options": [
+        {
+          "text": "C₁/C₂ = constant"
+        },
+        {
+          "text": "P₁ × P₂ = constant"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XB"
+        },
+        {
+          "text": "(P°A − PA)/P°A = XA"
+        },
+        {
+          "text": "P₁ + P₂ = P"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1996-22. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-steam-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "Steam distillation",
+      "question": "Statement 1: Citronella oil can be extracted by steam distillation.\nStatement 2: Raoult's law can be applied to this distillation.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1997-43. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-steam-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Steam distillation",
+      "question": "Statement 1: In steam distillation of an essential oil, the mixture always boils at a temperature below the boiling point of pure water.\nStatement 2: The vapour pressure of the essential oil is proportional to its mole fraction in the mixture.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2007-51. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-steam-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Steam distillation",
+      "question": "Which of the following statements is/are true about steam distillation?\na) Steam distillation is used to obtain ethanol after fermentation of sugar.\nb) Steam distillation of cloves gives an essential oil that contains eugenol as the major constituent.\nc) The composition of the distillate remains the same during steam distillation of cinnamon leaves.\nd) Steam distillation is used in refining petroleum.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2009-45. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-steam-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Steam distillation",
+      "question": "Which of the following statements is/are correct relevant to the extraction of essential oils by steam distillation?\na) The essential oil must be completely miscible with water.\nb) The essential oil should have a boiling point lower than that of water.\nc) The essential oil must be immiscible in water.\nd) The mixture will boil at a temperature lower than 100 °C at atmospheric pressure.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2010-48. Book answer key: 3."
+    }
+  ]
+}

@@ -1,0 +1,1219 @@
+{
+  "questions": [
+    {
+      "id": "chem-u12-ksp-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Solubility product",
+      "question": "The solubility product (Ksp) of AgCl is 1 × 10⁻¹⁰ mol² l⁻². What is the concentration of Ag⁺ in mol l⁻¹ in a 0.01 M solution of NaCl which is saturated with AgCl?",
+      "options": [
+        {
+          "text": "10⁻⁸"
+        },
+        {
+          "text": "10⁻¹²"
+        },
+        {
+          "text": "10⁻¹⁶"
+        },
+        {
+          "text": "10⁻¹⁰"
+        },
+        {
+          "text": "10⁻⁴"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1981-10. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ksp-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Solubility product",
+      "question": "The solubility of lead chloride at room temperature is 1.6 × 10⁻² mol l⁻¹. 5.0 g of lead chloride was heated with 500 ml of water and was allowed to cool to room temperature. The concentration of Pb²⁺ in this resulting solution can be,",
+      "options": [
+        {
+          "text": "increased by the addition of a small quantity of dilute HCl."
+        },
+        {
+          "text": "increased by the addition of dilute H₂SO₄."
+        },
+        {
+          "text": "increased by the addition of dilute ammonia."
+        },
+        {
+          "text": "increased by the addition of 500 ml of water at room temperature."
+        },
+        {
+          "text": "none of the above is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1983-52. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Solubility product",
+      "question": "When H₂S gas is passed through a neutral aqueous solution which is 0.05 mol dm⁻³ with respect to Pb²⁺ and 0.10 mol dm⁻³ with respect to Ni²⁺ both PbS and NiS are precipitated. When H₂S gas is passed through an acidified solution containing Pb²⁺ and Ni²⁺ only PbS is precipitated. Which of the following is/are substantiated by the above observations?\na) The solubility product of PbS is smaller than the solubility product of NiS.\nb) In neutral aqueous solution, the solubility product of PbS is equal to the solubility product of NiS.\nc) The concept of solubility product does not apply to the above neutral aqueous solution.\nd) The concept of solubility product does not apply to the above acidified solution.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1992-32. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Solubility product",
+      "question": "At a certain temperature the solubility of aluminium hydroxide in water is x mol dm⁻³. The solubility product of aluminium hydroxide at this temperature is,",
+      "options": [
+        {
+          "text": "27x⁴ mol³ dm⁻⁹"
+        },
+        {
+          "text": "x⁴ mol⁴ dm⁻¹²"
+        },
+        {
+          "text": "9x³ mol³ dm⁻⁹"
+        },
+        {
+          "text": "27x⁴ mol⁴ dm⁻¹²"
+        },
+        {
+          "text": "27x³ mol³ dm⁻⁹"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1993-22. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Solubility product",
+      "question": "The units of the Ksp of Ba₃(PO₄)₂ are,",
+      "options": [
+        {
+          "text": "mol l⁻¹"
+        },
+        {
+          "text": "mol⁵ l⁻⁵"
+        },
+        {
+          "text": "mol⁴ l⁻⁴"
+        },
+        {
+          "text": "mol⁵ dm⁻³"
+        },
+        {
+          "text": "mol³ dm⁻⁹"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Options partly illegible in the scan; please verify. Paper code 1994-24. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Solubility product",
+      "question": "Which of the following statements/statement are/is true?\n(a) The solubility of Sn(OH)₂ in water is less than that in aqueous NaOH\n(b) The solubility of Zn(OH)₂ in water is less than that in aqueous KOH\n(c) The solubility of Ca(OH)₂ in water is less than that in aqueous KOH\n(d) The solubility of Fe(OH)₃ in water is less than that in aqueous NaOH",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1996-33. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ksp-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "Solubility product",
+      "question": "The water solubility of Cu(OH)₂ at a certain temperature is x mol dm⁻³. The solubility of Cu(OH)₂ in 2.0 mol dm⁻³ aqueous ammonia at the same temperature is,",
+      "options": [
+        {
+          "text": "x³ mol dm⁻³"
+        },
+        {
+          "text": "x³/4 mol dm⁻³"
+        },
+        {
+          "text": "x² mol dm⁻³"
+        },
+        {
+          "text": "x³/2 mol dm⁻³"
+        },
+        {
+          "text": "none of the above"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1997-56. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Solubility product",
+      "question": "When a saturated aqueous solution of As₂S₃ is in a state of equilibrium with solid As₂S₃ the solubility of As₂S₃ is x mol dm⁻³. Which one of the following pertaining to this system is true?",
+      "options": [
+        {
+          "text": "Ksp = x⁵"
+        },
+        {
+          "text": "Ksp = x⁵ mol⁵ dm⁻¹⁵"
+        },
+        {
+          "text": "Ksp = 36x⁵ mol⁵ dm⁻¹⁵"
+        },
+        {
+          "text": "Ksp = 108x⁵"
+        },
+        {
+          "text": "All of the above are false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1999-24. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Solubility product",
+      "question": "MX and NX₂ are ionic compounds of which the solubility products at 300 K are 1 × 10⁻⁸ mol² dm⁻⁶ and 4 × 10⁻¹² mol³ dm⁻⁹ respectively. Here M is univalent metal and N is a divalent metal. Which of the following statement (s) is/are true regarding a saturated solution of MX (solution A) and a saturated solution of NX₂ (solution B) at 300 K?\na) Concentration of M⁺ in solution A is equal to the concentration of N²⁺ in solution B\nb) Concentration of X⁻ in solution A is twice the concentration of X⁻ in solution B\nc) Concentration of N²⁺ in solution B is twice the concentration of M⁺ in solution A\nd) Concentration of X⁻ in solution B is twice the concentration of X⁻ in solution A",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2002-47. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Solubility product",
+      "question": "The solubility product of the ionic hydroxide M(OH)₂ at room temperature is 5 × 10⁻¹⁰ mol³ dm⁻⁹. The OH⁻ concentration in mol dm⁻³ saturated aqueous solution of M(OH)₂ at room temperature is,",
+      "options": [
+        {
+          "text": "5 × 10⁻⁴"
+        },
+        {
+          "text": "1 × 10⁻³"
+        },
+        {
+          "text": "2.5 × 10⁻⁵"
+        },
+        {
+          "text": "125 × 10⁻³⁰"
+        },
+        {
+          "text": "5 × 10⁻³"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2004-27. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Solubility product",
+      "question": "The concept of solubility product can be applied to saturated solution of which of the following?",
+      "options": [
+        {
+          "text": "Highly soluble, weak electrolytes"
+        },
+        {
+          "text": "Sparingly soluble, weak electrolytes"
+        },
+        {
+          "text": "Sparingly soluble, strong electrolytes"
+        },
+        {
+          "text": "Highly soluble, strong electrolytes"
+        },
+        {
+          "text": "Sparingly soluble, non electrolytes"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2007-5. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-ksp-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Solubility product",
+      "question": "The solubility products of three sparingly soluble salts AB, P₂Q and R₂S₃, at a given temperature, are 9.0 × 10⁻⁴⁴ mol² dm⁻⁶, 1.08 × 10⁻⁴⁹ mol³ dm⁻⁹ and 1.08 × 10⁻⁶⁸ mol⁵ dm⁻¹⁵, respectively. The decreasing order of molar solubility of the three salts in water at that temperature is",
+      "options": [
+        {
+          "text": "AB > P₂Q > R₂S₃"
+        },
+        {
+          "text": "AB > R₂S₃ > P₂Q"
+        },
+        {
+          "text": "P₂Q > R₂S₃ > AB"
+        },
+        {
+          "text": "P₂Q > AB > R₂S₃"
+        },
+        {
+          "text": "R₂S₃ > P₂Q > AB"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2007-19. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Solubility product",
+      "question": "Which of the following statements is/are true in relation to addition of some amount of CaCl₂(s) to a saturated aqueous solution of Ca(OH)₂?\na) [OH⁻] does not change\nb) Some amount of Ca(OH)₂ is precipitated\nc) [Ca²⁺] will increase\nd) [H⁺] does not change",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2008-43. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Solubility product",
+      "question": "What would happen to the concentration of Fe³⁺ in a saturated solution of Fe(OH)₃ when the pH of the solution is increased by one unit?",
+      "options": [
+        {
+          "text": "Decrease by 1000 times"
+        },
+        {
+          "text": "Decrease by 10 times"
+        },
+        {
+          "text": "Increase by 1000 times"
+        },
+        {
+          "text": "Increase by 10 times"
+        },
+        {
+          "text": "Remain unchanged"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2009-40. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ksp-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Solubility product",
+      "question": "Solubility product of Hg₂Cl₂ at 25 °C is 1.2 × 10⁻¹⁸ mol³ dm⁻⁹. The concentration of Hg₂²⁺ ions (in mol dm⁻³) in a 0.040 mol dm⁻³ aqueous NaCl solution saturated with Hg₂Cl₂ at 25 °C,",
+      "options": [
+        {
+          "text": "1.1 × 10⁻⁹"
+        },
+        {
+          "text": "7.5 × 10⁻¹⁵"
+        },
+        {
+          "text": "7.5 × 10⁻¹⁶"
+        },
+        {
+          "text": "3.0 × 10⁻¹⁷"
+        },
+        {
+          "text": "3.6 × 10⁻²⁰"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2010-18. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-ksp-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Solubility product",
+      "question": "Consider the solubility product of Fe(OH)₂ in aqueous medium at constant temperature. If the pH of the solution is increased from 8.0 to 9.0 the solubility of Fe(OH)₂ is,",
+      "options": [
+        {
+          "text": "unchanged"
+        },
+        {
+          "text": "increased by a factor of 100"
+        },
+        {
+          "text": "decreased by a factor of 10"
+        },
+        {
+          "text": "decreased by a factor of 100"
+        },
+        {
+          "text": "decreased by a factor of 1000"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Official key is 'all'; option 4 is the chemically expected answer (solubility falls 100-fold). Paper code 2010-29. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2012,
+      "subtopic": "Solubility product",
+      "question": "An aqueous saturated solution of M(OH)₂ has a pH of 10.0 at 25 °C. The solubility product of M(OH)₂ at the same temperature is,",
+      "options": [
+        {
+          "text": "2.0 × 10⁻³⁰ mol³ dm⁻⁹"
+        },
+        {
+          "text": "4.0 × 10⁻³⁰ mol³ dm⁻⁹"
+        },
+        {
+          "text": "5.0 × 10⁻¹³ mol³ dm⁻⁹"
+        },
+        {
+          "text": "2.0 × 10⁻¹² mol³ dm⁻⁹"
+        },
+        {
+          "text": "4.0 × 10⁻¹² mol³ dm⁻⁹"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2012-25. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-ksp-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Solubility product",
+      "question": "The solubility product of the salt XY₃ at 25 °C is 4.32 × 10⁻¹⁰ mol⁴ dm⁻¹². The concentration of Y⁻ in a saturated solution of XY₃ is,",
+      "options": [
+        {
+          "text": "2.0 × 10⁻³ mol dm⁻³"
+        },
+        {
+          "text": "6.0 × 10⁻³ mol dm⁻³"
+        },
+        {
+          "text": "1.1 × 10⁻² mol dm⁻³"
+        },
+        {
+          "text": "3.8 × 10⁻³ mol dm⁻³"
+        },
+        {
+          "text": "4.0 × 10⁻³ mol dm⁻³"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2014-07. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Solubility product",
+      "question": "The solubility product of the sparingly soluble hydroxide MOH is 1.0 × 10⁻⁸ mol² dm⁻⁶. The pH of a saturated solution of MOH is,",
+      "options": [
+        {
+          "text": "4.0"
+        },
+        {
+          "text": "6.0"
+        },
+        {
+          "text": "8.0"
+        },
+        {
+          "text": "10.0"
+        },
+        {
+          "text": "12.0"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2014-15. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Solubility product",
+      "question": "Consider the following two equilibria.\nMBr(s) + 2S₂O₃²⁻(aq) ⇌ [M(S₂O₃)₂]³⁻(aq) + Br⁻(aq); equilibrium constant = K₁\nM⁺(aq) + 2S₂O₃²⁻(aq) ⇌ [M(S₂O₃)₂]³⁻(aq); equilibrium constant = K₂\nGiven that K₁ = 8.5, K₂ = 1.7 × 10¹³ mol⁻² dm⁶, the solubility product of MBr is",
+      "options": [
+        {
+          "text": "1.7 × 10⁻¹³ mol² dm⁻⁶"
+        },
+        {
+          "text": "5.0 × 10⁻¹³ mol² dm⁻⁶"
+        },
+        {
+          "text": "5.9 × 10⁻¹⁴ mol² dm⁻⁶"
+        },
+        {
+          "text": "1.4 × 10⁻¹² mol² dm⁻⁶"
+        },
+        {
+          "text": "1.4 × 10¹⁴ mol² dm⁻⁶"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2014-19. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Solubility product",
+      "question": "A₃B₂ is a sparingly water soluble salt. At 25 °C, its solubility and solubility product are s mol dm⁻³ and Ksp respectively. The correct expression for s is,",
+      "options": [
+        {
+          "text": "(Ksp/36)^(1/5)"
+        },
+        {
+          "text": "(Ksp/36)⁵"
+        },
+        {
+          "text": "(Ksp/72)^(1/5)"
+        },
+        {
+          "text": "(Ksp/108)^(1/5)"
+        },
+        {
+          "text": "(Ksp/108)⁵"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Exponents were hard to read in the scan; please verify. Paper code 2015-7. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Solubility product",
+      "question": "Statement 1: BaF₂(s) has a higher solubility in an aqueous acid medium than in water.\nStatement 2: When BaF₂(s) is dissolved in an acid due to the formation of HF, the Ba²⁺(aq) concentration increases in order to maintain Ksp constant.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2015-49. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ksp-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Solubility product",
+      "question": "At 25 °C, the solubility product, Ksp of MnS(s) is 5.0 × 10⁻¹⁵ mol² dm⁻⁶. The acid dissociation constants K₁ and K₂ for H₂S(aq) are 1.0 × 10⁻⁷ and 1.0 × 10⁻¹³ mol dm⁻³ respectively. The equilibrium constant Kc for the reaction MnS(s) + 2H⁺(aq) ⇌ Mn²⁺(aq) + H₂S(aq) is,",
+      "options": [
+        {
+          "text": "2.0 × 10⁻¹⁶"
+        },
+        {
+          "text": "5.0 × 10⁻⁸"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "5.0 × 10⁵"
+        },
+        {
+          "text": "2.0 × 10⁷"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2016-7. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Solubility product",
+      "question": "Four saturated solutions of silver acetate in contact with CH₃COOAg(s) are placed in four beakers. How does the solubility of silver acetate change, when the following solutions are added separately to the beakers? (CH₃COONa, dil. HNO₃, NH₄OH, AgNO₃ respectively)",
+      "options": [
+        {
+          "text": "increases, increases, increases, increases"
+        },
+        {
+          "text": "decreases, decreases, decreases, decreases"
+        },
+        {
+          "text": "decreases, increases, increases, decreases"
+        },
+        {
+          "text": "decreases, increases, decreases, decreases"
+        },
+        {
+          "text": "decreases, decreases, increases, decreases"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2016-30. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-ksp-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Solubility product",
+      "question": "Statement 1: The solubility of barium oxalate, BaC₂O₄(s) is less in acidic aqueous medium than in water.\nStatement 2: The conjugate acid of C₂O₄²⁻ is the weak acid H₂C₂O₄.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2016-49. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2018,
+      "subtopic": "Solubility product",
+      "question": "Precipitates of AgI and AgBr were added to a small amount of distilled water. This mixture was allowed to reach equilibrium at 25 °C. It was observed that both the solids were present in the system at equilibrium. Which of the following relations is applicable to this solution? (Ksp(AgI) = 8.0 × 10⁻¹⁷ mol² dm⁻⁶, Ksp(AgBr) = 5.0 × 10⁻¹³ mol² dm⁻⁶ at 25 °C)",
+      "options": [
+        {
+          "text": "[Br⁻] = √(5.0 × 10⁻¹³) mol dm⁻³ and [I⁻] = √(8.0 × 10⁻¹⁷) mol dm⁻³"
+        },
+        {
+          "text": "[Br⁻][I⁻] = [Ag⁺]²"
+        },
+        {
+          "text": "[Ag⁺] = (√(5.0 × 10⁻¹³) + √(8.0 × 10⁻¹⁷)) mol dm⁻³"
+        },
+        {
+          "text": "[Br⁻]/[I⁻] = (5.0/8.0) × 10⁴"
+        },
+        {
+          "text": "[Ag⁺] = [Br⁻] = [I⁻]"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2018-7. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ksp-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Solubility product",
+      "question": "AX(s), A₂Y(s) and AZ(s) are sparingly soluble salts in water having Ksp values of 1.6 × 10⁻⁹, 3.2 × 10⁻¹¹ and 9.0 × 10⁻¹² respectively at 25 °C. Which of the following shows the order of the three saturated solutions in decreasing concentration of cation A⁺(aq), at 25 °C?",
+      "options": [
+        {
+          "text": "AX(s) > A₂Y(s) > AZ(s)"
+        },
+        {
+          "text": "A₂Y(s) > AX(s) > AZ(s)"
+        },
+        {
+          "text": "AX(s) > AZ(s) > A₂Y(s)"
+        },
+        {
+          "text": "A₂Y(s) > AZ(s) > AX(s)"
+        },
+        {
+          "text": "AZ(s) > A₂Y(s) > AX(s)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2020-10. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "Solubility product",
+      "question": "MCl₂ is a solid which is sparingly soluble in water (Ksp = 1.0 × 10⁻⁸ mol³ dm⁻⁹). Which of the following is correct regarding a saturated solution of MCl₂?",
+      "options": [
+        {
+          "text": "Evaporation of water from the solution increases M²⁺ and chloride ion concentrations of the solution."
+        },
+        {
+          "text": "Chloride ion concentration of the solution can be increased by adding NaCl(s)"
+        },
+        {
+          "text": "The solution cannot be acidified by adding HCl"
+        },
+        {
+          "text": "Chloride ion concentration of the solution cannot be increased above 1.0 × 10⁻⁴ mol dm⁻³."
+        },
+        {
+          "text": "Chloride ion concentration of the solution can be lowered by adding distilled water and maintaining the saturated condition."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2021-17. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ksp-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Solubility product",
+      "question": "A saturated aqueous solution of a sparingly soluble salt AB₂ was prepared at 25 °C. Suddenly product of AB₂ at 25 °C is 3.20 × 10⁻⁸ mol³ dm⁻⁹. The concentration of ion B (mol dm⁻³) in the saturated solution is,",
+      "options": [
+        {
+          "text": "(1.6)^(1/3) × 10⁻⁴"
+        },
+        {
+          "text": "(3.2)^(1/3) × 10⁻⁴"
+        },
+        {
+          "text": "(3.2)^(1/3) × 10⁻³"
+        },
+        {
+          "text": "2.0 × 10⁻³"
+        },
+        {
+          "text": "4.0 × 10⁻³"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Printed as question 6 in the book, 2022-6. Paper code 2022-6. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ksp-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Solubility product",
+      "question": "At 25 °C a 1.0 dm³ aqueous solution of lead iodide (PbI₂) in equilibrium with excess of solid lead iodide contains a mol of Pb²⁺(aq) ions. Which of the following is/are correct for this system?\na) The amount of Pb²⁺(aq) will be 2a mol when the volume is doubled.\nb) The concentration of Pb²⁺(aq) will be 2a mol dm⁻³ when the volume is doubled.\nc) The amount of Pb²⁺(aq) will decrease when a small amount of solid NaI(s) is added.\nd) The amount of Pb²⁺(aq) will be a/2 mol when the volume is doubled.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Printed as question 33 in the book; numbered 30 here to match the answer key. Paper code 2022-33. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-group-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Group analysis",
+      "question": "Which of the following will give precipitate when H₂S is passed into aqueous solutions of each of the compounds?\n(a) CaSO₄  (b) AgNO₃  (c) FeSO₄  (d) NiSO₄",
+      "options": [
+        {
+          "text": "c and d only."
+        },
+        {
+          "text": "a, b, c and d only."
+        },
+        {
+          "text": "a, b and c only."
+        },
+        {
+          "text": "b, c and d only."
+        },
+        {
+          "text": "a, c and d only."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Official key printed as '4/all'. Option list partly illegible in the scan. Paper code 1983-26. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-group-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1984,
+      "subtopic": "Group analysis",
+      "question": "A inorganic compound M which is soluble in water given a black precipitate with H₂S. The precipitate dissolves in dilute HNO₃. This solution gives a precipitate with aqueous ammonia which dissolves in excess of the reagent. M can be,",
+      "options": [
+        {
+          "text": "CuCl₂"
+        },
+        {
+          "text": "Hg₂Cl₂"
+        },
+        {
+          "text": "Pb(NO₃)₂"
+        },
+        {
+          "text": "Al₂(SO₄)₃"
+        },
+        {
+          "text": "FeCl₃"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1984-59. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-group-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Group analysis",
+      "question": "Which one of the following cations is precipitated by aqueous ammonia in the presence of ammonium chloride?",
+      "options": [
+        {
+          "text": "Ni²⁺"
+        },
+        {
+          "text": "Zn²⁺"
+        },
+        {
+          "text": "Mg²⁺"
+        },
+        {
+          "text": "Cr³⁺"
+        },
+        {
+          "text": "None of the above is precipitated"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1990S-26. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-group-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Group analysis",
+      "question": "Which of the following cations / cation are / is precipitated by H₂S in acidic medium?\n(a) Ni²⁺  (b) Zn²⁺  (c) Ag⁺  (d) Pb²⁺",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1994-40. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-group-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "Group analysis",
+      "question": "Statement 1: When NH₄Cl and NH₄OH are added to an aqueous solution containing Mg(II) ions, no precipitate is obtained.\nStatement 2: Mg(OH)₂ is soluble in NH₄OH.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2000-50. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-group-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Group analysis",
+      "question": "A dilute HCl solution of salt A i) is colourless ii) gives an orange precipitate with H₂S and iii) forms a white precipitate when added to water. The cation contained in salt A is,",
+      "options": [
+        {
+          "text": "Cd²⁺"
+        },
+        {
+          "text": "Sb³⁺"
+        },
+        {
+          "text": "Pb²⁺"
+        },
+        {
+          "text": "Bi³⁺"
+        },
+        {
+          "text": "Sn²⁺"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2002-18. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-group-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Group analysis",
+      "question": "Statement 1: A Ni²⁺ solution in dilute HCl does not give a black precipitate of NiS with H₂S.\nStatement 2: NiS is easily soluble in dilute HCl.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2002-59. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-group-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Group analysis",
+      "question": "In group III of qualitative analysis, the filtrate from group II is,",
+      "options": [
+        {
+          "text": "treated with NH₄Cl and NH₄OH"
+        },
+        {
+          "text": "boiled with HNO₃ and then treated with NH₄Cl and NH₄OH"
+        },
+        {
+          "text": "boiled and then treated with NH₄Cl and NH₄OH."
+        },
+        {
+          "text": "boiled and then heated with HNO₃ and treated with NH₄Cl and NH₄OH"
+        },
+        {
+          "text": "boiled with HNO₃, NH₄Cl and NH₄OH"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2005-19. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-group-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Group analysis",
+      "question": "A, B and C are three cations. They react separately (i) with H₂S, forming precipitates in aqueous solution. (ii) with NH₄OH, forming precipitates soluble in excess of the reagent. A, B, C are,",
+      "options": [
+        {
+          "text": "Zn²⁺, Cu²⁺, Ba²⁺"
+        },
+        {
+          "text": "Zn²⁺, Cu²⁺, Ni²⁺"
+        },
+        {
+          "text": "Cu²⁺, Al³⁺, Ni²⁺"
+        },
+        {
+          "text": "Zn²⁺, Ni²⁺, Al³⁺"
+        },
+        {
+          "text": "Cr³⁺, Ni²⁺, Cu²⁺"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2007-21. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-group-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Group analysis",
+      "question": "Statement 1: The solubility of any sulphide decreases when the medium is acidified.\nStatement 2: Sulphide ion concentration in aqueous solution decreases on acidification.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2007-54. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-group-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Group analysis",
+      "question": "Statement 1: Zn²⁺ and Mn²⁺ are not precipitated as sulphides when H₂S is passed into a solution of these ions acidified with dil. HCl.\nStatement 2: ZnS and MnS are soluble in dil. HCl.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2008-58. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-group-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "Group analysis",
+      "question": "During cation analysis, Group I metal ions are precipitated as chlorides. Which of the following statements is/ are true regarding the Group I analysis?\na) Ag⁺, Hg²⁺, Hg₂²⁺ and Pb²⁺ form insoluble chlorides with the addition of dil. HCl\nb) Only AgCl and PbCl₂ dissolve in aqueous NH₃ and will not reprecipitate with addition of dil. HCl.\nc) Only Ag⁺, Hg₂²⁺ and Pb²⁺ form insoluble chlorides with the addition of dil. HCl\nd) Pb²⁺ does not precipitate in hot conc. HCl",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2013-39. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-group-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Group analysis",
+      "question": "Identify the cation which gives\n(i) a black precipitate with H₂S in the presence of OH⁻,\n(ii) no precipitate with H₂S in dilute HCl and\n(iii) a blue solution with concentrated HCl.",
+      "options": [
+        {
+          "text": "Cu²⁺"
+        },
+        {
+          "text": "Mn²⁺"
+        },
+        {
+          "text": "Ni²⁺"
+        },
+        {
+          "text": "Fe³⁺"
+        },
+        {
+          "text": "Co²⁺"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2014-26. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-group-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "Group analysis",
+      "question": "Statement 1: Solubility of MnS(s) in water at room temperature does not depend on pH.\nStatement 2: S²⁻(aq) is the conjugate base of a weak acid.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2017-49. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-group-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "Group analysis",
+      "question": "Which of the following statement/statements is/are correct regarding the elevation of carbon dioxide level in the atmosphere?\na) It contributes to the increase in acidity of sea water.\nb) It reduces the hardness of water bodies.\nc) It strongly absorbs UV radiation coming from the sun.\nd) It does not contribute to acid rain.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Book key 2 (b and c) does not match the chemistry as worded; please verify. Paper code 2019-34. Book answer key: 2."
+    }
+  ]
+}

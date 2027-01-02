@@ -1,0 +1,1841 @@
+{
+  "questions": [
+    {
+      "id": "chem-u12-buffers-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "When an aqueous solution of (NH₄)₂SO₄ is shaken with zinc powder,",
+      "options": [
+        {
+          "text": "H₂ and N₂ are liberated."
+        },
+        {
+          "text": "SO₄²⁻ ions are reduced to SO₃²⁻ ions."
+        },
+        {
+          "text": "H₂ and SO₂ are liberated"
+        },
+        {
+          "text": "H₂ and NH₃ are liberated."
+        },
+        {
+          "text": "none of the above occurs."
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1990S-59. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: An aqueous solution of (NH₄)₂CO₃ can exhibit buffer action to some extent.\nStatement 2: In aqueous solution, HCO₃⁻ exhibits strong basic properties.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1991-44. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Zinc granules are placed in an aqueous solution of ammonium iodide, shaken well, and kept aside. Which of the following statements/statement concerning the aqueous solution so produced are/is true?\na) Blue litmus is turned red\nb) Red litmus is turned blue\nc) Starch solution is turned deep blue\nd) Light red litmus is turned dark red.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1992-38. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: An aqueous solution of methyl ammonium benzoate can show better buffer action.\nStatement 2: Benzoic acid is a weak acid.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1992-42. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-buffers-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A few drops of methyl orange indicator and magnesium powder have been added to an aqueous solution of NH₄NO₃. Which of the following statements/statement concerning this system are/is true?\na) Methyl orange turns red\nb) Methyl orange turns yellow\nc) Hydrogen is liberated\nd) The NO₃⁻ anion is reduced to NH₃.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1993-33. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-buffers-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: An aqueous solution containing Na₂CO₃ and KHCO₃ cannot show buffer action.\nStatement 2: Both Na₂CO₃ and KHCO₃ show basic properties.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1993-41. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which one of the following statements concerning the reaction between fused ammonium chloride and aluminium metal is most appropriate?",
+      "options": [
+        {
+          "text": "Chlorine is liberated"
+        },
+        {
+          "text": "Hydrogen is liberated"
+        },
+        {
+          "text": "Ammonia is liberated"
+        },
+        {
+          "text": "Hydrogen and nitrogen are liberated"
+        },
+        {
+          "text": "Hydrogen and ammonia are liberated"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1994-18. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: Ca(HCO₃)₂ cannot exhibit buffer action.\nStatement 2: Aqueous alkalis are not neutralized by Ca(HCO₃)₂.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1994-50. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "The Ka value of ethanoic acid is 1.75 × 10⁻⁵ mol dm⁻³ at 25 °C. The Kb value of ammonia is 1.80 × 10⁻⁵ mol dm⁻³ at 25 °C. 4.0 cm³ of ammonia is titrated at 25 °C with a 0.10 mol dm⁻³ solution of ethanoic acid. In this titration the pH value at the equivalence point is,",
+      "options": [
+        {
+          "text": "approximately 10.5"
+        },
+        {
+          "text": "approximately 10"
+        },
+        {
+          "text": "approximately 9"
+        },
+        {
+          "text": "approximately 7"
+        },
+        {
+          "text": "approximately 5.5"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1996-21. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which of the following shows/show buffer action?\n(a) Potassium bicarbonate  (b) Trisodium orthophosphate\n(c) Rubidium carbonate  (d) Protein",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1996-31. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "50.0 cm³ of 0.1 mol dm⁻³ aqueous NaOH solution was mixed with 100.0 cm³ of 0.1 mol dm⁻³ aqueous CH₃COOH solution. The pH of this mixture was 4.75. 1.0 cm³ of aqueous 0.1 mol dm⁻³ KOH solution was added to the above mixture. The pH of the solution finally obtained,",
+      "options": [
+        {
+          "text": "is likely to increase to 4.90"
+        },
+        {
+          "text": "is likely to increase to 4.80"
+        },
+        {
+          "text": "is likely to increase to 4.65"
+        },
+        {
+          "text": "is likely to increase to 4.60"
+        },
+        {
+          "text": "is likely to remain constant as 4.75"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Options 2–4 were hard to read in the scan; please verify. Paper code 1997-22. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which one of the following relationships/relationship concerning the pH of the aqueous solutions 0.1 mol dm⁻³ Na₂CO₃, 0.1 mol dm⁻³ KHCO₃, 0.1 mol dm⁻³ Ba(ClO₄)₂ and 0.1 mol dm⁻³ C₆H₅NH₃⁺HSO₄⁻ are/is true?\n(a) C₆H₅NH₃⁺HSO₄⁻ < KHCO₃ < Na₂CO₃\n(b) C₆H₅NH₃⁺HSO₄⁻ < Ba(ClO₄)₂ < KHCO₃\n(c) Ba(ClO₄)₂ < Na₂CO₃ < KHCO₃\n(d) Na₂CO₃ < KHCO₃ < Ba(ClO₄)₂",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1997-34. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which one of the following aqueous solutions will have the highest pH value?",
+      "options": [
+        {
+          "text": "0.100 mol dm⁻³ NH₄Cl"
+        },
+        {
+          "text": "0.001 mol dm⁻³ CH₃COOH"
+        },
+        {
+          "text": "0.010 mol dm⁻³ NaOH"
+        },
+        {
+          "text": "0.010 mol dm⁻³ NH₄OH"
+        },
+        {
+          "text": "0.006 mol dm⁻³ Ca(OH)₂"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2000-13. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A solution was prepared by mixing 100 cm³ of a 0.1 mol dm⁻³ NH₄OH solution with 100 cm³ of a 0.1 mol dm⁻³ NH₄Cl solution. The result of adding further 10 cm³ of water to the solution is to,",
+      "options": [
+        {
+          "text": "decrease the pH of the solution considerably."
+        },
+        {
+          "text": "increase pH of the solution considerably."
+        },
+        {
+          "text": "maintain pH of the solution unchanged at 7."
+        },
+        {
+          "text": "decrease the concentration of ions keeping the pH approximately constant."
+        },
+        {
+          "text": "affect neither the pH nor the concentration of the solution"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2000-15. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which one of the following solutions shows the largest change in pH on addition of 1 cm³ of 0.1 mol dm⁻³ HCl?",
+      "options": [
+        {
+          "text": "24 cm³ of 0.1 mol dm⁻³ HCl"
+        },
+        {
+          "text": "24 cm³ of 0.1 mol dm⁻³ NaOH"
+        },
+        {
+          "text": "24 cm³ of pure water"
+        },
+        {
+          "text": "24 cm³ of a solution containing a mixture of 0.05 mol dm⁻³ CH₃COONa and 0.05 mol dm⁻³ CH₃COOH"
+        },
+        {
+          "text": "24 cm³ of 0.1 mol dm⁻³ CH₃COONa"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2000-16. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: An aqueous solution of NH₄Cl is weakly acidic.\nStatement 2: NH₄Cl undergoes partial ionization in an aqueous solution.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2000-45. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Solution P containing 0.55 mol dm⁻³ of NH₄OH and 0.10 mol dm⁻³ of NH₄Cl has pH value of 10.0. If 1.0 cm³ of a 1.0 mol dm⁻³ solution NaOH was added to 1.0 dm³ of the solution P, the pH of the resulting solution would be,",
+      "options": [
+        {
+          "text": "9.0"
+        },
+        {
+          "text": "9.5"
+        },
+        {
+          "text": "10.0"
+        },
+        {
+          "text": "10.5"
+        },
+        {
+          "text": "11.0"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2001-31. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which one of the following chlorides in 1.0 mol dm⁻³ aqueous solution shows the highest pH value?",
+      "options": [
+        {
+          "text": "AlCl₃"
+        },
+        {
+          "text": "HCl"
+        },
+        {
+          "text": "PCl₃"
+        },
+        {
+          "text": "MgCl₂"
+        },
+        {
+          "text": "NH₄Cl"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2002-16. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Consider the solutions given below.\n(a) 0.1 mol dm⁻³ aqueous NH₄Cl\n(b) 0.1 mol dm⁻³ aqueous NH₄OH\n(c) Mixture of 50.0 cm³ of 0.2 mol dm⁻³ aqueous NH₄Cl and 50.0 cm³ of 0.2 mol dm⁻³ aqueous NH₄OH\n(d) Mixture of 25.0 cm³ of 0.2 mol dm⁻³ aqueous NH₄OH and 25.0 cm³ of 0.2 mol dm⁻³ aqueous acetic acid.\nThe pH of the solutions follow the order,",
+      "options": [
+        {
+          "text": "d < c < b < a"
+        },
+        {
+          "text": "a < b < c < d"
+        },
+        {
+          "text": "a < d < c < b"
+        },
+        {
+          "text": "b < c < d < a"
+        },
+        {
+          "text": "b < c < a < d"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2005-32. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Solutions A to D are prepared as follows.\nA) 10.0 cm³ of 0.1 mol dm⁻³ aqueous NH₄OH + 10.0 cm³ of H₂O\nB) 10.0 cm³ of 0.1 mol dm⁻³ aqueous NH₄OH + 10.0 cm³ of 0.15 mol dm⁻³ aqueous NH₄Cl\nC) 10.0 cm³ of 0.1 mol dm⁻³ aqueous NH₄OH + 10.0 cm³ of 0.10 mol dm⁻³ aqueous (NH₄)₂SO₄\nD) 10.0 cm³ of 0.1 mol dm⁻³ aqueous NH₄OH + 10.0 cm³ of 0.05 mol dm⁻³ aqueous NH₄Cl\nThe correct order of the pH of the solutions A to D is,",
+      "options": [
+        {
+          "text": "B < C < A < D"
+        },
+        {
+          "text": "D < A < C < B"
+        },
+        {
+          "text": "C < B < A < D"
+        },
+        {
+          "text": "B < A < C < D"
+        },
+        {
+          "text": "A < D < C < B"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2006-29. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A solution X has been prepared by mixing 50.0 cm³ of 0.10 mol dm⁻³ solution of NH₄OH and 50.0 cm³ of 0.10 mol dm⁻³ solution of NH₄Cl. Which of the following statements is/are true about this solution X?\n(a) It has NH₄⁺ concentration of 0.10 mol dm⁻³.\n(b) It has a OH⁻ concentration of 0.10 mol dm⁻³.\n(c) Its pH is greater than 7.\n(d) It has buffer properties.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2007-44. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-buffers-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: A solution containing an α-amino acid cannot function as a buffer solution.\nStatement 2: In an α-amino acid a –COOH group and an –NH₂ group are attached to the same carbon atom.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2007-58. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-buffers-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which of the following substance(s) would produce acidic solutions when dissolved in water?\na) NH₄Cl  b) NH₄ClO₄  c) CH₃COONa  d) NaF",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2009-42. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "The increasing order of the pH of the aqueous solutions (a) to (d) is,\n(a) 0.1 mol dm⁻³ NH₄Cl  (b) 0.5 mol dm⁻³ NH₄Cl\n(c) 0.1 mol dm⁻³ CH₃COONa  (d) 0.5 mol dm⁻³ CH₃COONa",
+      "options": [
+        {
+          "text": "a < b < c < d"
+        },
+        {
+          "text": "a < b < d < c"
+        },
+        {
+          "text": "b < a < c < d"
+        },
+        {
+          "text": "b < a < d < c"
+        },
+        {
+          "text": "d < c < b < a"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Book key 1, but chemically b < a < c < d; the option list may be misread in the scan. Please verify. Paper code 2011-12. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A volume of 50.00 cm³ of 0.01 mol dm⁻³ NaOH solution was added to 50.00 cm³ of 0.11 mol dm⁻³ solution of the weak acid HA. The pH of final mixture was found to be 6.2. If Ka is the dissociation constant of the acid, which of the following answers indicates its pKa value?",
+      "options": [
+        {
+          "text": "5.2"
+        },
+        {
+          "text": "6.0"
+        },
+        {
+          "text": "6.2"
+        },
+        {
+          "text": "7.0"
+        },
+        {
+          "text": "7.2"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2013-11. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Which of the following arrangements shows the correct increasing order of pH of the following 1 M aqueous solution? HCl, KOH, CaCl₂, CH₃COOH, CH₃COO⁻Na⁺",
+      "options": [
+        {
+          "text": "KOH < CaCl₂ < CH₃COO⁻Na⁺ < CH₃COOH < HCl"
+        },
+        {
+          "text": "HCl < CaCl₂ < CH₃COOH < KOH < CH₃COO⁻Na⁺"
+        },
+        {
+          "text": "CH₃COOH < HCl < CaCl₂ < KOH < CH₃COO⁻Na⁺"
+        },
+        {
+          "text": "HCl < CH₃COOH < CH₃COO⁻Na⁺ < CaCl₂ < KOH"
+        },
+        {
+          "text": "HCl < CH₃COOH < CaCl₂ < CH₃COO⁻Na⁺ < KOH"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2013-19. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A buffer solution can be prepared by mixing a weak acid (Ka = 4.0 × 10⁻⁷ mol dm⁻³) and a strong base. The ratio of the concentrations of acid to base (acid : base) needed to prepare a buffer solution at pH = 6 is,",
+      "options": [
+        {
+          "text": "1 : 1"
+        },
+        {
+          "text": "2 : 1"
+        },
+        {
+          "text": "2 : 5"
+        },
+        {
+          "text": "5 : 1"
+        },
+        {
+          "text": "5 : 2"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Official key printed as '5/all'. Paper code 2016-16. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-buffers-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A buffer solution is prepared by mixing a volume V₁ of a monobasic weak acid with a volume V₂ of a monobasic strong base. The initial concentrations of the weak acid and the strong base are C₁ and C₂ respectively. The acid dissociation constant of the weak acid is Ka. If the pH of the buffer solution is to be maintained between pKa − 1 and pKa + 1, which of the following expressions gives the correct relationship for C₁, C₂, V₁ and V₂?",
+      "options": [
+        {
+          "text": "1/10 < C₂V₂/(C₁V₁ − C₂V₂) < 10"
+        },
+        {
+          "text": "1/10 < C₁V₁/(C₁V₁ − C₂V₂) < 10"
+        },
+        {
+          "text": "1/10 < C₂V₂/(C₁V₁) < 10"
+        },
+        {
+          "text": "1/10 < (C₁V₁ − C₂V₂)/(C₂V₂) < 10"
+        },
+        {
+          "text": "1 < C₁V₁/(C₂V₂) < 10"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Options 2 to 5 were hard to read in the scan; please verify. Paper code 2017-15. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A buffer solution of pH 5.0 was prepared by mixing equal volumes of a 0.10 mol dm⁻³ monobasic weak acid solution and a 0.10 mol dm⁻³ solution of the sodium salt of this acid. The pH of the resultant solution, when 20.00 cm³ of this buffer solution was mixed with 90.00 cm³ of 0.10 mol dm⁻³ weak acid solution is,",
+      "options": [
+        {
+          "text": "3.0"
+        },
+        {
+          "text": "4.0"
+        },
+        {
+          "text": "4.5"
+        },
+        {
+          "text": "5.5"
+        },
+        {
+          "text": "6.0"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2019-21. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-buffers-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Consider the following three aqueous solutions.\nP – a weak acid\nQ – an equimolar mixture of the weak acid and its sodium salt\nR – titration mixture at the equivalence point of the titration of the weak acid and a strong base\nWhen each solution is diluted by the same amount at constant temperature, the pH of P, Q and R respectively, will",
+      "options": [
+        {
+          "text": "decrease, increase, not change"
+        },
+        {
+          "text": "increase, not change, decrease"
+        },
+        {
+          "text": "increase, not change, not change"
+        },
+        {
+          "text": "decrease, not change, increase"
+        },
+        {
+          "text": "increase, increase, increase"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2019-22. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-buffers-q31",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "M(OH)₂(s) is a sparingly water soluble salt formed by the reaction between M²⁺(aq) and OH⁻(aq) ions at 298 K. The solubility (in mol dm⁻³) of M(OH)₂(s) in water at pH = 5 is (Ksp(M(OH)₂) = 4.0 × 10⁻³⁶ at 298 K)",
+      "options": [
+        {
+          "text": "√2 × 10⁻¹⁸"
+        },
+        {
+          "text": "2 × 10⁻¹⁸"
+        },
+        {
+          "text": "1 × 10⁻¹⁸"
+        },
+        {
+          "text": "√2 × 10⁻¹²"
+        },
+        {
+          "text": "1 × 10⁻¹²"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Official key is 'all' (question effectively cancelled). Option 1 is a placeholder. Paper code 2020-25. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q32",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "Statement 1: An acidic buffer solution can be prepared by mixing a weak acid HA(aq) with its sodium salt NaA(aq).\nStatement 2: When OH⁻(aq) or H⁺(aq) ions are added to a buffer solution, the added amounts of OH⁻(aq) or H⁺(aq) ions are removed through the reactions: OH⁻(aq) + HA(aq) → A⁻(aq) + H₂O(l) and H⁺(aq) + A⁻(aq) → HA(aq) respectively.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Official key printed as '1, 2'. Paper code 2020-42. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q33",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "A buffer solution at constant temperature contains a monobasic weak acid (Ka = 1.00 × 10⁻⁵ mol dm⁻³) and its sodium salt in the solution. The concentrations of the acid and the salt are 0.10 mol dm⁻³ each. The volume of 1.00 mol dm⁻³ weak acid that should be added to change the pH of 10.00 cm³ of this buffer by one unit, and the pH value of the solution after the addition of the weak acid are respectively,",
+      "options": [
+        {
+          "text": "9.00 cm³, 4.0"
+        },
+        {
+          "text": "9.00 cm³, 6.0"
+        },
+        {
+          "text": "10.00 cm³, 4.0"
+        },
+        {
+          "text": "10.00 cm³, 5.0"
+        },
+        {
+          "text": "11.00 cm³, 4.0"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2021-24. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-buffers-q34",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "pH value of salt solutions and buffers",
+      "question": "At 25 °C to V₁ cm³ of x mol dm⁻³ CH₃COOH(aq) solution in a beaker, V₂ cm³ (V₂ > V₁) of y mol dm⁻³ (y > x) NaOH(aq) solution was added. The pH of the final mixture is, (Kw is the dissociation constant of water at 25 °C)",
+      "options": [
+        {
+          "text": "pKw − log{(V₂y − V₁x)/(V₁ + V₂)}"
+        },
+        {
+          "text": "pKw + log{(V₂y − V₁x)/(V₁ + V₂)}"
+        },
+        {
+          "text": "pKw"
+        },
+        {
+          "text": "−pKw − log{(V₂y − V₁x)/(V₁ + V₂)}"
+        },
+        {
+          "text": "−pKw + log{(V₂y − V₁x)/(V₁ + V₂)}"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2022-17. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-indicators-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1984,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: A solution of Na₂CO₃ can be distinguished from a solution of NaHCO₃ using phenolphthalein.\nStatement 2: Phenolphthalein gives a pink colouration with HCO₃⁻ ions.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1984-48. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Acid–base indicators",
+      "question": "Which one of the following exhibits buffer action?",
+      "options": [
+        {
+          "text": "An aqueous solution of NH₄Cl"
+        },
+        {
+          "text": "An aqueous solution of CH₃COOK"
+        },
+        {
+          "text": "A mixture of 10 ml of 1 mol l⁻¹ (NH₄)₂SO₄ and 10 ml of 1 mol l⁻¹ NaOH"
+        },
+        {
+          "text": "A mixture of 10 ml of 1 mol l⁻¹ (NH₄)₂SO₄ and 20 ml of 1 mol l⁻¹ NaOH"
+        },
+        {
+          "text": "None of above shows buffer action."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1990S-17. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1990,
+      "subtopic": "Acid–base indicators",
+      "question": "Which one of the following indicators could be used for the titration of C₆H₅COOH with aqueous CH₃NH₂?",
+      "options": [
+        {
+          "text": "Methyl Orange"
+        },
+        {
+          "text": "Methyl Red"
+        },
+        {
+          "text": "Phenolphthalein"
+        },
+        {
+          "text": "Litmus"
+        },
+        {
+          "text": "None of the above can be used."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1990-24. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: There are no indicators suitable for use in titrating aqueous KOH with aqueous CH₃CH₂COOH.\nStatement 2: CH₃CH₂COOK undergoes hydrolysis in aqueous solution.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1991-49. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Acid–base indicators",
+      "question": "Which one of following statements/ concerning acid base indicators and sample titration is true?",
+      "options": [
+        {
+          "text": "Methyl orange cannot be used in the titration between NaOH and HNO₃"
+        },
+        {
+          "text": "Phenolphthalein cannot be used in the titration between KOH and HCl"
+        },
+        {
+          "text": "Methyl Orange can be used in determining the amount of Na₂CO₃ present in a mixture of Na₂CO₃ and NaHCO₃"
+        },
+        {
+          "text": "Phenolphthalein can be used in determining the amount of Na₂CO₃ present in a mixture of Na₂CO₃ and NaHCO₃"
+        },
+        {
+          "text": "All of the above statements are incorrect"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1992-25. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Acid–base indicators",
+      "question": "Which statements/ statement concerning the titration of aqueous methylamine placed in a titration flask with aqueous trifluoroethanoic acid placed in a burette are/is true?\n(a) In this titration the marked change in pH occurs in the range 10.8 approximately\n(b) In this titration the marked change in pH occurs in the range 9.4 approximately\n(c) Methyl red is a suitable indicator for this titration\n(d) Phenolphthalein is a suitable indicator for this titration",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1994-37. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-indicators-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1995,
+      "subtopic": "Acid–base indicators",
+      "question": "Which one of the following indicators is most suitable for the titration between aqueous barium hydroxide and propanoic acid?",
+      "options": [
+        {
+          "text": "Methyl orange, pKi = 3.5"
+        },
+        {
+          "text": "Methyl red, pKi = 5.0"
+        },
+        {
+          "text": "Litmus, pKi = 6.8"
+        },
+        {
+          "text": "Bromothymol blue, pKi = 7.0"
+        },
+        {
+          "text": "Cresol red, pKi = 8.3"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1995-15. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "Acid–base indicators",
+      "question": "The colour change pH intervals of four acid base indicators P, Q, R and S are: P 3.9–5.1, Q 4.0–5.4, R 4.7–6.3, S 8.3–9.1. Which one of the statements concerning the titration between 0.1 mol dm⁻³ aqueous NH₃ solution and 0.1 mol dm⁻³ aqueous HClO₄ solution is most appropriate?",
+      "options": [
+        {
+          "text": "For this titration Q is a suitable indicator"
+        },
+        {
+          "text": "For this titration P and Q are suitable indicators"
+        },
+        {
+          "text": "For this titration S is a suitable indicator"
+        },
+        {
+          "text": "For this titration P, Q and R are suitable indicators"
+        },
+        {
+          "text": "For this titration Q, R and S are suitable indicators"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1997-23. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: An aqueous solution of Na₂HPO₄ does not exhibit buffer action.\nStatement 2: Na₂HPO₄ is not a salt derived from a weak base.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1998-42. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: Methyl red is a suitable indicator for the titration between 0.1 mol dm⁻³ aqueous NH₃ and 0.1 mol dm⁻³ aqueous H₂SO₄.\nStatement 2: Methyl red indicator is yellow in an alkaline medium, while it is red in acidic medium.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1998-47. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-indicators-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Acid–base indicators",
+      "question": "A student performed several titrations separately between several 25 cm³ portions of a certain aqueous solution of KOH and a 0.100 mol dm⁻³ aqueous solution of HBr. The HBr solution was in the burette. The KOH solution was several days old. In one titration, he used methyl orange for the purpose of obtaining the burette reading. In the next titration, he used phenolphthalein for the purpose of obtaining the burette reading. The differences between these two burette readings was about 5 cm³. Which one of the following statements concerning this difference is most appropriate?",
+      "options": [
+        {
+          "text": "The difference has arisen because HBr is a weak acid"
+        },
+        {
+          "text": "The difference has arisen because KOH is a very strong base"
+        },
+        {
+          "text": "The difference has arisen because K₂CO₃ in the KOH solution"
+        },
+        {
+          "text": "The difference has arisen because KHCO₃ in the KOH solution"
+        },
+        {
+          "text": "The difference has arisen because KHCO₃ and K₂CO₃ in the KOH solution"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1999-60. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "Acid–base indicators",
+      "question": "In the titration of a 25.0 cm³ portion of NaOH solution with HCl solution, which of the following activities is the most essential?",
+      "options": [
+        {
+          "text": "Washing the pipette out with HCl solution"
+        },
+        {
+          "text": "Washing the titration flask with NaOH solution"
+        },
+        {
+          "text": "Measuring the temperatures of the titrating solution"
+        },
+        {
+          "text": "Filling the burette up to the zero mark with HCl solution"
+        },
+        {
+          "text": "Rinsing the inside of the burette with the HCl solution"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2000-22. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "Acid–base indicators",
+      "question": "Given below are the pH ranges for the colour change interval of five indicators. Which of these indicators is the most suitable for the titration of 25.0 cm³ of 1 × 10⁻³ mol dm⁻³ solution of NaOH with 1 × 10⁻³ mol dm⁻³ solution of HCl?",
+      "options": [
+        {
+          "text": "methyl orange, pH 2.9 – 4.6"
+        },
+        {
+          "text": "congo red, pH 3.0 – 5.0"
+        },
+        {
+          "text": "bromothymol blue, pH 6.0 – 7.6"
+        },
+        {
+          "text": "phenolphthalein, pH 8.3 – 10.0"
+        },
+        {
+          "text": "thymolphthalein, pH 9.3 – 10.5"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2000-57. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "Acid–base indicators",
+      "question": "Which one of the following statements is true regarding titration?",
+      "options": [
+        {
+          "text": "In an acid base titration, the acid should always be placed in the burette"
+        },
+        {
+          "text": "The burette should always be filled up to the zero mark at the beginning of a titration"
+        },
+        {
+          "text": "The solution remaining in the flask, an indicator is to be added to detect the end–point"
+        },
+        {
+          "text": "Some titrations do not require an indicator to be added to detect the end–point"
+        },
+        {
+          "text": "For the calculation, the average of the two burette readings at the end–point should be taken if they are widely different to each other"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Option 3 was hard to read in the scan; please verify. Paper code 2001-32. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: Methyl orange (pH range 3.1 – 4.4) gives the correct end point for the titration of 0.1 mol dm⁻³ solution of NaOH with 1 × 10⁻³ mol dm⁻³ solution of HCl.\nStatement 2: For the titration of 0.1 mol dm⁻³ solution of NaOH with 0.1 mol dm⁻³ solution of HCl any acid–base indicator can be used.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2001-60. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Acid–base indicators",
+      "question": "The molar ratio NaOH : Na₂CO₃ in an aqueous solution of NaOH and Na₂CO₃ is 1 : 2. When 25.00 cm³ of this solution is titrated with 0.1 mol dm⁻³ HCl with phenolphthalein as the indicator the end point is 15.00 cm³. When the same titration is repeated using methyl orange instead of phenolphthalein as indicator, the end point (cm³) is,",
+      "options": [
+        {
+          "text": "15.00"
+        },
+        {
+          "text": "20.00"
+        },
+        {
+          "text": "25.00"
+        },
+        {
+          "text": "30.00"
+        },
+        {
+          "text": "40.00"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2002-13. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2003,
+      "subtopic": "Acid–base indicators",
+      "question": "A student intends to titrate 25.00 cm³ of solution Y with solution X. Which of the following washing procedures is most suitable in preparation for this titration?\n(1) burette: distilled water; titration flask: solution Y\n(2) burette: solution X; titration flask: solution Y\n(3) burette: solution X; titration flask: distilled water\n(4) burette: solution Y; titration flask: distilled water followed by solution X\n(5) burette: distilled water followed by solution X; titration flask: distilled water",
+      "options": [
+        {
+          "text": "(1)"
+        },
+        {
+          "text": "(2)"
+        },
+        {
+          "text": "(3)"
+        },
+        {
+          "text": "(4)"
+        },
+        {
+          "text": "(5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Washing procedures are listed in the question text. Paper code 2003-12. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2003,
+      "subtopic": "Acid–base indicators",
+      "question": "When 25.00 cm³ of Na₂CO₃ solution is titrated with a HCl solution (in burette) using phenolphthalein as indicator, the end point was observed at 25.00 cm³. When the titration was repeated using 25.00 cm³ of the ionic HCl solution and the same Na₂CO₃ solution (in burette) and using phenolphthalein, what will be the observed end point?",
+      "options": [
+        {
+          "text": "25.00 cm³"
+        },
+        {
+          "text": "12.50 cm³"
+        },
+        {
+          "text": "50.00 cm³"
+        },
+        {
+          "text": "37.50 cm³"
+        },
+        {
+          "text": "end point cannot be obtained"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2003-13. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-indicators-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Acid–base indicators",
+      "question": "A primary standard is a solid of exactly known composition, which can be obtained in a high level of purity and which is stable when stored either as a solid or as a solution. The substance suitable as a primary standard for the standardization of an acid is,",
+      "options": [
+        {
+          "text": "Mg(OH)₂"
+        },
+        {
+          "text": "MgCO₃"
+        },
+        {
+          "text": "NaOH"
+        },
+        {
+          "text": "Na₂CO₃"
+        },
+        {
+          "text": "KOH"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2004-16. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Acid–base indicators",
+      "question": "Which of the following is a correct step/are correct steps in the measurement of a given volume of solution using a pipette?\n(e) When the level of solution in the pipette is adjusted to coincide with the graduated mark, the tip of the pipette must be held immersed in the solution\n(f) In titration the solution to the titration flask the pipetted tip should be held against the inner surface of the titration flask\n(g) In transferring the solution to the titration flask the pipette should be held vertical and the flask inclined\n(h) The little bit of solution remaining in the tip of the pipette after the transfer, should be blown into the flask",
+      "options": [
+        {
+          "text": "Only (e) and (f) are correct"
+        },
+        {
+          "text": "Only (f) and (g) are correct"
+        },
+        {
+          "text": "Only (g) and (h) are correct"
+        },
+        {
+          "text": "Only (h) and (e) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Option wording assumed (standard A/L wording with letters e–h). Paper code 2004-48. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-indicators-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Acid–base indicators",
+      "question": "S is a solution of Na₂CO₃ and NaHCO₃ in water. By which method / methods given below can the concentrations of Na₂CO₃ and NaHCO₃ in S be determined by titrating 25.0 cm³ of S with standard HCl?\ne) Using phenolphthalein as indicator.\nf) First using methyl orange as indicator and further titrating the same solution using phenolphthalein as indicator.\ng) First using phenolphthalein as indicator and further titrating the same solution using methyl orange as indicator.\nh) Titrate using phenolphthalein as indicator and thereafter titrate a separate 25.0 cm³ of S using methyl orange as indicator.",
+      "options": [
+        {
+          "text": "Only (e) and (f) are correct"
+        },
+        {
+          "text": "Only (f) and (g) are correct"
+        },
+        {
+          "text": "Only (g) and (h) are correct"
+        },
+        {
+          "text": "Only (h) and (e) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option wording assumed (standard A/L wording with letters e–h). Paper code 2005-50. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Acid–base indicators",
+      "question": "Solution S is prepared by mixing equal volumes of 0.2 mol dm⁻³ aqueous H₂SO₄ and 0.2 mol dm⁻³ aqueous CH₃COOH. 25.0 cm³ portions of S are titrated separately with 0.1 mol dm⁻³ NaOH solution (in burette) using (A) phenolphthalein and (B) methyl orange as indicators. The end-points of the two titrations are respectively,",
+      "options": [
+        {
+          "text": "(A) 75.0 cm³  (B) 25.0 cm³"
+        },
+        {
+          "text": "(A) 25.0 cm³  (B) 25.0 cm³"
+        },
+        {
+          "text": "(A) 75.0 cm³  (B) 50.0 cm³"
+        },
+        {
+          "text": "(A) 50.0 cm³  (B) 75.0 cm³"
+        },
+        {
+          "text": "(A) 25.0 cm³  (B) 50.0 cm³"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2006-27. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Acid–base indicators",
+      "question": "Which of the following statements is/are correct?\na) There is a rapid change of pH near the end-point of an acid-base titration.\nb) There is a rapid change of pH at the beginning of an acid-base titration.\nc) In MnO₄⁻ – oxalic acid titration, the colour change at the end-point is due to rapid change of pH.\nd) Diphenylamine is used as the indicator in the titration between Fe²⁺ and Cr₂O₇²⁻.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2006-48. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-indicators-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Acid–base indicators",
+      "question": "Four monobasic acid solutions A, B, C and D are mixed together as indicated in the table below to form solution R.\nAcid solution | Concentration / mol dm⁻³ | Volume mixed / cm³\nA | 0.07 | 500.0\nB | 0.06 | 1000.0\nC | 0.12 | 1000.0\nD | 0.05 | 500.0\nTwo of the four acids are strong acids, the other two are weak acids with equal dissociation constants. A few drops of the two indicators methyl orange and phenolphthalein were added separately to two 30.0 cm³ portions of solution R which when titrated with Z mol dm⁻³ NaOH solution, gave end points at 10.0 cm³ and 40.0 cm³, respectively.\nThe two strong acids are,",
+      "options": [
+        {
+          "text": "A and B"
+        },
+        {
+          "text": "B and C"
+        },
+        {
+          "text": "C and D"
+        },
+        {
+          "text": "B and D"
+        },
+        {
+          "text": "A and D"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2007-39. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Acid–base indicators",
+      "question": "Four monobasic acid solutions A, B, C and D are mixed together as indicated in the table below to form solution R.\nAcid solution | Concentration / mol dm⁻³ | Volume mixed / cm³\nA | 0.07 | 500.0\nB | 0.06 | 1000.0\nC | 0.12 | 1000.0\nD | 0.05 | 500.0\nTwo of the four acids are strong acids, the other two are weak acids with equal dissociation constants. A few drops of the two indicators methyl orange and phenolphthalein were added separately to two 30.0 cm³ portions of solution R which when titrated with Z mol dm⁻³ NaOH solution, gave end points at 10.0 cm³ and 40.0 cm³, respectively.\nThe value of Z is,",
+      "options": [
+        {
+          "text": "0.02"
+        },
+        {
+          "text": "0.04"
+        },
+        {
+          "text": "0.06"
+        },
+        {
+          "text": "0.08"
+        },
+        {
+          "text": "0.10"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2007-40. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: Phenolphthalein is not used as an acid-indicator for weak acid – strong base titrations as the observed end point is lower than the equivalence point.\nStatement 2: Any indicator can be used in an acid-base titration as long as there is a rapid change of pH near the equivalence point.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2007-60. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Acid–base indicators",
+      "question": "CO₂ was passed through 25.00 cm³ of a 0.10 mol dm⁻³ NaOH solution until 50% of NaOH was converted to Na₂CO₃. This solution was titrated with 0.10 mol dm⁻³ HCl solution using phenolphthalein as the indicator. The end point of the titration would be,",
+      "options": [
+        {
+          "text": "18.75 cm³"
+        },
+        {
+          "text": "20.00 cm³"
+        },
+        {
+          "text": "37.50 cm³"
+        },
+        {
+          "text": "25.00 cm³"
+        },
+        {
+          "text": "12.50 cm³"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2008-30. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-indicators-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Acid–base indicators",
+      "question": "Which of the following can be used separately to distinguish between aqueous solution of Na₂CO₃ and NaHCO₃?\n(A) Phenolphthalein  (B) Methyl orange\n(C) Litmus paper  (D) Lime water",
+      "options": [
+        {
+          "text": "A and B"
+        },
+        {
+          "text": "A, B and C"
+        },
+        {
+          "text": "B and C"
+        },
+        {
+          "text": "B and D"
+        },
+        {
+          "text": "A and D"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Official key printed as '5/all'. Paper code 2009-28. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-indicators-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Acid–base indicators",
+      "question": "A well water sample was found to contain Ca²⁺, NO₃⁻, HCO₃⁻ and Cl⁻ ions. A 25.0 cm³ portion of the water sample was titrated with 0.010 mol dm⁻³ H₂SO₄ using methyl orange as the indicator. The colour of the solution changed from yellow to pink when the burette reading was 5.00 cm³. The temporary hardness of the well water expressed as CaCO₃ (mg dm⁻³) is, (Ca = 40, O = 16, C = 12)",
+      "options": [
+        {
+          "text": "200"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "75"
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "25"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2010-36. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-indicators-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: A solution of Na₂S₂O₃·5H₂O may be standardized using KIO₃ in the presence of dil. H₂SO₄ and excess KI.\nStatement 2: KIO₃ reacts with KI in the presence of dil. H₂SO₄ to liberate iodine.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2010-58. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-indicators-q31",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Acid–base indicators",
+      "question": "The pH value of a solution which contains a weak acid HA and its sodium salt NaA is a. If the value of the concentrations of HA to NaA ratio is increased ten times, the new pH value of the solution is,",
+      "options": [
+        {
+          "text": "a − 1"
+        },
+        {
+          "text": "a − 1/10"
+        },
+        {
+          "text": "a + 1"
+        },
+        {
+          "text": "a − 10"
+        },
+        {
+          "text": "a + 10"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2015-16. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-indicators-q32",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2018,
+      "subtopic": "Acid–base indicators",
+      "question": "Consider a titration between a weak acid (fixed volume) and a strong base. Which of the following is/are independent of the weak acid concentration?\na) pH at the equivalence point.\nb) Volume of the strong base required to reach the end point.\nc) Dissociation constant of the weak acid.\nd) Value of [H⁺] × [OH⁻] of the solution in the titration flask.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2018-31. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-indicators-q33",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "Acid–base indicators",
+      "question": "Statement 1: When strong acids are titrated with aqueous ammonia, a neutral solution is not obtained at the equivalence point.\nStatement 2: NH₄⁺ reacts with water forming H₃O⁺.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2021-49. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-indicators-q34",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Acid–base indicators",
+      "question": "The pH curve obtained for a titration of 25.00 cm³ of 0.10 mol dm⁻³ unknown acid with 0.10 mol dm⁻³ unknown base at a given temperature is shown in the figure. Which of the following is most appropriate regarding the acid and base used in this titration?",
+      "image": "images/unit12/u12-indicators-q34.png",
+      "options": [
+        {
+          "text": "Mono-basic strong acid with a mono-protic strong base."
+        },
+        {
+          "text": "Mono-basic strong acid with a mono-protic weak base."
+        },
+        {
+          "text": "Di-basic strong acid with a mono-protic strong base."
+        },
+        {
+          "text": "Mono-basic weak acid with a mono-protic weak base."
+        },
+        {
+          "text": "Mono-basic weak acid with a mono-protic strong base."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2022-15. Book answer key: 5."
+    }
+  ]
+}

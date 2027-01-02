@@ -1,0 +1,1355 @@
+{
+  "questions": [
+    {
+      "id": "chem-u12-ionprod-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Ionic product of water",
+      "question": "Statement 1: The ionic product of water at 25 °C is 1.0 × 10⁻¹⁴ only for pure water.\nStatement 2: Impurities in water affect the equilibrium of the reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Statement 2 is partly illegible in the scan; wording reconstructed. Paper code 1981-50. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ionprod-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1983,
+      "subtopic": "Ionic product of water",
+      "question": "Which of the following statement/statements about pure water is/are correct?\na) Water is a good conductor of electricity.\nb) Water molecule is linear.\nc) Water contains [H⁺] = [OH⁻] = 10⁻⁷ mol l⁻¹ at 298 K.\nd) Water has strong inter-molecular hydrogen bonds.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1983-33. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-ionprod-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Ionic product of water",
+      "question": "Which of the following statements/statement are/is true?\na) The pH of pure water can be less than 7.\nb) The pH of pure water can be greater than 7.\nc) The pH of an aqueous solution cannot be negative.\nd) The pH of an aqueous solution cannot be greater than 14.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1990S-34. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ionprod-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Ionic product of water",
+      "question": "At a certain temperature the Kw of water is 1.0 × 10⁻¹² mol² dm⁻⁶. The pH of an aqueous solution of 10⁻¹⁰ mol dm⁻³ CH₃COOH in the same temperature approximately,",
+      "options": [
+        {
+          "text": "10.1"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "9.9"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1993-8. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ionprod-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Ionic product of water",
+      "question": "Statement 1: Even if the pH of an aqueous solution is less than 7, it could be neutral.\nStatement 2: Under certain condition the value of Kw could be higher than 1.0 × 10⁻¹⁴ mol² dm⁻⁶.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1999-44. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ionprod-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Ionic product of water",
+      "question": "999 cm³ of pure distilled water was added to 1 cm³ of 0.001 mol dm⁻³ HCl, 999 cm³ of pure distilled water was added to 1 cm³ of the resultant solution. At 25 °C the pH of the last solution is,",
+      "options": [
+        {
+          "text": "about 1"
+        },
+        {
+          "text": "about 8"
+        },
+        {
+          "text": "about 7"
+        },
+        {
+          "text": "about 4"
+        },
+        {
+          "text": "about 3"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1999-51. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-ionprod-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "Ionic product of water",
+      "question": "The value of pH of 1 × 10⁻⁸ mol dm⁻³ solution of HNO₃ in water is approximately,",
+      "options": [
+        {
+          "text": "8.0"
+        },
+        {
+          "text": "7.1"
+        },
+        {
+          "text": "7.0"
+        },
+        {
+          "text": "6.9"
+        },
+        {
+          "text": "6.0"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Official key printed as '3/4'. Paper code 2000-56. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ionprod-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "Ionic product of water",
+      "question": "A solution S was prepared by complete dissolution of CaCl₂ and pure Ca(OH)₂ in chemically pure water (pH = 7.0) at 25 °C. The concentration of each solute in S is 0.005 mol dm⁻³. What is the pH of the solution S at 25 °C? (25 °C, Kw = 1 × 10⁻¹⁴ mol² dm⁻⁶)",
+      "options": [
+        {
+          "text": "2.0"
+        },
+        {
+          "text": "2.3"
+        },
+        {
+          "text": "7.0"
+        },
+        {
+          "text": "11.7"
+        },
+        {
+          "text": "12.0"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2001-18. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ionprod-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "Ionic product of water",
+      "question": "Which of the following compound(s) when dissolved in pure distilled water form solution which will turn red litmus blue?\n(a) LiF  (b) CH₃COOLi  (c) LiCl  (d) LiNO₃",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2001-45. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-ionprod-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2003,
+      "subtopic": "Ionic product of water",
+      "question": "The ionic product Kw of water at 80 °C is 1.0 × 10⁻¹² mol² dm⁻⁶. Under these conditions, the pH of a 10⁻⁹ mol dm⁻³ NaOH solution is,",
+      "options": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2003-23. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-ionprod-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Ionic product of water",
+      "question": "Consider a sample of pure liquid water at a temperature T, where the ionic product of water Kw is equal to 1 × 10⁻¹² mol² dm⁻⁶. Which of the following statements about the above sample of water is/are true?\na) The pH is 6\nb) The sample is acidic\nc) The OH⁻ ion concentration is not equal to the H⁺ ion concentration\nd) The OH⁻ ion concentration is 1 × 10⁻⁶ mol dm⁻³",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2004-43. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-ionprod-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Ionic product of water",
+      "question": "Statement 1: The ionic product of water, Kw, decreases as the temperature is increased.\nStatement 2: Dissociation of water is an exothermic process.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2009-60. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-ionprod-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2021,
+      "subtopic": "Ionic product of water",
+      "question": "M(OH)₂ is a sparingly water soluble solid. The concentration of M²⁺(aq) in a saturated aqueous solution of M(OH)₂ at pH = 8.0 and at a given temperature is 1.0 × 10⁻⁶ mol dm⁻³. The pH of a saturated aqueous solution containing M²⁺(aq) concentration of 1.0 × 10⁻⁴ mol dm⁻³ at this temperature is,",
+      "options": [
+        {
+          "text": "4.0"
+        },
+        {
+          "text": "5.0"
+        },
+        {
+          "text": "6.0"
+        },
+        {
+          "text": "7.0"
+        },
+        {
+          "text": "8.0"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2021-07. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "What would be the degree of dissociation (α < 1) of a 0.1 M HAc solution? (K_HAc = 1.8 × 10⁻⁵)",
+      "options": [
+        {
+          "text": "0.0134"
+        },
+        {
+          "text": "0.4240"
+        },
+        {
+          "text": "0.0010"
+        },
+        {
+          "text": "0.0424"
+        },
+        {
+          "text": "0.134"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1981-19. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-strong-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Which of the following aqueous solutions will have a pH value of 12.0?\n(a) 0.05 M Ba(OH)₂  (b) 0.005 M Ca(OH)₂\n(c) 0.01 M KOH  (d) 0.001 M ammonia",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1981-33. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "40 mL of 0.010 mol l⁻¹ HCl and 10 mL of 0.045 mol l⁻¹ KOH were mixed together. The pOH of the resulting solution is,",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1990S-4. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The concentration of an aqueous solution of a weak mono-basic acid is 0.1 mol l⁻¹. The pH of this solution is 3. The dissociation constant of the acid is,",
+      "options": [
+        {
+          "text": "10⁻¹ mol l⁻¹"
+        },
+        {
+          "text": "10⁻² mol l⁻¹"
+        },
+        {
+          "text": "10⁻³ mol l⁻¹"
+        },
+        {
+          "text": "10⁻⁴ mol l⁻¹"
+        },
+        {
+          "text": "10⁻⁵ mol l⁻¹"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1991-15. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: Nitric acid cannot act as a base.\nStatement 2: Nitric acid is derived from N₂O₅.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1991-47. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "25 ml of a 0.01 mol dm⁻³ hydrochloric acid solution and 25 ml of a 0.02 mol dm⁻³ sulphuric acid solution were mixed together. Assuming that these two acid solutions are completely dissociated, calculate the pH of the above mixture.",
+      "options": [
+        {
+          "text": "1.52"
+        },
+        {
+          "text": "1.5"
+        },
+        {
+          "text": "1.45"
+        },
+        {
+          "text": "1.4"
+        },
+        {
+          "text": "1.3"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Book key 4; my own calculation gives about 1.6, please verify. Paper code 1992-13. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Ka of a weak mono-basic acid at 25 °C is 1.0 × 10⁻⁶ mol dm⁻³. What should be the pOH of a 1.0 mol dm⁻³ aqueous solution of this acid at 25 °C? (N.B. Kw = 10⁻¹⁴ mol² dm⁻⁶ at 25 °C)",
+      "options": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "11"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1993-23. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1995,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Which of the following statements/statement are/is true?\na) The pH value of an aqueous solution cannot be negative.\nb) When the pH value of an aqueous solution decreases by 2 units the H₃O⁺ concentration increases 100 times.\nc) The pH value of pure water decreases with increase in temperature.\nd) The pOH value of pure water increases with increase in temperature.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1995-38. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1995,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: HNO₃ cannot act as a base.\nStatement 2: HNO₃ is a strong proton donor.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1995-44. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The concentration of an aqueous solution of sodium hydroxide is 10⁻⁴ mol dm⁻³. The pH value of this solution,",
+      "options": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "is approximately 5"
+        },
+        {
+          "text": "is approximately 13"
+        },
+        {
+          "text": "cannot definitely be stated"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1996-13. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "A 1.0 mol dm⁻³ aqueous solution of a mono-acid is 25% dissociated. The Ka value of this acid is,",
+      "options": [
+        {
+          "text": "6.25 × 10⁻² mol dm⁻³"
+        },
+        {
+          "text": "6.25 × 10⁻² mol² dm⁻⁶"
+        },
+        {
+          "text": "8.33 × 10⁻² mol² dm⁻⁶"
+        },
+        {
+          "text": "8.33 × 10⁻² mol dm⁻³"
+        },
+        {
+          "text": "6.25 × 10⁻⁴ mol dm⁻³"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1996-15. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The relationship among Kb of NH₃(aq), Ka of NH₄⁺(aq) and Kw at the same temperature is,",
+      "options": [
+        {
+          "text": "Ka/Kb = Kw"
+        },
+        {
+          "text": "Kb/Ka = Kw"
+        },
+        {
+          "text": "Ka − Kb = Kw"
+        },
+        {
+          "text": "Ka × Kb = (Kw)^½"
+        },
+        {
+          "text": "none of the above"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Options as read from the scan; please verify. Paper code 1997-53. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "At constant temperature the pH of an aqueous solution changed from 8 to 6 as a result of certain change being effected. Which one of the following statements is most appropriate to this instance?",
+      "options": [
+        {
+          "text": "The change has occurred because [H⁺] was increased two fold"
+        },
+        {
+          "text": "The change has occurred because [H⁺] was increased ten fold"
+        },
+        {
+          "text": "The change has occurred because [H⁺] was increased hundred fold"
+        },
+        {
+          "text": "The change has occurred because [OH⁻] was increased hundred fold"
+        },
+        {
+          "text": "A definite average cannot be given in this instance because the exact temperature is not specified"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1998-30. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2000,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "One mole of CH₃COOH is added to 1 dm³ of prime water. Which of the following statements/statement are/is true?\na) The pH of the solution is > 7.\nb) The concentration of H⁺ ions in the solution is > the concentration of OH⁻ ions in the solution\nc) The concentration of H⁺ ions in the solution is approximately 1 mol dm⁻³\nd) CH₃COOH does not completely dissociate in the aqueous solution",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2000-37. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2002,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: The pH of 0.01 mol dm⁻³ solution of H₂SO₄ is lower than that of a 0.01 mol dm⁻³ solution of HCl.\nStatement 2: In dilute aqueous solution H₂SO₄ is a stronger acid than HCl.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2002-60. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2003,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: At 25 °C the [OH⁻] of an aqueous HCl solution with pH = 5 is 10⁻⁹ mol dm⁻³; [OH⁻] decreases to 10⁻¹⁰ mol dm⁻³ when the solution is diluted tenfold with distilled water. (Kw of water at 25 °C = 1.0 × 10⁻¹⁴ mol² dm⁻⁶)\nStatement 2: The concentration of OH⁻ ions in aqueous solutions always decreases when diluted with distilled water.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2003-52. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "70.0 cm³ of a 0.1 mol dm⁻³ aqueous HCl solution is mixed with 30.0 cm³ of a X mol dm⁻³ aqueous NaOH solution. If the pH of the resulting solution is 2, the value of X in mol dm⁻³ is,",
+      "options": [
+        {
+          "text": "0.3"
+        },
+        {
+          "text": "0.2"
+        },
+        {
+          "text": "0.02"
+        },
+        {
+          "text": "0.5"
+        },
+        {
+          "text": "0.05"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2004-5. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "A weak monobasic acid HA has a dissociation constant of 1 × 10⁻⁴ mol dm⁻³ at 25 °C. The solutions B, C and D are prepared by mixing separately 10.0 cm³ portions of a 0.02 mol dm⁻³ aqueous solution of HA (solution P) with other reagents as given below.\n10.0 cm³ of solution P + 10.0 cm³ of water = solution B\n10.0 cm³ of solution P + 10.0 cm³ of 0.004 mol dm⁻³ aqueous HCl solution = solution C\n10.0 cm³ of solution P + 10.0 cm³ of 0.004 mol dm⁻³ aqueous NaOH solution = solution D\nAt 25 °C the decreasing order of concentration of A⁻ ion in solution is,",
+      "options": [
+        {
+          "text": "B > C > D"
+        },
+        {
+          "text": "B > D > C"
+        },
+        {
+          "text": "D > B > C"
+        },
+        {
+          "text": "D > C > B"
+        },
+        {
+          "text": "C > D > B"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2004-22. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: The pH of rain drops is less than 7 in general.\nStatement 2: All rain drops contain dissolved CO₂.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2004-54. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-strong-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Which of the following will show the largest change in pH when 1.0 cm³ of 1.0 mol dm⁻³ NaOH solution is added to each of them?",
+      "options": [
+        {
+          "text": "20.0 cm³ of 1.0 mol dm⁻³ CH₃COOH"
+        },
+        {
+          "text": "20.0 cm³ of 1.0 mol dm⁻³ NaOH"
+        },
+        {
+          "text": "A mixture of 10.0 cm³ of 1.0 mol dm⁻³ CH₃COOH and 10.0 cm³ of 1.0 mol dm⁻³ CH₃COONa"
+        },
+        {
+          "text": "20.0 cm³ of 1.0 mol dm⁻³ H₂SO₄"
+        },
+        {
+          "text": "20.0 cm³ of distilled water"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2005-27. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Which one of the following statements is not true? (Kw = 1.0 × 10⁻¹⁴ mol² dm⁻⁶ at 25 °C, Kw = 1.0 × 10⁻¹² mol² dm⁻⁶ at 80 °C; ignore the effect of dissolved CO₂)",
+      "options": [
+        {
+          "text": "Pure water at 25 °C has a pH of 7."
+        },
+        {
+          "text": "Chlorinated water has a pH less than 7"
+        },
+        {
+          "text": "When a 0.1 mol dm⁻³ solution of H₂SO₄ is titrated with 0.2 mol dm⁻³ solution of NaOH at 25 °C, the pH rises to 7 at the end point."
+        },
+        {
+          "text": "When a 0.1 mol dm⁻³ solution of H₂SO₄ is titrated with 0.2 mol dm⁻³ solution of NaOH at 80 °C, the pH rises to 6 at the end point."
+        },
+        {
+          "text": "The volume of 0.2 mol dm⁻³ NaOH required for the titration of 10.0 cm³ of 0.1 mol dm⁻³ H₂SO₄ is less at 80 °C than that required at 25 °C."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-37. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: When the pH of an aqueous solution changes, the pOH also changes by the same number of units.\nStatement 2: When the H⁺ concentration of a solution changes, the OH⁻ concentration also changes by the same amount.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2006-59. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The pH of a 0.01 mol dm⁻³ solution of weak acid HA with Ka = 1.0 × 10⁻⁵ mol dm⁻³ is,",
+      "options": [
+        {
+          "text": "3.0"
+        },
+        {
+          "text": "3.5"
+        },
+        {
+          "text": "4.5"
+        },
+        {
+          "text": "5.0"
+        },
+        {
+          "text": "6.5"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2007-12. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: HF is a weaker acid than HCl in aqueous solution.\nStatement 2: Fluorine is more electronegative than chlorine.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2009-51. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: The change in [H⁺] when the pH of a solution is changed from 1 to 2 is the same as when the pH is changed from 3 to 4.\nStatement 2: In aqueous solution pH = −log₁₀[H⁺]",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2009-56. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The pH of a monobasic weak acid solution is 3.0. The pH of the same solution upon dilution of 100 times (at the same temperature) could be,",
+      "options": [
+        {
+          "text": "2.0"
+        },
+        {
+          "text": "3.0"
+        },
+        {
+          "text": "4.0"
+        },
+        {
+          "text": "5.0"
+        },
+        {
+          "text": "6.0"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2010-22. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Equal volumes of HNO₃ of pH = 2.0 and of HCl of pH = 1.0 were mixed. The pH of the mixture is,",
+      "options": [
+        {
+          "text": "1.0"
+        },
+        {
+          "text": "1.3"
+        },
+        {
+          "text": "1.5"
+        },
+        {
+          "text": "2.0"
+        },
+        {
+          "text": "3.0"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2011-14. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The percentage ionization of aqueous solution of 0.10 mol dm⁻³ HCOOH at 25 °C is, (Ka of HCOOH at 25 °C = 1.7 × 10⁻⁴ mol dm⁻³)",
+      "options": [
+        {
+          "text": "0.4"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "40"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2011-16. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Statement 1: The pH of a dibasic acid in which the first ionization constant is K₁ is higher than the pH of a monobasic acid of the same concentration and the same ionization constant (K₁).\nStatement 2: The acid strength of a substance depends only on the number of ionizable hydrogen atoms present in its molecule.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2011-41. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2012,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "A sample of NaOH is contaminated with an inert impurity. 4.00 g of this NaOH sample was dissolved in 1.0 dm³ of water, and a 50.0 cm³ sample of the resulting solution was allowed to react with 50.0 cm³ of 0.10 mol dm⁻³ HCl solution. The pH of the reaction mixture was found to be 2.0. The percentage purity of the NaOH sample is, (H = 1, O = 16, Na = 23)",
+      "options": [
+        {
+          "text": "12"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "60"
+        },
+        {
+          "text": "80"
+        },
+        {
+          "text": "90"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2012-28. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-strong-q31",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Oxalic acid (H₂C₂O₄) is a dibasic acid with K₁ = 5.4 × 10⁻² mol dm⁻³ and K₂ = 5.3 × 10⁻⁴ mol dm⁻³. What is the equilibrium constant for the reaction given below? H₂C₂O₄(aq) + 2H₂O(l) ⇌ 2H₃O⁺(aq) + C₂O₄²⁻(aq)",
+      "options": [
+        {
+          "text": "5.4 × 10⁻² mol² dm⁻⁶"
+        },
+        {
+          "text": "5.3 × 10⁻⁴ mol² dm⁻⁶"
+        },
+        {
+          "text": "2.9 × 10⁻⁵ mol² dm⁻⁶"
+        },
+        {
+          "text": "1.0 × 10² mol² dm⁻⁶"
+        },
+        {
+          "text": "9.8 × 10⁻² mol² dm⁻⁶"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2014-22. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q32",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2018,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "An equimolar aqueous solution of the weak acids HA and HB (1.0 mol dm⁻³ in each acid) with pKa values 4.7 and 5.0 respectively is at equilibrium. The value of log([A⁻]/[B⁻]) is approximately equal to,",
+      "options": [
+        {
+          "text": "23.5"
+        },
+        {
+          "text": "−0.3"
+        },
+        {
+          "text": "0.3"
+        },
+        {
+          "text": "0.94"
+        },
+        {
+          "text": "1.06"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2018-15. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q33",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "Which of the following answers gives the maximum hydroxide concentration that can exist in a 1.775 mol dm⁻³ aqueous solution of MgCl₂ at 25 °C? At this temperature, solubility product of Mg(OH)₂ is 7.1 × 10⁻¹² mol³ dm⁻⁹.",
+      "options": [
+        {
+          "text": "4.0 × 10⁻⁶ mol dm⁻³"
+        },
+        {
+          "text": "2.0 × 10⁻⁶ mol dm⁻³"
+        },
+        {
+          "text": "1.775 × 10⁻¹² mol dm⁻³"
+        },
+        {
+          "text": "√7.1 × 10⁻⁶ mol dm⁻³"
+        },
+        {
+          "text": "1.0 × 10⁻⁶ mol dm⁻³"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2019-12. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-strong-q34",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The density of an aqueous acidic solution at 25 °C is 1.0 kg dm⁻³. If the pH of this solution is 1.0, its H⁺ concentration in ppm would be,",
+      "options": [
+        {
+          "text": "0.1"
+        },
+        {
+          "text": "1"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "1000"
+        },
+        {
+          "text": "10,000"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2019-24. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-strong-q35",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2019,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "For a weak acid, it can be given that F = (amount of the acid dissociated)/(amount of the acid undissociated). Which of the following graphs shows the relationship between Log F and pH?",
+      "image": "images/unit12/u12-strong-q35.png",
+      "options": [
+        {
+          "text": "Option (1)"
+        },
+        {
+          "text": "Option (2)"
+        },
+        {
+          "text": "Option (3)"
+        },
+        {
+          "text": "Option (4)"
+        },
+        {
+          "text": "Option (5)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2019-28. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-strong-q36",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Strong acid, strong base, weak acid and weak base",
+      "question": "The concentration of a dilute aqueous solution of a weak acid HA is C mol dm⁻³ and its acid dissociation constant is Ka at 298 K. Which of the following expressions gives the pH of the solution at 298 K?",
+      "options": [
+        {
+          "text": "pH = ½pKa − ½log C"
+        },
+        {
+          "text": "pH = −½pKa − ½log C"
+        },
+        {
+          "text": "pH = −½pKa + ½log C"
+        },
+        {
+          "text": "pH = −½pKa − ½log(1/C)"
+        },
+        {
+          "text": "pH = ½pKa − ½log(1/C)"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Options as read from the scan; please verify. Paper code 2020-23. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kakb-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Ka / Kb and pH values",
+      "question": "Consider 0.1 mol dm⁻³ aqueous solutions of Na₂CO₃, NaHCO₃, CsClO₄ and (NH₄)₂SO₄. The pH values of these solutions will vary as,",
+      "options": [
+        {
+          "text": "CsClO₄(aq) > (NH₄)₂SO₄(aq) > NaHCO₃(aq) > Na₂CO₃(aq)"
+        },
+        {
+          "text": "NaHCO₃(aq) > Na₂CO₃(aq) > (NH₄)₂SO₄(aq) > CsClO₄(aq)"
+        },
+        {
+          "text": "Na₂CO₃(aq) > (NH₄)₂SO₄(aq) > CsClO₄(aq) > NaHCO₃(aq)"
+        },
+        {
+          "text": "Na₂CO₃(aq) > NaHCO₃(aq) > CsClO₄(aq) > (NH₄)₂SO₄(aq)"
+        },
+        {
+          "text": "NaHCO₃(aq) > Na₂CO₃(aq) > CsClO₄(aq) > (NH₄)₂SO₄(aq)"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1994-15. Book answer key: 4."
+    }
+  ]
+}

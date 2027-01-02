@@ -1,0 +1,1679 @@
+{
+  "questions": [
+    {
+      "id": "chem-u12-lechatelier-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Le Chatelier principle",
+      "question": "Consider the following reaction: A(g) + B(g) ⇌ C(g) + D(g); ΔH = +100 kJ mol⁻¹. Which one of the following will increase the yield of D in this reaction?",
+      "options": [
+        {
+          "text": "increasing the total pressure of the system."
+        },
+        {
+          "text": "decreasing the total pressure of the system."
+        },
+        {
+          "text": "decreasing the temperature of the system."
+        },
+        {
+          "text": "Removing B from the system."
+        },
+        {
+          "text": "None of the above will increase the yield of D."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1991-19. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which of the following statements/statement concerning a reaction in a state of equilibrium are/is true?\n(a) Kp of the reaction changes with the pressure\n(b) Kc of the reaction changes with the pressure\n(c) Kc of the reaction depends on the temperature\n(d) The activation energy of the reaction does not depend on the pressure",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1991-31. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-lechatelier-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Le Chatelier principle",
+      "question": "Statement 1: The brown colour of the equilibrium system 2NO₂ ⇌ N₂O₄ increases with pressure.\nStatement 2: N₂O₄ is a dark brown compound.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1993-44. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Le Chatelier principle",
+      "question": "Considering the equilibrium A₂(g) + 2B₂(g) ⇌ 2AB₂(g); ΔH < 0. Which one of the following statements concerning the equilibrium is true?",
+      "options": [
+        {
+          "text": "The equilibrium is shifted to the right by increasing the total pressure"
+        },
+        {
+          "text": "The equilibrium is shifted to the left by decreasing [A₂(g)]"
+        },
+        {
+          "text": "The equilibrium is shifted to the right by increasing [AB₂(g)]"
+        },
+        {
+          "text": "The equilibrium is shifted to the left by increasing the temperature"
+        },
+        {
+          "text": "The equilibrium is shifted to the left by decreasing the temperature"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Book key 4; the stem/options may be partly misread in the scan, please verify. Paper code 1993-55. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-lechatelier-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which one of the following equilibria would tend to go to the right when the pressure is increased under constant temperature?",
+      "options": [
+        {
+          "text": "N₂O₄(g) ⇌ 2NO₂(g)"
+        },
+        {
+          "text": "2H₂(g) + O₂(g) ⇌ 2H₂O(g)"
+        },
+        {
+          "text": "H₂(g) + Br₂(g) ⇌ 2HBr(g)"
+        },
+        {
+          "text": "S(s) + O₂(g) ⇌ SO₂(g)"
+        },
+        {
+          "text": "C₂H₅OH(g) ⇌ C₂H₄(g) + H₂O(g)"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1994-3. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-lechatelier-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which one of the following statements is false for pure water?",
+      "options": [
+        {
+          "text": "pH value may be less than 7"
+        },
+        {
+          "text": "pOH value may be less than 7"
+        },
+        {
+          "text": "[H₃O⁺] > Kw"
+        },
+        {
+          "text": "[OH⁻] > Kw"
+        },
+        {
+          "text": "[H₃O⁺] > [OH⁻]"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1994-19. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1996,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which one of the following statements concerning Kp and Kc is true?",
+      "options": [
+        {
+          "text": "Kp changes with temperature"
+        },
+        {
+          "text": "Kp increases with increase in pressure"
+        },
+        {
+          "text": "Kc increases in the presence of a positive catalyst"
+        },
+        {
+          "text": "Kc increases in the presence of a negative catalyst"
+        },
+        {
+          "text": "None of the above statements is true"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1996-24. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-lechatelier-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Le Chatelier principle",
+      "question": "Consider the equilibrium reaction 2NO(g) + O₂(g) ⇌ 2NO₂(g), ΔH° < 0. Which one of the following will decrease the NO₂ concentration of the equilibrium mixture?",
+      "options": [
+        {
+          "text": "Increasing the NO concentration."
+        },
+        {
+          "text": "Increasing the temperature at constant pressure."
+        },
+        {
+          "text": "Decreasing the volume of the mixture at constant temperature."
+        },
+        {
+          "text": "Increasing the O₂ concentration."
+        },
+        {
+          "text": "Increasing the partial pressure of NO at constant temperature."
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 1998-8. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-lechatelier-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Le Chatelier principle",
+      "question": "ΔH° for the reaction A₂(g) + 3B₂(g) ⇌ 2AB₃(g) is negative. Which of the following statements concerning this reaction are/is true?\na) Increasing the pressure at constant temperature, aids the formation of more AB₃(g)\nb) Decreasing the pressure at constant temperature, aids the formation of more AB₃(g)\nc) Increasing the temperature at constant pressure, aids the formation of more AB₃(g)\nd) Decreasing the temperature at constant pressure, aids the formation of more AB₃(g)",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1999-34. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-lechatelier-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1999,
+      "subtopic": "Le Chatelier principle",
+      "question": "The reaction between SbCl₃ and water is a reversible one. Which one of the following statements concerning this reversibility is most appropriate?",
+      "options": [
+        {
+          "text": "It can be shown by adding water to SbCl₃"
+        },
+        {
+          "text": "It can be shown by adding dilute hydrochloric acid to SbCl₃"
+        },
+        {
+          "text": "It can be shown by adding water to SbOCl"
+        },
+        {
+          "text": "It can be shown by adding dilute hydrochloric acid to SbOCl"
+        },
+        {
+          "text": "None of the above methods is suitable for showing it."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1999-55. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "Le Chatelier principle",
+      "question": "Statement 1: The equilibrium N₂ + 3H₂ ⇌ 2NH₃(g) can be shifted to the right at constant temperature by increasing the partial pressure of N₂(g) and H₂(g).\nStatement 2: According to the pV = (1/3)mNc² equation, the average kinetic energy of ideal gas molecules can be increased by increasing the pressure of the gas at constant temperature.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2001-53. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-lechatelier-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Le Chatelier principle",
+      "question": "Statement 1: Cl₂ gas dissolved in water can be expelled by boiling.\nStatement 2: Dissolution of chlorine in water is exothermic and reversible.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2005-56. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-lechatelier-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Le Chatelier principle",
+      "question": "Consider the following equilibrium at 150 °C: A(g) + B(g) ⇌ P(g) + Q(g); ΔH° = −50.0 kJ mol⁻¹. Which of the following statements is/are true for the above system when the temperature is raised to 250 °C?\na) Initially the rate of the forward reaction rises faster than that of the reverse reaction.\nb) Initially the rate of the reverse reaction rises faster than that of the forward reaction.\nc) Initially both forward and reverse reaction rates increase by the same factor.\nd) At equilibrium, (rate of the forward reaction at 250 °C)/(rate of the forward reaction at 150 °C) = (rate of the reverse reaction at 250 °C)/(rate of the reverse reaction at 150 °C).",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2006-46. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which of the following statements is/are true regarding Le Chatelier's principle?\na) It can be applied to any homogeneous equilibrium system.\nb) It can be used to explain the dependence of rate on concentrations of a chemical reaction.\nc) It does not provide correct information on equilibrium reactions involving gas evolution.\nd) It can be applied to explain the effect of the addition of an inert gas on a gas phase equilibrium system.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2008-48. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-lechatelier-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which of the following statements is/are true regarding a homogeneous chemical reaction system at dynamic equilibrium?\na) The rate constants of forward and reverse reaction are equal.\nb) The concentration of all components of the reaction are constant at any time.\nc) The Le Chatelier principle can be used to predict the change to the system upon addition of a reactant.\nd) Increase in temperature will increase the rates of both forward and reverse reactions only if the equilibrium is endothermic.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2009-47. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-lechatelier-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Le Chatelier principle",
+      "question": "Statement 1: The equilibrium constant, Kp, of the reaction 2A(l) + 3B(g) ⇌ C(s) + 2D(g) is directly proportional to the concentration of D.\nStatement 2: At constant temperature and volume the pressure of an ideal gas is directly proportional to its concentration.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2010-54. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-lechatelier-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which of the following statements is/are true regarding the equilibrium given below?\n2H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq)\na) [H₃O⁺(aq)][OH⁻(aq)] > 1.00 × 10⁻¹⁴ mol² dm⁻⁶ at temperatures above 25 °C.\nb) It exists in any aqueous weak acid solution.\nc) It is an exothermic reaction.\nd) [H₃O⁺(aq)] = [OH⁻(aq)] for any aqueous system.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2011-31. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-lechatelier-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Le Chatelier principle",
+      "question": "Variation of the concentration with time for the reaction A ⇌ B at temperature T₁ and T₂ is given in the figure. Note that only A is present at t = 0. Which of the following statements is true?",
+      "image": "images/unit12/u12-lechatelier-q18.png",
+      "options": [
+        {
+          "text": "T₂ > T₁ and forward reaction is endothermic."
+        },
+        {
+          "text": "T₂ < T₁ and forward reaction is endothermic."
+        },
+        {
+          "text": "T₂ > T₁ and forward reaction is exothermic."
+        },
+        {
+          "text": "T₂ < T₁ and forward reaction is exothermic."
+        },
+        {
+          "text": "T₂ = T₁ and forward reaction is endothermic."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2014-25. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-lechatelier-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2014,
+      "subtopic": "Le Chatelier principle",
+      "question": "Consider the following reaction taking place in a closed system. CO(g) + 2H₂(g) ⇌ CH₃OH(g); ΔH = −93.0 kJ mol⁻¹. Which statement/statements given below is/are correct with regard to this reaction?\na) Increase in pressure at constant temperature, increases the amount of product formed.\nb) Increase in temperature at constant pressure, decreases the amount of product formed.\nc) Use of a catalyst, increases the amount of product formed.\nd) Use of a catalyst, increases the activation energy of the reverse reaction.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2014-34. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-lechatelier-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Le Chatelier principle",
+      "question": "Consider the following equilibrium that exists at a given temperature in a closed rigid container fitted with a valve. N₂(g) + 3H₂(g) ⇌ 2NH₃(g). When an additional amount of N₂(g) is introduced through the valve into the container the concentrations of H₂(g) and NH₃(g) respectively, will",
+      "options": [
+        {
+          "text": "increase, increase"
+        },
+        {
+          "text": "decrease, decrease"
+        },
+        {
+          "text": "increase, decrease"
+        },
+        {
+          "text": "decrease, increase"
+        },
+        {
+          "text": "not change, not change"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2015-22. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-lechatelier-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Le Chatelier principle",
+      "question": "Which of the following statements is/are false with regard to the equilibrium constant K, of an equilibrium reaction?\na) It does not change when the pressure changes.\nb) It increases when the concentration of one product is increased.\nc) It can change with change in temperature.\nd) It increases when the concentration of one reactant is increased.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2015-28. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Le Chatelier principle",
+      "question": "Statement 1: When a mixture of N₂O₄ and NO₂ in equilibrium in a closed system at a given temperature is cooled, the concentration of NO₂ increases.\nStatement 2: The dissociation of N₂O₄ to NO₂ is an exothermic reaction.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2015-46. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-lechatelier-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Le Chatelier principle",
+      "question": "The equilibrium PCl₃(g) + 3NH₃(g) ⇌ P(NH₂)₃(g) + 3HCl(g) exists in a closed container at a constant temperature. If the volume of the container is increased by keeping the temperature constant, which of the following is true regarding the changes that could take place in the rates of forward and reverse reactions?",
+      "options": [
+        {
+          "text": "Forward: increases; Reverse: decreases"
+        },
+        {
+          "text": "Forward: decreases; Reverse: increases"
+        },
+        {
+          "text": "Forward: decreases; Reverse: decreases"
+        },
+        {
+          "text": "Forward: increases; Reverse: increases"
+        },
+        {
+          "text": "Forward: no change; Reverse: no change"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2016-22. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-lechatelier-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Le Chatelier principle",
+      "question": "Consider the reaction given below. 2HI(g) ⇌ I₂(s) + H₂(g), ΔH° = −52.96 kJ mol⁻¹. Which of the following statements is/are correct when the reaction takes place in a closed container?\na) Increasing the temperature and decreasing the pressure drives the equilibrium to the right.\nb) Increasing the temperature and decreasing the pressure drives the equilibrium to the left.\nc) Decreasing the temperature and increasing the pressure drives the equilibrium to the right.\nd) Decreasing the temperature and increasing the pressure drives the equilibrium to the left.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2016-31. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-lechatelier-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "Le Chatelier principle",
+      "question": "The following equilibrium exists in a closed rigid container at a given temperature. 2SO₃(g) ⇌ 2SO₂(g) + O₂(g). An extra amount of O₂(g) is added into the container at the same temperature. After the equilibrium is re-established, which of the following has a lower value compared to its value at the initial equilibrium?",
+      "options": [
+        {
+          "text": "Equilibrium constant of the reaction"
+        },
+        {
+          "text": "The total pressure of the system"
+        },
+        {
+          "text": "The amount of O₂(g) in the system"
+        },
+        {
+          "text": "The amount of SO₃(g) in the system"
+        },
+        {
+          "text": "The amount of SO₂(g) in the system"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "The book key (3) conflicts with the chemistry as worded (SO₂ would be lower); please verify. Paper code 2017-10. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-lechatelier-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "Le Chatelier principle",
+      "question": "The following thermochemical data are given for the reaction 3NO(g) ⇌ NO₂(g) + N₂O(g): ΔHf°(NO₂,g) = 35 kJ mol⁻¹, ΔHf°(N₂O,g) = 80 kJ mol⁻¹, ΔHf°(NO,g) = 90 kJ mol⁻¹. Which of the following statements is true for the reaction above?",
+      "options": [
+        {
+          "text": "ΔH° = −155 kJ mol⁻¹ while the value of the equilibrium constant of the reaction decreases with increasing temperature."
+        },
+        {
+          "text": "ΔH° = 155 kJ mol⁻¹ while the value of the equilibrium constant of the reaction decreases with increasing temperature."
+        },
+        {
+          "text": "ΔH° = −25 kJ mol⁻¹ while the value of the equilibrium constant of the reaction decreases with increasing temperature."
+        },
+        {
+          "text": "ΔH° = 25 kJ mol⁻¹ while the value of the equilibrium constant of the reaction decreases with increasing temperature."
+        },
+        {
+          "text": "ΔH° = −155 kJ mol⁻¹ while the value of the equilibrium constant of the reaction increases with increasing temperature."
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2017-23. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-lechatelier-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "Le Chatelier principle",
+      "question": "Statement 1: Increasing the pressure of the equilibrium mixture 2H₂(g) + CO(g) ⇌ CH₃OH(g) at constant temperature shifts the position of equilibrium to the right.\nStatement 2: When the pressure of a chemical equilibrium is increased at constant temperature, the reaction occurs in a way so as to decrease the number of moles.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2017-43. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-lechatelier-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2018,
+      "subtopic": "Le Chatelier principle",
+      "question": "For the reaction C(s) + CO₂(g) ⇌ 2CO(g) occurring in a closed rigid container, percentage yields of CO(g) at 700 °C and 800 °C are 60% and 80% respectively. Which of the following statement/s is/are correct regarding the above reaction?\na) The reaction is endothermic\nb) The reaction is exothermic\nc) Reverse reaction is favoured by decreasing the temperature.\nd) Equilibrium can be shifted towards the reactants by removing C(s)",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2018-37. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q01",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "In order to change the equilibrium constant of a particular system, one must",
+      "options": [
+        {
+          "text": "change the concentration of reactants"
+        },
+        {
+          "text": "change the concentration of products"
+        },
+        {
+          "text": "change the volume of the reaction vessel"
+        },
+        {
+          "text": "change the temperature of the system"
+        },
+        {
+          "text": "add an effective catalyst to the system"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1981-25. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q02",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1981,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "For the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g):\na) the forward reaction is favoured by increase of pressure.\nb) the forward reaction is favoured by decreased pressure.\nc) Kp = Kc\nd) Kp = p[CO₂]",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1981-36. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q03",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": "1990S",
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The weak acid H₂A ionizes in two stages as given below. H₂A(aq) + H₂O(l) ⇌ H₃O⁺(aq) + HA⁻(aq); Kc = K₁. HA⁻(aq) + H₂O(l) ⇌ H₃O⁺(aq) + A²⁻(aq); Kc = K₂. The Kc for the equilibrium H₂A(aq) + 2H₂O(l) ⇌ 2H₃O⁺(aq) + A²⁻(aq) is",
+      "options": [
+        {
+          "text": "K₁ + K₂"
+        },
+        {
+          "text": "K₁ − K₂"
+        },
+        {
+          "text": "K₂/K₁"
+        },
+        {
+          "text": "K₁/K₂"
+        },
+        {
+          "text": "K₁ × K₂"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1990S-25. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q04",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1991,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the equilibrium 2NOCl(g) ⇌ 2NO(g) + Cl₂(g). Which one of the following concerning this equilibrium is true?",
+      "options": [
+        {
+          "text": "Kc = [NO][Cl₂]^½ / [NOCl]"
+        },
+        {
+          "text": "Kc = [NO][Cl₂]² / [NOCl]"
+        },
+        {
+          "text": "Kc = [NO]²[Cl₂] / [NOCl]²"
+        },
+        {
+          "text": "Kc = [2NO][Cl₂] / 2[NOCl]"
+        },
+        {
+          "text": "Since this is a gaseous system, there is no Kc value for this system."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1991-3. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q05",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1992,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Which one of the following equations concerning the equilibrium 2H₂(g) + 2X(g) ⇌ X₂H₄(g) is true?",
+      "options": [
+        {
+          "text": "Kp = P(X₂H₄) / [P²(H₂) × P(X)]"
+        },
+        {
+          "text": "Kp = P²(X₂H₄) / [P²(H₂) × P²(X)]"
+        },
+        {
+          "text": "Kc = [X₂H₄]² / ([H₂]² × [X]²)"
+        },
+        {
+          "text": "Kc = [X₂H₄] / ([2X]² × [2H₂]²)"
+        },
+        {
+          "text": "Kc = [X₂H₄] / ([H₂]² × [X]²)"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1992-22. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q06",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1993,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The value of the equilibrium constant Kp of a given homogeneous gaseous chemical reaction",
+      "options": [
+        {
+          "text": "depends on the pressure of the reactants"
+        },
+        {
+          "text": "depends on the partial pressure of the reactants"
+        },
+        {
+          "text": "depends on the partial pressures of the products"
+        },
+        {
+          "text": "depends of the catalyst present on the system"
+        },
+        {
+          "text": "does not depend on any of the above"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1993-15. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q07",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the following equilibrium AB₂(g) + 2AB(g) ⇌ A₃B₄(g). AB₂(g) and AB(g) in the mole ratio of 1:2 are placed inside a closed vessel and allowed to reach equilibrium at a certain temperature. At equilibrium 50% of AB₂(g) remains in the gaseous mixture. The mole fraction of A₃B₄(g) in this mixture is",
+      "options": [
+        {
+          "text": "1/4"
+        },
+        {
+          "text": "1/3"
+        },
+        {
+          "text": "1/2"
+        },
+        {
+          "text": "1/5"
+        },
+        {
+          "text": "none of the above"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 1994-4. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kpkc-q08",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1994,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the following equilibrium: XO₂(g) + ½O₂(g) ⇌ XO₃(g); Kp = K₁. 2XO₃(g) ⇌ 2XO₂(g) + O₂(g); Kp = K₂. The relationship between K₁ and K₂ is",
+      "options": [
+        {
+          "text": "K₁ = K₂"
+        },
+        {
+          "text": "K₁² = K₂"
+        },
+        {
+          "text": "K₂² = K₁"
+        },
+        {
+          "text": "K₂ = 1/K₁"
+        },
+        {
+          "text": "K₂ = 1/K₁²"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 1994-25. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q09",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1995,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The Kp value for a given gaseous equilibrium,\na) depends on the partial pressure of the products\nb) depends on the mole fractions of the reactants\nc) depends on the temperature\nd) does not depend on the presence or absence of catalyst",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 1995-36. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q10",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1997,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the following reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH° = −46 kJ (per mole of NH₃ formed). Which of the following statements/statement concerning the above reaction are/is true?\na) At all temperatures Kp = (P_NH₃)² / [P_N₂ × (P_H₂)³]\nb) At constant temperature Kp increases when P_N₂ is increased\nc) At constant temperature Kp decreases when P_N₂ is increased\nd) At constant pressure, the amount of NH₃ in an equilibrium reaction mixture increases when the temperature is decreased",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1997-33. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q11",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the equilibrium A₂(g) + 2B₂(g) ⇌ A₂B₄(g). The unit of Kc for this reaction is,",
+      "options": [
+        {
+          "text": "mol³ dm⁻⁹"
+        },
+        {
+          "text": "mol⁻³ dm⁹"
+        },
+        {
+          "text": "mol² dm⁻⁶"
+        },
+        {
+          "text": "mol⁻² dm⁶"
+        },
+        {
+          "text": "mol⁻¹ dm³"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1998-24. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q12",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 1998,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Which of the following concerning Kp and Kc of an equilibrium reaction are/is true?\n(a) Kp = Kc(RT)^Δn  (b) Kc = Kp(RT)^Δn\n(c) Kp depends on the total pressure of the system\n(d) Kc depends on the temperature of the system",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 1998-32. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q13",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2001,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "For the equilibrium in a gas system represented by 2P(g) + 3Q₂(g) ⇌ P₂Q₆(g), what is the ratio of the equilibrium constants (Kp/Kc) at 1000 K in units of mol⁴ J⁻⁴? Assume ideal behaviour for the gas system.",
+      "options": [
+        {
+          "text": "4.8 × 10¹⁵"
+        },
+        {
+          "text": "2.1 × 10⁻¹⁶"
+        },
+        {
+          "text": "1.2 × 10⁻²"
+        },
+        {
+          "text": "1.0"
+        },
+        {
+          "text": "6.0 × 10⁻⁵"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2001-27. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-kpkc-q14",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "When one mole of gaseous XY is heated in a closed vessel at 750 K, 50% of the gas is dissociated at equilibrium according to the equation 2XY(g) ⇌ X₂(g) + Y₂(g). Kc for the equilibrium at 750 K is,",
+      "options": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "0.125"
+        },
+        {
+          "text": "2.5"
+        },
+        {
+          "text": "0.25"
+        },
+        {
+          "text": "0.5"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2004-7. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q15",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2004,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Statement 1: For a given chemical equilibrium the ratio of the concentration terms of the products to the concentration terms of the reactants is constant at constant temperature and pressure.\nStatement 2: At equilibrium the rate of formation of products is always equal to the rate of formation of reactants.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2004-56. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q16",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2005,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "A closed vessel contains water in contact with CO₂ gas at 3 atm pressure. A number of equilibria exist in this system. If CO₂ and H₂O behave ideally in the gas phase, the number of equilibria in the system is",
+      "options": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "Paper code 2005-26. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q17",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2006,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "At 5 °C the pressure inside a vessel containing gas X is 10 atm. X dissociates when exposed to UV light resulting in the following equilibrium. 3X(g) ⇌ 3Q(g) + 2R(g). It is found that when equilibrium is reached at 25 °C the pressure in the vessel is 11 atm. The percentage of X decomposed at equilibrium is",
+      "options": [
+        {
+          "text": "75"
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "30"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "45"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Book key 5; my own calculation does not reproduce this, please verify the stem/key. Paper code 2006-25. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q18",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2007,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the reaction A(g) + 3B(g) ⇌ 2C(g). An equimolar mixture of A(g) and B(g) is placed in a vessel at constant temperature. When 10% of A(g) reacts with B(g), the decrease in pressure is,",
+      "options": [
+        {
+          "text": "5%"
+        },
+        {
+          "text": "8%"
+        },
+        {
+          "text": "10%"
+        },
+        {
+          "text": "12%"
+        },
+        {
+          "text": "15%"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Printed as question 19 in the book; numbered 18 here to match the answer key. Paper code 2007-35. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q19",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2008,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The following equilibrium occurs between A(g) and B(g): A(g) ⇌ x B(g). When 3 moles of A(g) are placed initially in an evacuated container, an equimolar mixture of A and B is formed at equilibrium. The value of x is,",
+      "options": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Official key is 'all'; option 1 is a placeholder. Paper code 2008-7. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kpkc-q20",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2009,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The equilibrium constant for the reaction Al³⁺(aq) + 6F⁻(aq) ⇌ AlF₆³⁻(aq) at 25 °C is 1.0 × 10²⁵ mol⁻⁶ dm¹⁸. The concentration of AlF₆³⁻(aq) in mol dm⁻³ in the solution obtained when 25.0 cm³ of 0.010 mol dm⁻³ Al(NO₃)₃ and 25.0 cm³ of 0.10 mol dm⁻³ NaF are mixed with each other, is",
+      "options": [
+        {
+          "text": "0.010"
+        },
+        {
+          "text": "0.0050"
+        },
+        {
+          "text": "0.017"
+        },
+        {
+          "text": "0.0084"
+        },
+        {
+          "text": "0.060"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2009-29. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-kpkc-q21",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2010,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The equilibrium constants at a particular temperature of the reactions A(g) ⇌ 2B(g) and B(g) ⇌ C(g) + D(g) are K₁ and K₂ respectively. The equilibrium constant of the reaction A(g) ⇌ 2C(g) + 2D(g) at the same temperature is,",
+      "options": [
+        {
+          "text": "K₁ + K₂"
+        },
+        {
+          "text": "K₁K₂"
+        },
+        {
+          "text": "K₁K₂²"
+        },
+        {
+          "text": "2K₁K₂"
+        },
+        {
+          "text": "K₁ + 2K₂"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2010-15. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q22",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2011,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "At a certain temperature, the value of the equilibrium constant Kc for the following reaction is 4.0. H₂(g) + CO₂(g) ⇌ H₂O(g) + CO(g). When 0.90 mol of H₂(g) and 0.90 mol of CO₂(g) are introduced to a 5.0 dm³ vessel, the concentration of CO(g) at equilibrium at the same temperature is,",
+      "options": [
+        {
+          "text": "0.12 mol dm⁻³"
+        },
+        {
+          "text": "0.24 mol dm⁻³"
+        },
+        {
+          "text": "0.36 mol dm⁻³"
+        },
+        {
+          "text": "0.60 mol dm⁻³"
+        },
+        {
+          "text": "1.2 mol dm⁻³"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2011-22. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kpkc-q23",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2012,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Which of the following statements is/are true regarding equilibrium systems?\na) The unit of the equilibrium constant of a chemical reaction can be deduced from the balanced chemical equation.\nb) Equilibrium constant of both exothermic and endothermic reactions change with temperature.\nc) Both gas phase and liquid phase chemical reactions can reach equilibrium in open systems.\nd) If an equilibrium reaction can be expressed as the sum of two or more equilibrium reactions, the equilibrium constant is the sum of the equilibrium constants of those reactions.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Statement (d) is partly illegible in the scan; wording reconstructed. Paper code 2012-38. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kpkc-q24",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2013,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the following equilibria with equilibrium constants K₁, K₂ and K₃ respectively. A(g) + B(g) ⇌ C(g); C(g) + A(g) ⇌ D(g); 2A(g) + B(g) ⇌ D(g). Which of the following equations shows the relationship among the three equilibrium constants?",
+      "options": [
+        {
+          "text": "K₃ = K₁ + K₂"
+        },
+        {
+          "text": "K₃ = √(K₁K₂)"
+        },
+        {
+          "text": "K₃ = 1/(K₁K₂)"
+        },
+        {
+          "text": "K₃ = K₁K₂"
+        },
+        {
+          "text": "K₃ = K₁ − K₂"
+        }
+      ],
+      "correctAnswer": 3,
+      "explanation": "The '+' signs in the three equations were garbled in the scan; reconstructed. Paper code 2013-18. Book answer key: 4."
+    },
+    {
+      "id": "chem-u12-kpkc-q25",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2015,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "A decomposes on heating to produce B and C according to the following equilibrium: 2A(g) ⇌ 2B(g) + C(g). When a moles of pure A in a 1 dm³ closed container is heated to a constant temperature T, the equilibrium mixture contained c moles of C. The correct expression for the equilibrium constant Kc for this reaction at temperature T is,",
+      "options": [
+        {
+          "text": "Kc = 4c³/(a − 2c)²"
+        },
+        {
+          "text": "Kc = 4c³/(a − c)²"
+        },
+        {
+          "text": "Kc = c³/(a − c)²"
+        },
+        {
+          "text": "Kc = 8c³/(a − 2c)²"
+        },
+        {
+          "text": "Kc = c³/(a − 2c)²"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Options 4 and 5 were hard to read in the scan; please verify. Paper code 2015-11. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kpkc-q26",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2016,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the reaction CH₄(g) + CO₂(g) ⇌ 2CO(g) + 2H₂(g). When 0.60 mol of CH₄(g) and 1.00 mol of CO₂(g) were introduced into a closed rigid container of volume 1.00 dm³ at 25 °C and the system was allowed to reach equilibrium, 0.40 mol of CO(g) was formed. The value of the equilibrium constant Kc (mol² dm⁻⁶) for the reaction is,",
+      "options": [
+        {
+          "text": "0.04"
+        },
+        {
+          "text": "0.08"
+        },
+        {
+          "text": "0.67"
+        },
+        {
+          "text": "1.20"
+        },
+        {
+          "text": "8.00"
+        }
+      ],
+      "correctAnswer": 1,
+      "explanation": "Paper code 2016-11. Book answer key: 2."
+    },
+    {
+      "id": "chem-u12-kpkc-q27",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2017,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "The equilibrium constant for the reaction 2NO(g) + Br₂(g) ⇌ 2NOBr(g) at 1000 K is 1.25 × 10⁻² mol⁻¹ dm³. At this temperature, which of the following statement/s is/are correct?\na) Equilibrium mixture consists mainly of NO(g) and Br₂(g) and the equilibrium constant for the reverse reaction is 80 mol dm⁻³.\nb) Equilibrium mixture consists mainly of NOBr(g) and the equilibrium constant for the reverse reaction is 80 mol dm⁻³.\nc) Equilibrium mixture consists mainly of NO(g) and Br₂(g) and the equilibrium constant for the reverse reaction is 1.25 × 10⁻² mol⁻¹ dm³.\nd) Equilibrium mixture consists mainly of NOBr(g) and the equilibrium constant for the reverse reaction is 1.25 × 10⁻² mol⁻¹ dm³.",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2017-37. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q28",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2018,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Statement 1: When an aqueous solution of a weak acid is diluted, both the fraction of dissociated acid molecules and pH of the medium are increased.\nStatement 2: Dissociation of weak acid molecules occur in such a way that the acid dissociation constant Ka remains constant.",
+      "options": [
+        {
+          "text": "Statement 1 true, Statement 2 true, and Statement 2 correctly explains Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 true, but Statement 2 does not correctly explain Statement 1"
+        },
+        {
+          "text": "Statement 1 true, Statement 2 false"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 true"
+        },
+        {
+          "text": "Statement 1 false, Statement 2 false"
+        }
+      ],
+      "correctAnswer": 0,
+      "explanation": "Paper code 2018-49. Book answer key: 1."
+    },
+    {
+      "id": "chem-u12-kpkc-q29",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the following two equilibria occurring in two separate rigid-closed containers under the same conditions. N₂(g) + 3H₂(g) ⇌ 2NH₃(g); Kp1 = 3.0 × 10⁻⁴. NH₃(g) + H₂S(g) ⇌ NH₄HS(g); Kp2 = 8.0 × 10⁻⁴. Under these conditions Kp for the equilibrium 2H₂S(g) + N₂(g) + 3H₂(g) ⇌ 2NH₄HS(g) is,",
+      "options": [
+        {
+          "text": "5.76 × 10⁻¹²"
+        },
+        {
+          "text": "7.2 × 10⁻¹⁰"
+        },
+        {
+          "text": "1.92 × 10⁻⁸"
+        },
+        {
+          "text": "3.40 × 10⁻⁶"
+        },
+        {
+          "text": "3.75 × 10⁻²"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Official key is 'all'; option 3 is a placeholder. Kp = Kp1 × Kp2² = 1.92 × 10⁻¹⁰. Paper code 2020-15. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q30",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2020,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "0.01 moles of N₂(g), 0.01 moles of H₂(g) and 0.04 moles of NH₃(g) were inserted into a 1.0 dm³ rigid-closed container and allowed to reach equilibrium at 500 K as given below. N₂(g) + 3H₂(g) ⇌ 2NH₃(g); Kc = 2.0 × 10² mol⁻² dm⁶. Which of the following statement/s is/are correct for the changes in the system from the initial stage to equilibrium? Qc is the reaction quotient.\n(a) Initially Qc > Kc; NH₃(g) starts to produce N₂(g) and H₂(g) and the system reaches equilibrium\n(b) Initially Qc < Kc; NH₃(g) starts to produce N₂(g) and H₂(g) and the system reaches equilibrium\n(c) Initially Qc < Kc; N₂(g) and H₂(g) react to form NH₃(g) and the system reaches equilibrium\n(d) Initially Qc > Kc; N₂(g) and H₂(g) react to form NH₃(g) and the system reaches equilibrium",
+      "options": [
+        {
+          "text": "Only (a) and (b) are correct"
+        },
+        {
+          "text": "Only (b) and (c) are correct"
+        },
+        {
+          "text": "Only (c) and (d) are correct"
+        },
+        {
+          "text": "Only (d) and (a) are correct"
+        },
+        {
+          "text": "Any other number or combination of responses is correct"
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2020-33. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q31",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the following equilibrium that exists in a closed container at 500 K. A(g) + B(g) ⇌ 2C(g); ΔH < 0. Which of the following describes/explains the effect on the equilibrium constant Kp when the temperature is increased to 750 K?",
+      "options": [
+        {
+          "text": "Kp does not change because the pressure does not change."
+        },
+        {
+          "text": "Kp will increase because the activation energy of the forward reaction is decreased."
+        },
+        {
+          "text": "Kp does not change because the number of reactant molecules and the number of product molecules are equal to each other."
+        },
+        {
+          "text": "Kp will decrease because the backward reaction is endothermic which favours the forward reaction."
+        },
+        {
+          "text": "Kp will decrease because the forward reaction is exothermic which favours the backward reaction."
+        }
+      ],
+      "correctAnswer": 4,
+      "explanation": "Paper code 2022-11. Book answer key: 5."
+    },
+    {
+      "id": "chem-u12-kpkc-q32",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "At a given temperature a certain number of moles of H₂S(g) was inserted into an evacuated 1.0 dm³ closed rigid container and the system was allowed to reach the equilibrium shown below. 2H₂S(g) ⇌ 2H₂(g) + S₂(g). At equilibrium, it was found that a fraction x of H₂S(g) has dissociated. At equilibrium the total pressure in the container was P. Which of the following gives the equilibrium constant Kp of the system?",
+      "options": [
+        {
+          "text": "x²P / [(2+x)(1−x)²]"
+        },
+        {
+          "text": "(2+x)(1−x)²P / x³"
+        },
+        {
+          "text": "x³P / [(2+x)(1−x)²]"
+        },
+        {
+          "text": "(1−x)P / [x²(1−x)]"
+        },
+        {
+          "text": "(2+x)(1−x)² / (x³P)"
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Options 4 and 5 were hard to read in the scan; please verify. Paper code 2022-14. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q33",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider a gaseous equilibrium reaction at constant temperature taking place in a closed system. When doubling the pressure and volume of the system the equilibrium constant of the system,",
+      "options": [
+        {
+          "text": "becomes one-fourth (1/4)"
+        },
+        {
+          "text": "becomes halved (1/2)"
+        },
+        {
+          "text": "remains the same."
+        },
+        {
+          "text": "becomes doubled."
+        },
+        {
+          "text": "becomes four times."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2022-25. Book answer key: 3."
+    },
+    {
+      "id": "chem-u12-kpkc-q34",
+      "subject": "Chemistry",
+      "lesson": "Unit 12 – Equilibrium",
+      "year": 2022,
+      "subtopic": "Kc, Kp and Kp, Kc relationship",
+      "question": "Consider the reaction 3O₂(g) ⇌ 2O₃(g) (Kc = 2.0 × 10⁻⁵⁶ mol⁻¹ dm³) at temperature 25 °C. O₂(g) 0.30 mol and O₃(g) 0.005 mol were inserted into an evacuated closed rigid 1.0 dm³ container at 25 °C and the system was allowed to reach the equilibrium above. Which of the following best describes the system approaching equilibrium at 25 °C? (Qc is the reaction quotient)",
+      "options": [
+        {
+          "text": "The amount of O₃(g) increases to reach the equilibrium because Qc < Kc."
+        },
+        {
+          "text": "The amount of O₃(g) decreases to reach the equilibrium because Qc < Kc."
+        },
+        {
+          "text": "The amount of O₃(g) decreases to reach the equilibrium because Qc > Kc."
+        },
+        {
+          "text": "The amount of O₃(g) increases to reach the equilibrium because Qc > Kc."
+        },
+        {
+          "text": "The amount of O₃(g) does not change because Qc = Kc."
+        }
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paper code 2022-30. Book answer key: 3."
+    }
+  ]
+}
