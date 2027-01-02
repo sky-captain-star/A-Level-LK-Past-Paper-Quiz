@@ -107,11 +107,12 @@ details.advanced[open] summary::after{content:"−"}
 <div class="footer">Question files are loaded from <code>questions/manifest.json</code> when hosted, or picked locally. Images can be stored in <code>images/</code>.</div>
 <script>
 const $ = id => document.getElementById(id);
-let allQuestions = [], active = [], activeFileFilter = '', index = 0, answered = false, score = 0, timerId = null, secondsLeft = 0;
+let allQuestions = [], active = [], responses = [], activeFileFilter = '', index = 0, timerId = null, secondsLeft = 0;
 
 const unique = arr => [...new Set(arr.filter(v => v !== undefined && v !== null && String(v).trim() !== '').map(String))]
   .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 const isWrittenQuestion = q => q.type === 'written' || !Array.isArray(q.options) || q.options.length === 0;
+const getScore = () => responses.filter(r => r.status === 'correct').length;
 
 function fillSelect(id, values, first) {
   const el = $(id), old = el.value;
@@ -145,14 +146,7 @@ function refreshFilters() {
 }
 
 ['qType', 'subject', 'lesson', 'year'].forEach(id => $(id).addEventListener('change', refreshFilters));
-  
-function imgSrc(path) {
-  if (!path) return '';
-  const clean = String(path).trim().replace(/^\/+/, '');
-  if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
-  const rel = clean.replace(/^(?:\.\/)?images\//i, '');
-  return './images/' + rel.split('/').map(encodeURIComponent).join('/');
-}
+
 function toImageSrc(path) {
   if (!path) return '';
   const clean = String(path).trim().replace(/^\/+/, '');
@@ -311,9 +305,15 @@ function startQuiz() {
     (!$('subtopic').value || q.subtopic === $('subtopic').value)
   );
   if ($('mode').value === 'random') shuffle(active);
+  responses = active.map(() => ({
+    status: 'unanswered',
+    picked: null,
+    text: '',
+    marks: null,
+    maxMarks: null,
+    feedback: ''
+  }));
   index = 0;
-  score = 0;
-  answered = false;
   if (active.length) {
     const raw = parseFloat($('minsPerQuestion').value);
     const mins = Number.isFinite(raw) && raw > 0 ? raw : 2.4;
@@ -334,6 +334,34 @@ function media(path, cls) {
   return path ? `<img class="${cls}" src="${esc(path)}" alt="Question illustration" onerror="this.style.display='none'">` : '';
 }
 
+function saveDraft() {
+  const q = active[index], r = responses[index];
+  if (!q || !r || r.status === 'correct' || r.status === 'wrong') return;
+  if (isWrittenQuestion(q)) {
+    const ta = $('writtenInput');
+    if (ta) r.text = ta.value;
+  } else {
+    const chosen = document.querySelector('input[name="answer"]:checked');
+    if (chosen) r.picked = Number(chosen.value);
+  }
+}
+
+function renderMcqFeedback(q, r) {
+  const correct = Number(q.correctAnswer), picked = Number(r.picked);
+  const ans = q.options?.[correct];
+  const fb = $('feedback');
+  fb.className = 'feedback ' + (r.status === 'correct' ? 'good' : 'bad');
+  fb.innerHTML = `<b>${r.status === 'correct' ? 'Correct!' : 'Not quite.'}</b> Correct answer: ${ans?.text ?? ans ?? 'See explanation'}${ans?.image ? media(ans.image, 'answer-image') : ''}${q.answerImage ? media(q.answerImage, 'answer-image') : ''}<div style="margin-top:9px"><b>Explanation:</b> ${q.explanation || 'No explanation supplied.'}</div>`;
+  if (window.MathJax?.typesetPromise) MathJax.typesetPromise([fb]);
+}
+
+function renderWrittenFeedback(q, r) {
+  const fb = $('feedback'), maxMarks = r.maxMarks ?? (Number(q.maxMarks) || 10);
+  fb.className = 'feedback ' + (r.status === 'correct' ? 'good' : 'bad');
+  fb.innerHTML = `<b>${r.status === 'correct' ? 'Pass' : 'Needs work'}</b> (${esc(r.marks ?? 0)}/${esc(maxMarks)})<div style="margin-top:8px">${esc(r.feedback || '')}</div>${media(q.answerImage, 'answer-image')}<div style="margin-top:8px"><b>Explanation:</b> ${q.explanation || 'No explanation supplied.'}</div>`;
+  if (window.MathJax?.typesetPromise) MathJax.typesetPromise([fb]);
+}
+
 function render(timedOut = false) {
   const root = $('quizContent');
   if (!active.length) {
@@ -342,78 +370,146 @@ function render(timedOut = false) {
   }
   if (index >= active.length) {
     stopTimer();
-    root.innerHTML = `<div class="empty"><h2>${timedOut ? 'Time is up!' : 'Quiz complete'}</h2><p>You scored <b>${score} / ${active.length}</b>.</p><p class="muted">${Math.round(score / active.length * 100)}% correct</p><button id="again">Try again</button></div>`;
+    const totalScore = getScore();
+    const pendingCount = responses.filter(r => r.status === 'skipped' || r.status === 'unanswered').length;
+    const reviewItems = active.map((q, i) => {
+      const r = responses[i] || { status: 'unanswered' };
+      const isWritten = isWrittenQuestion(q);
+      const badge = r.status === 'correct' ? 'Correct' : r.status === 'wrong' ? 'Wrong' : 'Skipped';
+      let body = '';
+      if (isWritten) {
+        body = `<p><b>Your answer:</b> ${esc(r.text || '—')}</p>${r.marks !== null ? `<p><b>Marks:</b> ${esc(r.marks)}/${esc(r.maxMarks ?? (Number(q.maxMarks) || 10))}</p>` : ''}${r.feedback ? `<p><b>Feedback:</b> ${esc(r.feedback)}</p>` : ''}`;
+      } else {
+        const pickedOpt = r.picked !== null && r.picked !== undefined ? q.options?.[r.picked] : null;
+        const correctOpt = q.options?.[Number(q.correctAnswer)];
+        body = `<p><b>Your answer:</b> ${pickedOpt ? (pickedOpt.text ?? pickedOpt) : '—'}</p><p><b>Correct answer:</b> ${correctOpt ? (correctOpt.text ?? correctOpt) : '—'}</p>`;
+      }
+      return `<details class="review-item ${esc(r.status)}"><summary><span><b>Q${i + 1}</b> · ${esc(badge)}</span><span class="muted">${esc(q.year || '')} ${esc(q.subject || '')}</span></summary><div class="review-body"><div class="question">${q.question || ''}</div>${body}<div class="explanation" style="margin-top:8px"><b>Explanation:</b> ${q.explanation || 'No explanation supplied.'}</div></div></details>`;
+    }).join('');
+
+    root.innerHTML = `
+      <div class="empty">
+        <h2>${timedOut ? 'Time is up!' : 'Quiz complete'}</h2>
+        <p>You scored <b>${totalScore} / ${active.length}</b> (${Math.round(totalScore / active.length * 100)}%)</p>
+        ${pendingCount ? `<p class="muted">${pendingCount} unanswered / skipped</p>` : ''}
+        <div class="actions" style="justify-content:center">
+          <button id="again">Try again</button>
+          ${pendingCount ? '<button id="retryMissed" class="secondary">Jump to first skipped</button>' : ''}
+        </div>
+      </div>
+      <div class="review-list">${reviewItems}</div>
+    `;
     $('again').onclick = startQuiz;
+    if ($('retryMissed')) {
+      $('retryMissed').onclick = () => {
+        index = Math.max(0, responses.findIndex(r => r.status === 'skipped' || r.status === 'unanswered'));
+        render();
+      };
+    }
+    if (window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
     return;
   }
 
-  const q = active[index], options = q.options || [], isWritten = isWrittenQuestion(q);
+  const q = active[index], r = responses[index], options = q.options || [], isWritten = isWrittenQuestion(q);
+  const locked = r.status === 'correct' || r.status === 'wrong';
+  const navHtml = `<div class="q-nav">${active.map((_, i) => `<button type="button" class="q-pill ${esc(responses[i]?.status || 'unanswered')} ${i === index ? 'current' : ''}" data-jump="${i}">${i + 1}</button>`).join('')}</div>`;
+
   root.innerHTML = `
     <div class="topline">
       <span class="status">Question ${index + 1} of ${active.length}</span>
       <span id="timer" class="timer-badge ${secondsLeft <= 60 ? 'low' : ''}">${formatTime(secondsLeft)}</span>
-      <span class="status">Score: ${score}</span>
+      <span class="status">Score: ${getScore()}</span>
     </div>
     <div class="progress"><span style="width:${index / active.length * 100}%"></span></div>
+    ${navHtml}
     <div class="meta">${[q.subject, q.lesson, q.year, q.subtopic].filter(Boolean).map(v => `<span class="chip">${esc(v)}</span>`).join('')}</div>
     <div class="question">${q.question || ''}</div>${media(q.image, 'qimage')}
     ${isWritten
-      ? `<div class="written-wrap"><div class="written-bar"><div class="written-tools"><button type="button" data-ins="$...$">Inline $</button><button type="button" data-ins="$$...$$">Block $$</button><button type="button" data-ins="\\frac{}{}">Fraction</button></div><span id="writtenCount" class="status">0 words</span></div><textarea id="writtenInput" class="written-box" placeholder="Write your derivation, steps, or explanation here..."></textarea></div>`
-      : `<div id="options">${options.map((o,i)=>{
-  const isObj = o && typeof o === 'object';
-  const label = isObj ? (o.text ?? o.label ?? '') : (o ?? '');
-  const src = isObj ? imgSrc(o.image) : '';
-  return `<label class="option" data-i="${i}"><input type="radio" name="answer" value="${i}"><div>${label ? `<span>${esc(label)}</span>` : ''}${src ? media(src,'opt-image') : ''}</div></label>`;
-}).join('')}</div>`
+      ? `<div class="written-wrap"><div class="written-bar"><div class="written-tools"><button type="button" data-ins="$...$">Inline $</button><button type="button" data-ins="$$...$$">Block $$</button><button type="button" data-ins="\\frac{}{}">Fraction</button></div><span id="writtenCount" class="status">0 words</span></div><textarea id="writtenInput" class="written-box" placeholder="Write your derivation, steps, or explanation here...">${esc(r.text || '')}</textarea></div>`
+      : `<div id="options">${options.map((o, i) => `<label class="option ${locked && i === Number(q.correctAnswer) ? 'correct' : locked && i === Number(r.picked) ? 'wrong' : ''}"><input type="radio" name="answer" value="${i}" ${Number(r.picked) === i ? 'checked' : ''} ${locked ? 'disabled' : ''}><span>${o?.text ?? o}</span></label>`).join('')}</div>`
     }
-    <div class="actions"><button id="check">${isWritten ? 'Mark with Gemini' : 'Check answer'}</button><button id="next" class="secondary" disabled>${index === active.length - 1 ? 'Finish' : 'Next question'}</button></div>
+    <div class="actions">
+      <button id="check" ${locked ? 'disabled' : ''}>${isWritten ? 'Mark with Gemini' : 'Check answer'}</button>
+      <button id="skip" class="secondary">Skip</button>
+      <button id="next" class="secondary">${index === active.length - 1 ? 'Finish & review' : 'Next question'}</button>
+    </div>
+    <div class="actions">
+  <button id="check">${isWritten ? 'Mark with Gemini' : 'Check answer'}</button>
+  <button id="skip" class="secondary">Skip for now</button>
+  <button id="next" class="secondary">${index === active.length - 1 ? 'Finish' : 'Next'}</button>
+</div>
     <div id="feedback"></div>
   `;
 
   paintTimer();
   if (isWritten) {
     const ta = $('writtenInput'), cnt = $('writtenCount');
+    ta.disabled = locked;
     const sync = () => {
       const w = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
       cnt.textContent = `${w} ${w === 1 ? 'word' : 'words'}`;
+      if (!locked) r.text = ta.value;
     };
+    sync();
     ta.addEventListener('input', sync);
     root.querySelectorAll('[data-ins]').forEach(btn => btn.addEventListener('click', () => {
+      if (locked) return;
       const tpl = btn.dataset.ins, s = ta.selectionStart, e = ta.selectionEnd;
       const val = tpl.includes('...') ? tpl.replace('...', ta.value.slice(s, e)) : tpl;
       ta.setRangeText(val, s, e, 'end');
       ta.focus();
       sync();
     }));
+  } else {
+    root.querySelectorAll('input[name="answer"]').forEach(inp => inp.addEventListener('change', () => {
+      if (!locked) r.picked = Number(inp.value);
+    }));
   }
+
+  if (locked) {
+    if (isWritten) renderWrittenFeedback(q, r);
+    else renderMcqFeedback(q, r);
+  }
+
+  root.querySelectorAll('[data-jump]').forEach(btn => {
+    btn.onclick = () => { saveDraft(); index = Number(btn.dataset.jump); render(); };
+  });
+
   if (window.MathJax?.typesetPromise) MathJax.typesetPromise([root]);
   $('check').onclick = isWritten ? checkWrittenAnswer : checkAnswer;
-  $('next').onclick = () => { index++; answered = false; render(); };
+  $('skip').onclick = () => {
+    saveDraft();
+    if (r.status === 'unanswered') r.status = 'skipped';
+    const nextPending = responses.findIndex((item, i) => i > index && (item.status === 'unanswered' || item.status === 'skipped'));
+    const firstPending = responses.findIndex(item => item.status === 'unanswered' || item.status === 'skipped');
+    if (nextPending !== -1) index = nextPending;
+    else if (firstPending !== -1) index = firstPending;
+    else index = active.length;
+    render();
+  };
+  $('next').onclick = () => { saveDraft(); index++; render(); };
 }
 
 function checkAnswer() {
-  if (answered) return;
+  const r = responses[index];
+  if (!r || r.status === 'correct' || r.status === 'wrong') return;
   const chosen = document.querySelector('input[name="answer"]:checked');
   if (!chosen) { $('feedback').textContent = 'Please select an answer first.'; return; }
   const q = active[index], picked = Number(chosen.value), correct = Number(q.correctAnswer);
-  answered = true;
-  if (picked === correct) score++;
+  r.picked = picked;
+  r.status = picked === correct ? 'correct' : 'wrong';
   document.querySelectorAll('.option').forEach((el, i) => {
     if (i === correct) el.classList.add('correct');
     else if (i === picked) el.classList.add('wrong');
     el.querySelector('input').disabled = true;
   });
-  const fb = $('feedback');
-  fb.className = 'feedback ' + (picked === correct ? 'good' : 'bad');
-  const ans = q.options?.[correct];
-  fb.innerHTML = `<b>${picked === correct ? 'Correct!' : 'Not quite.'}</b> Correct answer: ${ans?.text ?? ans ?? 'See explanation'}${ans?.image ? media(ans.image, 'answer-image') : ''}${q.answerImage ? media(q.answerImage, 'answer-image') : ''}<div style="margin-top:9px"><b>Explanation:</b> ${q.explanation || 'No explanation supplied.'}</div>`;
+  renderMcqFeedback(q, r);
   $('check').disabled = true;
-  $('next').disabled = false;
-  if (window.MathJax?.typesetPromise) MathJax.typesetPromise([fb]);
 }
 
 async function checkWrittenAnswer() {
-  if (answered) return;
+  const r = responses[index];
+  if (!r || r.status === 'correct' || r.status === 'wrong') return;
   const ta = $('writtenInput'), fb = $('feedback'), studentAnswer = ta?.value.trim() || '';
   if (!studentAnswer) { fb.className = 'feedback bad'; fb.textContent = 'Write an answer first.'; return; }
   const apiKey = $('geminiKey')?.value.trim() || '';
@@ -441,15 +537,15 @@ async function checkWrittenAnswer() {
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.error?.message || `HTTP ${res.status}`);
     const raw = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
-    const r = JSON.parse(raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '') || '{}');
-    const marks = Number(r.marks ?? 0), passed = Boolean(r.pass ?? marks >= maxMarks * 0.5);
-    answered = true;
+    const parsed = JSON.parse(raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '') || '{}');
+    const marks = Number(parsed.marks ?? 0), passed = Boolean(parsed.pass ?? marks >= maxMarks * 0.5);
+    r.text = studentAnswer;
+    r.marks = marks;
+    r.maxMarks = maxMarks;
+    r.feedback = parsed.feedback || '';
+    r.status = passed ? 'correct' : 'wrong';
     ta.disabled = true;
-    if (passed) score++;
-    fb.className = 'feedback ' + (passed ? 'good' : 'bad');
-    fb.innerHTML = `<b>${passed ? 'Pass' : 'Needs work'}</b> (${esc(marks)}/${maxMarks})<div style="margin-top:8px">${esc(r.feedback || '')}</div>${media(q.answerImage, 'answer-image')}<div style="margin-top:8px"><b>Explanation:</b> ${q.explanation || 'No explanation supplied.'}</div>`;
-    $('next').disabled = false;
-    if (window.MathJax?.typesetPromise) MathJax.typesetPromise([fb]);
+    renderWrittenFeedback(q, r);
   } catch (err) {
     $('check').disabled = false;
     fb.className = 'feedback bad';
