@@ -9,11 +9,19 @@ jobs:
   screenshots:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: npm ci && npx playwright install --with-deps chromium
+      - name: Install Playwright (no lockfile needed)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm init -y >/dev/null
+            npm install --no-save playwright
+          fi
+          npx playwright install --with-deps chromium
       - run: node scripts/build-screenshots.mjs
       - name: Commit updated screenshots
         run: |
