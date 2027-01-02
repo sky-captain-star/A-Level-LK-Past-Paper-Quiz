@@ -1,0 +1,2948 @@
+{
+ "questions": [
+  {
+   "id": "physics-em-s1-q01",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1993,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "A rectangular coil of length 0.10 m and breadth 0.04 m has 500 turns and is placed in a uniform magnetic field of flux density 0.10 T. If the coil carries a current of $10^{-2}$ A, the maximum possible torque on the coil is",
+   "options": [
+    {
+     "text": "$10^{-3}$ N m"
+    },
+    {
+     "text": "$2\\times10^{-3}$ N m"
+    },
+    {
+     "text": "$3\\times10^{-3}$ N m"
+    },
+    {
+     "text": "$4\\times10^{-3}$ N m"
+    },
+    {
+     "text": "$5\\times10^{-3}$ N m"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$\\tau=NIAB=500\\times10^{-2}\\times0.004\\times0.10=2\\times10^{-3}$ N m."
+  },
+  {
+   "id": "physics-em-s1-q02",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1994,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "Consider the following statements about magnets.\n(A) Most common permanent magnets are made from alloys containing Fe, with Ni or Co.\n(B) If a permanent magnet is heated it may lose its magnetism.\n(C) If a bar magnet is carefully broken into two equal halves along its axis of magnetization, each piece will be an equally strong magnet.\nOf the above statements",
+   "options": [
+    {
+     "text": "Only B is true"
+    },
+    {
+     "text": "Only A and B are true"
+    },
+    {
+     "text": "Only A and C are true"
+    },
+    {
+     "text": "Only B and C are true"
+    },
+    {
+     "text": "All A, B and C are true"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "A and B are standard properties; the two identical halves are equally strong as each other."
+  },
+  {
+   "id": "physics-em-s1-q03",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1995,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "Which of the following combinations of units is equivalent to the tesla?",
+   "options": [
+    {
+     "text": "$\\frac{m}{C\\,s}$"
+    },
+    {
+     "text": "$\\frac{N\\,s}{C}$"
+    },
+    {
+     "text": "$\\frac{N}{C\\,m}$"
+    },
+    {
+     "text": "$\\frac{N\\,s}{C\\,m}$"
+    },
+    {
+     "text": "$\\frac{N\\,s}{m}$"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$B=F/qv$, so $1\\,T=1\\,N\\,s\\,C^{-1}m^{-1}$."
+  },
+  {
+   "id": "physics-em-s1-q04",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1999,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "A wire PQ of length 0.15 m and mass 0.015 kg is free to slide on two smooth vertical wires, as shown. If a magnetic field of flux density 1.0 T is applied into the paper, the current I required to keep PQ in equilibrium is",
+   "image": "images/em-s1-q04.png",
+   "options": [
+    {
+     "text": "1 A"
+    },
+    {
+     "text": "3 A"
+    },
+    {
+     "text": "5 A"
+    },
+    {
+     "text": "10 A"
+    },
+    {
+     "text": "15 A"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$BIL=mg \\Rightarrow I=0.15/0.15=1$ A."
+  },
+  {
+   "id": "physics-em-s1-q05",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2002,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "A horizontal conducting wire XY of length 20 cm and mass 4.5 g is suspended by a pair of light wires in a magnetic field of 0.15 T directed into the paper, perpendicular to the wire. What current in XY will make the tension in the light wires zero?",
+   "image": "images/em-s1-q05.png",
+   "options": [
+    {
+     "text": "0.15 A, $X\\to Y$"
+    },
+    {
+     "text": "0.15 A, $Y\\to X$"
+    },
+    {
+     "text": "1.5 A, $X\\to Y$"
+    },
+    {
+     "text": "1.5 A, $Y\\to X$"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "$I=mg/BL=0.045/0.03=1.5$ A; an upward force needs current from X to Y."
+  },
+  {
+   "id": "physics-em-s1-q06",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2004,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "The magnitude of the magnetic force on a straight current-carrying wire in a uniform magnetic field is determined by",
+   "options": [
+    {
+     "text": "the flux density, the current, the length of the wire and the angle between the field and the wire only"
+    },
+    {
+     "text": "the flux density, the current and the length of the wire only"
+    },
+    {
+     "text": "the flux density, the current and the angle between the field and the wire only"
+    },
+    {
+     "text": "the flux density and the length of the wire only"
+    },
+    {
+     "text": "the flux density and the current only"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$F=BIL\\sin\\theta$."
+  },
+  {
+   "id": "physics-em-s1-q07",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2006,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "A cylindrical satellite of radius R and length l has a wire PQRS wrapped around it in a rectangular shape. A current i flows through PQRS at an instant when the earth's magnetic field B is along PQ.",
+   "image": "images/em-s1-q07.png",
+   "options": [
+    {
+     "text": "A net force 2RiB and a torque 2RliB act on the satellite"
+    },
+    {
+     "text": "A net force 2liB and a torque 2RliB act on the satellite"
+    },
+    {
+     "text": "No net force but a torque RliB acts"
+    },
+    {
+     "text": "No net force but a torque 2RliB acts"
+    },
+    {
+     "text": "Neither a net force nor a net torque acts"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Net force on a closed loop in a uniform field is zero; $\\tau=BiA=2RliB$."
+  },
+  {
+   "id": "physics-em-s1-q08",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2008,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "A magnet with flux density 1.0 T between its poles is on an electronic balance. A rectangular wire loop of resistance $10\\,\\Omega$, connected to a 40 V battery of zero internal resistance, is held so that side AB is completely inside the field and the plane of the loop is perpendicular to the field. The loop is fixed. When switch $S_1$ is closed, the balance reading",
+   "image": "images/em-s1-q08.png",
+   "options": [
+    {
+     "text": "will decrease by 200 grams"
+    },
+    {
+     "text": "will decrease by 20 grams"
+    },
+    {
+     "text": "will increase by 200 grams"
+    },
+    {
+     "text": "will increase by 20 grams"
+    },
+    {
+     "text": "will not change"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$I=4$ A and $F=BIL=0.2$ N for $AB=5$ cm, about 20 g. The force on the magnet is upward."
+  },
+  {
+   "id": "physics-em-s1-q09",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2013,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "A wire bent into a semicircle forms a closed loop carrying current I as shown. The loop lies in the XY plane in a uniform magnetic field along Y. Which is true of the forces on the circular and straight portions?",
+   "image": "images/em-s1-q09.png",
+   "options": [
+    {
+     "text": "Circular: zero; straight: into the paper"
+    },
+    {
+     "text": "Circular: zero; straight: out of the paper"
+    },
+    {
+     "text": "Circular: into the paper; straight: into the paper"
+    },
+    {
+     "text": "Circular: into the paper; straight: out of the paper"
+    },
+    {
+     "text": "Circular: out of the paper; straight: into the paper"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Straight part (current +x, field +y) is pushed out of the paper; the arc gets an equal force into the paper."
+  },
+  {
+   "id": "physics-em-s1-q10",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2016,
+   "subtopic": "Magnetic fields and force on a current-carrying conductor",
+   "question": "Straight wire sections AO, OB, CO and OD of equal length, with $A\\hat{O}C=B\\hat{O}D$, carry currents I as shown, perpendicular to a magnetic field. The structure experiences",
+   "image": "images/em-s1-q10.png",
+   "options": [
+    {
+     "text": "a resultant force in the plane of the paper, upward"
+    },
+    {
+     "text": "a resultant force in the plane of the paper, downward"
+    },
+    {
+     "text": "a resultant force in the plane of the paper, to the right"
+    },
+    {
+     "text": "a resultant force in the plane of the paper, to the left"
+    },
+    {
+     "text": "no resultant force"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Both paths have a net displacement to the right; with B into the paper the force is upward."
+  },
+  {
+   "id": "physics-em-s2-q01",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1992,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two identical circular loops of radius R are a distance R apart and carry current I in the directions shown. The magnetic flux density at the midpoint O",
+   "image": "images/em-s2-q01.png",
+   "options": [
+    {
+     "text": "is directed along OX"
+    },
+    {
+     "text": "is directed along OX'"
+    },
+    {
+     "text": "is directed along OY"
+    },
+    {
+     "text": "is directed along OY'"
+    },
+    {
+     "text": "is zero"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "The fields of the two loops add along the axis. Note: the printed key accepts both 1 and 2."
+  },
+  {
+   "id": "physics-em-s2-q02",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1992,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two bar magnets and a current-carrying coil are arranged as shown. Which diagram (1 to 5) best represents the magnetic field?",
+   "image": "images/em-s2-q02.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Answer from the printed key."
+  },
+  {
+   "id": "physics-em-s2-q03",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1993,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "The diagram shows an electromagnet with a coil A and a core B. Which combination would make the magnet stronger? (number of turns in A, core B)",
+   "image": "images/em-s2-q03.png",
+   "options": [
+    {
+     "text": "Small, soft iron"
+    },
+    {
+     "text": "Small, steel"
+    },
+    {
+     "text": "Large, soft iron"
+    },
+    {
+     "text": "Large, copper"
+    },
+    {
+     "text": "Large, air"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "More turns and a soft-iron core give a stronger field."
+  },
+  {
+   "id": "physics-em-s2-q04",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1993,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two long straight wires are connected by a circular section of radius R, as shown. All lie in one plane and carry current I. The flux density at the centre O is",
+   "image": "images/em-s2-q04.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0 I}{R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{2R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{4R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{8R}$"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The radial straight parts give no field at O; a quarter circle gives a quarter of $\\mu_0I/2R$."
+  },
+  {
+   "id": "physics-em-s2-q05",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1993,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Four compass needles A, B, C and D are placed around a strong electromagnet. If the current is reversed,",
+   "image": "images/em-s2-q05.png",
+   "options": [
+    {
+     "text": "the directions of A, B, C and D remain unchanged"
+    },
+    {
+     "text": "the directions of A, B, C and D are reversed"
+    },
+    {
+     "text": "only A and D are reversed"
+    },
+    {
+     "text": "only B and C are reversed"
+    },
+    {
+     "text": "only A and B are reversed"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Reversing the current reverses the field everywhere."
+  },
+  {
+   "id": "physics-em-s2-q06",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1994,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two circular loops are at right angles with a common centre O. The vertical loop has radius r and current I; the horizontal loop has radius 3r and current 4I. The flux density at O is",
+   "image": "images/em-s2-q06.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0 I}{6r}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{3r}$"
+    },
+    {
+     "text": "$\\frac{5\\mu_0 I}{6r}$"
+    },
+    {
+     "text": "$\\frac{7\\mu_0 I}{6r}$"
+    },
+    {
+     "text": "$\\frac{25\\mu_0 I}{18r}$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "$B=\\frac{\\mu_0I}{r}\\sqrt{(1/2)^2+(2/3)^2}=\\frac{5\\mu_0I}{6r}$."
+  },
+  {
+   "id": "physics-em-s2-q07",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1996,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Which current-carrying solenoid combination (1 to 5) produces the field lines shown?",
+   "image": "images/em-s2-q07.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Answer from the printed key."
+  },
+  {
+   "id": "physics-em-s2-q08",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1996,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A, B and C are long straight thin wires perpendicular to the paper. Currents in A and B are into the paper and in C out of the paper. The resultant force on B due to A and C is",
+   "image": "images/em-s2-q08.png",
+   "options": [
+    {
+     "text": "zero"
+    },
+    {
+     "text": "perpendicular to the line joining A, B and C"
+    },
+    {
+     "text": "directed from B to C"
+    },
+    {
+     "text": "directed from B to A"
+    },
+    {
+     "text": "dependent on the magnitudes of the currents"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "A attracts B and C repels B, so both forces point towards A."
+  },
+  {
+   "id": "physics-em-s2-q09",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1996,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A current I flows in wire ABCD. AB and CD are straight and BC is an arc of radius R subtending $\\theta$ (radians). The flux density at the centre O is",
+   "image": "images/em-s2-q09.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0 I\\theta}{8\\pi R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I\\theta}{4\\pi R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I\\theta}{2\\pi R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I\\theta}{2R}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I\\theta}{R}$"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "An arc gives $\\mu_0I\\theta/4\\pi R$; the radial parts give nothing."
+  },
+  {
+   "id": "physics-em-s2-q10",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Which graph best shows the variation of B along the axis of a short solenoid carrying a constant current?",
+   "image": "images/em-s2-q10.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "B is nearly uniform inside and falls off beyond the ends."
+  },
+  {
+   "id": "physics-em-s2-q11",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "The loop shown carries current I. The flux density at O is",
+   "image": "images/em-s2-q11.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0I}{8}\\left(\\frac{3}{R_1}+\\frac{1}{R_2}\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{4}\\left(\\frac{3}{R_1}+\\frac{1}{R_2}\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{8}\\left(\\frac{1}{R_1}+\\frac{1}{R_2}\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{8(R_1+R_2)}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{2}\\left(\\frac{2}{R_1}+\\frac{1}{R_2}\\right)$"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Three quarters of a circle of radius $R_1$ plus one quarter of radius $R_2$."
+  },
+  {
+   "id": "physics-em-s2-q12",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Straight wires AB and CD carry equal currents I, placed symmetrically at right angles. AB is infinitely long and CD is finite. The magnetic effect on CD due to AB gives",
+   "image": "images/em-s2-q12.png",
+   "options": [
+    {
+     "text": "a resultant force and a clockwise couple"
+    },
+    {
+     "text": "a resultant force and an anticlockwise couple"
+    },
+    {
+     "text": "zero resultant force and a clockwise couple"
+    },
+    {
+     "text": "zero resultant force and an anticlockwise couple"
+    },
+    {
+     "text": "zero resultant force and zero couple"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The two halves of CD feel equal and opposite forces: right half up, left half down."
+  },
+  {
+   "id": "physics-em-s2-q13",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1998,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A circular coil carries a current as shown. XY is part of a long straight current-carrying wire passing over the coil through its centre. The force on XY due to the coil is",
+   "image": "images/em-s2-q13.png",
+   "options": [
+    {
+     "text": "normal to the coil, into the page"
+    },
+    {
+     "text": "normal to the coil, out of the page"
+    },
+    {
+     "text": "parallel to XY, towards Y"
+    },
+    {
+     "text": "at right angles to XY, to the right"
+    },
+    {
+     "text": "at right angles to XY, to the left"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Answer from the printed key."
+  },
+  {
+   "id": "physics-em-s2-q14",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1998,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A current flows in a single-turn circular loop. The same wire is bent into a two-turn loop carrying the same current. The flux density at the centre changes by a factor of",
+   "options": [
+    {
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$B=\\mu_0NI/2r$: N doubles and r halves."
+  },
+  {
+   "id": "physics-em-s2-q15",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1999,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Which diagram best represents the magnetic field around a straight wire perpendicular to the paper carrying current into the paper?",
+   "image": "images/em-s2-q15.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Concentric clockwise circles, spaced further apart with distance."
+  },
+  {
+   "id": "physics-em-s2-q16",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2000,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "An infinitely long thick conductor carrying a current is placed at right angles to a uniform magnetic field. In a plane perpendicular to the current, the number of points with zero resultant flux density is",
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The wire's field cancels the uniform field at only one point."
+  },
+  {
+   "id": "physics-em-s2-q17",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2000,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A current I flows around the closed loop shown. The flux density at the centre O is",
+   "image": "images/em-s2-q17.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0I}{6}\\left[\\frac1{r_1}+\\frac1{r_2}\\right]$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{3}\\left[\\frac1{r_1}+\\frac1{r_2}\\right]$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{4}\\left[\\frac1{r_1}+\\frac1{r_2}\\right]$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{4}\\left[\\frac1{r_1}-\\frac1{r_2}\\right]$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{6}\\left[\\frac1{r_1}-\\frac1{r_2}\\right]$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Arcs of each radius total a half circle, and all contribute in the same direction."
+  },
+  {
+   "id": "physics-em-s2-q18",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2001,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A current I flows around the closed loop shown. The flux density at the centre O is",
+   "image": "images/em-s2-q18.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0I}{2}\\left(\\frac1a+\\frac1b\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{4}\\left(\\frac1a+\\frac1b\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{8}\\left(\\frac1a+\\frac1b\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{8}\\left(\\frac1a-\\frac1b\\right)$"
+    },
+    {
+     "text": "$\\frac{\\mu_0I}{16}\\left(\\frac1a-\\frac1b\\right)$"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Two quarter arcs with opposite current directions."
+  },
+  {
+   "id": "physics-em-s2-q19",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2001,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A compass is placed on top of a wire as shown. When a large current passes through the wire, which diagram best shows the needle? Neglect the earth's field.",
+   "image": "images/em-s2-q19.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Above a wire carrying current to the right, the field points towards the bottom of the page."
+  },
+  {
+   "id": "physics-em-s2-q20",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2001,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two parallel long wires A and B carry identical currents in the same direction. Which diagram best represents the field in a plane perpendicular to the wires?",
+   "image": "images/em-s2-q20.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Like currents give combined loops around both wires."
+  },
+  {
+   "id": "physics-em-s2-q21",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2003,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Loops A, B and C consist of concentric half or quarter circles of radii r, 2r and 3r, each carrying current I. The flux densities at O are $B_A$, $B_B$ and $B_C$. Then",
+   "image": "images/em-s2-q21.png",
+   "options": [
+    {
+     "text": "$B_A>B_C>B_B$"
+    },
+    {
+     "text": "$B_A=B_B=B_C$"
+    },
+    {
+     "text": "$B_A>B_B>B_C$"
+    },
+    {
+     "text": "$B_A<B_C<B_B$"
+    },
+    {
+     "text": "$B_A=B_B>B_C$"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "In units of $\\mu_0I/4r$: $B_A=4/3$, $B_C=13/12$, $B_B=2/3$."
+  },
+  {
+   "id": "physics-em-s2-q22",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "Unknown",
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "The diameter of a current-carrying wire decreases from left to right, and current flows left to right.\n(A) The current decreases along the wire.\n(B) The potential drop per unit length increases along the wire.\n(C) The flux density at the surface of the wire due to the current decreases along the wire.",
+   "image": "images/em-s2-q22.png",
+   "options": [
+    {
+     "text": "Only (A) is true"
+    },
+    {
+     "text": "Only (B) is true"
+    },
+    {
+     "text": "Only (C) is true"
+    },
+    {
+     "text": "Only (B) and (C) are true"
+    },
+    {
+     "text": "All (A), (B) and (C) are true"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The current is constant; resistance per length rises; surface field $\\mu_0I/2\\pi r$ increases."
+  },
+  {
+   "id": "physics-em-s2-q23",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2004,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two long parallel wires a distance D apart carry equal currents I in the same direction. Which graph best shows the magnitude of B along PQ?",
+   "image": "images/em-s2-q23.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "B is zero midway and rises towards each wire."
+  },
+  {
+   "id": "physics-em-s2-q24",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2004,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "XY is a long vertical wire carrying current I upward. Compass needles at positions $P_1$ to $P_5$ on a horizontal plane ABCD point as shown. At which position does the needle point in the direction of the horizontal component of the earth's field?",
+   "image": "images/em-s2-q24.png",
+   "options": [
+    {
+     "text": "$P_1$"
+    },
+    {
+     "text": "$P_2$"
+    },
+    {
+     "text": "$P_3$"
+    },
+    {
+     "text": "$P_4$"
+    },
+    {
+     "text": "$P_5$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Answer from the printed key."
+  },
+  {
+   "id": "physics-em-s2-q25",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2005,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A thin uniform wire PQ carrying current I is held without support above an infinitely long horizontal wire RS carrying the same current. If the mass per unit length of PQ is m, its equilibrium height h is",
+   "image": "images/em-s2-q25.png",
+   "options": [
+    {
+     "text": "$h=\\frac{\\mu_0I^2}{mg}$"
+    },
+    {
+     "text": "$h=\\frac{\\mu_0I^2}{2mg}$"
+    },
+    {
+     "text": "$h=\\frac{\\mu_0I^2}{2\\pi mg}$"
+    },
+    {
+     "text": "$h=\\frac{\\mu_0I^2}{\\pi mg}$"
+    },
+    {
+     "text": "$h=\\frac{\\mu_0I^2}{\\pi^2mg}$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "$\\mu_0I^2/2\\pi h=mg$."
+  },
+  {
+   "id": "physics-em-s2-q26",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2006,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A long insulated wire carrying current I is bent into a flat circular coil of N turns and radius r, with straight ends extending far as shown. The flux density at the centre C is",
+   "image": "images/em-s2-q26.png",
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "$\\frac{N\\mu_0I}{2\\pi r}+\\frac{\\mu_0I}{2r}$"
+    },
+    {
+     "text": "$\\frac{N\\mu_0I}{2r}-\\frac{\\mu_0I}{2\\pi r}$"
+    },
+    {
+     "text": "$\\frac{N\\mu_0I}{2r}+\\frac{\\mu_0I}{2\\pi r}$"
+    },
+    {
+     "text": "$\\frac{N\\mu_0I}{2r}-\\frac{\\mu_0I}{2r}$"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The coil field and straight-wire field are in the same direction."
+  },
+  {
+   "id": "physics-em-s2-q27",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2009,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A weak current of $10\\,\\mu A$ flows along a path 1 mm long between brain cells. The flux density produced by this current element at P, 2 cm away, is ($\\mu_0=4\\pi\\times10^{-7}$ T m A$^{-1}$)",
+   "image": "images/em-s2-q27.png",
+   "options": [
+    {
+     "text": "$2.5\\times10^{-10}$ T"
+    },
+    {
+     "text": "$1.0\\times10^{-10}$ T"
+    },
+    {
+     "text": "$2.5\\times10^{-11}$ T"
+    },
+    {
+     "text": "$1.0\\times10^{-11}$ T"
+    },
+    {
+     "text": "$2.5\\times10^{-12}$ T"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "$B=\\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{r^2}=2.5\\times10^{-12}$ T."
+  },
+  {
+   "id": "physics-em-s2-q28",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2009,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Four long parallel wires pass normally through the vertices of a square, carrying equal currents in the directions shown. If free to move, which diagram shows the directions in which they move?",
+   "image": "images/em-s2-q28.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Like currents attract and unlike currents repel; add the three forces on each wire."
+  },
+  {
+   "id": "physics-em-s2-q29",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2010,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Particles of charge $+Q$ and $-Q$ revolve in opposite directions on a circle of radius r with angular frequency $\\omega$. The flux density at the centre is",
+   "image": "images/em-s2-q29.png",
+   "options": [
+    {
+     "text": "zero"
+    },
+    {
+     "text": "$\\frac{\\mu_0 Q\\omega}{4\\pi r}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 Q\\omega}{2\\pi r}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 Q\\omega}{2\\pi^2 r}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 Q\\omega}{4r}$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The currents add: $I=Q\\omega/\\pi$, $B=\\mu_0I/2r$."
+  },
+  {
+   "id": "physics-em-s2-q30",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2010,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Two long parallel wires normal to the paper carry equal currents in opposite directions. Which graph best shows the y-component of B along the x axis?",
+   "image": "images/em-s2-q30.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Between the wires the fields add, with a minimum at the centre."
+  },
+  {
+   "id": "physics-em-s2-q31",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "Unknown",
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Equal currents I flow in wires A (a circular loop of radius R), B and C (long straight wires with a loop of radius R). $B_A$, $B_B$, $B_C$ are the flux densities at the loop centres. Then",
+   "image": "images/em-s2-q31.png",
+   "options": [
+    {
+     "text": "$B_A>B_B>B_C$"
+    },
+    {
+     "text": "$B_B>B_A>B_C$"
+    },
+    {
+     "text": "$B_A<B_B<B_C$"
+    },
+    {
+     "text": "$B_B=B_C<B_A$"
+    },
+    {
+     "text": "$B_A=B_B=B_C$"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The straight-wire field adds to the loop field in B and opposes it in C."
+  },
+  {
+   "id": "physics-em-s2-q32",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "2012 N",
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A loop of two concentric semicircles of radii 2R and R (figure 1) has the smaller semicircle bent out of the plane until it is flipped over (figure 2). Which graph best shows the component of B into the page at O against the angle $\\theta$?",
+   "image": "images/em-s2-q32.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$B=\\frac{\\mu_0I}{4}\\left(\\frac1{2R}+\\frac{\\cos\\theta}{R}\\right)$."
+  },
+  {
+   "id": "physics-em-s2-q33",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2013,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "The lower half of a circular loop of radius a has resistance R and the upper half 2R. With total current I entering and leaving as shown, the flux density at the centre O is",
+   "image": "images/em-s2-q33.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0 I}{4a}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{6a}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{12a}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{16a}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{18a}$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Currents $2I/3$ and $I/3$ give opposing fields: $\\mu_0I/12a$."
+  },
+  {
+   "id": "physics-em-s2-q34",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "Unknown",
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A wire is bent into the form shown and carries current I. The flux density at O is",
+   "image": "images/em-s2-q34.png",
+   "options": [
+    {
+     "text": "$\\frac{\\mu_0 I}{4r}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{8r}$"
+    },
+    {
+     "text": "$\\frac{3\\mu_0 I}{2r}$"
+    },
+    {
+     "text": "$\\frac{\\mu_0 I}{2r}$"
+    },
+    {
+     "text": "$\\frac{3\\mu_0 I}{8r}$"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Answer from the printed key."
+  },
+  {
+   "id": "physics-em-s2-q35",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2014,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Identical loops in arrangements A, B and C carry equal currents as shown (C has two loops close together at X). P is midway between X and Y. The flux densities at P are $B_A$, $B_B$, $B_C$. Then",
+   "image": "images/em-s2-q35.png",
+   "options": [
+    {
+     "text": "$B_A>B_B>B_C$"
+    },
+    {
+     "text": "$B_A>B_C>B_B$"
+    },
+    {
+     "text": "$B_B>B_C>B_A$"
+    },
+    {
+     "text": "$B_C>B_B>B_A$"
+    },
+    {
+     "text": "$B_C>B_A>B_B$"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Answer from the printed key; compare whether the loop fields at P add or cancel."
+  },
+  {
+   "id": "physics-em-s2-q36",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2015,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "A long straight wire carrying current I lies along the axis through the centre P of a circular loop carrying current I.\n(A) The net force and torque on the loop due to the wire are zero.\n(B) If the wire is moved parallel to the axis to point Q, there is a net torque on the loop.\n(C) If the wire is moved to Q, the net force on the loop is not zero.",
+   "image": "images/em-s2-q36.png",
+   "options": [
+    {
+     "text": "Only A is true"
+    },
+    {
+     "text": "Only B is true"
+    },
+    {
+     "text": "Only C is true"
+    },
+    {
+     "text": "Only A and B are true"
+    },
+    {
+     "text": "A, B and C are all true"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "At the centre the wire's field is parallel to the loop current. Off centre there is a torque but no net force."
+  },
+  {
+   "id": "physics-em-s2-q37",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2016,
+   "subtopic": "Magnetic effect of electric currents",
+   "question": "Three long wires carrying equal currents I are perpendicular to the paper at A, B and C, with OA = 1 m, OB = 1 m, OC = 2 m. Two more wires are at $x_0=2$ m and $y_0=2$ m. Which currents give a resultant field of magnitude $\\mu_0I/2\\pi$ in the positive y direction at O?",
+   "image": "images/em-s2-q37.png",
+   "options": [
+    {
+     "text": "At $x_0$: 3I $\\odot$; at $y_0$: 4I $\\otimes$"
+    },
+    {
+     "text": "At $x_0$: 4I $\\odot$; at $y_0$: 6I $\\odot$"
+    },
+    {
+     "text": "At $x_0$: 4I $\\odot$; at $y_0$: 3I $\\odot$"
+    },
+    {
+     "text": "At $x_0$: 4I $\\otimes$; at $y_0$: 4I $\\odot$"
+    },
+    {
+     "text": "At $x_0$: 6I $\\odot$; at $y_0$: 4I $\\odot$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Option 3 cancels the x-components and gives the required magnitude. Note: check the field direction (+y or -y) against the original paper."
+  },
+  {
+   "id": "physics-em-s3-q01",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1992,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A uniform magnetic field is directed into the paper. Two electrons are projected from O with the same speed in opposite horizontal directions. Which diagram best shows their paths?",
+   "image": "images/em-s3-q01.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The electron moving right curves down; the one moving left curves up."
+  },
+  {
+   "id": "physics-em-s3-q02",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1992,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A particle P moves in a uniform field as shown. Which combinations of particle and field give this motion?\nA. Positively charged, electric\nB. Negatively charged, magnetic\nC. Uncharged, gravitational",
+   "image": "images/em-s3-q02.png",
+   "options": [
+    {
+     "text": "Only A"
+    },
+    {
+     "text": "Only B"
+    },
+    {
+     "text": "Only C"
+    },
+    {
+     "text": "Only A and B"
+    },
+    {
+     "text": "Only A and C"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "A magnetic field in the plane of motion cannot bend the path within that plane."
+  },
+  {
+   "id": "physics-em-s3-q03",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1992,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A dense beam of protons moving in the same direction tends to spread out. Consider:\nA. A dense beam of protons moving in the same direction tends to shrink.\nB. A dense beam of negative ions moving in the same direction tends to spread out.\nC. Overlapping dense beams of protons and electrons of equal densities moving in opposite directions tend to shrink.",
+   "options": [
+    {
+     "text": "Only A is true"
+    },
+    {
+     "text": "Only B is true"
+    },
+    {
+     "text": "Only C is true"
+    },
+    {
+     "text": "Only B and C are true"
+    },
+    {
+     "text": "All are true"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Like charges repel; a neutral pair of beams has only magnetic pinching."
+  },
+  {
+   "id": "physics-em-s3-q04",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1993,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "An electron passes through a region with constant velocity. The region may have (A) $E=0, B\\neq0$; (B) $E\\neq0, B=0$; (C) $E\\neq0, B\\neq0$.",
+   "options": [
+    {
+     "text": "Only (A) is true"
+    },
+    {
+     "text": "Only (B) is true"
+    },
+    {
+     "text": "Only (C) is true"
+    },
+    {
+     "text": "Only (A) and (C) are true"
+    },
+    {
+     "text": "All are true"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "B parallel to v, or balanced electric and magnetic forces."
+  },
+  {
+   "id": "physics-em-s3-q05",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1994,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "An electron moving horizontally enters a uniform magnetic field at an angle to the horizontal, as shown. The force on it is",
+   "image": "images/em-s3-q05.png",
+   "options": [
+    {
+     "text": "perpendicular to and into the paper"
+    },
+    {
+     "text": "perpendicular to and out of the paper"
+    },
+    {
+     "text": "towards A"
+    },
+    {
+     "text": "towards C"
+    },
+    {
+     "text": "towards D"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$v\\times B$ is out of the paper; the charge is negative."
+  },
+  {
+   "id": "physics-em-s3-q06",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1995,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "An electron is fired along the axis of a long current-carrying solenoid. It strikes the screen S at",
+   "image": "images/em-s3-q06.png",
+   "options": [
+    {
+     "text": "A"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "D"
+    },
+    {
+     "text": "E"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "v is parallel to B, so there is no force."
+  },
+  {
+   "id": "physics-em-s3-q07",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A particle of charge q and velocity V enters perpendicular to a uniform field B and follows a circle of radius R. Its mass is",
+   "image": "images/em-s3-q07.png",
+   "options": [
+    {
+     "text": "$\\frac{BqR}{V}$"
+    },
+    {
+     "text": "$\\frac{Bq}{R}$"
+    },
+    {
+     "text": "$\\frac{BqR}{V^2}$"
+    },
+    {
+     "text": "$\\frac{BqR^2}{V}$"
+    },
+    {
+     "text": "$\\frac{BqV^2}{R}$"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$mV^2/R=BqV$."
+  },
+  {
+   "id": "physics-em-s3-q08",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A flat copper plate perpendicular to a uniform field B carries current I as shown. At steady state",
+   "image": "images/em-s3-q08.png",
+   "options": [
+    {
+     "text": "a current flows from X to Y"
+    },
+    {
+     "text": "a current flows from Y to X"
+    },
+    {
+     "text": "a negative voltage develops at X with respect to Y"
+    },
+    {
+     "text": "a positive voltage develops at X with respect to Y"
+    },
+    {
+     "text": "there is neither current nor voltage across X and Y"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Electrons are deflected towards X (Hall effect)."
+  },
+  {
+   "id": "physics-em-s3-q09",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1998,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A metal plate perpendicular to a horizontal field B carries a horizontal current I, setting up a vertical electric field E. The drift velocity of the electrons is",
+   "image": "images/em-s3-q09.png",
+   "options": [
+    {
+     "text": "$\\frac{E}{B}$"
+    },
+    {
+     "text": "$\\frac{B}{E}$"
+    },
+    {
+     "text": "$\\frac{IE}{B}$"
+    },
+    {
+     "text": "$\\frac{IB}{E}$"
+    },
+    {
+     "text": "IBE"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$eE=evB$."
+  },
+  {
+   "id": "physics-em-s3-q10",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1999,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "In vacuum, an electron beam enters a uniform field B as shown, both in the plane of the paper. The path of the electrons is",
+   "image": "images/em-s3-q10.png",
+   "options": [
+    {
+     "text": "not affected"
+    },
+    {
+     "text": "bent towards the left"
+    },
+    {
+     "text": "bent towards the right"
+    },
+    {
+     "text": "bent upwards out of the paper"
+    },
+    {
+     "text": "bent downwards into the paper"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "$-e\\,v\\times B$ points into the paper."
+  },
+  {
+   "id": "physics-em-s3-q11",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2000,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "Regarding the Hall effect:\n(A) The sign of the Hall voltage is independent of the sign of the charge carriers.\n(B) No Hall voltage is generated when B is parallel to the current.\n(C) The Hall effect is a consequence of the force on a moving charge in a magnetic field.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The sign does depend on the carriers, so only B and C are true."
+  },
+  {
+   "id": "physics-em-s3-q12",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2002,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "Positive particles move upward through A, and an electron moves downward through B. The electrostatic ($F_e$) and magnetic ($F_m$) forces on the electron are",
+   "image": "images/em-s3-q12.png",
+   "options": [
+    {
+     "text": "$F_e$ towards A, $F_m$ away from A"
+    },
+    {
+     "text": "both away from A"
+    },
+    {
+     "text": "both towards A"
+    },
+    {
+     "text": "$F_e$ towards A, $F_m$ out of the paper"
+    },
+    {
+     "text": "$F_e$ towards A, $F_m$ into the paper"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Opposite charges attract, and both conventional currents are upward so they attract."
+  },
+  {
+   "id": "physics-em-s3-q13",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2005,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "An electron beam enters between parallel plates 1 cm apart at $10^6$ m s$^{-1}$. The p.d. is 200 V. The magnetic field needed to keep the beam along y is",
+   "image": "images/em-s3-q13.png",
+   "options": [
+    {
+     "text": "$2.0\\times10^{-4}$ T along the beam"
+    },
+    {
+     "text": "$2.0\\times10^{-4}$ T into the paper"
+    },
+    {
+     "text": "$2.0\\times10^{-2}$ T along the beam"
+    },
+    {
+     "text": "$2.0\\times10^{-2}$ T into the paper"
+    },
+    {
+     "text": "$2.0\\times10^{-2}$ T out of the paper"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$B=E/v=2\\times10^4/10^6=0.02$ T."
+  },
+  {
+   "id": "physics-em-s3-q14",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2007,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A particle of charge q and mass m moves perpendicular to a uniform field in a circle of radius R with frequency f. The flux density is",
+   "options": [
+    {
+     "text": "$\\frac{mf}{q}$"
+    },
+    {
+     "text": "$\\frac{2\\pi fm}{q}$"
+    },
+    {
+     "text": "$\\frac{m}{2\\pi fq}$"
+    },
+    {
+     "text": "$\\frac{m}{qR}$"
+    },
+    {
+     "text": "$\\frac{qf}{2\\pi R}$"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$f=qB/2\\pi m$."
+  },
+  {
+   "id": "physics-em-s3-q15",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2008,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "Charges moving with velocity v separately enter five regions with uniform E and B, always perpendicular to each other. Which configuration allows a charge to cross without changing direction?",
+   "image": "images/em-s3-q15.png",
+   "options": [
+    {
+     "text": "Configuration 1"
+    },
+    {
+     "text": "Configuration 2"
+    },
+    {
+     "text": "Configuration 3"
+    },
+    {
+     "text": "Configuration 4"
+    },
+    {
+     "text": "Configuration 5"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "Only there can the electric and magnetic forces cancel."
+  },
+  {
+   "id": "physics-em-s3-q16",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2009,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "An electron travels along an arc of radius R with speed v in a uniform magnetic field. The flux density is",
+   "image": "images/em-s3-q16.png",
+   "options": [
+    {
+     "text": "$\\sqrt{\\frac{mv}{eR}}$"
+    },
+    {
+     "text": "$\\left(\\frac{mv}{eR}\\right)^2$"
+    },
+    {
+     "text": "$\\frac{mv}{2eR}$"
+    },
+    {
+     "text": "$\\frac{mv}{eR}$"
+    },
+    {
+     "text": "$\\frac{2mv}{eR}$"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$evB=mv^2/R$."
+  },
+  {
+   "id": "physics-em-s3-q17",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2010,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A charged particle moves in a circle in a uniform magnetic field.\n(A) Its velocity is always perpendicular to the field.\n(B) Its period is independent of the radius.\n(C) Its speed is directly proportional to its mass/charge ratio.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All (A), (B) and (C)"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "$T=2\\pi m/qB$; $v=qBr/m$."
+  },
+  {
+   "id": "physics-em-s3-q18",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "2011 NS",
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "A copper plate $2\\times10^{-3}$ m thick and $4\\times10^{-2}$ m wide is in a field of 0.4 T. With 80 A flowing, the Hall voltage is $0.8\\times10^{-6}$ V. The number of free electrons per unit volume is ($e=1.6\\times10^{-19}$ C)",
+   "image": "images/em-s3-q18.png",
+   "options": [
+    {
+     "text": "$1.25\\times10^{29}$ m$^{-3}$"
+    },
+    {
+     "text": "$1.25\\times10^{28}$ m$^{-3}$"
+    },
+    {
+     "text": "$5\\times10^{27}$ m$^{-3}$"
+    },
+    {
+     "text": "$5\\times10^{28}$ m$^{-3}$"
+    },
+    {
+     "text": "$2\\times10^{10}$ m$^{-3}$"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$n=BI/(V_H te)=1.25\\times10^{29}$ m$^{-3}$."
+  },
+  {
+   "id": "physics-em-s3-q19",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2014,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "An electron and a proton move with equal speeds in two circles in a uniform field into the paper. Then",
+   "image": "images/em-s3-q19.png",
+   "options": [
+    {
+     "text": "electron clockwise on the small circle, proton counter-clockwise on the large"
+    },
+    {
+     "text": "electron counter-clockwise on the small circle, proton clockwise on the large"
+    },
+    {
+     "text": "electron clockwise on the large circle, proton clockwise on the small"
+    },
+    {
+     "text": "electron counter-clockwise on the large circle, proton clockwise on the small"
+    },
+    {
+     "text": "electron counter-clockwise on the small circle, proton counter-clockwise on the large"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "The lighter electron has the smaller radius and circulates clockwise."
+  },
+  {
+   "id": "physics-em-s3-q20",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2015,
+   "subtopic": "Force on a moving charge in a magnetic field",
+   "question": "Paths (A), (B) and (C) of three charges in uniform fields are shown. Which static fields produce them?",
+   "image": "images/em-s3-q20.png",
+   "options": [
+    {
+     "text": "A: electric field; B: electric field; C: electric field"
+    },
+    {
+     "text": "A: magnetic field; B: magnetic field; C: magnetic field"
+    },
+    {
+     "text": "A: electric field; B: electric field; C: magnetic field"
+    },
+    {
+     "text": "A: magnetic field; B: magnetic field; C: electric field"
+    },
+    {
+     "text": "A: magnetic field; B: electric field; C: electric field"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "A helix needs a magnetic field; the parabolic curve in C needs an electric field."
+  },
+  {
+   "id": "physics-em-s4-q01",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1992,
+   "subtopic": "Electromagnetic induction",
+   "question": "A semicircular loop OABDO rotates anticlockwise at a constant rate about O. A field into the paper exists above line POQ. The induced e.m.f. varies with time as",
+   "image": "images/em-s4-q01.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Constant magnitude, changing sign as the loop enters and leaves."
+  },
+  {
+   "id": "physics-em-s4-q02",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1993,
+   "subtopic": "Electromagnetic induction",
+   "question": "Five bent wires move with constant velocity V, their planes perpendicular to a uniform field. Which develops the largest e.m.f. across its ends?",
+   "image": "images/em-s4-q02.png",
+   "options": [
+    {
+     "text": "Wire 1"
+    },
+    {
+     "text": "Wire 2"
+    },
+    {
+     "text": "Wire 3"
+    },
+    {
+     "text": "Wire 4"
+    },
+    {
+     "text": "Wire 5"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The e.m.f. depends on the end-to-end length perpendicular to V."
+  },
+  {
+   "id": "physics-em-s4-q03",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1995,
+   "subtopic": "Electromagnetic induction",
+   "question": "A bent metal wire XY moves at constant velocity V into a uniform field at t = 0. Which graph best shows the potential of X with respect to Y?",
+   "image": "images/em-s4-q03.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Answer from the printed key."
+  },
+  {
+   "id": "physics-em-s4-q04",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1996,
+   "subtopic": "Electromagnetic induction",
+   "question": "A circular conducting loop passes through a region of uniform field at constant velocity. Which graph best shows the induced current?",
+   "image": "images/em-s4-q04.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "The cutting chord length varies smoothly; the sign reverses on leaving."
+  },
+  {
+   "id": "physics-em-s4-q05",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Electromagnetic induction",
+   "question": "A small square loop of negligible mass is moved at constant velocity across a uniform field. Which graph best shows the external force needed?",
+   "image": "images/em-s4-q05.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "A force opposing motion acts only while entering and leaving."
+  },
+  {
+   "id": "physics-em-s4-q06",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1998,
+   "subtopic": "Electromagnetic induction",
+   "question": "A conducting rod is placed normal to a time-varying field B(t) as shown. Which curve represents the p.d. across the rod?",
+   "image": "images/em-s4-q06.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Follows the negative rate of change of B."
+  },
+  {
+   "id": "physics-em-s4-q07",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1999,
+   "subtopic": "Electromagnetic induction",
+   "question": "A long vertical bar magnet moves at constant velocity with its north pole close to a horizontal conducting sheet. Which diagram shows the eddy currents?",
+   "image": "images/em-s4-q07.png",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "Two opposite eddies, ahead of and behind the pole."
+  },
+  {
+   "id": "physics-em-s4-q08",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2000,
+   "subtopic": "Electromagnetic induction",
+   "question": "A rod AB of length 2R moves at constant velocity across a uniform field in a circular region of radius R. Which graph shows the induced e.m.f.?",
+   "image": "images/em-s4-q08.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "e.m.f. is proportional to the chord length inside the circle."
+  },
+  {
+   "id": "physics-em-s4-q09",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2001,
+   "subtopic": "Electromagnetic induction",
+   "question": "A wire ABC bent at $60^\\circ$ lies perpendicular to a uniform field. A wire PQ of the same material and cross-section is pulled at constant velocity so that triangle RBS stays equilateral. The induced current varies as",
+   "image": "images/em-s4-q09.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "e.m.f. and resistance both grow in proportion to time."
+  },
+  {
+   "id": "physics-em-s4-q10",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2002,
+   "subtopic": "Electromagnetic induction",
+   "question": "A bar magnet is dropped through a coil. Which graph shows the induced e.m.f.?",
+   "image": "images/em-s4-q10.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The second pulse is opposite, taller and narrower."
+  },
+  {
+   "id": "physics-em-s4-q11",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2003,
+   "subtopic": "Electromagnetic induction",
+   "question": "A circular loop moves at constant velocity through two regions of equal and opposite uniform fields. The induced e.m.f. varies as",
+   "image": "images/em-s4-q11.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "The middle pulse is reversed and twice as large."
+  },
+  {
+   "id": "physics-em-s4-q12",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2004,
+   "subtopic": "Electromagnetic induction",
+   "question": "A closed rectangular loop falls through two uniform field regions separated by a field-free gap. Which velocity-time graph is best?",
+   "image": "images/em-s4-q12.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "It is retarded only while entering or leaving a field."
+  },
+  {
+   "id": "physics-em-s4-q13",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2005,
+   "subtopic": "Electromagnetic induction",
+   "question": "A rod OA rotates at constant angular speed in a uniform field, touching semicircular conductor PQR; an ammeter joins O and R. Which pair of graphs shows the e.m.f. across OA and the ammeter current?",
+   "image": "images/em-s4-q13.png",
+   "options": [
+    {
+     "text": "Pair 1"
+    },
+    {
+     "text": "Pair 2"
+    },
+    {
+     "text": "Pair 3"
+    },
+    {
+     "text": "Pair 4"
+    },
+    {
+     "text": "Pair 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "The e.m.f. is constant; current flows only during contact and falls as resistance rises."
+  },
+  {
+   "id": "physics-em-s4-q21",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "2011 NS",
+   "subtopic": "Electromagnetic induction",
+   "question": "A semicircular wire loop rotates counter-clockwise at constant angular velocity about an axis through A, in a field into the paper within a rectangle. Which graph shows the e.m.f.?",
+   "image": "images/em-s4-q21.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Constant magnitude with alternating sign."
+  },
+  {
+   "id": "physics-em-s4-q22",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2012,
+   "subtopic": "Electromagnetic induction",
+   "question": "A light conducting loop hangs freely with half of it in a magnetic field. If the field increases rapidly in strength,",
+   "image": "images/em-s4-q22.png",
+   "options": [
+    {
+     "text": "the loop moves in the direction of the field"
+    },
+    {
+     "text": "the loop moves against the direction of the field"
+    },
+    {
+     "text": "the loop moves left, into the field"
+    },
+    {
+     "text": "the loop moves right, out of the field"
+    },
+    {
+     "text": "the loop does not move"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "By Lenz's law it moves to reduce the flux increase."
+  },
+  {
+   "id": "physics-em-s4-q23",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2012,
+   "subtopic": "Electromagnetic induction",
+   "question": "Three identical loops A, B, C are in uniform fields (upper/lower halves: A increasing/increasing, B increasing/decreasing, C decreasing/increasing) changing at the same rate. Induced currents $i_1,i_2,i_3$ satisfy",
+   "image": "images/em-s4-q23.png",
+   "options": [
+    {
+     "text": "$i_1>i_2>i_3$"
+    },
+    {
+     "text": "$i_1<i_2<i_3$"
+    },
+    {
+     "text": "$i_1=i_2=i_3$"
+    },
+    {
+     "text": "$i_1=i_2;\\ i_3=0$"
+    },
+    {
+     "text": "$i_1=i_2=i_3=0$"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Printed key. Check this question: the printed labels appear inconsistent with the key."
+  },
+  {
+   "id": "physics-em-s4-q24",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2013,
+   "subtopic": "Electromagnetic induction",
+   "question": "A rod of mass M and length L is on frictionless horizontal rails in a field B into the paper, with resistance R. It is given initial velocity $v_0$. Its acceleration is then",
+   "image": "images/em-s4-q24.png",
+   "options": [
+    {
+     "text": "$-\\frac{BLv_0^2}{MR}$"
+    },
+    {
+     "text": "$\\frac{RB^2L^2v_0^2}{M}$"
+    },
+    {
+     "text": "$\\frac{B^2Lv_0}{MR}$"
+    },
+    {
+     "text": "$\\frac{B^2L^2v_0}{MR}$"
+    },
+    {
+     "text": "$\\frac{MBLv_0}{R}$"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$F=B^2L^2v_0/R$ opposes the motion; option 4 is its magnitude divided by M."
+  },
+  {
+   "id": "physics-em-s4-q25",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2014,
+   "subtopic": "Electromagnetic induction",
+   "question": "A Ferris wheel with metal cross bars rotates with period T in the earth's horizontal field. Bar LM is at the top at t = 0. Which graph shows the e.m.f. at L with respect to M?",
+   "image": "images/em-s4-q25.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The e.m.f. is sinusoidal and starts at zero."
+  },
+  {
+   "id": "physics-em-s4-q26",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2015,
+   "subtopic": "Electromagnetic induction",
+   "question": "Magnet and loops are arranged as in (A), (B), (C); loop M carries current I counter-clockwise. Seen by observer O, the induced current in loop L is",
+   "image": "images/em-s4-q26.png",
+   "options": [
+    {
+     "text": "clockwise in A and B, zero in C"
+    },
+    {
+     "text": "clockwise in A and C, zero in B"
+    },
+    {
+     "text": "clockwise in A and C, counter-clockwise in B"
+    },
+    {
+     "text": "counter-clockwise in A and B, zero in C"
+    },
+    {
+     "text": "counter-clockwise in A and C, zero in B"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "No relative motion in B; Lenz's law gives the others."
+  },
+  {
+   "id": "physics-em-s4-q27",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2016,
+   "subtopic": "Electromagnetic induction",
+   "question": "A rectangular loop ABCD is moved at constant velocity across a field region PQRS through positions 1, 2 and 3. Which statement is NOT true?",
+   "image": "images/em-s4-q27.png",
+   "options": [
+    {
+     "text": "At position 1, a constant e.m.f. is induced only across BC"
+    },
+    {
+     "text": "At position 2, equal and opposite constant e.m.f.s are induced across AD and BC"
+    },
+    {
+     "text": "At position 3, a constant e.m.f. is induced only across AD"
+    },
+    {
+     "text": "At position 2, the resultant magnetic force on the loop is zero"
+    },
+    {
+     "text": "The magnetic forces at positions 1 and 3 are in opposite directions"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "Both forces oppose the motion, so they are in the same direction."
+  },
+  {
+   "id": "physics-em-s5-q01",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1994,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "Coils X and Y are coaxial. The current in X varies as shown. Which graph shows the current through R (leftward positive)?",
+   "image": "images/em-s5-q01.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Induced current is proportional to minus the rate of change; the faster fall gives a taller pulse."
+  },
+  {
+   "id": "physics-em-s5-q02",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1995,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "Three suggested ways to get a steady 3 V from a single 1 V cell:\n(A) Connect the cell to a 1:3 step-up transformer.\n(B) Connect the cell across one of three series resistors and take the voltage across all three.\n(C) Charge three capacitors to 1 V separately, then connect them in series.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All"
+    },
+    {
+     "text": "None"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "A transformer does not work on steady d.c."
+  },
+  {
+   "id": "physics-em-s5-q03",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1996,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "During a power cut, twenty 12 V car batteries are used to power appliances. Which will NOT work?",
+   "options": [
+    {
+     "text": "An iron"
+    },
+    {
+     "text": "A filament bulb"
+    },
+    {
+     "text": "A ceiling fan"
+    },
+    {
+     "text": "A hot plate"
+    },
+    {
+     "text": "An immersion coil"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The fan motor needs a.c."
+  },
+  {
+   "id": "physics-em-s5-q04",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1997,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "An ideal transformer has 200 primary and 50 secondary turns. If the secondary current is 40 A, the primary current is",
+   "options": [
+    {
+     "text": "5 A"
+    },
+    {
+     "text": "10 A"
+    },
+    {
+     "text": "80 A"
+    },
+    {
+     "text": "120 A"
+    },
+    {
+     "text": "160 A"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$I_p=40\\times50/200=10$ A."
+  },
+  {
+   "id": "physics-em-s5-q05",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1998,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "An alternating voltage of peak 10 V is applied to a bulb. Which direct voltage gives the same brightness?",
+   "options": [
+    {
+     "text": "14.1 V"
+    },
+    {
+     "text": "10 V"
+    },
+    {
+     "text": "7.07 V"
+    },
+    {
+     "text": "5 V"
+    },
+    {
+     "text": "3.3 V"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "$10/\\sqrt2=7.07$ V."
+  },
+  {
+   "id": "physics-em-s5-q06",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1999,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "A 240 V a.c. source runs a 12 V, 60 W a.c. motor through an ideal transformer. The primary current is",
+   "options": [
+    {
+     "text": "0.25 A"
+    },
+    {
+     "text": "0.5 A"
+    },
+    {
+     "text": "$\\sqrt5$ A"
+    },
+    {
+     "text": "5 A"
+    },
+    {
+     "text": "20 A"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$60/240=0.25$ A."
+  },
+  {
+   "id": "physics-em-s5-q07",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 1999,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "About the r.m.s. value of an alternating current:\n(A) $I_{rms}=I_0/\\sqrt2$.\n(B) It is the average current over a cycle.\n(C) It is the d.c. giving the same average power in a resistor.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The average over a cycle is zero, so B is false."
+  },
+  {
+   "id": "physics-em-s5-q08",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2002,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "An ideal transformer has 100 primary and 200 secondary turns; the primary takes 10 A at 120 V a.c. The secondary voltage / current is",
+   "options": [
+    {
+     "text": "240 V / 5 A"
+    },
+    {
+     "text": "240 V / 10 A"
+    },
+    {
+     "text": "240 V / 2.5 A"
+    },
+    {
+     "text": "120 V / 5 A"
+    },
+    {
+     "text": "120 V / 2.5 A"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Voltage doubles and current halves."
+  },
+  {
+   "id": "physics-em-s5-q09",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2002,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "A sinusoidal voltage is applied across a resistor. Which graph shows the power dissipated against time?",
+   "image": "images/em-s5-q09.png",
+   "options": [
+    {
+     "text": "Graph 1"
+    },
+    {
+     "text": "Graph 2"
+    },
+    {
+     "text": "Graph 3"
+    },
+    {
+     "text": "Graph 4"
+    },
+    {
+     "text": "Graph 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$P\\propto\\sin^2\\omega t$."
+  },
+  {
+   "id": "physics-em-s5-q10",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2005,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "A transformer has $N_1$ primary and $N_2$ secondary turns, with r.m.s. voltages $V_1$ and $V_2$. Which statement is correct?",
+   "image": "images/em-s5-q10.png",
+   "options": [
+    {
+     "text": "$V_1N_1=V_2N_2$"
+    },
+    {
+     "text": "If the a.c. source is replaced by a battery of the same voltage, the output stays the same"
+    },
+    {
+     "text": "The secondary current does not depend on the load"
+    },
+    {
+     "text": "The core warms only because of the coil resistance"
+    },
+    {
+     "text": "If the core is removed, $V_2$ will decrease"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "Without the core, less flux links the secondary."
+  },
+  {
+   "id": "physics-em-s5-q11",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2006,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "About a transformer:\n(A) The core is usually soft iron for better flux linkage.\n(B) In a step-down transformer the secondary wire is usually thicker than the primary.\n(C) Wires without insulation must be used.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (A) and (C)"
+    },
+    {
+     "text": "All"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Windings must be insulated."
+  },
+  {
+   "id": "physics-em-s5-q12",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2009,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "Which transformer reduces 220 V a.c. to 20 V a.c.? (type, $N_s/N_p$)",
+   "options": [
+    {
+     "text": "Step down, 1/22"
+    },
+    {
+     "text": "Step down, 1/11"
+    },
+    {
+     "text": "Step down, 11"
+    },
+    {
+     "text": "Step up, 1/11"
+    },
+    {
+     "text": "Step up, 11"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "$N_s/N_p=20/220$."
+  },
+  {
+   "id": "physics-em-s5-q13",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2010,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "Transformer A ($N_1$, $N_2$) has its primary at 33000 V a.c.; transformer B ($N_3$, $N_4$) supplies 230 V. Neglecting losses,",
+   "image": "images/em-s5-q13.png",
+   "options": [
+    {
+     "text": "$\\frac{N_1}{N_4}=\\frac{33000}{230}$"
+    },
+    {
+     "text": "$\\frac{N_4}{N_1}=\\frac{33000}{230}$"
+    },
+    {
+     "text": "$\\frac{N_1N_3}{N_2N_4}=\\frac{33000}{230}$"
+    },
+    {
+     "text": "$\\frac{N_2N_4}{N_1N_3}=\\frac{33000}{230}$"
+    },
+    {
+     "text": "$\\frac{N_1N_4}{N_2N_3}=\\frac{33000}{230}$"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Multiply the two turns ratios."
+  },
+  {
+   "id": "physics-em-s5-q14",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": "2011 N",
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "Input-output voltage characteristics of ideal transformers P, Q and R are shown.\n(A) P can deliver a larger current than Q at a given input voltage.\n(B) Type P suits a low-voltage d.c. power supply.\n(C) Type R has secondary/primary turns ratio less than 1.",
+   "image": "images/em-s5-q14.png",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (C)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "P is step-up, R is step-down."
+  },
+  {
+   "id": "physics-em-s5-q15",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2012,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "An ideal transformer takes 12.0 kV a.c. and supplies 240 V a.c. The ratio primary turns / secondary turns is",
+   "options": [
+    {
+     "text": "0.02"
+    },
+    {
+     "text": "0.2"
+    },
+    {
+     "text": "25"
+    },
+    {
+     "text": "50"
+    },
+    {
+     "text": "100"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$12000/240=50$."
+  },
+  {
+   "id": "physics-em-s5-q16",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2013,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "About a transformer:\n(A) The core is made of laminated soft iron.\n(B) Joule heating and eddy currents both contribute to energy loss.\n(C) Power can be amplified.",
+   "options": [
+    {
+     "text": "Only (A)"
+    },
+    {
+     "text": "Only (B)"
+    },
+    {
+     "text": "Only (A) and (B)"
+    },
+    {
+     "text": "Only (B) and (C)"
+    },
+    {
+     "text": "All"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "A transformer cannot increase power."
+  },
+  {
+   "id": "physics-em-s5-q17",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2014,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "A 5 W device of resistance $5\\,\\Omega$ is powered from 230 V mains through a transformer. The ratio primary turns / secondary turns is",
+   "options": [
+    {
+     "text": "46"
+    },
+    {
+     "text": "23"
+    },
+    {
+     "text": "$\\frac{10}{23}$"
+    },
+    {
+     "text": "$\\frac{1}{23}$"
+    },
+    {
+     "text": "$\\frac{1}{46}$"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "$V_s=\\sqrt{PR}=5$ V; $230/5=46$."
+  },
+  {
+   "id": "physics-em-s5-q18",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2015,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "The waveform in figure (a) is applied to the primary of a step-down transformer. Which figure shows the oscilloscope waveform?",
+   "image": "images/em-s5-q18.png",
+   "options": [
+    {
+     "text": "Figure 1"
+    },
+    {
+     "text": "Figure 2"
+    },
+    {
+     "text": "Figure 3"
+    },
+    {
+     "text": "Figure 4"
+    },
+    {
+     "text": "Figure 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Spikes only at the rise and fall, in opposite directions."
+  },
+  {
+   "id": "physics-em-s5-q19",
+   "subject": "Physics",
+   "lesson": "Electromagnetism",
+   "year": 2016,
+   "subtopic": "Mutual induction, transformers and AC",
+   "question": "A transformer has 360 primary and 30 secondary turns. Which conversion can it do?",
+   "options": [
+    {
+     "text": "240 V AC to 12 V DC"
+    },
+    {
+     "text": "240 V AC to 2880 V AC"
+    },
+    {
+     "text": "240 V DC to 20 V DC"
+    },
+    {
+     "text": "240 V AC to 20 V AC"
+    },
+    {
+     "text": "240 V DC to 2880 V DC"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "$240\\times30/360=20$ V a.c."
+  }
+ ]
+}
