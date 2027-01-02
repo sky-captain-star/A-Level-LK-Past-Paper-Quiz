@@ -22,7 +22,7 @@ jobs:
             npm install --no-save playwright
           fi
           npx playwright install --with-deps chromium
-- run: node .github/scripts/build-screenshots.mjs
+      - run: node .github/scripts/build-screenshots.mjs
       - name: Commit updated screenshots
         run: |
           git config user.name "github-actions[bot]"
