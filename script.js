@@ -43,7 +43,8 @@ function toImageSrc(path) {
   if (!path) return '';
   const clean = String(path).trim().replace(/^\/+/, '');
   if (/^(https?:\/\/|data:|blob:)/i.test(clean)) return clean;
-  return clean.startsWith('images/') ? `./${clean}` : `./images/${encodeURIComponent(clean)}`;
+  const rel = clean.startsWith('images/') ? clean : `images/${clean}`;
+  return './' + rel.split('/').map(encodeURIComponent).join('/');
 }
 
 function normalizeQuestions(list, file = '') {
