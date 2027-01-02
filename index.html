@@ -8,8 +8,9 @@
 <meta name="theme-color" content="#172b4d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link id="favicon" rel="icon" type="image/svg+xml">
-<link rel="canonical" href="https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/" />
+<link rel="icon" type="image/svg+xml" href="./icon.png">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="canonical" href="https://sky-captain-star.github.io/A-Level-LK-Past-Paper-Quiz/" />
   <meta name="description" content="Practice Sri Lankan A-Level (LK) past-paper style multiple-choice and written questions by subject, lesson, year, and sub-topic.">
 
 <meta property="og:type" content="website">
@@ -28,14 +29,6 @@
 }
 </script>
 <script>
-(() => {
-  const glyphs = ['Q', 'π', '∑', '⚡', '📘', '✓'];
-  const colors = ['#172b4d', '#2459a6', '#278653', '#8a4b08', '#5b3c88'];
-  const g = glyphs[Math.floor(Math.random() * glyphs.length)];
-  const bg = colors[Math.floor(Math.random() * colors.length)];
-  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='${bg}'/><text x='32' y='43' font-size='34' text-anchor='middle' fill='#fff' font-family='sans-serif'>${g}</text></svg>`;
-  document.getElementById('favicon').href = 'data:image/svg+xml,' + encodeURIComponent(svg);
-})();
 window.MathJax = {
   tex: {inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]},
   svg: {fontCache: 'global'}
