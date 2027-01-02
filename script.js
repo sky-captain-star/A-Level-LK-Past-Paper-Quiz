@@ -314,7 +314,6 @@ function render(timedOut = false) {
       <span class="status">Score: ${getScore()}</span>
     </div>
     <div class="progress"><span style="width:${index / active.length * 100}%"></span></div>
-    ${navHtml}
     <div class="meta">${[q.subject, q.lesson, q.year, q.subtopic].filter(Boolean).map(v => `<span class="chip">${esc(v)}</span>`).join('')}</div>
     <div class="question">${q.question || ''}</div>${media(q.image, 'qimage')}
     ${isWritten
@@ -326,6 +325,7 @@ function render(timedOut = false) {
       <button id="skip" class="secondary">Skip</button>
       <button id="next" class="secondary">${index === active.length - 1 ? 'Finish & review' : 'Next question'}</button>
     </div>
+    ${navHtml}
     <div id="feedback"></div>
   `;
 
