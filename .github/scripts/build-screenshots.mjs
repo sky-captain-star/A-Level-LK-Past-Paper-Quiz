@@ -5,9 +5,7 @@ import { chromium } from 'playwright';
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, 'screenshots');
-const MANIFEST_PATH = fs.existsSync(path.join(ROOT, 'manifest.webmanifest'))
-  ? path.join(ROOT, 'manifest.webmanifest')
-  : path.join(ROOT, 'manifest.json');
+const MANIFEST_PATH = path.join(ROOT, 'site.webmanifest');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
