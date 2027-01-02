@@ -1,0 +1,3334 @@
+{
+ "questions": [
+  {
+   "id": "chem-u3-1-q01",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1980,
+   "subtopic": "Chemical formula and units",
+   "question": "The mass of an atom of C with atomic mass 12 is,",
+   "options": [
+    {
+     "text": "$1.992\\times10^{-23}$ g"
+    },
+    {
+     "text": "$1.660\\times10^{-24}$ g"
+    },
+    {
+     "text": "$1.660\\times10^{-23}$ g"
+    },
+    {
+     "text": "$9.96\\times10^{-24}$ g"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q02",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1980,
+   "subtopic": "Chemical formula and units",
+   "question": "The charge of one mole of $\\alpha$ particles is,",
+   "options": [
+    {
+     "text": "96490 C"
+    },
+    {
+     "text": "48245 C"
+    },
+    {
+     "text": "192980 C"
+    },
+    {
+     "text": "385960 C"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q03",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1980,
+   "subtopic": "Chemical formula and units",
+   "question": "A metal fluoride contains 14.96% fluorine. Two chromium atoms are combined with the metal when the metal chromate is formed. The relative atomic mass of the metal is (F = 19.00)",
+   "options": [
+    {
+     "text": "36"
+    },
+    {
+     "text": "54"
+    },
+    {
+     "text": "108"
+    },
+    {
+     "text": "162"
+    },
+    {
+     "text": "216"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q04",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1980,
+   "subtopic": "Chemical formula and units",
+   "question": "The percentage of hydrogen in a hydrocarbon is 9.44%. Its approximate relative molecular mass is 100. The accurate relative molecular mass is,",
+   "options": [
+    {
+     "text": "106"
+    },
+    {
+     "text": "104"
+    },
+    {
+     "text": "102"
+    },
+    {
+     "text": "98"
+    },
+    {
+     "text": "96"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q05",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1981,
+   "subtopic": "Chemical formula and units",
+   "question": "The mass of one atom of a divalent element is $2.107\\times10^{-22}$ g. Its relative atomic mass is,",
+   "options": [
+    {
+     "text": "12.7"
+    },
+    {
+     "text": "254"
+    },
+    {
+     "text": "63.5"
+    },
+    {
+     "text": "127"
+    },
+    {
+     "text": "25.4"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q06",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1981,
+   "subtopic": "Chemical formula and units",
+   "question": "The total number of atoms in 78 g of benzene is (C = 12; H = 1)",
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "$6.023\\times10^{23}$"
+    },
+    {
+     "text": "$78\\times6.023\\times10^{23}$"
+    },
+    {
+     "text": "$12\\times6.023\\times10^{23}$"
+    },
+    {
+     "text": "$\\frac{12\\times6.023\\times10^{23}}{12}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q07",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1981,
+   "subtopic": "Chemical formula and units",
+   "question": "A hydrocarbon has 85.7% carbon by mass. Its empirical formula is (C = 12; H = 1)",
+   "options": [
+    {
+     "text": "$CH_4$"
+    },
+    {
+     "text": "$CH$"
+    },
+    {
+     "text": "$CH_2$"
+    },
+    {
+     "text": "$C_2H_3$"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q08",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1981,
+   "subtopic": "Chemical formula and units",
+   "question": "The electrochemical behaviour of metals was first investigated by,",
+   "options": [
+    {
+     "text": "Faraday"
+    },
+    {
+     "text": "Galvani"
+    },
+    {
+     "text": "Joule"
+    },
+    {
+     "text": "Rutherford"
+    },
+    {
+     "text": "Kelvin"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q09",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1981,
+   "subtopic": "Chemical formula and units",
+   "question": "Compound F, containing only C, H and O, has 60% C and 32% O. Its molecular mass is 100. The structure of F is,",
+   "options": [
+    {
+     "text": "$CH_3CH=CHCH_2CO_2H$"
+    },
+    {
+     "text": "$CH_3CH_2CH_2CO_2H$"
+    },
+    {
+     "text": "$CH_3OCH_2CH_2CH_2CHO$"
+    },
+    {
+     "text": "$CH_3CH_2OCOCH_2CH_3$"
+    },
+    {
+     "text": "$CH_3CHOHCH_2CH_2CHO$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q10",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1982,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of moles of $H_2O$ in 1 L of water is (density 1 g cm$^{-3}$)",
+   "options": [
+    {
+     "text": "$18\\times6.023\\times10^{23}$"
+    },
+    {
+     "text": "55.55"
+    },
+    {
+     "text": "$55.55\\times6.023\\times10^{23}$"
+    },
+    {
+     "text": "$\\frac{6.023\\times10^{23}}{18}$"
+    },
+    {
+     "text": "111.10"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q11",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1982,
+   "subtopic": "Chemical formula and units",
+   "question": "The nitrogen-containing gas with 26% (w/w) nitrogen is (N = 14; O = 16)",
+   "options": [
+    {
+     "text": "$NO$"
+    },
+    {
+     "text": "$NO_3$"
+    },
+    {
+     "text": "$N_2O$"
+    },
+    {
+     "text": "$N_2O_3$"
+    },
+    {
+     "text": "$N_2O_5$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q12",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1982,
+   "subtopic": "Chemical formula and units",
+   "question": "Solution A has 0.6 mol NaCl in 2 L of water. Solution B has 0.6 mol sodium sulphate in 2 L of water. Equal volumes of A and B are mixed to give C. The $Na^+$ concentration in C (mol L$^{-1}$) is,",
+   "options": [
+    {
+     "text": "0.20"
+    },
+    {
+     "text": "0.45"
+    },
+    {
+     "text": "0.60"
+    },
+    {
+     "text": "0.75"
+    },
+    {
+     "text": "0.90"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q13",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1982,
+   "subtopic": "Chemical formula and units",
+   "question": "An alloy contains 26 g of chromium and 14 g of iron. The mole fraction of chromium is (Fe = 56, Cr = 52)",
+   "options": [
+    {
+     "text": "0.48"
+    },
+    {
+     "text": "0.58"
+    },
+    {
+     "text": "0.83"
+    },
+    {
+     "text": "0.93"
+    },
+    {
+     "text": "0.67"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q14",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1982,
+   "subtopic": "Chemical formula and units",
+   "question": "A stable compound containing only carbon and chlorine has 10% (w/w) carbon. A chlorine atom is roughly three times as heavy as a carbon atom. Its molecular formula could be,",
+   "options": [
+    {
+     "text": "$CCl_3$"
+    },
+    {
+     "text": "$C_2Cl_6$"
+    },
+    {
+     "text": "$C_2Cl_4$"
+    },
+    {
+     "text": "$CCl_4$"
+    },
+    {
+     "text": "$C_2Cl_2$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q15",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1983,
+   "subtopic": "Chemical formula and units",
+   "question": "The relative atomic mass of silver is 108. The mass of one silver atom is,",
+   "options": [
+    {
+     "text": "$1.79\\times10^{-22}$ g"
+    },
+    {
+     "text": "108 g"
+    },
+    {
+     "text": "$3.58\\times10^{-23}$ g"
+    },
+    {
+     "text": "$1.79\\times10^{-23}$ g"
+    },
+    {
+     "text": "$9.0\\times10^{-24}$ g"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q16",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1983,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of moles of $Na^+$ ions in 1.24 g of $Na_2S_2O_3\\cdot5H_2O$ is (S = 32, Na = 23, O = 16, H = 1)",
+   "options": [
+    {
+     "text": "$10^2$"
+    },
+    {
+     "text": "$10^{-1}$"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "$10^{-2}$"
+    },
+    {
+     "text": "$10^{-3}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q17",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1983,
+   "subtopic": "Chemical formula and units",
+   "question": "The percentage of water in $NaCa_2Al_5(SiO_4)_5\\cdot6H_2O$ is (Na = 23, Ca = 40, Al = 27, Si = 28, O = 16, H = 1)",
+   "options": [
+    {
+     "text": "1.3"
+    },
+    {
+     "text": "13.4"
+    },
+    {
+     "text": "12.0"
+    },
+    {
+     "text": "10.3"
+    },
+    {
+     "text": "26.0"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q18",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1984,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of atoms in 0.012 g of carbon is,",
+   "options": [
+    {
+     "text": "$10^3$"
+    },
+    {
+     "text": "$6.022\\times10^{20}$"
+    },
+    {
+     "text": "$6.022\\times10^{21}$"
+    },
+    {
+     "text": "$6.022\\times10^{23}$"
+    },
+    {
+     "text": "$10^{-3}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q19",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1984,
+   "subtopic": "Chemical formula and units",
+   "question": "The mass of oxygen in 50.0 g of water is,",
+   "options": [
+    {
+     "text": "44.4 g"
+    },
+    {
+     "text": "2.5 g"
+    },
+    {
+     "text": "16.67 g"
+    },
+    {
+     "text": "50.0 g"
+    },
+    {
+     "text": "30.2 g"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q20",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1984,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of moles of $H^+$ ions given by 300 cm$^3$ of 0.005 mol dm$^{-3}$ $H_2SO_4$ (fully dissociated) is,",
+   "options": [
+    {
+     "text": "0.01"
+    },
+    {
+     "text": "0.0015"
+    },
+    {
+     "text": "0.015"
+    },
+    {
+     "text": "0.003"
+    },
+    {
+     "text": "0.005"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q21",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1984,
+   "subtopic": "Chemical formula and units",
+   "question": "A 0.05 mol dm$^{-3}$ HCl solution is prepared by",
+   "options": [
+    {
+     "text": "diluting 50.0 cm$^3$ of 0.05 mol dm$^{-3}$ HCl to 100.0 cm$^3$"
+    },
+    {
+     "text": "mixing equal volumes of 0.03 and 0.02 mol dm$^{-3}$ HCl to give 100 cm$^3$"
+    },
+    {
+     "text": "mixing 999 cm$^3$ of water with 10 cm$^3$ of 10 mol dm$^{-3}$ HCl, then diluting to 50.0 cm$^3$"
+    },
+    {
+     "text": "diluting 5.0 cm$^3$ of 0.50 mol dm$^{-3}$ HCl to 50.0 cm$^3$"
+    },
+    {
+     "text": "mixing 0.02 and 0.1 mol dm$^{-3}$ HCl"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q22",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1984,
+   "subtopic": "Chemical formula and units",
+   "question": "A 10.0 g dm$^{-3}$ $Na_2HPO_4$ solution is required. The available salt is $Na_2HPO_4\\cdot12H_2O$. The mass needed for one litre is (H = 1, O = 16, Na = 23, P = 31)",
+   "options": [
+    {
+     "text": "28.0 g"
+    },
+    {
+     "text": "25.2 g"
+    },
+    {
+     "text": "14.2 g"
+    },
+    {
+     "text": "358.0 g"
+    },
+    {
+     "text": "35.8 g"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q23",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1985,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of water molecules in 180 g of $H_2O$ is,",
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "$6.022\\times10^{23}$"
+    },
+    {
+     "text": "$6.022\\times10^{22}$"
+    },
+    {
+     "text": "$6.022\\times10^{24}$"
+    },
+    {
+     "text": "$10^4$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q24",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1985,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of moles of $S_8$ in 32 g of sulphur is,",
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "$\\frac{6.023\\times10^{23}}{8}$"
+    },
+    {
+     "text": "1/8"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "1/4"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q25",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1985,
+   "subtopic": "Chemical formula and units",
+   "question": "Element A (relative atomic mass 30.0) reacts with B to form $AB_3$. If 1.5 g of A reacts with 5.4 g of B, the relative atomic mass of B is,",
+   "options": [
+    {
+     "text": "32.4"
+    },
+    {
+     "text": "16.2"
+    },
+    {
+     "text": "10.8"
+    },
+    {
+     "text": "108.0"
+    },
+    {
+     "text": "36.0"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q26",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1987,
+   "subtopic": "Chemical formula and units",
+   "question": "0.308 g of a hydrocarbon occupies 0.150 L at 300 K and 1.2 atm. Its molar mass is,",
+   "options": [
+    {
+     "text": "42.09 g mol$^{-1}$"
+    },
+    {
+     "text": "44.01 g mol$^{-1}$"
+    },
+    {
+     "text": "43.83 g mol$^{-1}$"
+    },
+    {
+     "text": "56.05 g mol$^{-1}$"
+    },
+    {
+     "text": "58.07 g mol$^{-1}$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q27",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1988,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of water molecules in 100 cm$^3$ of water is (density 1.000 g cm$^{-3}$; H = 1.000, O = 16.000)",
+   "options": [
+    {
+     "text": "$5.556\\times6.022\\times10^{26}$"
+    },
+    {
+     "text": "$5.556\\times6.022\\times10^{24}$"
+    },
+    {
+     "text": "$5.556\\times6.022\\times10^{22}$"
+    },
+    {
+     "text": "$33.46\\times10^{23}$"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q28",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1989,
+   "subtopic": "Chemical formula and units",
+   "question": "The mass ratio of $CO_2$ to water is 44 : 9 when hydrocarbon A burns completely. A is most likely,",
+   "options": [
+    {
+     "text": "$HC\\equiv C-C\\equiv CH$"
+    },
+    {
+     "text": "$C_6H_5-CH_3$"
+    },
+    {
+     "text": "$C_2H_4$"
+    },
+    {
+     "text": "$H_2C=CH-CH=CH_2$"
+    },
+    {
+     "text": "$C_6H_5-CH=CH_2$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q29",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1990,
+   "subtopic": "Chemical formula and units",
+   "question": "0.66 g of $CO_2$ and 0.36 g of $H_2O$ form when a hydrocarbon burns completely. Its empirical formula is,",
+   "options": [
+    {
+     "text": "$C_5H_{10}$"
+    },
+    {
+     "text": "$C_3H_4$"
+    },
+    {
+     "text": "$C_3H_8$"
+    },
+    {
+     "text": "$C_6H_4$"
+    },
+    {
+     "text": "$C_6H_{12}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q30",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1991,
+   "subtopic": "Chemical formula and units",
+   "question": "100 cm$^3$ of 0.250 mol dm$^{-3}$ barium nitrate is mixed with 200 cm$^3$ of 0.100 mol dm$^{-3}$ sodium nitrate. The $NO_3^-$ concentration is,",
+   "options": [
+    {
+     "text": "0.175 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.150 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.233 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.117 mol dm$^{-3}$"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q31",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1992,
+   "subtopic": "Chemical formula and units",
+   "question": "An oxide of an element contains 50% oxygen by mass. The element,",
+   "options": [
+    {
+     "text": "can be N"
+    },
+    {
+     "text": "can be S"
+    },
+    {
+     "text": "can be Al"
+    },
+    {
+     "text": "can be C"
+    },
+    {
+     "text": "cannot be any of the above"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q32",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1992,
+   "subtopic": "Chemical formula and units",
+   "question": "The chemical formula of sodium aluminate is,",
+   "options": [
+    {
+     "text": "$NaAlO_3$"
+    },
+    {
+     "text": "$NaAlO$"
+    },
+    {
+     "text": "$NaAlO_2$"
+    },
+    {
+     "text": "$Na_2AlO_3$"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q33",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1993,
+   "subtopic": "Chemical formula and units",
+   "question": "The chemical formula of caesium periodate is,",
+   "options": [
+    {
+     "text": "$CSIO_4$"
+    },
+    {
+     "text": "$CsIO_3$"
+    },
+    {
+     "text": "$CsIo_4$"
+    },
+    {
+     "text": "$CsIO_4$"
+    },
+    {
+     "text": "$ScIO_4$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q34",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1994,
+   "subtopic": "Chemical formula and units",
+   "question": "A concentration of $1.3\\times10^{-7}$ mol cm$^{-3}$ in fundamental SI units is,",
+   "options": [
+    {
+     "text": "$1.3\\times10^{-6}$ mol m$^{-3}$"
+    },
+    {
+     "text": "$1.3\\times10^{-4}$ mol m$^{-3}$"
+    },
+    {
+     "text": "$1.3\\times10^{-1}$ mol m$^{-3}$"
+    },
+    {
+     "text": "$1.3\\times10^{-2}$ mol L$^{-1}$"
+    },
+    {
+     "text": "$1.3\\times10^{-1}$ mol L$^{-1}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q35",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1994,
+   "subtopic": "Chemical formula and units",
+   "question": "$AB_2(g)+2AB(g)\\rightleftharpoons A_3B_4(g)$. $AB_2$ and $AB$ are placed in a closed vessel in mole ratio 1:2. At equilibrium 50% of $AB_2$ remains. The mole fraction of $A_3B_4$ is,",
+   "options": [
+    {
+     "text": "1/4"
+    },
+    {
+     "text": "1/3"
+    },
+    {
+     "text": "1/2"
+    },
+    {
+     "text": "1/5"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q36",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1994,
+   "subtopic": "Chemical formula and units",
+   "question": "Concentrated HCl contains 38% HCl by weight and has density 1.2 g mL$^{-1}$. The volume needed to prepare 250 mL of 0.10 mol L$^{-1}$ HCl is,",
+   "options": [
+    {
+     "text": "2.0 mL"
+    },
+    {
+     "text": "2.5 mL"
+    },
+    {
+     "text": "8.0 mL"
+    },
+    {
+     "text": "10 mL"
+    },
+    {
+     "text": "20 mL"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q37",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": "Unknown",
+   "subtopic": "Chemical formula and units",
+   "question": "The chemical formula of potassium stannate is,",
+   "options": [
+    {
+     "text": "$KSnO_3$"
+    },
+    {
+     "text": "$K_2SnO_3$"
+    },
+    {
+     "text": "$KSnO_2$"
+    },
+    {
+     "text": "$K_2SnO_2$"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q38",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1996,
+   "subtopic": "Chemical formula and units",
+   "question": "Which could be the chloride of element M (atomic number 40) containing the highest percentage of chlorine?",
+   "options": [
+    {
+     "text": "$MCl_2$"
+    },
+    {
+     "text": "$MCl_3$"
+    },
+    {
+     "text": "$MCl_4$"
+    },
+    {
+     "text": "$MCl_5$"
+    },
+    {
+     "text": "$MCl_6$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q39",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1996,
+   "subtopic": "Chemical formula and units",
+   "question": "The chemical formula of ferric phosphate is,",
+   "options": [
+    {
+     "text": "$Fe(PO_4)_3$"
+    },
+    {
+     "text": "$FePO_4$"
+    },
+    {
+     "text": "$Fe(PO_3)_2$"
+    },
+    {
+     "text": "$Fe_2(PO_4)_3$"
+    },
+    {
+     "text": "$Fe_3(PO_4)_2$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q40",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1996,
+   "subtopic": "Chemical formula and units",
+   "question": "Statement I: The atomic mass unit is accepted as $1.66\\times10^{-24}$ g.\n\nStatement II: While exactly 1/12 of the mass of a carbon atom is taken as the atomic mass unit, there are $6.022\\times10^{23}$ carbon atoms in exactly 12 g of carbon.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q41",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1997,
+   "subtopic": "Chemical formula and units",
+   "question": "An aqueous methanol solution is 10% by weight (C = 12, H = 1, O = 16). The mole fraction of methanol is,",
+   "options": [
+    {
+     "text": "0.1111"
+    },
+    {
+     "text": "0.8889"
+    },
+    {
+     "text": "0.0588"
+    },
+    {
+     "text": "0.9412"
+    },
+    {
+     "text": "0.0625"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q42",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1997,
+   "subtopic": "Chemical formula and units",
+   "question": "The chemical formula of scandium thiosulphate is,",
+   "options": [
+    {
+     "text": "$ScS_2O_3$"
+    },
+    {
+     "text": "$Sc(S_2O_3)_2$"
+    },
+    {
+     "text": "$Sc_2(S_2O_3)_3$"
+    },
+    {
+     "text": "$Sc_3(S_2O_3)_2$"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q43",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1998,
+   "subtopic": "Chemical formula and units",
+   "question": "The mole fraction of ethanol in a solution of ethanol is 0.10. The ethanol concentration by weight is (H = 1, O = 16, C = 12)",
+   "options": [
+    {
+     "text": "11%"
+    },
+    {
+     "text": "11.06%"
+    },
+    {
+     "text": "20%"
+    },
+    {
+     "text": "22.12%"
+    },
+    {
+     "text": "33.21%"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q44",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1999,
+   "subtopic": "Chemical formula and units",
+   "question": "100, 200 and 300 cm$^3$ of 0.100, 0.200 and 0.300 mol dm$^{-3}$ HCl respectively are mixed. The resulting concentration is,",
+   "options": [
+    {
+     "text": "0.266 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.233 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.216 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.200 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.140 mol dm$^{-3}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q45",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1999,
+   "subtopic": "Chemical formula and units",
+   "question": "45.0 g of water and 30.0 g of an alcohol are mixed. The mole fraction of water is 0.833. The relative molecular mass of the alcohol is (H = 1.00, O = 16.0)",
+   "options": [
+    {
+     "text": "60"
+    },
+    {
+     "text": "46"
+    },
+    {
+     "text": "32"
+    },
+    {
+     "text": "30"
+    },
+    {
+     "text": "It cannot be calculated from the data given"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q46",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Chemical formula and units",
+   "question": "A compound of C, H and O only has 29.6% oxygen by mass and relative molecular mass 270. The number of oxygen atoms per molecule is (H = 1, C = 12, O = 16)",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q47",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Chemical formula and units",
+   "question": "How many moles of hydrogen atoms are in 0.10 kg of an aqueous solution containing 10% by mass of ethanol? (H = 1, C = 12, O = 16)",
+   "options": [
+    {
+     "text": "1.3"
+    },
+    {
+     "text": "10.0"
+    },
+    {
+     "text": "11.3"
+    },
+    {
+     "text": "5.2"
+    },
+    {
+     "text": "5.7"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q48",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Chemical formula and units",
+   "question": "100.0 cm$^3$ of 0.050 mol dm$^{-3}$ NaOH and 50.0 cm$^3$ of 0.020 mol dm$^{-3}$ $H_2SO_4$ are mixed and made up to 250.0 cm$^3$. The $OH^-$ concentration is,",
+   "options": [
+    {
+     "text": "0.012 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.016 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.020 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.120 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.012 mol cm$^{-3}$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q49",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Chemical formula and units",
+   "question": "An HCl solution contains 36.5% HCl by mass and has density 1.15 g cm$^{-3}$. Its concentration in mol dm$^{-3}$ is (H = 1, Cl = 35.5)",
+   "options": [
+    {
+     "text": "0.869"
+    },
+    {
+     "text": "1.15"
+    },
+    {
+     "text": "11.5"
+    },
+    {
+     "text": "115"
+    },
+    {
+     "text": "8.69"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q50",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Chemical formula and units",
+   "question": "18 g of glucose is dissolved in 180 g of water at 277 K (molar masses 180 and 18 g mol$^{-1}$). Which is/are correct?\n(a) The glucose concentration is 0.55 mol dm$^{-3}$\n(b) The mass fraction of glucose is 0.10\n(c) The molality of glucose is 0.10 mol kg$^{-1}$\n(d) The mole fraction of glucose is 1/101",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q51",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2001,
+   "subtopic": "Chemical formula and units",
+   "question": "A solution of $K_2SO_4\\cdot Cr_2(SO_4)_3\\cdot12H_2O$ contains 1.04 g dm$^{-3}$ of $Cr^{3+}$. The $SO_4^{2-}$ concentration in mol dm$^{-3}$ is (Cr = 52)",
+   "options": [
+    {
+     "text": "0.01"
+    },
+    {
+     "text": "0.02"
+    },
+    {
+     "text": "0.03"
+    },
+    {
+     "text": "0.04"
+    },
+    {
+     "text": "0.05"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q52",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2001,
+   "subtopic": "Chemical formula and units",
+   "question": "$I_2$ is produced when 10.0 cm$^3$ of 0.010 mol dm$^{-3}$ $K_2S_2O_8$ is added to $I^-$: $S_2O_8^{2-}+2I^-\\rightarrow2SO_4^{2-}+I_2$. The minimum volume (cm$^3$) of 0.015 mol dm$^{-3}$ $Na_2S_2O_3$ needed to react with the iodine is,",
+   "options": [
+    {
+     "text": "5.0"
+    },
+    {
+     "text": "6.7"
+    },
+    {
+     "text": "13.3"
+    },
+    {
+     "text": "20.0"
+    },
+    {
+     "text": "26.7"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q53",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2001,
+   "subtopic": "Chemical formula and units",
+   "question": "Which group consists of SI units only?",
+   "options": [
+    {
+     "text": "square metre, kelvin, grain"
+    },
+    {
+     "text": "degree centigrade, kilogram, cubic metre"
+    },
+    {
+     "text": "atmosphere, litre, pascal"
+    },
+    {
+     "text": "kilogram, pascal, kelvin"
+    },
+    {
+     "text": "kelvin, atmosphere, newton"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q54",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2001,
+   "subtopic": "Chemical formula and units",
+   "question": "The number of atoms in 0.0240 g of the $^{12}C$ isotope is,",
+   "options": [
+    {
+     "text": "$12.044\\times10^{15}$"
+    },
+    {
+     "text": "$12.044\\times10^{20}$"
+    },
+    {
+     "text": "$12.044\\times10^{21}$"
+    },
+    {
+     "text": "$6.022\\times10^{19}$"
+    },
+    {
+     "text": "$6.022\\times10^{20}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q55",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2002,
+   "subtopic": "Chemical formula and units",
+   "question": "125 cm$^3$ of 0.2 mol dm$^{-3}$ NaOH is mixed with 125 cm$^3$ of 0.1 mol dm$^{-3}$ $H_2SO_4$. The number of moles of ions present is,",
+   "options": [
+    {
+     "text": "0.0375"
+    },
+    {
+     "text": "0.0625"
+    },
+    {
+     "text": "0.0875"
+    },
+    {
+     "text": "0.15"
+    },
+    {
+     "text": "0.30"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q56",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2003,
+   "subtopic": "Chemical formula and units",
+   "question": "What volume (cm$^3$) of 20% by mass $HNO_3$ (density 1.1 g cm$^{-3}$) contains 10 g of $HNO_3$?",
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "15"
+    },
+    {
+     "text": "23"
+    },
+    {
+     "text": "45"
+    },
+    {
+     "text": "55"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q57",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2003,
+   "subtopic": "Chemical formula and units",
+   "question": "What mass of anhydrous sodium carbonate is needed to make 2.6 L of 4.0 mol dm$^{-3}$ solution? (C = 12, O = 16, Na = 23)",
+   "options": [
+    {
+     "text": "106 g"
+    },
+    {
+     "text": "286 g"
+    },
+    {
+     "text": "530 g"
+    },
+    {
+     "text": "1060 g"
+    },
+    {
+     "text": "2860 g"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q58",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2003,
+   "subtopic": "Chemical formula and units",
+   "question": "Air contains 0.076 ppm xenon by volume. What volume of xenon (dm$^3$) can be isolated from 1000 km$^3$ of air at the same temperature and pressure?",
+   "options": [
+    {
+     "text": "76"
+    },
+    {
+     "text": "$76\\times10^3$"
+    },
+    {
+     "text": "$76\\times10^6$"
+    },
+    {
+     "text": "$76\\times10^9$"
+    },
+    {
+     "text": "$76\\times10^{12}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q59",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2004,
+   "subtopic": "Chemical formula and units",
+   "question": "1.92 g of $C_9H_{20}$ gave on complete combustion 5.94 g of $CO_2$ and 2.70 g of water vapour. The mass of oxygen reacted is,",
+   "options": [
+    {
+     "text": "6.72 g"
+    },
+    {
+     "text": "4.02 g"
+    },
+    {
+     "text": "3.86 g"
+    },
+    {
+     "text": "8.64 g"
+    },
+    {
+     "text": "3.24 g"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q60",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2004,
+   "subtopic": "Chemical formula and units",
+   "question": "Any two compounds with the same empirical formula should have,",
+   "options": [
+    {
+     "text": "the same molecular formula"
+    },
+    {
+     "text": "the same molecular mass"
+    },
+    {
+     "text": "the same percentage composition of elements"
+    },
+    {
+     "text": "the same number of atoms per molecule"
+    },
+    {
+     "text": "the same number of bonds per molecule"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q61",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2004,
+   "subtopic": "Chemical formula and units",
+   "question": "Which best describes the Faraday constant?",
+   "options": [
+    {
+     "text": "The charge of an electron"
+    },
+    {
+     "text": "The charge of one mole of protons"
+    },
+    {
+     "text": "The constant required to discharge one mole of Ag in one hour"
+    },
+    {
+     "text": "The charge required to produce one mole of $H_2$ by electrolysis"
+    },
+    {
+     "text": "The charge of one mole of NaCl"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q62",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2005,
+   "subtopic": "Chemical formula and units",
+   "question": "$2NaOH+NH_2CONH_2\\rightarrow Na_2CO_3+2NH_3$. 0.6 g of urea (Mr = 60.0) reacted completely with 25.0 cm$^3$ of 1.0 mol dm$^{-3}$ NaOH and all $NH_3$ was boiled off. The volume of 0.5 mol dm$^{-3}$ HCl needed to neutralise the resulting solution is,",
+   "options": [
+    {
+     "text": "10.0 cm$^3$"
+    },
+    {
+     "text": "12.5 cm$^3$"
+    },
+    {
+     "text": "20.0 cm$^3$"
+    },
+    {
+     "text": "25.0 cm$^3$"
+    },
+    {
+     "text": "50.0 cm$^3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q63",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2005,
+   "subtopic": "Chemical formula and units",
+   "question": "1.0 dm$^3$ of 0.2 mol dm$^{-3}$ $H_2SO_4$ and 1.0 dm$^3$ of 0.2 mol dm$^{-3}$ HCl are mixed. The $H^+$ concentration (full dissociation) is,",
+   "options": [
+    {
+     "text": "0.1 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.15 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.2 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.3 mol dm$^{-3}$"
+    },
+    {
+     "text": "0.4 mol dm$^{-3}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q64",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2007,
+   "subtopic": "Chemical formula and units",
+   "question": "An aqueous $MgSO_4$ solution is 0.001 mol dm$^{-3}$ (1 ppm = 1 mg dm$^{-3}$; Mg = 24, S = 32, O = 16). Which is/are true?\n(a) The $MgSO_4$ concentration is 0.001 ppm\n(b) The $SO_4^{2-}$ concentration is 96.0 ppm\n(c) The $MgSO_4$ concentration is 120.0 ppm\n(d) The $Mg^{2+}$ concentration is 2.4 ppm",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q65",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Chemical formula and units",
+   "question": "$MSO_4\\cdot xH_2O$ has 36% water by mass (M = 64.0, S = 32.0, O = 16.0). x is,",
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q66",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Chemical formula and units",
+   "question": "The volume of 0.20 mol dm$^{-3}$ HCl needed to react with 1.86 g of aniline is (C = 12, N = 14, H = 1)",
+   "options": [
+    {
+     "text": "150 cm$^3$"
+    },
+    {
+     "text": "10 cm$^3$"
+    },
+    {
+     "text": "75 cm$^3$"
+    },
+    {
+     "text": "200 cm$^3$"
+    },
+    {
+     "text": "100 cm$^3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q67",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Chemical formula and units",
+   "question": "The molar concentration of an ammonium molybdate $(NH_4)_2MoO_4$ solution containing 48 ppm of Mo is (Mo = 96)",
+   "options": [
+    {
+     "text": "$2.5\\times10^{-5}$ mol dm$^{-3}$"
+    },
+    {
+     "text": "$7.5\\times10^{-5}$ mol dm$^{-3}$"
+    },
+    {
+     "text": "$5.0\\times10^{-3}$ mol dm$^{-3}$"
+    },
+    {
+     "text": "$2.5\\times10^{-4}$ mol dm$^{-3}$"
+    },
+    {
+     "text": "$5.0\\times10^{-4}$ mol dm$^{-3}$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q68",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2009,
+   "subtopic": "Chemical formula and units",
+   "question": "142 mg of $Na_2SO_4$ is dissolved and made up to 500 cm$^3$. The $Na^+$ content in mg dm$^{-3}$ is (Na = 23, S = 32, O = 16)",
+   "options": [
+    {
+     "text": "$2.00\\times10^{-3}$"
+    },
+    {
+     "text": "$4.00\\times10^{-3}$"
+    },
+    {
+     "text": "46"
+    },
+    {
+     "text": "92"
+    },
+    {
+     "text": "184"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q69",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2009,
+   "subtopic": "Chemical formula and units",
+   "question": "An aqueous solution is 20% by mass $Na_2S_2O_3\\cdot5H_2O$ with density 1.24 g cm$^{-3}$. The molarity of $Na_2S_2O_3$ is,",
+   "options": [
+    {
+     "text": "1.0"
+    },
+    {
+     "text": "$1.0\\times10^{-3}$"
+    },
+    {
+     "text": "0.050"
+    },
+    {
+     "text": "1.6"
+    },
+    {
+     "text": "0.10"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q70",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2009,
+   "subtopic": "Chemical formula and units",
+   "question": "In which group is nitrogen in oxidation states −3, 0 and +3 respectively?",
+   "options": [
+    {
+     "text": "$NH_4^+$, $N_2$, $NH_2^-$"
+    },
+    {
+     "text": "$N_2O_3$, $N_2$, $NH_4^+$"
+    },
+    {
+     "text": "$N_2H_4$, $N_2$, $NCl_3$"
+    },
+    {
+     "text": "$NO_2$, $N_2$, $NO_2^+$"
+    },
+    {
+     "text": "$NH_4^+$, $N_2$, $N_2O_3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q71",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2009,
+   "subtopic": "Chemical formula and units",
+   "question": "The relative molecular masses of X and Y are in the ratio 2 : 3. In a mixture the mole fraction of X is 1/3. The mass percentage of X is,",
+   "options": [
+    {
+     "text": "10%"
+    },
+    {
+     "text": "25%"
+    },
+    {
+     "text": "33.3%"
+    },
+    {
+     "text": "50%"
+    },
+    {
+     "text": "75%"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q72",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2010,
+   "subtopic": "Chemical formula and units",
+   "question": "An aqueous $Ca(NO_3)_2$ solution contains 20 mg of $Ca^{2+}$ in 0.500 dm$^3$. The $NO_3^-$ concentration in mol dm$^{-3}$ is (Ca = 40)",
+   "options": [
+    {
+     "text": "$5.0\\times10^{-4}$"
+    },
+    {
+     "text": "$1.0\\times10^{-3}$"
+    },
+    {
+     "text": "$2.0\\times10^{-3}$"
+    },
+    {
+     "text": "$4.0\\times10^{-3}$"
+    },
+    {
+     "text": "$1.0\\times10^2$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-1-q73",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": "2011N",
+   "subtopic": "Chemical formula and units",
+   "question": "Solution A: 10.2 g potassium hydrogen phthalate (204 g mol$^{-1}$, weak monobasic acid) in 1.00 dm$^3$. Solution B: 2.0 g NaOH (40 g mol$^{-1}$) containing an inert impurity, in 1.00 dm$^3$. 25.00 cm$^3$ of B requires 22.00 cm$^3$ of A. The purity of the NaOH is,",
+   "options": [
+    {
+     "text": "76%"
+    },
+    {
+     "text": "88%"
+    },
+    {
+     "text": "91%"
+    },
+    {
+     "text": "94%"
+    },
+    {
+     "text": "97%"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q74",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": "2011N",
+   "subtopic": "Chemical formula and units",
+   "question": "Solution B: 2.0 g of impure NaOH in 1.00 dm$^3$; 25.00 cm$^3$ of it reacts with 22.00 cm$^3$ of 0.0500 mol dm$^{-3}$ monobasic acid. Solution C: HCl (36.5 g mol$^{-1}$), 36.5% w/w, density 1.2 g cm$^{-3}$. Solution D: 10.0 cm$^3$ of C diluted to 1.00 dm$^3$. The volume of B needed to react with 12.50 cm$^3$ of D is,",
+   "options": [
+    {
+     "text": "17.10 cm$^3$"
+    },
+    {
+     "text": "26.40 cm$^3$"
+    },
+    {
+     "text": "30.00 cm$^3$"
+    },
+    {
+     "text": "30.60 cm$^3$"
+    },
+    {
+     "text": "34.10 cm$^3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-1-q75",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": "2012N",
+   "subtopic": "Chemical formula and units",
+   "question": "250 cm$^3$ of 0.150 mol dm$^{-3}$ $Na_2SO_4$ is mixed with 750 cm$^3$ of 0.100 mol dm$^{-3}$ NaCl. The Na content in ppm is (Na = 23)",
+   "options": [
+    {
+     "text": "3450"
+    },
+    {
+     "text": "2588"
+    },
+    {
+     "text": "1725"
+    },
+    {
+     "text": "3.45"
+    },
+    {
+     "text": "0.15"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-1-q76",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2013,
+   "subtopic": "Chemical formula and units",
+   "question": "A mixture of $Fe_2O_3$ and FeO contains 72.0% Fe by mass. The mass of $Fe_2O_3$ in 1.0 g of the mixture is (O = 16, Fe = 56)",
+   "options": [
+    {
+     "text": "0.37 g"
+    },
+    {
+     "text": "0.52 g"
+    },
+    {
+     "text": "0.67 g"
+    },
+    {
+     "text": "0.74 g"
+    },
+    {
+     "text": "0.83 g"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-1-q77",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2014,
+   "subtopic": "Chemical formula and units",
+   "question": "What mass of NaCl (nearest gram) contains the same total number of ions as 285 g of $MgCl_2$? (Na = 23, Mg = 24, Cl = 35.5)",
+   "options": [
+    {
+     "text": "176 g"
+    },
+    {
+     "text": "263 g"
+    },
+    {
+     "text": "303 g"
+    },
+    {
+     "text": "351 g"
+    },
+    {
+     "text": "527 g"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q78",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2014,
+   "subtopic": "Chemical formula and units",
+   "question": "An 18.0% (by mass) $(NH_4)_2SO_4$ solution has density 1.10 g cm$^{-3}$. Its molarity is (N = 14, S = 32, O = 16)",
+   "options": [
+    {
+     "text": "1.4 M"
+    },
+    {
+     "text": "1.5 M"
+    },
+    {
+     "text": "1.7 M"
+    },
+    {
+     "text": "2.0 M"
+    },
+    {
+     "text": "2.1 M"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q79",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2015,
+   "subtopic": "Chemical formula and units",
+   "question": "A mixture contains $MgCO_3$ and $CaCO_3$ in a 5 : 1 molar ratio. On heating, 134.4 dm$^3$ of $CO_2$ forms at STP. The mass of mixture heated is (Mg = 24, Ca = 40, molar volume 22.4 dm$^3$)",
+   "options": [
+    {
+     "text": "52 g"
+    },
+    {
+     "text": "520 g"
+    },
+    {
+     "text": "750 g"
+    },
+    {
+     "text": "900 g"
+    },
+    {
+     "text": "1040 g"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-1-q80",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2016,
+   "subtopic": "Chemical formula and units",
+   "question": "Compound A contains 39.97% C, 6.73% H and 53.30% O by weight. Its empirical formula is,",
+   "options": [
+    {
+     "text": "$C_6H_8O_2$"
+    },
+    {
+     "text": "$C_2H_4O_2$"
+    },
+    {
+     "text": "$C_3H_7O_3$"
+    },
+    {
+     "text": "$C_3H_6O_3$"
+    },
+    {
+     "text": "$CH_2O$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q01",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1991,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Sodium reacts with ammonia under certain conditions to give hydrogen and sodamide ($NaNH_2$) only. The mass of $H_2$ given by 23 g of sodium is (H = 1, Na = 23)",
+   "options": [
+    {
+     "text": "1 g"
+    },
+    {
+     "text": "0.5 g"
+    },
+    {
+     "text": "2 g"
+    },
+    {
+     "text": "23 g"
+    },
+    {
+     "text": "No definite answer, as the balanced equation is not given"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q02",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1992,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Mg reacts with excess $H_2S$ forming $H_2$ and solid $Mg(SH)_2$. The mass of $H_2$ formed from 24 g of Mg is,",
+   "options": [
+    {
+     "text": "4 g"
+    },
+    {
+     "text": "2 g"
+    },
+    {
+     "text": "1 g"
+    },
+    {
+     "text": "12 g"
+    },
+    {
+     "text": "24 g"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q03",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1993,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "A divalent metal M reacts with nitric acid giving $N_2O$. The M : $HNO_3$ mole ratio in the balanced equation is,",
+   "options": [
+    {
+     "text": "4:5"
+    },
+    {
+     "text": "1:2"
+    },
+    {
+     "text": "2:1"
+    },
+    {
+     "text": "2:5"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q04",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1993,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which statement about $KO_2$ is true?",
+   "options": [
+    {
+     "text": "The oxidation number of K is +4"
+    },
+    {
+     "text": "The oxidation number of K is +2"
+    },
+    {
+     "text": "The oxidation number of O is −2"
+    },
+    {
+     "text": "The oxidation number of O is −1/2"
+    },
+    {
+     "text": "All of the above are incorrect"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q05",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1994,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "In the reaction between $H_2S_2O_7$ and copper in aqueous medium,",
+   "options": [
+    {
+     "text": "S changes from +8 to +6"
+    },
+    {
+     "text": "S changes from +7 to +4"
+    },
+    {
+     "text": "S changes from +6 to +4"
+    },
+    {
+     "text": "Cu changes from 0 to +1"
+    },
+    {
+     "text": "none of the above occurs"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q06",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1995,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which statements concerning $K_2O_2$ are true?\n(a) The valency of potassium is 2.\n(b) The oxidation number of potassium is +4.\n(c) The oxidation number of oxygen is −1.\n(d) Its aqueous solution is strongly basic.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q07",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1996,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Chromate ions are converted to dichromate ions by ethanoic acid. In this reaction,",
+   "options": [
+    {
+     "text": "chromate ions undergo oxidation"
+    },
+    {
+     "text": "chromate ions undergo reduction"
+    },
+    {
+     "text": "chromate ions undergo both oxidation and reduction"
+    },
+    {
+     "text": "ethanoic acid is oxidized"
+    },
+    {
+     "text": "none of the above occurs"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q08",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1998,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "$C_2O_4^{2-}$ ions are oxidized by $MnO_4^-$ in neutral medium. The mole ratio $MnO_4^-$ : $C_2O_4^{2-}$ is,",
+   "options": [
+    {
+     "text": "2:5"
+    },
+    {
+     "text": "5:2"
+    },
+    {
+     "text": "3:2"
+    },
+    {
+     "text": "2:3"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q09",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1999,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "$P_2O_3$ is oxidized to $H_3PO_4$ by concentrated $HNO_3$, which is reduced to $NO_2$. The mole ratio $P_2O_3$ : $HNO_3$ is,",
+   "options": [
+    {
+     "text": "4:5"
+    },
+    {
+     "text": "1:4"
+    },
+    {
+     "text": "5:4"
+    },
+    {
+     "text": "1:2"
+    },
+    {
+     "text": "4:1"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q10",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 1999,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which compound needs the minimum mass of oxygen for complete combustion of one mole?",
+   "options": [
+    {
+     "text": "ethanal"
+    },
+    {
+     "text": "dimethyl ether"
+    },
+    {
+     "text": "ethanol"
+    },
+    {
+     "text": "ethanoic acid"
+    },
+    {
+     "text": "ethene"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q11",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The mass of $Ca_3(PO_4)_2$ needed to produce 100 g of $Ca(H_2PO_4)_2$ by $Ca_3(PO_4)_2+4H_3PO_4\\rightarrow3Ca(H_2PO_4)_2$ is (H = 1, O = 16, P = 31, Ca = 40)",
+   "options": [
+    {
+     "text": "22 g"
+    },
+    {
+     "text": "44 g"
+    },
+    {
+     "text": "75 g"
+    },
+    {
+     "text": "132 g"
+    },
+    {
+     "text": "226 g"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q12",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2000,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "In $2NO_2+H_2O\\rightarrow HNO_3+HNO_2$,",
+   "options": [
+    {
+     "text": "nitrogen undergoes oxidation only"
+    },
+    {
+     "text": "nitrogen undergoes reduction only"
+    },
+    {
+     "text": "nitrogen undergoes both oxidation and reduction"
+    },
+    {
+     "text": "there is no change in the oxidation state of nitrogen"
+    },
+    {
+     "text": "water acts as both oxidizing and reducing agent"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q13",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2001,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The number of moles of $KMnO_4$ needed to react completely with 1 mol of $FeC_2O_4$ in acidic medium is,",
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "5/3"
+    },
+    {
+     "text": "3/5"
+    },
+    {
+     "text": "1/5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q14",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2001,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "$4KO_2+2CO_2\\rightarrow2K_2CO_3+3O_2$. Which statements are correct?\n(a) No oxidation or reduction occurs.\n(b) Carbon is oxidized.\n(c) Oxygen is both oxidized and reduced.\n(d) The oxidation state changes only in the O of $KO_2$.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q15",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2002,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "$H_2O_2$ is oxidized to $O_2$ by acidified $Cr_2O_7^{2-}$. The correct equation is,",
+   "options": [
+    {
+     "text": "$Cr_2O_7^{2-}+8H^++H_2O_2\\rightarrow2Cr^{3+}+5H_2O+O_2$"
+    },
+    {
+     "text": "$Cr_2O_7^{2-}+8H^++3H_2O_2\\rightarrow2Cr^{3+}+7H_2O+3O_2$"
+    },
+    {
+     "text": "$Cr_2O_7^{2-}+8H^++5H_2O_2\\rightarrow2Cr^{3+}+9H_2O+5O_2$"
+    },
+    {
+     "text": "$Cr_2O_7^{2-}+8H^++7H_2O_2\\rightarrow2Cr^{3+}+11H_2O+7O_2$"
+    },
+    {
+     "text": "$Cr_2O_7^{2-}+8H^++9H_2O_2\\rightarrow2Cr^{3+}+13H_2O+9O_2$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q16",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2002,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Acidified $MnO_4^-$ reacts with $H_2O_2$ giving $O_2$, $Mn^{2+}$ and $H_2O$. The moles of $MnO_4^-$ needed per mole of $H_2O_2$ are,",
+   "options": [
+    {
+     "text": "0.4"
+    },
+    {
+     "text": "0.8"
+    },
+    {
+     "text": "2.0"
+    },
+    {
+     "text": "2.5"
+    },
+    {
+     "text": "5.0"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q17",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2002,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "$2CN^-+5OCl^-+2OH^-\\rightarrow2CO_3^{2-}+N_2+5Cl^-+H_2O$. Which is/are true?\n(a) The oxidation number of O in $OCl^-$ changes from 0 to −2\n(b) That of C changes from +2 to +4\n(c) That of N changes from −3 to 0\n(d) That of Cl changes from +1 to −1",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q18",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2002,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "5.0 g of the anhydrous chloride of a monovalent metal gave 6.0 g of the anhydrous sulphate (Cl = 35.5, S = 32, O = 16). The relative atomic mass of the metal is,",
+   "options": [
+    {
+     "text": "20"
+    },
+    {
+     "text": "24"
+    },
+    {
+     "text": "27"
+    },
+    {
+     "text": "35"
+    },
+    {
+     "text": "43"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q19",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2004,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The number of moles of oxidant needed to oxidise a given amount of KI to $I_2$ is lowest for,",
+   "options": [
+    {
+     "text": "$K_2Cr_2O_7$"
+    },
+    {
+     "text": "$KMnO_4$"
+    },
+    {
+     "text": "$FeCl_3$"
+    },
+    {
+     "text": "$K_2CrO_4$"
+    },
+    {
+     "text": "$MnO_2$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q20",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2005,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The oxidation number of the carbonyl carbon in acetaldehyde, $CH_3CHO$, is",
+   "options": [
+    {
+     "text": "+2"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "+1"
+    },
+    {
+     "text": "−1"
+    },
+    {
+     "text": "−2"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q21",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2005,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which is an oxidation-reduction reaction?",
+   "options": [
+    {
+     "text": "$2CrO_4^{2-}+2H^+\\rightarrow Cr_2O_7^{2-}+H_2O$"
+    },
+    {
+     "text": "$CaCO_3\\rightarrow CaO+CO_2$"
+    },
+    {
+     "text": "$N_2O_4\\rightarrow2NO_2$"
+    },
+    {
+     "text": "$Ca(COO)_2\\rightarrow CaCO_3+CO$"
+    },
+    {
+     "text": "$CO_2+H_2O\\rightarrow H_2CO_3$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q22",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2006,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The oxidation number and valency of C in $CH_2Cl_2$ are respectively,",
+   "options": [
+    {
+     "text": "−2 and 4"
+    },
+    {
+     "text": "+2 and 4"
+    },
+    {
+     "text": "0 and 4"
+    },
+    {
+     "text": "+4 and 0"
+    },
+    {
+     "text": "0 and +2"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q23",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2006,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which will NOT colour the $CCl_4$ layer violet when shaken with $CCl_4$ and acidified KI?",
+   "options": [
+    {
+     "text": "$CrO_4^{2-}$"
+    },
+    {
+     "text": "$MnO_2$"
+    },
+    {
+     "text": "$HBr$"
+    },
+    {
+     "text": "$KO_2$"
+    },
+    {
+     "text": "$Ca(OCl)_2$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q24",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2006,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "10.0 cm$^3$ of coconut vinegar (density 1.07 g cm$^{-3}$) needed 25.00 cm$^3$ of 0.428 mol dm$^{-3}$ NaOH. The mass percentage of acetic acid (Mr = 60.0) is,",
+   "options": [
+    {
+     "text": "0.060"
+    },
+    {
+     "text": "0.60"
+    },
+    {
+     "text": "3.0"
+    },
+    {
+     "text": "6.0"
+    },
+    {
+     "text": "12.0"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q25",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2006,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which two aqueous solutions will not form a precipitate when mixed? (A) $BaCl_2$ (B) $MgSO_4$ (C) $Pb(NO_3)_2$ (D) $NH_4OH$",
+   "options": [
+    {
+     "text": "A and B"
+    },
+    {
+     "text": "A and C"
+    },
+    {
+     "text": "B and C"
+    },
+    {
+     "text": "C and D"
+    },
+    {
+     "text": "A and D"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q26",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2006,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Statement I: $Fe_3O_4$ can not only be reduced to FeO but can also be oxidised to $Fe_2O_3$.\n\nStatement II: $Fe_3O_4$ contains both $Fe^{2+}$ and $Fe^{3+}$.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q27",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2007,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which is not a reducing agent?",
+   "options": [
+    {
+     "text": "$Cu^+$"
+    },
+    {
+     "text": "$H^+$"
+    },
+    {
+     "text": "$Fe^{2+}$"
+    },
+    {
+     "text": "$Cl^-$"
+    },
+    {
+     "text": "$S^{2-}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q28",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2007,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "A 0.744 g mixture of $BaCl_2\\cdot2H_2O$ (Mr = 244) and KCl was heated to constant mass at 150 °C, giving 0.708 g. The mass of KCl is,",
+   "options": [
+    {
+     "text": "0.500 g"
+    },
+    {
+     "text": "0.425 g"
+    },
+    {
+     "text": "0.300 g"
+    },
+    {
+     "text": "0.250 g"
+    },
+    {
+     "text": "0.150 g"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q29",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2007,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "1 mol of compound X needed 2 mol of $O_2$ for complete combustion, giving only 2 mol $CO_2$ and 2 mol $H_2O$. X is,",
+   "options": [
+    {
+     "text": "$C_2H_4$"
+    },
+    {
+     "text": "$C_2H_6$"
+    },
+    {
+     "text": "$C_2H_4O$"
+    },
+    {
+     "text": "$CH_4O$"
+    },
+    {
+     "text": "$C_2H_4O_2$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q30",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2007,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which will give a precipitate when added to saturated aqueous CsCl?\n(a) $Pb(NO_3)_2$ solution\n(b) Ethanol\n(c) $Na_2CO_3$ solution\n(d) KI solution",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q31",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The oxidation states of S(1) and S(2) in the molecule shown are respectively,",
+   "options": [
+    {
+     "text": "+1 and +3"
+    },
+    {
+     "text": "+4 and +2"
+    },
+    {
+     "text": "+3 and +1"
+    },
+    {
+     "text": "−3 and −1"
+    },
+    {
+     "text": "+2 and +2"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u3-2-q31.png"
+  },
+  {
+   "id": "chem-u3-2-q32",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which requires the highest number of moles to oxidize one mole of $I^-$ ions?",
+   "options": [
+    {
+     "text": "$Cl_2$"
+    },
+    {
+     "text": "$K_2CrO_4$"
+    },
+    {
+     "text": "$K_2Cr_2O_7$"
+    },
+    {
+     "text": "$FeCl_3$"
+    },
+    {
+     "text": "$KMnO_4$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q33",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Heating $TiO_2$ in $H_2$ forms another titanium oxide. 1.600 g of $TiO_2$ gives 1.440 g of it (Ti = 48). The oxide is,",
+   "options": [
+    {
+     "text": "$TiO$"
+    },
+    {
+     "text": "$Ti_2O_3$"
+    },
+    {
+     "text": "$Ti_2O$"
+    },
+    {
+     "text": "$Ti_3O_4$"
+    },
+    {
+     "text": "$Ti_2O_2$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q34",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Metal M was converted to $M_2(SO_4)_3$, which with $Pb(NO_3)_2$ gave $PbSO_4$. 1.04 g of M gave 9.09 g of $PbSO_4$ ($PbSO_4$ = 303). M is (Al = 27, Cr = 52, Co = 58.9, Ga = 69.7)",
+   "options": [
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "Ga"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q35",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "For non-metals A, B, C, D: $2B^-+A_2\\rightarrow B_2+2A^-$; $2C^-+B_2\\rightarrow C_2+2B^-$; $2D^-+B_2\\rightarrow D_2+2B^-$; $2C^-+D_2$: no reaction. The increasing order of oxidizing ability is,",
+   "options": [
+    {
+     "text": "A<B<C<D"
+    },
+    {
+     "text": "B<A<C<D"
+    },
+    {
+     "text": "D<C<B<A"
+    },
+    {
+     "text": "A<C<D<B"
+    },
+    {
+     "text": "A<B<D<C"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q36",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Urea decomposes on heating: $NH_2CONH_2+3H_2O\\rightarrow CO_2+2NH_4OH$. The mass of urea needed to precipitate all Al in 100.0 cm$^3$ of 0.20 mol dm$^{-3}$ $Al(NO_3)_3$ is,",
+   "options": [
+    {
+     "text": "1.80 g"
+    },
+    {
+     "text": "0.90 g"
+    },
+    {
+     "text": "2.70 g"
+    },
+    {
+     "text": "3.60 g"
+    },
+    {
+     "text": "1.20 g"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q37",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2008,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "$m_1$ g of NaCl and $m_2$ g of $MgCl_2$ are dissolved and made up to 1.00 dm$^3$. 25.00 cm$^3$ gave $m_3$ g of AgCl with excess $AgNO_3$. Molar masses: NaCl $M_1$, $MgCl_2$ $M_2$, AgCl $M_3$. Which is correct?",
+   "options": [
+    {
+     "text": "$m_3=\\frac{m_1}{M_1}+\\frac{2m_2}{M_2}\\times M_3$"
+    },
+    {
+     "text": "$m_3=\\left[\\frac{m_1}{M_1}+\\frac{2m_2}{M_2}\\right]M_3$"
+    },
+    {
+     "text": "$m_3=\\frac{25}{1000}\\left[\\frac{m_1}{M_1}+\\frac{m_2}{M_2}\\right]M_3$"
+    },
+    {
+     "text": "$m_3=\\frac{1}{1000}\\left[\\frac{m_1}{M_1}+\\frac{m_2}{M_2}\\right]M_3$"
+    },
+    {
+     "text": "$m_3=\\frac{25}{1000}\\left[\\frac{m_1}{M_1}+\\frac{2m_2}{M_2}\\right]M_3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q38",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2009,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Which conversions are neither an oxidation nor a reduction?\n(a) $N_2O_3\\rightarrow N_2O$\n(b) $CrO_4^{2-}\\rightarrow Cr_2O_7^{2-}$\n(c) $ClO^-\\rightarrow Cl^-$\n(d) $SO_3\\rightarrow SO_4^{2-}$",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q39",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2009,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Statement I: Oxidation and reduction reactions always occur simultaneously.\n\nStatement II: All chemical reactions are disproportionation reactions.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u3-2-q40",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2010,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "0.331 g of $Pb(NO_3)_2$ contaminated with $NaNO_3$ was dissolved in water. Excess $H_2S$ gave 0.200 g of dried precipitate. The percentage purity (w/w) is approximately (N = 14, O = 16, S = 32, Pb = 207)",
+   "options": [
+    {
+     "text": "16"
+    },
+    {
+     "text": "47"
+    },
+    {
+     "text": "68"
+    },
+    {
+     "text": "79"
+    },
+    {
+     "text": "84"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q41",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2010,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "The oxidation numbers of N and S in the ion shown are respectively,",
+   "options": [
+    {
+     "text": "−3 and +2"
+    },
+    {
+     "text": "−3 and +6"
+    },
+    {
+     "text": "−3 and +4"
+    },
+    {
+     "text": "+1 and +4"
+    },
+    {
+     "text": "+3 and +6"
+    }
+   ],
+   "correctAnswer": 1,
+   "image": "images/chemistry/u3-2-q41.png"
+  },
+  {
+   "id": "chem-u3-2-q42",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2010,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "1.0 dm$^3$ of $H_2O_2$ solution gave 8.0 dm$^3$ of $O_2$ at STP on complete decomposition. The $H_2O_2$ concentration in mol dm$^{-3}$ is,",
+   "options": [
+    {
+     "text": "0.31"
+    },
+    {
+     "text": "0.35"
+    },
+    {
+     "text": "0.62"
+    },
+    {
+     "text": "0.71"
+    },
+    {
+     "text": "3.2"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q43",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2012,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "20 cm$^3$ of a gaseous nitrogen hydride $N_aH_b$ burnt in excess $O_2$ gave 10 cm$^3$ $N_2$ and 30 cm$^3$ water vapour. It is,",
+   "options": [
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$N_2H_2$"
+    },
+    {
+     "text": "$N_2H_4$"
+    },
+    {
+     "text": "$N_3H$"
+    },
+    {
+     "text": "$N_3H_5$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u3-2-q44",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2012,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "Decomposing 15.6 g of $MCO_3\\cdot4H_2O$ gives 4.0 g of metal oxide. The relative atomic mass of M is,",
+   "options": [
+    {
+     "text": "63.5"
+    },
+    {
+     "text": "56"
+    },
+    {
+     "text": "40"
+    },
+    {
+     "text": "26"
+    },
+    {
+     "text": "24"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q45",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2012,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "51 g of Li reacts with 39 g of $N_2$ (Li = 7, N = 14). Which is/are true?\n(a) Li reacts completely and some $N_2$ remains\n(b) $N_2$ reacts completely and some Li remains\n(c) Neither reacts completely\n(d) The theoretical amount of product is 85 g",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u3-2-q46",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2013,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "A 50.00 cm$^3$ $Fe^{2+}$ sample needs 25.00 cm$^3$ of 0.02 M $K_2Cr_2O_7$ in acidic medium. The volume of 0.02 M $KMnO_4$ needed instead is,",
+   "options": [
+    {
+     "text": "22.00 cm$^3$"
+    },
+    {
+     "text": "23.00 cm$^3$"
+    },
+    {
+     "text": "25.00 cm$^3$"
+    },
+    {
+     "text": "27.00 cm$^3$"
+    },
+    {
+     "text": "30.00 cm$^3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u3-2-q47",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2016,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "1.60 g of coal was burnt; the $SO_2$ was collected in $H_2O_2$ and the solution needed 20.0 cm$^3$ of 0.10 mol dm$^{-3}$ NaOH. The percentage of sulphur is (S = 32)",
+   "options": [
+    {
+     "text": "1.0"
+    },
+    {
+     "text": "2.0"
+    },
+    {
+     "text": "4.0"
+    },
+    {
+     "text": "6.0"
+    },
+    {
+     "text": "8.0"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u3-2-q48",
+   "subject": "Chemistry",
+   "lesson": "Chemical Calculation",
+   "year": 2016,
+   "subtopic": "Oxidation number and balanced equations",
+   "question": "0.60 g of $KIO_3$ is dissolved and excess KI added. The minimum volume of 3.0 mol dm$^{-3}$ HCl needed to convert the $KIO_3$ completely to $I_3^-$ is (O = 16, K = 39, I = 127)",
+   "options": [
+    {
+     "text": "1.0 cm$^3$"
+    },
+    {
+     "text": "4.7 cm$^3$"
+    },
+    {
+     "text": "5.6 cm$^3$"
+    },
+    {
+     "text": "10.2 cm$^3$"
+    },
+    {
+     "text": "33.6 cm$^3$"
+    }
+   ],
+   "correctAnswer": 2
+  }
+ ]
+}

@@ -1,0 +1,2871 @@
+{
+ "questions": [
+  {
+   "id": "chem-u2-1-q01",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1981,
+   "subtopic": "Primary interaction",
+   "question": "The bond between two atoms becomes ionic,",
+   "options": [
+    {
+     "text": "when two atoms share one or more pairs of electrons"
+    },
+    {
+     "text": "when two atoms are kept together by static electric forces due to electrons"
+    },
+    {
+     "text": "when one or more electrons from one atom are given to the other atom"
+    },
+    {
+     "text": "when two atoms exchange their electrons"
+    },
+    {
+     "text": "when the two atoms are held together by nuclear forces"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q02",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1982,
+   "subtopic": "Primary interaction",
+   "question": "Statement I: Metals have very high heat and electric conductivities.\n\nStatement II: Metals ionize easily.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-1-q03",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1988,
+   "subtopic": "Primary interaction",
+   "question": "The true statement/s regarding ionic and covalent compounds is/are\n(a) Covalent compounds never exhibit very high boiling points.\n(b) The more electropositive atoms in a covalent molecule always gain the noble gas electronic configuration.\n(c) The most electronegative atom in an ionic compound always gains the noble gas electronic configuration.\n(d) Without any contribution from metals, non-metals form ionic compounds.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q04",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1989,
+   "subtopic": "Primary interaction",
+   "question": "Metals are good conductors as,",
+   "options": [
+    {
+     "text": "metals are electropositive"
+    },
+    {
+     "text": "metals have a large number of electrons"
+    },
+    {
+     "text": "metals have a lower electron affinity"
+    },
+    {
+     "text": "metals have mobile electrons"
+    },
+    {
+     "text": "metals have an ionic lattice inside them"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-1-q05",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1990,
+   "subtopic": "Primary interaction",
+   "question": "The formula of the oxide that shows the highest oxidation state formed by the element of atomic number 41 is,",
+   "options": [
+    {
+     "text": "$M_2O_3$"
+    },
+    {
+     "text": "$MO_2$"
+    },
+    {
+     "text": "$M_2O_5$"
+    },
+    {
+     "text": "$MO_3$"
+    },
+    {
+     "text": "$M_2O_7$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q06",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1990,
+   "subtopic": "Primary interaction",
+   "question": "Which bond has the maximum ionic character?",
+   "options": [
+    {
+     "text": "$H-H$"
+    },
+    {
+     "text": "$F-F$"
+    },
+    {
+     "text": "$Cl-Br$"
+    },
+    {
+     "text": "$N-H$"
+    },
+    {
+     "text": "$O-H$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-1-q07",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1996,
+   "subtopic": "Primary interaction",
+   "question": "Statement I: Liquid HF conducts electricity very well.\n\nStatement II: The electronegativity difference between H and F is high.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-1-q08",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1997,
+   "subtopic": "Primary interaction",
+   "question": "Which one of the following compounds has the highest ionic character?",
+   "options": [
+    {
+     "text": "$LiCl$"
+    },
+    {
+     "text": "$HF$"
+    },
+    {
+     "text": "$LiBr$"
+    },
+    {
+     "text": "$RbCl$"
+    },
+    {
+     "text": "$HI$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-1-q09",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1997,
+   "subtopic": "Primary interaction",
+   "question": "Statement I: The specific heat capacity of liquid water is anomalously high.\n\nStatement II: In liquid water strong interactions occur between $H_2O$ molecules.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-1-q10",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1998,
+   "subtopic": "Primary interaction",
+   "question": "$(CH_3)_3P$ and $AlCl_3$ form a coordinate compound in the mole ratio 1 : 1. In this compound the bond between the P atom and the Al atom,",
+   "options": [
+    {
+     "text": "can be shown as $P=Al$"
+    },
+    {
+     "text": "can be shown as $P^+=Al^-$"
+    },
+    {
+     "text": "can be shown as $P^-=Al^+$"
+    },
+    {
+     "text": "can be shown as $P\\leftarrow Al$"
+    },
+    {
+     "text": "can be shown as $P\\rightarrow Al$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-1-q11",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": "Unknown",
+   "subtopic": "Primary interaction",
+   "question": "In the valence shell of the Si atom in the $[SiF_6]^{2-}$ ion, there are,",
+   "options": [
+    {
+     "text": "2 electrons"
+    },
+    {
+     "text": "4 electrons"
+    },
+    {
+     "text": "6 electrons"
+    },
+    {
+     "text": "10 electrons"
+    },
+    {
+     "text": "12 electrons"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-1-q12",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1999,
+   "subtopic": "Primary interaction",
+   "question": "Which of the following statements concerning the formation of the bond between $BF_3$ and $N(CH_3)_3$ is/are true?\n(a) It could be assumed that initially an electron is temporarily transferred from the N atom to the B atom.\n(b) It could be assumed that initially an electron is temporarily transferred from the B atom to the N atom.\n(c) The B atom supplies a pair of electrons for the formation of the bond.\n(d) The N atom supplies a pair of electrons for the formation of the bond.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-1-q13",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2000,
+   "subtopic": "Primary interaction",
+   "question": "The element most likely to form a diatomic molecule in the gaseous state is,",
+   "options": [
+    {
+     "text": "Ne"
+    },
+    {
+     "text": "Zn"
+    },
+    {
+     "text": "Na"
+    },
+    {
+     "text": "Ca"
+    },
+    {
+     "text": "Ar"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q14",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2002,
+   "subtopic": "Primary interaction",
+   "question": "The products of dissociation of HOBr are most unlikely to be,",
+   "options": [
+    {
+     "text": "$H^+$ and $OBr^-$"
+    },
+    {
+     "text": "$OH^-$ and $Br^+$"
+    },
+    {
+     "text": "$HO^+$ and $Br^-$"
+    },
+    {
+     "text": "$HO$ and $Br$"
+    },
+    {
+     "text": "$H$ and $OBr$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q15",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2002,
+   "subtopic": "Primary interaction",
+   "question": "The valence shell electronic configuration of the element that has the least tendency to form a diatomic molecule is,",
+   "options": [
+    {
+     "text": "$s^1p^0$"
+    },
+    {
+     "text": "$s^2p^0$"
+    },
+    {
+     "text": "$s^2p^3$"
+    },
+    {
+     "text": "$s^2p^4$"
+    },
+    {
+     "text": "$s^2p^5$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-1-q16",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2002,
+   "subtopic": "Primary interaction",
+   "question": "Which one of the following would represent the formation of covalent bonds?",
+   "options": [
+    {
+     "text": "A non-metal taking electrons from a metal"
+    },
+    {
+     "text": "A non-metal taking electrons from another non-metal"
+    },
+    {
+     "text": "A metal giving a pair of electrons to a non-metal"
+    },
+    {
+     "text": "A non-metal giving a pair of electrons to a metal"
+    },
+    {
+     "text": "A metal and a non-metal sharing electrons"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-1-q17",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Primary interaction",
+   "question": "The element Z has the electronic configuration $\\ldots ns^2np^3$. The electronic configuration of the element that forms the most covalent bond with Z is,",
+   "options": [
+    {
+     "text": "$ns^2np^1$"
+    },
+    {
+     "text": "$ns^2np^2$"
+    },
+    {
+     "text": "$ns^2np^3$"
+    },
+    {
+     "text": "$ns^2np^4$"
+    },
+    {
+     "text": "$ns^2np^5$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q18",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Primary interaction",
+   "question": "Elements A, B, C and D have electronegativities A = 3.8, B = 3.3, C = 2.8, D = 1.3. For the molecules AB, AD, BD and AC, the order of increasing covalent character is,",
+   "options": [
+    {
+     "text": "BD < AC < AB < AD"
+    },
+    {
+     "text": "AD < BD < AC < AB"
+    },
+    {
+     "text": "AB < AC < BD < AD"
+    },
+    {
+     "text": "AC < BD < AB < AD"
+    },
+    {
+     "text": "AD < BD < AB < AC"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-1-q19",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Primary interaction",
+   "question": "Which of the following statement(s) is/are true regarding the formation of a stable chemical bond?\n(a) It involves overlap of an orbital having one electron with another orbital having one electron\n(b) It involves overlap of an orbital having two electrons with another orbital having two electrons\n(c) It involves overlap of an orbital having two electrons with an orbital without any electron\n(d) Lateral overlap of orbitals produces $\\pi$ bonds",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-1-q20",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Primary interaction",
+   "question": "Statement I: $PCl_5$ exists but $NCl_5$ does not.\n\nStatement II: The phosphorus atom is larger than the nitrogen atom.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-1-q21",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Primary interaction",
+   "question": "Statement I: The properties of one N–H bond in the $NH_4^+$ ion are different from those of the other three N–H bonds.\n\nStatement II: One N–H bond in the $NH_4^+$ ion can be identified as a coordinate bond.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-1-q22",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2009,
+   "subtopic": "Primary interaction",
+   "question": "The electronic configuration of the element X that forms a diatomic molecule $X_2$ with the highest bond energy is,",
+   "options": [
+    {
+     "text": "$1s^22s^22p^63s^1$"
+    },
+    {
+     "text": "$1s^22s^22p^4$"
+    },
+    {
+     "text": "$1s^22s^22p^3$"
+    },
+    {
+     "text": "$1s^22s^22p^1$"
+    },
+    {
+     "text": "$1s^22s^22p^2$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-1-q23",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2009,
+   "subtopic": "Primary interaction",
+   "question": "Which of the following statements is/are true about metals?\n(a) They conduct electricity.\n(b) The density of all metals is higher than that of water.\n(c) They react with dilute acids always liberating $H_2$ gas.\n(d) The majority of elements are metals.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-1-q24",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2011,
+   "subtopic": "Primary interaction",
+   "question": "Statement I: LiI has more covalent character than LiF.\n\nStatement II: When the cation is small and/or has a high charge, it has a high polarizing power.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q01",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1980,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: The $CO_2$ molecule is angular.\n\nStatement II: The C atom has two lone electron pairs.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q02",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1981,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of $BeCl_2$ is,",
+   "options": [
+    {
+     "text": "Planar"
+    },
+    {
+     "text": "Angular"
+    },
+    {
+     "text": "Triangular"
+    },
+    {
+     "text": "Linear"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q03",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1981,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The diagram shows the valence electrons in the $H_2S$ molecule. What is expressed by it?\n(a) Sulphur can exhibit only valencies 2 and 4.\n(b) The total number of electrons in the molecule.\n(c) The number of bonding electrons of hydrogen.\n(d) The number of bonding electrons of sulphur.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u2-2-q03.png"
+  },
+  {
+   "id": "chem-u2-2-q04",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1981,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The arrangement of atoms connected to the nitrogen atom in the complex molecule $BCl_3NCl_3$ is,",
+   "options": [
+    {
+     "text": "Planar"
+    },
+    {
+     "text": "Distorted tetrahedral"
+    },
+    {
+     "text": "Octahedral"
+    },
+    {
+     "text": "Distorted octahedral"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q05",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1981,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of $PCl_6^-$ is,",
+   "options": [
+    {
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "text": "Distorted tetrahedral"
+    },
+    {
+     "text": "Octahedral"
+    },
+    {
+     "text": "Hexagonal"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q06",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1982,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The number of valence electron pairs around the central atom of $BCl_3$ is,",
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q07",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1982,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: The $BF_3$ molecule has a similar shape to $NH_3$.\n\nStatement II: Both $NH_3$ and $BCl_3$ have an equal number of bonding electron pairs.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q08",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1983,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The molecule that has the pyramidal shape is,",
+   "options": [
+    {
+     "text": "Water"
+    },
+    {
+     "text": "Ammonia"
+    },
+    {
+     "text": "Beryllium chloride"
+    },
+    {
+     "text": "Carbon tetrachloride"
+    },
+    {
+     "text": "Boron trichloride"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q09",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1985,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of the $H_2S$ molecule is,",
+   "options": [
+    {
+     "text": "Linear"
+    },
+    {
+     "text": "Angular"
+    },
+    {
+     "text": "Tetrahedral"
+    },
+    {
+     "text": "Triangular"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q10",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1987,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The true statement regarding the $BF_4^-$ anion is,",
+   "options": [
+    {
+     "text": "It is planar"
+    },
+    {
+     "text": "It is tetrahedral"
+    },
+    {
+     "text": "It is trigonal bipyramidal"
+    },
+    {
+     "text": "It is octahedral"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q11",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1991,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of the cation $PCl_4^+$ is,",
+   "options": [
+    {
+     "text": "Planar"
+    },
+    {
+     "text": "Trigonal pyramidal"
+    },
+    {
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "text": "Tetrahedral"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q12",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1992,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: $H_3O^+$ is planar.\n\nStatement II: There are three O–H bonds in $H_3O^+$.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q13",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1993,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of the cation $PCl_4^+$ is,",
+   "options": [
+    {
+     "text": "Planar"
+    },
+    {
+     "text": "Trigonal pyramidal"
+    },
+    {
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "text": "Tetrahedral"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q14",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1994,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: The $PF_3$ molecule is planar.\n\nStatement II: In $PF_3$ phosphorus is trivalent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q15",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1996,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of the species $PF_4^+$ is,",
+   "options": [
+    {
+     "text": "Planar"
+    },
+    {
+     "text": "Square planar"
+    },
+    {
+     "text": "Tetrahedral"
+    },
+    {
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q16",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1997,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of the POClBrF molecule",
+   "options": [
+    {
+     "text": "is planar"
+    },
+    {
+     "text": "takes the form of a square pyramid"
+    },
+    {
+     "text": "is octahedral"
+    },
+    {
+     "text": "is tetrahedral"
+    },
+    {
+     "text": "is trigonal bipyramidal"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q17",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1998,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which statement about the shape of the $ClO_3^-$ anion is most appropriate?",
+   "options": [
+    {
+     "text": "It is tetrahedral"
+    },
+    {
+     "text": "It is planar"
+    },
+    {
+     "text": "It takes the shape of the letter T"
+    },
+    {
+     "text": "It is trigonal pyramidal"
+    },
+    {
+     "text": "It has the shape of the $SO_3$ molecule"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q18",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1999,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which species has a shape closely similar to that of the ammonia molecule?",
+   "options": [
+    {
+     "text": "$SO_3$"
+    },
+    {
+     "text": "$SOCl_2$"
+    },
+    {
+     "text": "$COCl_2$"
+    },
+    {
+     "text": "$CO_3$"
+    },
+    {
+     "text": "$BF_3$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q19",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2000,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which of the following statements concerning atomic orbitals is/are true?\n(a) On overlap of two p orbitals, a $\\pi$ bond is always formed.\n(b) On overlap of an s orbital and a p orbital, a $\\sigma$ bond or a $\\pi$ bond can be formed.\n(c) On overlap of two s orbitals, a $\\sigma$ bond is always formed.\n(d) The s and p orbitals taking part in hybridization should belong to the same atom.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q20",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2001,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which of the following statement(s) is/are true about the nitronium ion $NO_2^+$?\n(a) It is linear in shape.\n(b) There are only $\\sigma$ bonds.\n(c) It is angular in shape.\n(d) The valence shell of N has less than 8 electrons.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q21",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2001,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Consider $H_2C^v=C^w(C^xH_3)C^y\\equiv C^zH$, where v, w, x, y, z label the C atoms. Which of the following is/are true?\n(a) The $C^yC^wC^x$ angle is approximately $120^\\circ$.\n(b) All the C atoms lie on the same plane.\n(c) All the H atoms lie on the same plane.\n(d) The atoms $C^v$, $C^w$, $C^y$ and $C^z$ lie on a straight line.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-2-q22",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2002,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The ion/molecule with a shape significantly different from that of the $SO_4^{2-}$ ion is,",
+   "options": [
+    {
+     "text": "$NH_4^+$"
+    },
+    {
+     "text": "$BCl_4^-$"
+    },
+    {
+     "text": "$SF_4$"
+    },
+    {
+     "text": "$S_2O_3^{2-}$"
+    },
+    {
+     "text": "$CH_4$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q23",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The molecule with a shape similar to that of the ion $ICl_2^-$ is,",
+   "options": [
+    {
+     "text": "$SO_2$"
+    },
+    {
+     "text": "$O_3$"
+    },
+    {
+     "text": "$BeCl_2$"
+    },
+    {
+     "text": "$H_2S$"
+    },
+    {
+     "text": "$HOCl$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q24",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The most acceptable Lewis structure for the $O_3$ molecule is (see image),",
+   "options": [
+    {
+     "text": "Structure 1"
+    },
+    {
+     "text": "Structure 2"
+    },
+    {
+     "text": "Structure 3"
+    },
+    {
+     "text": "Structure 4"
+    },
+    {
+     "text": "Structure 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "image": "images/chemistry/u2-2-q24.png"
+  },
+  {
+   "id": "chem-u2-2-q25",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2003,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Xenon forms a covalent compound $XeF_4$. The likely geometry of $XeF_4$ is,",
+   "options": [
+    {
+     "text": "Tetrahedral"
+    },
+    {
+     "text": "Square planar"
+    },
+    {
+     "text": "Octahedral"
+    },
+    {
+     "text": "Trigonal pyramidal"
+    },
+    {
+     "text": "See-saw"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q26",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2004,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The molecule/ion with a shape different from that of the $PO_4^{3-}$ ion is,",
+   "options": [
+    {
+     "text": "$POCl_3$"
+    },
+    {
+     "text": "$SiCl_4$"
+    },
+    {
+     "text": "$CH_4$"
+    },
+    {
+     "text": "$ICl_4^-$"
+    },
+    {
+     "text": "$SO_4^{2-}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q27",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2004,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which of the following molecules has four atoms in a single plane?",
+   "options": [
+    {
+     "text": "$SF_4$"
+    },
+    {
+     "text": "$BCl_3$"
+    },
+    {
+     "text": "$PCl_3$"
+    },
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$SiH_4$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q28",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2004,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which gives the correct increasing order of bond lengths of the bonds labelled a, b, c and d?",
+   "options": [
+    {
+     "text": "a < b < c < d"
+    },
+    {
+     "text": "a < c < b < d"
+    },
+    {
+     "text": "c < a < d < b"
+    },
+    {
+     "text": "c < d < a < b"
+    },
+    {
+     "text": "d < c < b < a"
+    }
+   ],
+   "correctAnswer": 3,
+   "image": "images/chemistry/u2-2-q28.png"
+  },
+  {
+   "id": "chem-u2-2-q29",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2004,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: $ICl_2^-$ and $NO_2$ are both linear.\n\nStatement II: Molecules/ions with the same number of atoms generally have the same shape.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q30",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The valency and oxidation number of the central atom in the $S_2O_3^{2-}$ ion are respectively,",
+   "options": [
+    {
+     "text": "2 and +4"
+    },
+    {
+     "text": "4 and +6"
+    },
+    {
+     "text": "6 and +4"
+    },
+    {
+     "text": "6 and +2"
+    },
+    {
+     "text": "4 and +4"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q31",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape of the $BrF_5$ molecule is,",
+   "options": [
+    {
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "text": "Octahedral"
+    },
+    {
+     "text": "Square pyramidal"
+    },
+    {
+     "text": "Tetrahedral"
+    },
+    {
+     "text": "None of these"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q32",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "For $NO_2$, $NO_2^-$ and $NO_2^+$, the correct order of bond angles is,",
+   "options": [
+    {
+     "text": "$NO_2^->NO_2>NO_2^+$"
+    },
+    {
+     "text": "$NO_2^+>NO_2>NO_2^-$"
+    },
+    {
+     "text": "$NO_2^->NO_2=NO_2^+$"
+    },
+    {
+     "text": "$NO_2>NO_2^+>NO_2^-$"
+    },
+    {
+     "text": "$NO_2^+>NO_2^->NO_2$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q33",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The possible combination of bonds that can be formed between any two atoms is,",
+   "options": [
+    {
+     "text": "two $\\sigma$ bonds and one $\\pi$ bond"
+    },
+    {
+     "text": "one $\\sigma$ bond and one $\\pi$ bond"
+    },
+    {
+     "text": "one $\\sigma$ bond and one $\\pi$ bond"
+    },
+    {
+     "text": "three $\\pi$ bonds"
+    },
+    {
+     "text": "two $\\sigma$ bonds"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q34",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: The $ICl_4^-$ ion is tetrahedral.\n\nStatement II: There are four repulsion units around the iodine atom in $ICl_4^-$.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q35",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2006,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which pair contains species with different shapes?",
+   "options": [
+    {
+     "text": "$CO_2$, $BeCl_2$"
+    },
+    {
+     "text": "$PO_4^{3-}$, $S_2O_3^{2-}$"
+    },
+    {
+     "text": "$NO_3^-$, $SO_3$"
+    },
+    {
+     "text": "$HOBr$, $H_2S$"
+    },
+    {
+     "text": "$NCl_3$, $BCl_3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q36",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2007,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The arrangement of electron pairs around the Sb atom in $SbF_4^{2-}$ is,",
+   "options": [
+    {
+     "text": "Octahedral"
+    },
+    {
+     "text": "Square pyramidal"
+    },
+    {
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "text": "Square planar"
+    },
+    {
+     "text": "Pentagonal pyramidal"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-2-q38",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2007,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: Each bond angle in the molecule CHClBrI (see image) is equal to $109.5^\\circ$.\n\nStatement II: The carbon atom in this molecule is $sp^3$ hybridised.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3,
+   "image": "images/chemistry/u2-2-q38.png"
+  },
+  {
+   "id": "chem-u2-2-q39",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2008,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which one has a shape different from the others?",
+   "options": [
+    {
+     "text": "$SO_4^{2-}$"
+    },
+    {
+     "text": "$S_2O_3^{2-}$"
+    },
+    {
+     "text": "$PCl_4^+$"
+    },
+    {
+     "text": "$NH_4^+$"
+    },
+    {
+     "text": "$SF_4$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q40",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2009,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which of these molecules/ions have the same shape? (A) $NH_3$ (B) $H_3O^+$ (C) $ClF_3$ (D) $BCl_3$ (E) $PCl_3$",
+   "options": [
+    {
+     "text": "A and C"
+    },
+    {
+     "text": "C and D"
+    },
+    {
+     "text": "A, B and E"
+    },
+    {
+     "text": "C, D and E"
+    },
+    {
+     "text": "B and C"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q41",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2009,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The structure closest to the true structure of the sulphate ion is (see image),",
+   "options": [
+    {
+     "text": "Structure 1"
+    },
+    {
+     "text": "Structure 2"
+    },
+    {
+     "text": "Structure 3"
+    },
+    {
+     "text": "Structure 4"
+    },
+    {
+     "text": "Structure 5"
+    }
+   ],
+   "correctAnswer": 1,
+   "image": "images/chemistry/u2-2-q41.png"
+  },
+  {
+   "id": "chem-u2-2-q42",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2010,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Identify the species whose shape is distinctly different from that of the $SO_3^{2-}$ ion.",
+   "options": [
+    {
+     "text": "$ClO_3^-$"
+    },
+    {
+     "text": "$PCl_3$"
+    },
+    {
+     "text": "$SOCl_2$"
+    },
+    {
+     "text": "$H_3O^+$"
+    },
+    {
+     "text": "$NO_3^-$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q43",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2010,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The correct structural formula of $NO_2F$ is (see image),",
+   "options": [
+    {
+     "text": "Structure 1"
+    },
+    {
+     "text": "Structure 2"
+    },
+    {
+     "text": "Structure 3"
+    },
+    {
+     "text": "Structure 4"
+    },
+    {
+     "text": "Structure 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u2-2-q43.png"
+  },
+  {
+   "id": "chem-u2-2-q44",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": "2012N",
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which row gives the correct information for the NSF molecule? (oxidation state of S; charge on S; hybridization of S; NSF angle; S–F bond; h.o. = hybrid orbital, a.o. = atomic orbital)",
+   "options": [
+    {
+     "text": "−4; −2; $sp$; $180^\\circ$; S($sp$ h.o.)–F(2p a.o.)"
+    },
+    {
+     "text": "−1; −1; $sp^2$; $<120^\\circ$; S($sp^2$ h.o.)–F(2p a.o.)"
+    },
+    {
+     "text": "0; +1; $sp^2$; $>120^\\circ$; S($sp^2$ h.o.)–F(2p a.o.)"
+    },
+    {
+     "text": "+1; 0; $sp^3$; $90^\\circ$; S($sp^3$ h.o.)–F(2p a.o.)"
+    },
+    {
+     "text": "+4; 0; $sp^2$; between $90^\\circ$ and $120^\\circ$; S($sp^2$ h.o.)–F(2p a.o.)"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q45",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": "2012N",
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The molecular shape and electron pair geometry of $XeOF_4$ are respectively,",
+   "options": [
+    {
+     "text": "trigonal bipyramidal and octahedral"
+    },
+    {
+     "text": "square pyramidal and trigonal bipyramidal"
+    },
+    {
+     "text": "trigonal bipyramidal and square pyramidal"
+    },
+    {
+     "text": "square pyramidal and octahedral"
+    },
+    {
+     "text": "octahedral and square pyramidal"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-2-q46",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2012,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Statement I: The two N–O bond lengths in $NO_2Cl$ are equal.\n\nStatement II: Two acceptable stable resonance structures can be drawn for $NO_2Cl$.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-2-q47",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2013,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The electron pair geometry and molecular shape of $XeO_2F_2$ are respectively,",
+   "options": [
+    {
+     "text": "trigonal bipyramidal and see-saw"
+    },
+    {
+     "text": "trigonal bipyramidal and tetrahedral"
+    },
+    {
+     "text": "tetrahedral and see-saw"
+    },
+    {
+     "text": "see-saw and trigonal bipyramidal"
+    },
+    {
+     "text": "square planar and tetrahedral"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-2-q48",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2013,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The total number of resonance structures that can be drawn for $HN_3$ (skeleton H–N–N–N) is,",
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q49",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2014,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "In the structure shown, E is a p-block element. To which group does E belong?",
+   "options": [
+    {
+     "text": "Group 13/III A"
+    },
+    {
+     "text": "Group 14/IV A"
+    },
+    {
+     "text": "Group 15/V A"
+    },
+    {
+     "text": "Group 16/VI A"
+    },
+    {
+     "text": "Group 17/VII A"
+    }
+   ],
+   "correctAnswer": 4,
+   "image": "images/chemistry/u2-2-q49.png"
+  },
+  {
+   "id": "chem-u2-2-q50",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2014,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The shape and electron pair geometry of the $F_4ClO^-$ ion are respectively,",
+   "options": [
+    {
+     "text": "trigonal bipyramidal and square pyramidal"
+    },
+    {
+     "text": "square pyramidal and octahedral"
+    },
+    {
+     "text": "trigonal bipyramidal and octahedral"
+    },
+    {
+     "text": "square pyramidal and trigonal bipyramidal"
+    },
+    {
+     "text": "octahedral and square pyramidal"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-2-q51",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2014,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "How many resonance structures can be drawn for $N_2O_4$ (skeleton $O_2N-NO_2$)?",
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q52",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2015,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "Which row gives the correct information for the central S atom of $SSF_2$? (oxidation state; charge; hybridization; shape; S–S $\\sigma$ bond)",
+   "options": [
+    {
+     "text": "+1; 0; $sp^3$; tetrahedral; S(3p a.o.) + S($sp^3$ h.o.)"
+    },
+    {
+     "text": "+2; 0; $sp^2$; trigonal planar; S(3p a.o.) + S($sp^2$ h.o.)"
+    },
+    {
+     "text": "+2; 0; $sp^3$; pyramidal; S(3p a.o.) + S($sp^3$ h.o.)"
+    },
+    {
+     "text": "+1; +1; $sp^3$; pyramidal; S(3p a.o.) + S($sp^3$ h.o.)"
+    },
+    {
+     "text": "+2; +1; $sp^2$; trigonal planar; S(3p a.o.) + S($sp^2$ h.o.)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-2-q53",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2015,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "How many resonance structures can be drawn for $N_2O_5$ (skeleton $O_2N-O-NO_2$)?",
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "None of the answers given"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-2-q54",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2016,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "The oxidation states of N(1) and N(2) in the most stable Lewis structure of $F_2NNO$ (skeleton F₂N(1)–N(2)–O) are respectively,",
+   "options": [
+    {
+     "text": "+2 and +2"
+    },
+    {
+     "text": "+1 and +3"
+    },
+    {
+     "text": "+2 and +3"
+    },
+    {
+     "text": "+1 and +2"
+    },
+    {
+     "text": "+3 and +1"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-2-q55",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2016,
+   "subtopic": "Geometrical arrangements of molecules and ions",
+   "question": "How many resonance structures can be drawn for $N_2O_3$ (skeleton $O_2N-N-O$)?",
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q01",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1980,
+   "subtopic": "Secondary interactions",
+   "question": "Statement I: The boiling point of $NH_3$ is higher than that of $PH_3$.\n\nStatement II: $NH_3$ has one lone pair of electrons.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-3-q02",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1983,
+   "subtopic": "Secondary interactions",
+   "question": "Statement I: The boiling point of o-nitrophenol is higher than that of p-nitrophenol.\n\nStatement II: o-Nitrophenol forms intramolecular hydrogen bonds.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-3-q03",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1987,
+   "subtopic": "Secondary interactions",
+   "question": "Which compound has the strongest intermolecular attractive forces?",
+   "options": [
+    {
+     "text": "$H_2O$"
+    },
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$HCl$"
+    },
+    {
+     "text": "$ClF$"
+    },
+    {
+     "text": "$CO_2$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q04",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1987,
+   "subtopic": "Secondary interactions",
+   "question": "The correct statement/s regarding hydrogen bonds is/are,\n(a) Hydrogen bonds can be formed even without –OH groups.\n(b) According to our knowledge, life cannot exist without hydrogen bonds.\n(c) The strength of a hydrogen bond can be as high as the C–H bond energy.\n(d) A special type of hydrogen bond exists in the hydrogen molecule.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q05",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1990,
+   "subtopic": "Secondary interactions",
+   "question": "Which exhibits the strongest intermolecular attractions?",
+   "options": [
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$HI$"
+    },
+    {
+     "text": "$H_2S$"
+    },
+    {
+     "text": "$CH_4$"
+    },
+    {
+     "text": "$PH_3$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q06",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1991,
+   "subtopic": "Secondary interactions",
+   "question": "Which exhibits the weakest intermolecular attractions?",
+   "options": [
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$HI$"
+    },
+    {
+     "text": "$CH_3Cl$"
+    },
+    {
+     "text": "$CH_4$"
+    },
+    {
+     "text": "$H_2S$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-3-q07",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1993,
+   "subtopic": "Secondary interactions",
+   "question": "Which statements concerning hydrogen bonds are true?\n(a) Hydrogen bonds may be formed by $-NH_2$.\n(b) Hydrogen bonds may be formed by $-SiH_2$.\n(c) $-CH_3$ groups form strong hydrogen bonds.\n(d) Strong hydrogen bonds exist in liquid HF.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-3-q08",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1994,
+   "subtopic": "Secondary interactions",
+   "question": "Which molecule is not polar?",
+   "options": [
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$HCl$"
+    },
+    {
+     "text": "$CO_2$"
+    },
+    {
+     "text": "$SO_2$"
+    },
+    {
+     "text": "$H_2S$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-3-q09",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1997,
+   "subtopic": "Secondary interactions",
+   "question": "Strong hydrogen bonds,\n(a) exist in liquid $CH_3OH$.\n(b) exist in liquid $CH_3COOH$.\n(c) exist in liquid $NH_3$.\n(d) exist in liquid HF.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-3-q10",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1998,
+   "subtopic": "Secondary interactions",
+   "question": "In which molecule is the dipolar nature least?",
+   "options": [
+    {
+     "text": "$H_2S$"
+    },
+    {
+     "text": "$PH_3$"
+    },
+    {
+     "text": "$AsH_3$"
+    },
+    {
+     "text": "$H_2Se$"
+    },
+    {
+     "text": "$BF_3$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-3-q11",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1998,
+   "subtopic": "Secondary interactions",
+   "question": "Which statements concerning hydrogen bonds are true?\n(a) Hydrogen bonds occur in $CH_3CH_2NH_2$.\n(b) Hydrogen bonds occur in $CH_3SiH_2OCH_3$.\n(c) Hydrogen bonds occur in $CH_3CH_2OSiCH_3$.\n(d) Hydrogen bonds occur in liquid $NH_3$.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-3-q12",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2001,
+   "subtopic": "Secondary interactions",
+   "question": "Which molecule is non-polar (zero dipole moment)?",
+   "options": [
+    {
+     "text": "$BeCl_2$"
+    },
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$CO$"
+    },
+    {
+     "text": "$H_2O$"
+    },
+    {
+     "text": "$CHCl_3$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q13",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2001,
+   "subtopic": "Secondary interactions",
+   "question": "Statement I: Both sucrose and KI readily dissolve in water.\n\nStatement II: Water forms strong hydrogen bonds with both sucrose and KI.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-3-q14",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2002,
+   "subtopic": "Secondary interactions",
+   "question": "Statement I: Glucose is soluble in water while cholesterol is insoluble in water.\n\nStatement II: Cholesterol cannot form hydrogen bonds with water.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-3-q15",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2004,
+   "subtopic": "Secondary interactions",
+   "question": "Which gives the correct increasing order of boiling points?",
+   "options": [
+    {
+     "text": "$C_2H_5OH<C_2H_6<C_2H_5F<H_2O$"
+    },
+    {
+     "text": "$C_2H_6<C_2H_5F<H_2O<C_2H_5OH$"
+    },
+    {
+     "text": "$C_2H_5F<C_2H_6<C_2H_5OH<H_2O$"
+    },
+    {
+     "text": "$C_2H_6<C_2H_5F<C_2H_5OH<H_2O$"
+    },
+    {
+     "text": "$C_2H_6<C_2H_5OH<C_2H_5F<H_2O$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-3-q16",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2005,
+   "subtopic": "Secondary interactions",
+   "question": "Which compound has the largest dipole moment?",
+   "options": [
+    {
+     "text": "cis-ClCH=CHCl"
+    },
+    {
+     "text": "$CO_2$"
+    },
+    {
+     "text": "$Cl_2C=CCl_2$"
+    },
+    {
+     "text": "$CCl_4$"
+    },
+    {
+     "text": "trans-ClCH=CHCl"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q17",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2007,
+   "subtopic": "Secondary interactions",
+   "question": "Which molecule has the lowest dipole moment?",
+   "options": [
+    {
+     "text": "$NO_2$"
+    },
+    {
+     "text": "$O_3$"
+    },
+    {
+     "text": "$CO_2$"
+    },
+    {
+     "text": "$SO_2$"
+    },
+    {
+     "text": "$ClO_2$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-3-q18",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2007,
+   "subtopic": "Secondary interactions",
+   "question": "(a) liquid methane (b) water–methanol mixture (c) aqueous LiCl (d) $I_2$ in methanol. The increasing strength of intermolecular forces is,",
+   "options": [
+    {
+     "text": "a < d < b < c"
+    },
+    {
+     "text": "a < d < c < b"
+    },
+    {
+     "text": "a < b < d < c"
+    },
+    {
+     "text": "a < c < b < d"
+    },
+    {
+     "text": "a < b < c < d"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-3-q19",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2007,
+   "subtopic": "Secondary interactions",
+   "question": "Statement I: The solubility of a non-polar substance in a polar solvent is zero.\n\nStatement II: Intermolecular forces between a non-polar molecule and a polar molecule are weaker than dipole–dipole interactions.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-3-q20",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2008,
+   "subtopic": "Secondary interactions",
+   "question": "Statement I: $I_2$ is more soluble in aqueous KI than in pure water.\n\nStatement II: KI reduces the polarity of water, making non-polar $I_2$ more soluble.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-3-q21",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2010,
+   "subtopic": "Secondary interactions",
+   "question": "Which has the highest dipole moment?",
+   "options": [
+    {
+     "text": "$O_3$"
+    },
+    {
+     "text": "$NH_3$"
+    },
+    {
+     "text": "$NO_2^+$"
+    },
+    {
+     "text": "$AlCl_3$"
+    },
+    {
+     "text": "$ICl_4^-$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-3-q22",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": "2012N",
+   "subtopic": "Secondary interactions",
+   "question": "Choose the molecule that does not have a dipole moment.",
+   "options": [
+    {
+     "text": "$SF_2$"
+    },
+    {
+     "text": "$PCl_4F$"
+    },
+    {
+     "text": "$SF_4$"
+    },
+    {
+     "text": "$PCl_3$"
+    },
+    {
+     "text": "$SF_6$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-4-q01",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1988,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: The enthalpy of vaporization of graphite is very high.\n\nStatement II: The bonds in graphite are covalent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-4-q02",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1991,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: The melting point of diamond is very high.\n\nStatement II: The bonds in diamond are covalent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-4-q03",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1995,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: The boiling point of graphite is very high.\n\nStatement II: Graphite contains covalent bonds.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-4-q04",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 1997,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: The hardness of diamond is much higher than that of solid carbon dioxide.\n\nStatement II: The C–C bond strength is very much higher than the C=O bond strength.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u2-4-q05",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2008,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: Silica ($SiO_2$) has a very high melting point.\n\nStatement II: Si–O bonds are strong covalent bonds.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u2-4-q06",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2009,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Which statements are NOT true regarding graphite?\n(a) All the carbon atoms in graphite are $sp^3$ hybridized.\n(b) It has a high melting point.\n(c) It is a conductor of electricity.\n(d) It is used as a fuel in industry.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u2-4-q07",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2010,
+   "subtopic": "Solid state, properties and structure",
+   "question": "The increasing order of boiling points of $CO_2$, $SO_2$, $N_2$, He and Ne is,",
+   "options": [
+    {
+     "text": "$He<Ne<N_2<CO_2<SO_2$"
+    },
+    {
+     "text": "$He<Ne<CO_2<N_2<SO_2$"
+    },
+    {
+     "text": "$He<Ne<N_2<SO_2<CO_2$"
+    },
+    {
+     "text": "$Ne<He<N_2<CO_2<SO_2$"
+    },
+    {
+     "text": "$Ne<He<CO_2<SO_2<N_2$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-4-q08",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2010,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: Diamond is an allotrope of carbon which does not conduct electricity.\n\nStatement II: Diamond has a giant structure where each carbon atom is covalently bonded to four other carbon atoms.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u2-4-q09",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2011,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Statement I: The boiling point of $CO_2$ is higher than that of formaldehyde.\n\nStatement II: Intermolecular forces between $CO_2$ molecules are stronger than those between formaldehyde molecules.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u2-4-q10",
+   "subject": "Chemistry",
+   "lesson": "Structure and Bonds",
+   "year": 2014,
+   "subtopic": "Solid state, properties and structure",
+   "question": "Which has the highest boiling point?",
+   "options": [
+    {
+     "text": "$H_2$"
+    },
+    {
+     "text": "$He$"
+    },
+    {
+     "text": "$Ne$"
+    },
+    {
+     "text": "$Xe$"
+    },
+    {
+     "text": "$CH_4$"
+    }
+   ],
+   "correctAnswer": 3
+  }
+ ]
+}

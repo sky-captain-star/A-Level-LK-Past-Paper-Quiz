@@ -1,0 +1,5085 @@
+{
+ "questions": [
+  {
+   "id": "chem-u1-1-q01",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Atomic models",
+   "question": "The nuclear charge of oxygen is,",
+   "options": [
+    {
+     "text": "$1.602\\times10^{-19}$ C"
+    },
+    {
+     "text": "$128.16\\times10^{-22}$ C"
+    },
+    {
+     "text": "$25.632\\times10^{-19}$ C"
+    },
+    {
+     "text": "$6.408\\times10^{-19}$ C"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q02",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Atomic models",
+   "question": "The scientist who worked hard to put forward a nuclear model of the atom is,",
+   "options": [
+    {
+     "text": "Thomson"
+    },
+    {
+     "text": "Marsden"
+    },
+    {
+     "text": "Millikan"
+    },
+    {
+     "text": "Becquerel"
+    },
+    {
+     "text": "Einstein"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q03",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Atomic models",
+   "question": "The atomic nucleus consists of,",
+   "options": [
+    {
+     "text": "only protons"
+    },
+    {
+     "text": "only neutrons"
+    },
+    {
+     "text": "protons and neutrons only"
+    },
+    {
+     "text": "protons, neutrons and other elementary particles"
+    },
+    {
+     "text": "equal numbers of neutrons, protons and electrons"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q04",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Atomic models",
+   "question": "Statement I: Cathode rays are deflected by magnetic fields.\n\nStatement II: Cathode rays consist of positively charged particles.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q05",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Atomic models",
+   "question": "The radius of the atomic nucleus is approximately,",
+   "options": [
+    {
+     "text": "$10^{-8}$ cm"
+    },
+    {
+     "text": "$10^{-4}$ cm"
+    },
+    {
+     "text": "$10^{-10}$ cm"
+    },
+    {
+     "text": "$10^{-12}$ cm"
+    },
+    {
+     "text": "$10^{-5}$ cm"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-1-q06",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Atomic models",
+   "question": "A sample of chlorine is a mixture of isotopes with mass numbers 35 and 37 (atomic number 17, relative atomic mass 35.5). Which conclusions can be made?\n(a) $^{35}Cl$ is radioactive.\n(b) A natural sample of chlorine contains more $^{35}Cl$ than $^{37}Cl$.\n(c) Both isotopes have the same electronic arrangement.\n(d) Atoms with mass numbers 35 and 37 have 17 and 19 neutrons respectively.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q07",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Atomic models",
+   "question": "Rutherford's gold foil experiment using $\\alpha$ particles explains that,\n(a) the atom consists of electrons.\n(b) the mass of the atom is concentrated in a point of very small volume.\n(c) atoms are the building units of matter.\n(d) neutrons are found in atoms.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q08",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1983,
+   "subtopic": "Atomic models",
+   "question": "Statement I: Cathode rays can penetrate a thin layer of aluminium foil.\n\nStatement II: Cathode rays are made up of $\\alpha$ particles.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q10",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1984,
+   "subtopic": "Atomic models",
+   "question": "The true statement/s regarding $\\alpha$ particles is/are,\n(a) $\\alpha$ particles have a higher penetrating power than $\\beta$ particles.\n(b) $\\alpha$ particles have a higher ionising power than $\\beta$ particles.\n(c) Helium gas is produced by $\\alpha$ particles.\n(d) $\\alpha$ particles are not deflected by magnetic fields.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q11",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1985,
+   "subtopic": "Atomic models",
+   "question": "The atom was first articulated to the world by,",
+   "options": [
+    {
+     "text": "Cannizzaro"
+    },
+    {
+     "text": "Dalton"
+    },
+    {
+     "text": "Döbereiner"
+    },
+    {
+     "text": "Avogadro"
+    },
+    {
+     "text": "Mendeleev"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q12",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1986,
+   "subtopic": "Atomic models",
+   "question": "Rutherford's gold foil experiment revealed that,\n(a) quite a large space in matter is empty.\n(b) the positive charge is concentrated as a nucleus.\n(c) only a thin layer can radiate $\\alpha$ particles.\n(d) electrons move in quantized energy levels.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q13",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1987,
+   "subtopic": "Atomic models",
+   "question": "The mass of an electron is,",
+   "options": [
+    {
+     "text": "$\\frac{1.008}{1840}$ g"
+    },
+    {
+     "text": "$\\frac{1.008}{96490}\\times\\frac{1}{1840}$ g"
+    },
+    {
+     "text": "$9.107\\times10^{-28}$ g"
+    },
+    {
+     "text": "$\\frac{96490}{6.022\\times10^{23}}$ g"
+    },
+    {
+     "text": "$\\frac{1.008}{6.022\\times10^{23}}$ g"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q14",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1987,
+   "subtopic": "Atomic models",
+   "question": "Statement I: The path of $\\alpha$ particles is not changed by a magnetic field.\n\nStatement II: $\\alpha$ particles move at the speed of light.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q15",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1987,
+   "subtopic": "Atomic models",
+   "question": "Statement I: $\\gamma$ rays radiate from thin metal foils.\n\nStatement II: A large amount of matter in metal atoms exists as positive mass points.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-1-q16",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1988,
+   "subtopic": "Atomic models",
+   "question": "The true statement/s regarding $\\alpha$ particles is/are,\n(a) $\\alpha$ particles take up electrons to make helium.\n(b) The penetrating power of $\\alpha$ particles is very small.\n(c) The ionising power of $\\alpha$ particles is very small.\n(d) $\\alpha$ particles move towards the N pole in a magnetic field.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q17",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Atomic models",
+   "question": "The new standard used to express relative atomic mass is,",
+   "options": [
+    {
+     "text": "oxygen"
+    },
+    {
+     "text": "$^{16}_{8}O$"
+    },
+    {
+     "text": "$^{1}_{1}H$"
+    },
+    {
+     "text": "$^{14}_{6}C$"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q18",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Atomic models",
+   "question": "Statement I: The path of $\\alpha$ rays is not changed by a magnetic field.\n\nStatement II: The penetrating power of $\\alpha$ rays is very high.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q19",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1990,
+   "subtopic": "Atomic models",
+   "question": "The quantity of the electronic charge was shown experimentally by,",
+   "options": [
+    {
+     "text": "Crookes"
+    },
+    {
+     "text": "Millikan"
+    },
+    {
+     "text": "Rutherford"
+    },
+    {
+     "text": "Moseley"
+    },
+    {
+     "text": "Faraday"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q20",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1990,
+   "subtopic": "Atomic models",
+   "question": "Statement I: The penetrating power of $\\alpha$ particles is greater than that of $\\beta$ particles.\n\nStatement II: The mass of $\\alpha$ particles is very much greater than that of $\\beta$ particles.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-1-q21",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1991,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are true?\n(a) In a strong magnetic field, $\\beta$ rays are attracted towards the N pole.\n(b) In a strong magnetic field, $\\beta$ rays are attracted towards the S pole.\n(c) In an electric field, $\\alpha$ rays are repelled by the positively charged plate.\n(d) In an electric field, $\\gamma$ rays are not attracted towards the negatively charged plate.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q22",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1991,
+   "subtopic": "Atomic models",
+   "question": "The isotopes of a given element\n(a) have the same number of neutrons.\n(b) have the same number of protons.\n(c) have the same number of electrons.\n(d) have the same number of nucleons.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q23",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1992,
+   "subtopic": "Atomic models",
+   "question": "Which statement concerning a beam of electrons is true?",
+   "options": [
+    {
+     "text": "It is attracted towards the cathode"
+    },
+    {
+     "text": "It is attracted towards the N pole"
+    },
+    {
+     "text": "It is attracted towards the S pole"
+    },
+    {
+     "text": "It is deflected away from the anode"
+    },
+    {
+     "text": "All of the above statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q24",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1992,
+   "subtopic": "Atomic models",
+   "question": "The e/m value of the electron was first determined accurately by,",
+   "options": [
+    {
+     "text": "Millikan"
+    },
+    {
+     "text": "Crookes"
+    },
+    {
+     "text": "Rutherford"
+    },
+    {
+     "text": "Marsden"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q25",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1993,
+   "subtopic": "Atomic models",
+   "question": "The charge on a cathode ray particle was determined quantitatively by,",
+   "options": [
+    {
+     "text": "Moseley"
+    },
+    {
+     "text": "Rutherford"
+    },
+    {
+     "text": "Thomson"
+    },
+    {
+     "text": "Marsden"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q26",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1993,
+   "subtopic": "Atomic models",
+   "question": "Which statements concerning $\\alpha$, $\\beta$ and $\\gamma$ rays are correct?\n(a) The path of $\\alpha$ rays is changed by magnetic fields.\n(b) The path of $\\beta$ rays is changed by electric fields.\n(c) The ionizing power of $\\gamma$ rays is very high.\n(d) The penetrating power of $\\alpha$ rays is very high.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q27",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1995,
+   "subtopic": "Atomic models",
+   "question": "Which statement concerning $\\alpha$ rays is not true?",
+   "options": [
+    {
+     "text": "Their penetrating power is low"
+    },
+    {
+     "text": "Their ionizing power is high"
+    },
+    {
+     "text": "They travel with a velocity almost equal to that of light"
+    },
+    {
+     "text": "Their path is changed by electric fields"
+    },
+    {
+     "text": "Their path is changed by magnetic fields"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q28",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1996,
+   "subtopic": "Atomic models",
+   "question": "Which statements concerning $\\gamma$ rays are true?\n(a) They travel at 95% of the velocity of light.\n(b) Their ionizing power is very high.\n(c) Their penetrating power is very high.\n(d) Their path is not altered by magnetic fields.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q29",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Atomic models",
+   "question": "The size of the atomic nucleus was first determined by,",
+   "options": [
+    {
+     "text": "making use of $\\alpha$ particle scattering"
+    },
+    {
+     "text": "making use of $\\beta$ particle scattering"
+    },
+    {
+     "text": "using high speed electrons"
+    },
+    {
+     "text": "using neutron beams"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q30",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are true?\n(a) Electric fields do not affect the path of cathode rays.\n(b) Magnetic fields do not affect the path of cathode rays.\n(c) Electric fields do not affect the path of fast moving neutrons.\n(d) Magnetic fields do not affect the path of fast moving neutrons.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q31",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1998,
+   "subtopic": "Atomic models",
+   "question": "Which statement about the particles used by Geiger and Marsden, in the experiment that led to the nuclear model, is most appropriate?",
+   "options": [
+    {
+     "text": "Accelerated particles were used"
+    },
+    {
+     "text": "Cathode rays were used"
+    },
+    {
+     "text": "Accelerated cathode ray particles were used"
+    },
+    {
+     "text": "Accelerated neutrons were used"
+    },
+    {
+     "text": "All of the above statements are incorrect"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q32",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1998,
+   "subtopic": "Atomic models",
+   "question": "Cathode ray particles,\n(a) are negatively charged.\n(b) travel in straight lines.\n(c) are attracted towards the N pole.\n(d) are attracted towards the S pole.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q33",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1999,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are true?\n(a) $\\alpha$ particles are attracted towards the atomic nucleus.\n(b) Cathode rays are not attracted towards the S pole of a magnet.\n(c) Positive rays are not attracted towards the N pole of a magnet.\n(d) The velocity of $\\alpha$ rays is greater than that of X rays.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q34",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Atomic models",
+   "question": "Which statements concerning electrons is/are true?\n(a) Electrons move in a curved path in a magnetic field.\n(b) Electrons have both particle and wave properties.\n(c) Electrons cannot be added to or removed from an atom.\n(d) The speed of electrons equals the speed of light.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q35",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Atomic models",
+   "question": "Statement I: The chemical and physical properties of isotopes are similar.\n\nStatement II: Isotopes have the same number of protons but different numbers of neutrons.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-1-q36",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2001,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are deflected when moving across a magnetic field?\n(a) Neutrons\n(b) Cathode rays\n(c) Protons\n(d) Helium atoms",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q37",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2002,
+   "subtopic": "Atomic models",
+   "question": "One sample of CO contains only $^{14}C$ and $^{16}O$. Another contains only $^{12}C$ and $^{18}O$. The property that differs significantly between the two samples is,",
+   "options": [
+    {
+     "text": "chemical reactivity"
+    },
+    {
+     "text": "molar mass"
+    },
+    {
+     "text": "molar volume"
+    },
+    {
+     "text": "density at STP"
+    },
+    {
+     "text": "percentage composition of C and O by mass"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q38",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2003,
+   "subtopic": "Atomic models",
+   "question": "Which statements are true of an atom of $^{118}_{50}Sn$?\n(a) It has 50 electrons.\n(b) It has 50 protons.\n(c) It has a total of 118 electrons and protons.\n(d) It has 68 neutrons.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q39",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2005,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are true?\n(a) Electrons have particle as well as wave properties.\n(b) A proton is heavier than a neutron.\n(c) All atoms have electrons, protons and neutrons.\n(d) All ions have at least one proton.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-1-q40",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2006,
+   "subtopic": "Atomic models",
+   "question": "Which statement about isotopes of an element is incorrect? They have",
+   "options": [
+    {
+     "text": "the same number of electrons"
+    },
+    {
+     "text": "the same density"
+    },
+    {
+     "text": "similar chemical properties"
+    },
+    {
+     "text": "different numbers of neutrons"
+    },
+    {
+     "text": "the same number of protons"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-1-q41",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2006,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are true?\n(a) Bohr theory is a nuclear model of the atom.\n(b) Rutherford proposed the first nuclear model of the atom.\n(c) Electrons do not behave as waves and particles at one and the same time.\n(d) The e/m ratio of cathode rays varies with the gas inside the tube.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q42",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2007,
+   "subtopic": "Atomic models",
+   "question": "The numbers of electrons and neutrons in the $^{25}_{12}Mg^{2+}$ ion are respectively,",
+   "options": [
+    {
+     "text": "12 and 13"
+    },
+    {
+     "text": "11 and 13"
+    },
+    {
+     "text": "10 and 13"
+    },
+    {
+     "text": "10 and 12"
+    },
+    {
+     "text": "12 and 11"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q43",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2007,
+   "subtopic": "Atomic models",
+   "question": "Which of the following is/are true?\n(a) Positive rays are formed when an electron is removed from an atom or molecule in a cathode ray tube.\n(b) Cathode rays originate from the cathode.\n(c) Positive rays originate from the anode.\n(d) Cathode rays are a type of electromagnetic radiation.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q44",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Atomic models",
+   "question": "Who was not connected with the development of the atomic theory?",
+   "options": [
+    {
+     "text": "Niels Bohr"
+    },
+    {
+     "text": "J. J. Thomson"
+    },
+    {
+     "text": "Chadwick"
+    },
+    {
+     "text": "Linus Pauling"
+    },
+    {
+     "text": "Rutherford"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-1-q45",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2010,
+   "subtopic": "Atomic models",
+   "question": "Which statement about sub-atomic particles is not true?",
+   "options": [
+    {
+     "text": "Electrons show both wave and particle properties"
+    },
+    {
+     "text": "Electrons in an atom are dispersed in 3-dimensional regions around the nucleus called orbitals"
+    },
+    {
+     "text": "The neutron was detected when beryllium was bombarded with high energy $\\alpha$ particles"
+    },
+    {
+     "text": "The neutron is uncharged with a mass approximately equal to that of the proton"
+    },
+    {
+     "text": "The numbers of protons in isotopes of an element differ from each other"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-1-q46",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2010,
+   "subtopic": "Atomic models",
+   "question": "Which statements about the positive rays detected in discharge tubes are true?\n(a) They are found together with cathode rays and cause the glow behind a perforated cathode.\n(b) They are formed by loss of electrons from atoms or molecules.\n(c) The mass of their particles is independent of the residual gas.\n(d) They are not affected by electric and magnetic fields.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-1-q47",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2014,
+   "subtopic": "Atomic models",
+   "question": "The neutron was discovered by,",
+   "options": [
+    {
+     "text": "Niels Bohr"
+    },
+    {
+     "text": "Ernest Rutherford"
+    },
+    {
+     "text": "James Chadwick"
+    },
+    {
+     "text": "Albert Einstein"
+    },
+    {
+     "text": "Eugen Goldstein"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-1-q48",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2015,
+   "subtopic": "Atomic models",
+   "question": "The \"plum pudding\" model of atomic structure was put forward by,",
+   "options": [
+    {
+     "text": "John Dalton"
+    },
+    {
+     "text": "J. J. Thomson"
+    },
+    {
+     "text": "Glenn Seaborg"
+    },
+    {
+     "text": "Ernest Rutherford"
+    },
+    {
+     "text": "Robert Millikan"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-2-q01",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2011,
+   "subtopic": "Electromagnetic radiation",
+   "question": "The energy of one mole of photons of wavelength 305 nm is ($h=6.62\\times10^{-34}$ J s, $c=3.00\\times10^8$ m s$^{-1}$)",
+   "options": [
+    {
+     "text": "256 kJ"
+    },
+    {
+     "text": "302 kJ"
+    },
+    {
+     "text": "392 kJ"
+    },
+    {
+     "text": "452 kJ"
+    },
+    {
+     "text": "512 kJ"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-2-q02",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2012,
+   "subtopic": "Electromagnetic radiation",
+   "question": "Light striking a metal can eject photoelectrons. The energy needed to eject them from barium is 240 kJ per mole of electrons. The minimum frequency of light that can do this is,",
+   "options": [
+    {
+     "text": "$5\\times10^{12}$ s$^{-1}$"
+    },
+    {
+     "text": "$6\\times10^{12}$ s$^{-1}$"
+    },
+    {
+     "text": "$2\\times10^{14}$ s$^{-1}$"
+    },
+    {
+     "text": "$6\\times10^{14}$ s$^{-1}$"
+    },
+    {
+     "text": "$5\\times10^{15}$ s$^{-1}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-2-q03",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2012,
+   "subtopic": "Electromagnetic radiation",
+   "question": "The energy needed to eject photoelectrons from barium is 240 kJ per mole of electrons. The maximum wavelength of light that can do this is,",
+   "options": [
+    {
+     "text": "450 nm"
+    },
+    {
+     "text": "480 nm"
+    },
+    {
+     "text": "500 nm"
+    },
+    {
+     "text": "530 nm"
+    },
+    {
+     "text": "550 nm"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-2-q04",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2014,
+   "subtopic": "Electromagnetic radiation",
+   "question": "Which are true of electromagnetic radiation of wavelength 200 nm?\n(a) It has a higher frequency than radiation of wavelength 400 nm.\n(b) It is in the visible region.\n(c) In a vacuum it has a higher velocity than radiation of wavelength 400 nm.\n(d) Its photon has a higher energy than a photon of wavelength 100 nm.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-3-q01",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1980,
+   "subtopic": "Electronic energy levels",
+   "question": "The scientist who introduced the concept of energy levels is,",
+   "options": [
+    {
+     "text": "Rutherford"
+    },
+    {
+     "text": "Thomson"
+    },
+    {
+     "text": "Becquerel"
+    },
+    {
+     "text": "Bohr"
+    },
+    {
+     "text": "Marsden"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q02",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic energy levels",
+   "question": "The first ionisation energies of some consecutive elements are shown. The element D,",
+   "options": [
+    {
+     "text": "could be a metal"
+    },
+    {
+     "text": "could be a non-metal"
+    },
+    {
+     "text": "could be a metalloid"
+    },
+    {
+     "text": "could be a reactive gaseous element"
+    },
+    {
+     "text": "could be a noble gas"
+    }
+   ],
+   "correctAnswer": 1,
+   "image": "images/chemistry/u1-3-q02.png"
+  },
+  {
+   "id": "chem-u1-3-q03",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic energy levels",
+   "question": "Which change correctly represents the 3rd ionisation energy of element X?",
+   "options": [
+    {
+     "text": "$X(g)\\rightarrow X^{3+}(g)+3e$"
+    },
+    {
+     "text": "$X(s)\\rightarrow X^{3+}(g)+3e$"
+    },
+    {
+     "text": "$X^{2+}(g)\\rightarrow X^{3+}(g)+e$"
+    },
+    {
+     "text": "$X^+(g)\\rightarrow X^{3+}(g)+2e$"
+    },
+    {
+     "text": "$X^{3+}(g)\\rightarrow X^{4+}(g)+e$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-3-q04",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1983,
+   "subtopic": "Electronic energy levels",
+   "question": "Which statement about first ionisation energies is false?",
+   "options": [
+    {
+     "text": "That of S is less than that of P"
+    },
+    {
+     "text": "That of Si is more than that of Al"
+    },
+    {
+     "text": "That of Al is less than that of Mg"
+    },
+    {
+     "text": "That of Cl is more than that of Si"
+    },
+    {
+     "text": "That of S is less than that of Mg"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-3-q05",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1983,
+   "subtopic": "Electronic energy levels",
+   "question": "The false statement about the hydrogen atomic spectrum is,",
+   "options": [
+    {
+     "text": "The Lyman series is found in the IR region"
+    },
+    {
+     "text": "Every line corresponds to a specific radiation"
+    },
+    {
+     "text": "Lines in the visible region are called the Balmer series"
+    },
+    {
+     "text": "The main Balmer lines are named $H_\\alpha$, $H_\\beta$ and $H_\\gamma$"
+    },
+    {
+     "text": "The spectrum is due to transitions of electrons between energy levels"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-3-q06",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1987,
+   "subtopic": "Electronic energy levels",
+   "question": "Statement I: The frequency gap between two consecutive lines in the hydrogen spectrum decreases rapidly as the frequency increases.\n\nStatement II: Moving away from the nucleus, consecutive energy levels rapidly come closer to each other.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-3-q07",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Electronic energy levels",
+   "question": "Which diagram best matches the emission spectrum of hydrogen?",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u1-3-q07.png"
+  },
+  {
+   "id": "chem-u1-3-q08",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1990,
+   "subtopic": "Electronic energy levels",
+   "question": "Statement I: The distance between two adjacent lines in the hydrogen spectrum increases with increasing frequency.\n\nStatement II: The energy gap between consecutive energy levels of hydrogen increases rapidly further from the nucleus.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-3-q09",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1992,
+   "subtopic": "Electronic energy levels",
+   "question": "Which pattern of lines is most closely connected with the pattern of lines in the atomic spectrum of hydrogen?",
+   "options": [
+    {
+     "text": "Pattern 1"
+    },
+    {
+     "text": "Pattern 2"
+    },
+    {
+     "text": "Pattern 3"
+    },
+    {
+     "text": "Pattern 4"
+    },
+    {
+     "text": "None of the above patterns"
+    }
+   ],
+   "correctAnswer": 4,
+   "image": "images/chemistry/u1-3-q09.png"
+  },
+  {
+   "id": "chem-u1-3-q10",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1995,
+   "subtopic": "Electronic energy levels",
+   "question": "Which pattern corresponds most closely with the positions of lines in the spectrum of atomic hydrogen?",
+   "options": [
+    {
+     "text": "Pattern 1"
+    },
+    {
+     "text": "Pattern 2"
+    },
+    {
+     "text": "Pattern 3"
+    },
+    {
+     "text": "Pattern 4"
+    },
+    {
+     "text": "Pattern 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "image": "images/chemistry/u1-3-q10.png"
+  },
+  {
+   "id": "chem-u1-3-q11",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1996,
+   "subtopic": "Electronic energy levels",
+   "question": "Which statement concerning atomic spectra is true?",
+   "options": [
+    {
+     "text": "As frequency increases, the lines of the hydrogen spectrum rapidly come closer together"
+    },
+    {
+     "text": "As frequency increases, the lines rapidly spread apart"
+    },
+    {
+     "text": "The frequency difference between successive lines is constant"
+    },
+    {
+     "text": "Hydrogen gives only an emission spectrum"
+    },
+    {
+     "text": "Hydrogen gives only an absorption spectrum"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-3-q12",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Electronic energy levels",
+   "question": "Statement I: The electron density distribution of the 1s orbital of hydrogen is spherical.\n\nStatement II: According to Bohr theory, the electron in the hydrogen atom moves in a circular path.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-3-q13",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1998,
+   "subtopic": "Electronic energy levels",
+   "question": "Which statement about atomic spectra is false?",
+   "options": [
+    {
+     "text": "They can be studied as emission spectra"
+    },
+    {
+     "text": "They can be studied as absorption spectra"
+    },
+    {
+     "text": "Their lines occur as several clearly distinguishable series"
+    },
+    {
+     "text": "The dark lines of an absorption spectrum do not occur as several clearly distinguishable series"
+    },
+    {
+     "text": "There is no direct relationship between a given line and a certain energy level of the atom"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q14",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1999,
+   "subtopic": "Electronic energy levels",
+   "question": "Statement I: The emission spectra of H and Li atoms are very similar.\n\nStatement II: H and Li atoms each have only one electron in their outermost energy level.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q15",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2002,
+   "subtopic": "Electronic energy levels",
+   "question": "Which statement about the emission spectrum of hydrogen is correct?",
+   "options": [
+    {
+     "text": "The $n=2$ to $n=1$ transition has the longest wavelength"
+    },
+    {
+     "text": "The $n=3$ to $n=2$ transition corresponds to the $H_\\alpha$ line"
+    },
+    {
+     "text": "The Lyman series occurs in the infrared"
+    },
+    {
+     "text": "In a series, line separation increases in the direction of increasing energy"
+    },
+    {
+     "text": "Emission occurs when electrons move to higher levels from lower levels"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-3-q16",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2003,
+   "subtopic": "Electronic energy levels",
+   "question": "Which statements are NOT true of the hydrogen spectrum?\n(a) The $n=4$ to $n=2$ transition corresponds to the $H_\\beta$ line\n(b) The energy difference between $n=\\infty$ and $n=1$ is the ionization energy\n(c) Each line corresponds to an energy level of the $H^-$ atom\n(d) The energy difference between $n=2$ and $n=1$ is smaller than that between $n=3$ and $n=2$",
+   "options": [
+    {
+     "text": "(a) and (b)"
+    },
+    {
+     "text": "(b) and (c)"
+    },
+    {
+     "text": "(c) and (d)"
+    },
+    {
+     "text": "(a) and (c)"
+    },
+    {
+     "text": "(b), (c) and (d)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-3-q17",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2004,
+   "subtopic": "Electronic energy levels",
+   "question": "Which correctly represents the emission lines in two consecutive series of the hydrogen spectrum?",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 0,
+   "image": "images/chemistry/u1-3-q17.png"
+  },
+  {
+   "id": "chem-u1-3-q18",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2004,
+   "subtopic": "Electronic energy levels",
+   "question": "Which option lists, in order, the scientists who (i) proposed the nuclear model, (ii) interpreted the hydrogen spectrum and (iii) determined the charge to mass ratio of the electron?",
+   "options": [
+    {
+     "text": "Bohr, Rutherford, Thomson"
+    },
+    {
+     "text": "Rutherford, Bohr, Thomson"
+    },
+    {
+     "text": "Rutherford, Thomson, Millikan"
+    },
+    {
+     "text": "Bohr, Thomson, Millikan"
+    },
+    {
+     "text": "Thomson, Bohr, Faraday"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-3-q19",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2005,
+   "subtopic": "Electronic energy levels",
+   "question": "The Balmer series lines of hydrogen are shown. The colours of lines A, B and C are respectively,",
+   "options": [
+    {
+     "text": "red, green, blue"
+    },
+    {
+     "text": "blue, green, red"
+    },
+    {
+     "text": "green, red, blue"
+    },
+    {
+     "text": "blue, red, green"
+    },
+    {
+     "text": "red, blue, green"
+    }
+   ],
+   "correctAnswer": 0,
+   "image": "images/chemistry/u1-3-q19.png"
+  },
+  {
+   "id": "chem-u1-3-q20",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2006,
+   "subtopic": "Electronic energy levels",
+   "question": "Flame colours arise from return from the 1st excited state ($\\epsilon_1$) to the ground state ($\\epsilon_0$): Li red, Cu green, Na yellow, K violet. The correct order of $\\epsilon_1-\\epsilon_0$ is,",
+   "options": [
+    {
+     "text": "Li > Cu > Na > K"
+    },
+    {
+     "text": "Na > Li > K > Cu"
+    },
+    {
+     "text": "Cu > Li > Na > K"
+    },
+    {
+     "text": "K > Cu > Na > Li"
+    },
+    {
+     "text": "Na > K > Li > Cu"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q21",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2008,
+   "subtopic": "Electronic energy levels",
+   "question": "Which pairs of lines have a difference equal to that between the 3rd and 4th lines of the Lyman series?\n(a) 3rd and 4th lines of Balmer\n(b) 1st and 2nd lines of Paschen\n(c) 2nd and 3rd lines of Balmer\n(d) 3rd and 4th lines of Paschen",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-3-q22",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2008,
+   "subtopic": "Electronic energy levels",
+   "question": "Statement I: Electrons behave sometimes as particles and sometimes as waves.\n\nStatement II: Electrons have both particle and wave properties.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q23",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Electronic energy levels",
+   "question": "H atoms in a sample have electrons in the $n=1,2,3,4,5$ levels. How many different wavelengths are emitted according to Bohr theory?",
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q24",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2010,
+   "subtopic": "Electronic energy levels",
+   "question": "Part of the emission spectrum of hydrogen is shown. Which diagram represents the transitions for lines (a), (b), (c) and (d)?",
+   "options": [
+    {
+     "text": "Diagram 1"
+    },
+    {
+     "text": "Diagram 2"
+    },
+    {
+     "text": "Diagram 3"
+    },
+    {
+     "text": "Diagram 4"
+    },
+    {
+     "text": "Diagram 5"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u1-3-q24.png"
+  },
+  {
+   "id": "chem-u1-3-q25",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2011,
+   "subtopic": "Electronic energy levels",
+   "question": "The numbers of subshells, orbitals and maximum electrons in the level $n=3$ are respectively,",
+   "options": [
+    {
+     "text": "9, 3 and 8"
+    },
+    {
+     "text": "3, 9 and 18"
+    },
+    {
+     "text": "3, 6 and 32"
+    },
+    {
+     "text": "2, 9 and 18"
+    },
+    {
+     "text": "3, 4 and 18"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-3-q26",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2011,
+   "subtopic": "Electronic energy levels",
+   "question": "Which statement about the arrangement of electrons is incorrect?",
+   "options": [
+    {
+     "text": "Orbitals of equal energy are first filled singly with parallel spins"
+    },
+    {
+     "text": "No two electrons in an atom have the same four quantum numbers"
+    },
+    {
+     "text": "Electrons occupy orbitals so as to minimize the energy of the atom"
+    },
+    {
+     "text": "The maximum number of electrons in level n is $2n^2$"
+    },
+    {
+     "text": "The energy of an atom is minimized by completely filling principal levels in succession"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-3-q27",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": "2012N",
+   "subtopic": "Electronic energy levels",
+   "question": "Which set $(n,l,m_l,m_s)$ is not acceptable?",
+   "options": [
+    {
+     "text": "$(4,2,0,+\\frac12)$"
+    },
+    {
+     "text": "$(3,1,-1,+\\frac12)$"
+    },
+    {
+     "text": "$(3,2,-3,+\\frac12)$"
+    },
+    {
+     "text": "$(2,1,1,+\\frac12)$"
+    },
+    {
+     "text": "$(4,0,0,-\\frac12)$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-3-q28",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2013,
+   "subtopic": "Electronic energy levels",
+   "question": "The number of atomic orbitals with $n=3$ and $m_l=-1$ is,",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-3-q29",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2013,
+   "subtopic": "Electronic energy levels",
+   "question": "Statement I: All emissions of the Balmer series of hydrogen end at $n=1$.\n\nStatement II: The Bohr model is used to explain the origin of the hydrogen spectrum.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q30",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2014,
+   "subtopic": "Electronic energy levels",
+   "question": "The maximum number of electrons with $n=3$ and $l=2$ in an atom is,",
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-3-q31",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2015,
+   "subtopic": "Electronic energy levels",
+   "question": "Which are true for an electron with $n=3$ and $m_l=-2$?\n(a) It is in the third main energy level.\n(b) It is in a d orbital.\n(c) It is in a p orbital.\n(d) It must have $m_s=+\\frac12$.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-3-q32",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2016,
+   "subtopic": "Electronic energy levels",
+   "question": "Green light of wavelength $4.42\\times10^{-7}$ m is observed in the hydrogen emission spectrum. The energy of one photon is,",
+   "options": [
+    {
+     "text": "$4.5\\times10^{-19}$ kJ"
+    },
+    {
+     "text": "$2\\times10^{-19}$ kJ"
+    },
+    {
+     "text": "$1.5\\times10^{-19}$ kJ"
+    },
+    {
+     "text": "$4.5\\times10^{-22}$ kJ"
+    },
+    {
+     "text": "$19.9\\times10^{-26}$ kJ"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-3-q33",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2016,
+   "subtopic": "Electronic energy levels",
+   "question": "Which gaseous atom liberates the most energy when it gains an electron?",
+   "options": [
+    {
+     "text": "S"
+    },
+    {
+     "text": "P"
+    },
+    {
+     "text": "Na"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "Ne"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-3-q34",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2016,
+   "subtopic": "Electronic energy levels",
+   "question": "The quantum numbers of the last two electrons of an atom are $(3,0,0,+\\frac12)$ and $(3,0,0,-\\frac12)$. The element is,",
+   "options": [
+    {
+     "text": "Li"
+    },
+    {
+     "text": "Na"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "Al"
+    },
+    {
+     "text": "K"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q01",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1980,
+   "subtopic": "Electronic configurations",
+   "question": "The electronic configuration of atomic number 35 can be classified as,",
+   "options": [
+    {
+     "text": "$s^2p^3$"
+    },
+    {
+     "text": "$s^2d^3$"
+    },
+    {
+     "text": "$s^2d^5$"
+    },
+    {
+     "text": "$s^2p^5$"
+    },
+    {
+     "text": "$s^2p^6d^7$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q02",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "The element of atomic number 33 can be specified as,",
+   "options": [
+    {
+     "text": "$s^1d^4$"
+    },
+    {
+     "text": "$s^2d^3$"
+    },
+    {
+     "text": "$s^2p^3$"
+    },
+    {
+     "text": "$s^1p^4$"
+    },
+    {
+     "text": "$p^2d^3$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q03",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "The 2nd ionisation energy of gaseous element A is the energy needed to,",
+   "options": [
+    {
+     "text": "remove two moles of electrons from one mole of A atoms"
+    },
+    {
+     "text": "remove one mole of electrons from one mole of $A^+$ ions"
+    },
+    {
+     "text": "remove one mole of electrons from one mole of $A^{2+}$ ions"
+    },
+    {
+     "text": "add one mole of electrons to one mole of $A^+$ ions"
+    },
+    {
+     "text": "add one mole of electrons to one mole of $A^{2+}$ ions"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q04",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "Which is/are isoelectronic with the fluoride ion?\n(a) Chloride ion\n(b) Oxygen atom\n(c) $O^{2-}$ ion\n(d) Ne atom",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q05",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "The graph shows first ionisation energies of consecutive elements L, M, Q, R, T. The element with the largest atomic radius is,",
+   "options": [
+    {
+     "text": "L"
+    },
+    {
+     "text": "M"
+    },
+    {
+     "text": "Q"
+    },
+    {
+     "text": "R"
+    },
+    {
+     "text": "T"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u1-4-q05.png"
+  },
+  {
+   "id": "chem-u1-4-q06",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "The graph shows first ionisation energies of consecutive elements L, M, Q, R, T. The element that gives a specific colour in the flame test is,",
+   "options": [
+    {
+     "text": "L"
+    },
+    {
+     "text": "M"
+    },
+    {
+     "text": "Q"
+    },
+    {
+     "text": "R"
+    },
+    {
+     "text": "T"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chemistry/u1-4-q05.png"
+  },
+  {
+   "id": "chem-u1-4-q07",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "The graph shows first ionisation energies of consecutive elements L, M, Q, R, T. The element that gives an amphoteric oxide is,",
+   "options": [
+    {
+     "text": "L"
+    },
+    {
+     "text": "M"
+    },
+    {
+     "text": "Q"
+    },
+    {
+     "text": "R"
+    },
+    {
+     "text": "T"
+    }
+   ],
+   "correctAnswer": 4,
+   "image": "images/chemistry/u1-4-q05.png"
+  },
+  {
+   "id": "chem-u1-4-q08",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Electronic configurations",
+   "question": "The graph shows first ionisation energies of consecutive elements L, M, Q, R, T. The element with outer configuration $s^2p^5$ is,",
+   "options": [
+    {
+     "text": "L"
+    },
+    {
+     "text": "M"
+    },
+    {
+     "text": "Q"
+    },
+    {
+     "text": "R"
+    },
+    {
+     "text": "T"
+    }
+   ],
+   "correctAnswer": 0,
+   "image": "images/chemistry/u1-4-q05.png"
+  },
+  {
+   "id": "chem-u1-4-q09",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Electronic configurations",
+   "question": "The element with configuration $1s^22s^22p^63s^23p^63d^{10}4s^1$ is,",
+   "options": [
+    {
+     "text": "Br"
+    },
+    {
+     "text": "K"
+    },
+    {
+     "text": "Cu"
+    },
+    {
+     "text": "Ni"
+    },
+    {
+     "text": "Zn"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q10",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Electronic configurations",
+   "question": "The electronic configuration of atomic number 34 can be specified as,",
+   "options": [
+    {
+     "text": "$d^8s^2p^6$"
+    },
+    {
+     "text": "$d^{10}s^2p^4$"
+    },
+    {
+     "text": "$s^2p^6$"
+    },
+    {
+     "text": "$d^{10}s^2$"
+    },
+    {
+     "text": "$d^9s^2p^3$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q11",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1983,
+   "subtopic": "Electronic configurations",
+   "question": "The $Zn^{2+}$ ion is isoelectronic with,",
+   "options": [
+    {
+     "text": "$Cu^{2+}$"
+    },
+    {
+     "text": "Ni"
+    },
+    {
+     "text": "$As^{3+}$"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "$Se^{4+}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q12",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1984,
+   "subtopic": "Electronic configurations",
+   "question": "The element with the lowest first ionisation energy is,",
+   "options": [
+    {
+     "text": "Be"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "N"
+    },
+    {
+     "text": "Cl"
+    },
+    {
+     "text": "F"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q13",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1984,
+   "subtopic": "Electronic configurations",
+   "question": "The $O^{2-}$ ion is isoelectronic with,",
+   "options": [
+    {
+     "text": "$S^{2-}$"
+    },
+    {
+     "text": "$N^{3-}$"
+    },
+    {
+     "text": "$Li^+$"
+    },
+    {
+     "text": "$Be^{2+}$"
+    },
+    {
+     "text": "$B^{3+}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q14",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1984,
+   "subtopic": "Electronic configurations",
+   "question": "The element with one electron in the outermost energy level is,",
+   "options": [
+    {
+     "text": "Hg"
+    },
+    {
+     "text": "Cl"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "Cs"
+    },
+    {
+     "text": "Mg"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q15",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1984,
+   "subtopic": "Electronic configurations",
+   "question": "The electronic configuration of atomic number 48 can be specified as,",
+   "options": [
+    {
+     "text": "$d^{10}s^2$"
+    },
+    {
+     "text": "$p^6d^{10}$"
+    },
+    {
+     "text": "$p^6d^2$"
+    },
+    {
+     "text": "$d^{10}s^1$"
+    },
+    {
+     "text": "$s^2p^1$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-4-q16",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1984,
+   "subtopic": "Electronic configurations",
+   "question": "Statement I: Among noble gases, helium has the highest 1st ionisation energy.\n\nStatement II: Helium has only one electron in 1s.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q17",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1986,
+   "subtopic": "Electronic configurations",
+   "question": "Molybdenum has atomic number 42. The outermost configuration of $Mo^{3+}$ is,",
+   "options": [
+    {
+     "text": "$4d^35s^0$"
+    },
+    {
+     "text": "$4d^25s^1$"
+    },
+    {
+     "text": "$4d^15s^2$"
+    },
+    {
+     "text": "$5s^25p^3$"
+    },
+    {
+     "text": "$4d^55s^1$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-4-q18",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Electronic configurations",
+   "question": "From which atom is it easiest to remove three electrons?",
+   "options": [
+    {
+     "text": "Be"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Ca"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q19",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1988,
+   "subtopic": "Electronic configurations",
+   "question": "The number of electrons in the outermost energy level of the dipositive cation of atomic number 29 is,",
+   "options": [
+    {
+     "text": "19"
+    },
+    {
+     "text": "18"
+    },
+    {
+     "text": "17"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q20",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1988,
+   "subtopic": "Electronic configurations",
+   "question": "The atom with the highest 4th ionisation energy is,",
+   "options": [
+    {
+     "text": "B"
+    },
+    {
+     "text": "Al"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "Ne"
+    },
+    {
+     "text": "Ti"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-4-q21",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Electronic configurations",
+   "question": "The atom with only one electron in the outermost energy level is,",
+   "options": [
+    {
+     "text": "B"
+    },
+    {
+     "text": "N"
+    },
+    {
+     "text": "Cl"
+    },
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Zn"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q22",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1990,
+   "subtopic": "Electronic configurations",
+   "question": "Atom X forms an anion. The highest number of electrons in the last sub energy level of this ion is,",
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "16"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-4-q23",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1991,
+   "subtopic": "Electronic configurations",
+   "question": "Which has the highest first ionization energy?",
+   "options": [
+    {
+     "text": "Be"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "F"
+    },
+    {
+     "text": "Ne"
+    },
+    {
+     "text": "He"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-4-q24",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1992,
+   "subtopic": "Electronic configurations",
+   "question": "The number of electrons in the first sub energy level of an atom of atomic number 40 is,",
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q25",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1993,
+   "subtopic": "Electronic configurations",
+   "question": "The number of electrons in the last sub energy level of the +3 cation of atomic number 42 is,",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q26",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1995,
+   "subtopic": "Electronic configurations",
+   "question": "Which has the lowest first ionization energy?",
+   "options": [
+    {
+     "text": "Li"
+    },
+    {
+     "text": "Be"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "K"
+    },
+    {
+     "text": "Fr"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-4-q27",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Electronic configurations",
+   "question": "The successive ionization energies of an element are 1018, 1910, 2919, 4972, 6280, 21276 and 25403 kJ mol$^{-1}$. This element belongs to,",
+   "options": [
+    {
+     "text": "group 2"
+    },
+    {
+     "text": "group 3"
+    },
+    {
+     "text": "group 4"
+    },
+    {
+     "text": "group 5"
+    },
+    {
+     "text": "group 6"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q28",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1998,
+   "subtopic": "Electronic configurations",
+   "question": "The number of electrons in the last sub energy level of the +4 cation of atomic number 43 is,",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q29",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1999,
+   "subtopic": "Electronic configurations",
+   "question": "Which atom has the highest first ionization energy?",
+   "options": [
+    {
+     "text": "Na"
+    },
+    {
+     "text": "Be"
+    },
+    {
+     "text": "Ne"
+    },
+    {
+     "text": "Xe"
+    },
+    {
+     "text": "F"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q31",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Electronic configurations",
+   "question": "Which element has the highest second ionization energy?",
+   "options": [
+    {
+     "text": "Na"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Si"
+    },
+    {
+     "text": "Ar"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-4-q32",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Electronic configurations",
+   "question": "Which are true of $Ca^{2+}$ (Z = 20) and $Zn^{2+}$ (Z = 30)?\n(a) Both have 6 electrons in the outermost p subshell.\n(b) Both have 18 electrons in the outermost shell.\n(c) $Ca^{2+}$ has 8 electrons in the outermost shell and $Zn^{2+}$ has 18.\n(d) Both have 8 electrons in the outermost shell.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-4-q34",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2003,
+   "subtopic": "Electronic configurations",
+   "question": "The valencies of an element with configuration $\\ldots ns^2np^4$ can be,",
+   "options": [
+    {
+     "text": "1 and 4"
+    },
+    {
+     "text": "2 and 1"
+    },
+    {
+     "text": "2 and 5"
+    },
+    {
+     "text": "2 and 6"
+    },
+    {
+     "text": "5 and 6"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-4-q35",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2003,
+   "subtopic": "Electronic configurations",
+   "question": "The order of filling energy levels in the fourth period is,",
+   "options": [
+    {
+     "text": "4s, 4p, 4d"
+    },
+    {
+     "text": "4s, 4d, 4p"
+    },
+    {
+     "text": "4s, 3d, 4p"
+    },
+    {
+     "text": "3s, 4p, 4d"
+    },
+    {
+     "text": "3d, 4s, 4p"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q36",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2006,
+   "subtopic": "Electronic configurations",
+   "question": "The valence configuration of an element showing only valencies 2 and 4 in its compounds is,",
+   "options": [
+    {
+     "text": "$2d^44s^2$"
+    },
+    {
+     "text": "$2s^22p^4$"
+    },
+    {
+     "text": "$2s^22p^2$"
+    },
+    {
+     "text": "$3s^23p^4$"
+    },
+    {
+     "text": "$3s^23p^1$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-4-q37",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2006,
+   "subtopic": "Electronic configurations",
+   "question": "The energy released in $X(g)+e\\rightarrow X^-(g)$ is lowest when X is,",
+   "options": [
+    {
+     "text": "Li"
+    },
+    {
+     "text": "Be"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "F"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q38",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2007,
+   "subtopic": "Electronic configurations",
+   "question": "The correct increasing order of first ionization energy of Na, Mg, K, N, P and F is,",
+   "options": [
+    {
+     "text": "K<Na<Mg<N<P<F"
+    },
+    {
+     "text": "K<Na<Mg<P<N<F"
+    },
+    {
+     "text": "K<Na<P<Mg<N<F"
+    },
+    {
+     "text": "Na<Mg<K<N<P<F"
+    },
+    {
+     "text": "Mg<K<Na<N<P<F"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-4-q39",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2007,
+   "subtopic": "Electronic configurations",
+   "question": "Which statement is not true?",
+   "options": [
+    {
+     "text": "The radius of $H^-$ is larger than that of He"
+    },
+    {
+     "text": "He has the highest 1st ionization energy of all elements"
+    },
+    {
+     "text": "F does not show positive oxidation states"
+    },
+    {
+     "text": "$O^-(g)+e\\rightarrow O^{2-}(g)$ is endothermic"
+    },
+    {
+     "text": "$Na_2(g)$ shows metallic properties"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-4-q40",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Electronic configurations",
+   "question": "The correct increasing order of first ionization energies from Li to F is,",
+   "options": [
+    {
+     "text": "Li<B<Be<C<O<N<F"
+    },
+    {
+     "text": "Li<Be<B<C<N<O<F"
+    },
+    {
+     "text": "Li<Be<B<C<O<N<F"
+    },
+    {
+     "text": "Li<Be<B<O<C<N<F"
+    },
+    {
+     "text": "Li<B<Be<O<C<N<F"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-4-q41",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2010,
+   "subtopic": "Electronic configurations",
+   "question": "Statement I: The first ionization energy of oxygen is lower than that of nitrogen.\n\nStatement II: Less energy is required to form $O^{2-}(g)$ from O(g) than $N^{3-}(g)$ from N(g).",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q01",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1980,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which has the smallest radius?",
+   "options": [
+    {
+     "text": "Si"
+    },
+    {
+     "text": "$S^{2-}$"
+    },
+    {
+     "text": "P"
+    },
+    {
+     "text": "Ga"
+    },
+    {
+     "text": "$Al^{3+}$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q02",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1980,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The most electronegative is,",
+   "options": [
+    {
+     "text": "Magnesium"
+    },
+    {
+     "text": "Lithium"
+    },
+    {
+     "text": "Sulphur"
+    },
+    {
+     "text": "Bromine"
+    },
+    {
+     "text": "Iodine"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q03",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Sodium does not show the +2 oxidation state because,",
+   "options": [
+    {
+     "text": "the first ionisation potential is high"
+    },
+    {
+     "text": "the ionic radius is big"
+    },
+    {
+     "text": "its electronegativity is high"
+    },
+    {
+     "text": "its electron affinity is high"
+    },
+    {
+     "text": "the second ionisation potential is high"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q04",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The atomic radius is close to,",
+   "options": [
+    {
+     "text": "$10^{-6}$ cm"
+    },
+    {
+     "text": "$10^{-4}$ cm"
+    },
+    {
+     "text": "$10^{-10}$ cm"
+    },
+    {
+     "text": "$10^{-8}$ cm"
+    },
+    {
+     "text": "$10^{-12}$ cm"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q05",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Periodic patterns of elements",
+   "question": "$M^{2+}$ is formed from element M. What is the same in both?",
+   "options": [
+    {
+     "text": "Nuclear charge"
+    },
+    {
+     "text": "Chemical properties"
+    },
+    {
+     "text": "Electron affinity"
+    },
+    {
+     "text": "Volume"
+    },
+    {
+     "text": "Solubility"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q06",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Element X is $1s^22s^22p^63s^23p^63d^{10}4s^24p^3$. The element chemically similar to X is,",
+   "options": [
+    {
+     "text": "Nitrogen (7)"
+    },
+    {
+     "text": "Boron (5)"
+    },
+    {
+     "text": "Chlorine (17)"
+    },
+    {
+     "text": "Fe (26)"
+    },
+    {
+     "text": "Zn (30)"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q07",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1981,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The first ionisation energy of Cs is less than that of K.\n\nStatement II: The nuclear charge of Cs is more than that of K.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q08",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The species isoelectronic with $Ca^{2+}$ is,",
+   "options": [
+    {
+     "text": "$K^+$"
+    },
+    {
+     "text": "$Fe^{2+}$"
+    },
+    {
+     "text": "$Al^{3+}$"
+    },
+    {
+     "text": "$Mg^{2+}$"
+    },
+    {
+     "text": "Br"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q09",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The $^{27}_{13}Al^{3+}$ cation contains,",
+   "options": [
+    {
+     "text": "10 electrons and 14 neutrons"
+    },
+    {
+     "text": "13 electrons and 14 neutrons"
+    },
+    {
+     "text": "10 electrons and 15 neutrons"
+    },
+    {
+     "text": "13 electrons and 15 neutrons"
+    },
+    {
+     "text": "12 electrons and 14 neutrons"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q10",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Periodic patterns of elements",
+   "question": "For non-metals W, X, Y, Z: $2Z^-+X_2\\rightarrow Z_2+2X^-$; $2X^-+Y_2\\rightarrow X_2+2Y^-$; $W^-+Y_2$: no reaction. The correct order of ability to remove electrons (oxidizing ability) is,",
+   "options": [
+    {
+     "text": "W<Y<X<Z"
+    },
+    {
+     "text": "X<W<Z<Y"
+    },
+    {
+     "text": "Z<X<Y<W"
+    },
+    {
+     "text": "Y<Z<X<W"
+    },
+    {
+     "text": "Z<Y<W<X"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q11",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1982,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The cationic radii of $Na^+$ and $K^+$ are equal.\n\nStatement II: Both Na and K belong to group IA.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q12",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1983,
+   "subtopic": "Periodic patterns of elements",
+   "question": "From which atom is it most difficult to remove an electron?",
+   "options": [
+    {
+     "text": "H"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "Na"
+    },
+    {
+     "text": "F"
+    },
+    {
+     "text": "B"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q13",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1985,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The element with only one electron in its outermost orbital is,",
+   "options": [
+    {
+     "text": "Cd"
+    },
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "Cl"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q14",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1985,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The ionic radii of $Li^+$, $Be^{2+}$ and $Mg^{2+}$ are correctly ordered as,",
+   "options": [
+    {
+     "text": "$Li^+<Be^{2+}<Mg^{2+}$"
+    },
+    {
+     "text": "$Be^{2+}<Li^+<Mg^{2+}$"
+    },
+    {
+     "text": "$Mg^{2+}<Be^{2+}<Li^+$"
+    },
+    {
+     "text": "$Li^+<Mg^{2+}<Be^{2+}$"
+    },
+    {
+     "text": "$Mg^{2+}<Li^+<Be^{2+}$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q15",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1985,
+   "subtopic": "Periodic patterns of elements",
+   "question": "M forms an $M^{3+}$ cation with three unpaired electrons. The M atom has six unpaired electrons. M is,",
+   "options": [
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "S"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q16",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1986,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The $Cl^-$ ion is bigger than the Cl atom.\n\nStatement II: Nuclear charge decreases when Cl changes to $Cl^-$.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q17",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1986,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The first ionisation energy of Li is greater than that of K.\n\nStatement II: Since Li has fewer electrons, its electronic repulsion is less.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q18",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1987,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The correct statement/s regarding ionisation energy is/are,\n(a) The second ionisation energy of Na is less than that of K.\n(b) The first ionisation energies across the third period show a zig-zag variation.\n(c) The first ionisation energies of all elements in the fourth period show a zig-zag variation.\n(d) The fourth ionisation energy of B is more than the fifth of C.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q19",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1988,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: Although sulphur forms $S^{2-}$, chlorine does not form $Cl^{2-}$.\n\nStatement II: Sulphur is more electronegative than chlorine.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q20",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1988,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The radius of $Sn^{4+}$ is more than that of $Sn^{2+}$.\n\nStatement II: The charge on the stannic ion is more than that on the stannous ion.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q21",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Periodic patterns of elements",
+   "question": "From which atom is it most difficult to remove three electrons?",
+   "options": [
+    {
+     "text": "Be"
+    },
+    {
+     "text": "B"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Ca"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q22",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Periodic patterns of elements",
+   "question": "An anion $Y^{2-}$ is formed by element Y. The correct statement about Y is,",
+   "options": [
+    {
+     "text": "The 3rd ionisation energy is much more than the 2nd"
+    },
+    {
+     "text": "The 6th ionisation energy is much more than the 5th"
+    },
+    {
+     "text": "Y could be a transition element"
+    },
+    {
+     "text": "$Y(g)+2e\\rightarrow Y^{2-}(g)$ is highly exothermic"
+    },
+    {
+     "text": "None of the above are correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q23",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1989,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statements are true regarding atoms and ions?\n(a) Atomic radii of all elements are of the same order\n(b) Ionic radii of all elements are of the same order\n(c) All atoms of one element are identical\n(d) The cationic radius of an element is more than its atomic radius",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q24",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1990,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The cationic radii of Li, Be and Mg are,",
+   "options": [
+    {
+     "text": "$Be^{2+}<Li^+<Mg^{2+}$"
+    },
+    {
+     "text": "$Mg^{2+}<Be^{2+}<Li^+$"
+    },
+    {
+     "text": "$Be^{2+}<Mg^{2+}<Li^+$"
+    },
+    {
+     "text": "$Li^+<Be^{2+}<Mg^{2+}$"
+    },
+    {
+     "text": "$Li^+<Mg^{2+}<Be^{2+}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q25",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1991,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The maximum valency of the element of atomic number 32 is,",
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q26",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1991,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The 3rd period of the long form of the Periodic Table contains 18 elements.\n\nStatement II: The 3rd quantum level may contain a maximum of 18 electrons.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q27",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1992,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about ionization energies is true?",
+   "options": [
+    {
+     "text": "The 1st of oxygen is greater than that of nitrogen"
+    },
+    {
+     "text": "The 2nd of Be is greater than the 2nd of Li"
+    },
+    {
+     "text": "The 1st of Al is less than that of Mg"
+    },
+    {
+     "text": "All of the above are true"
+    },
+    {
+     "text": "All of the above are incorrect"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q28",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1992,
+   "subtopic": "Periodic patterns of elements",
+   "question": "In the series Li, Be, B, C, N, O, F, the highest valency,",
+   "options": [
+    {
+     "text": "decreases from Li to F"
+    },
+    {
+     "text": "increases from Li to F"
+    },
+    {
+     "text": "is a maximum at C"
+    },
+    {
+     "text": "is a maximum at N"
+    },
+    {
+     "text": "is a maximum at O"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q29",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1993,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statements about ionization energy are true?\n(a) The 2nd of Sr is greater than the 1st of Rb\n(b) The 1st ionization energies across the fourth period do not show the characteristic zig-zag variation\n(c) Those across the second period do not show the zig-zag variation\n(d) The 5th of N is greater than the 4th of B",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q30",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1993,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about the increase in atomic radius is true?",
+   "options": [
+    {
+     "text": "B<C<Be<Li"
+    },
+    {
+     "text": "Na<Al<Si<Mg"
+    },
+    {
+     "text": "Si<Al<Mg<K"
+    },
+    {
+     "text": "Si<Al<K<Mg"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q31",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1994,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The principal valencies of the element of atomic number 50 are,",
+   "options": [
+    {
+     "text": "1 and 2"
+    },
+    {
+     "text": "2 and 3"
+    },
+    {
+     "text": "1 and 3"
+    },
+    {
+     "text": "2 and 4"
+    },
+    {
+     "text": "3 and 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q32",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1994,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Atom X forms $X^{2-}$ and atom Y forms $Y^{3-}$. The numbers of electrons in the last sublevel of the anions are $n_X$ and $n_Y$. Then,",
+   "options": [
+    {
+     "text": "$n_X>n_Y$"
+    },
+    {
+     "text": "$n_Y>n_X$"
+    },
+    {
+     "text": "$n_Y-n_X=1$"
+    },
+    {
+     "text": "$n_X=n_Y=8$"
+    },
+    {
+     "text": "$n_X=n_Y=6$"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q33",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1994,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: In the long form of the periodic table, the 4th period contains 18 elements.\n\nStatement II: The 4th energy level can accommodate only 18 electrons.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q34",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1994,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The atomic radii of Na, Mg and Ca decrease in the order,",
+   "options": [
+    {
+     "text": "Ca > Na > Mg"
+    },
+    {
+     "text": "Na > Ca > Mg"
+    },
+    {
+     "text": "Ca > Mg > Na"
+    },
+    {
+     "text": "Mg > Na > Ca"
+    },
+    {
+     "text": "Na > Mg > Ca"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q35",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1995,
+   "subtopic": "Periodic patterns of elements",
+   "question": "In which is the radius smallest?",
+   "options": [
+    {
+     "text": "$Cl^-$"
+    },
+    {
+     "text": "Na"
+    },
+    {
+     "text": "K"
+    },
+    {
+     "text": "$Mg^{2+}$"
+    },
+    {
+     "text": "$Na^+$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q36",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1995,
+   "subtopic": "Periodic patterns of elements",
+   "question": "In the 5th period of the periodic table there are,",
+   "options": [
+    {
+     "text": "18 elements"
+    },
+    {
+     "text": "32 elements"
+    },
+    {
+     "text": "36 elements"
+    },
+    {
+     "text": "50 elements"
+    },
+    {
+     "text": "54 elements"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q37",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1995,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: Oxygen can exist in an oxidized state.\n\nStatement II: There are substances more electronegative than oxygen.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q38",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1996,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about ionization energies is true?",
+   "options": [
+    {
+     "text": "The 1st of Al is greater than that of Mg"
+    },
+    {
+     "text": "The 1st of Si is smaller than that of S"
+    },
+    {
+     "text": "The 4th of B is smaller than the 4th of Al"
+    },
+    {
+     "text": "The 1st of Cl is greater than that of Ne"
+    },
+    {
+     "text": "All of the above are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q39",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1996,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statements about the Periodic Table are true?\n(a) Certain elements of group 4 form divalent compounds.\n(b) Certain non-transition elements of group 3 exhibit the +4 state.\n(c) Certain elements of group 4 exhibit the +7 state.\n(d) Certain non-transition elements of group 7 exhibit the +1 state.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q40",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1996,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: There are only 18 elements in the 4th period.\n\nStatement II: Only 18 electrons can be accommodated in the 4s, 3d and 4p sublevels.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q41",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The principal valencies of the element of atomic number 34 are,",
+   "options": [
+    {
+     "text": "2 and 4"
+    },
+    {
+     "text": "2 and 6"
+    },
+    {
+     "text": "1 and 3"
+    },
+    {
+     "text": "2 and 3"
+    },
+    {
+     "text": "3 and 5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q42",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which has the largest ionic radius?",
+   "options": [
+    {
+     "text": "$S^{2-}$"
+    },
+    {
+     "text": "$Na^+$"
+    },
+    {
+     "text": "$F^-$"
+    },
+    {
+     "text": "$O^{2-}$"
+    },
+    {
+     "text": "$Mg^{2+}$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q43",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: Nitrogen gas cannot act as an oxidizing agent.\n\nStatement II: The electronegativity of nitrogen is less than that of oxygen.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q44",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1997,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: $NO_2$ cannot act as an oxidizing agent.\n\nStatement II: $NO_2$ can be converted easily to $HNO_3$.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q45",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1998,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about ionization energies is true?",
+   "options": [
+    {
+     "text": "The 1st of Al is greater than that of Mg"
+    },
+    {
+     "text": "The 3rd of Mg is greater than the 2nd of Al"
+    },
+    {
+     "text": "The 1st of S is greater than that of P"
+    },
+    {
+     "text": "The 2nd of Na is greater than the 3rd of Mg"
+    },
+    {
+     "text": "None of the above is true"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q46",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1998,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which set of oxidation numbers exhibited by oxygen is most appropriate?",
+   "options": [
+    {
+     "text": "−2, −1, 0, +2 and +3"
+    },
+    {
+     "text": "−2, −1 and +2"
+    },
+    {
+     "text": "−2, −1, 0 and +2"
+    },
+    {
+     "text": "−2, −1 and 0"
+    },
+    {
+     "text": "−2, 0 and +2"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q47",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 1999,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which atom has the highest electronegativity?",
+   "options": [
+    {
+     "text": "I"
+    },
+    {
+     "text": "O"
+    },
+    {
+     "text": "C"
+    },
+    {
+     "text": "S"
+    },
+    {
+     "text": "Si"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q48",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The element with chemical properties most similar to Zn is,",
+   "options": [
+    {
+     "text": "Ca"
+    },
+    {
+     "text": "Sr"
+    },
+    {
+     "text": "Pb"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "Cd"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q49",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which is not a member of the d block?",
+   "options": [
+    {
+     "text": "Cu"
+    },
+    {
+     "text": "Mn"
+    },
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Se"
+    },
+    {
+     "text": "Zn"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q50",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The valencies of an element with outer configuration $ns^2np^3$ are most likely,",
+   "options": [
+    {
+     "text": "2 and 4"
+    },
+    {
+     "text": "2 and 5"
+    },
+    {
+     "text": "1 and 5"
+    },
+    {
+     "text": "3 and 5"
+    },
+    {
+     "text": "4 and 5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q51",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Statement I: The radius of the H atom equals that of the $He^+$ ion.\n\nStatement II: The H atom and the $He^+$ ion have one electron each.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true, but the second is false"
+    },
+    {
+     "text": "The first statement is false, but the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q52",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2000,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The radius of $Br^-$ is 1.95 Å. The inter-ionic distances of KBr(s) and KCl(s) are 3.28 Å and 3.14 Å. The radius of $Cl^-$ is,",
+   "options": [
+    {
+     "text": "2.09 Å"
+    },
+    {
+     "text": "1.95 Å"
+    },
+    {
+     "text": "1.90 Å"
+    },
+    {
+     "text": "1.84 Å"
+    },
+    {
+     "text": "1.81 Å"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q53",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2001,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which atom liberates the most energy when it gains an electron?",
+   "options": [
+    {
+     "text": "Na(g)"
+    },
+    {
+     "text": "Ar(g)"
+    },
+    {
+     "text": "Li(g)"
+    },
+    {
+     "text": "N(g)"
+    },
+    {
+     "text": "Mg(g)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q54",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2002,
+   "subtopic": "Periodic patterns of elements",
+   "question": "W, X, Y and Z have consecutive atomic numbers (non-transition). First ionization enthalpies are W < X < Y. The oxide of Z is basic. The outermost configuration of Z is,",
+   "options": [
+    {
+     "text": "$ns^1np^0$"
+    },
+    {
+     "text": "$ns^2np^1$"
+    },
+    {
+     "text": "$ns^2np^2$"
+    },
+    {
+     "text": "$ns^2np^3$"
+    },
+    {
+     "text": "$ns^2np^4$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q55",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2002,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which is the smallest gaseous ion?",
+   "options": [
+    {
+     "text": "$O^{2-}$"
+    },
+    {
+     "text": "$F^-$"
+    },
+    {
+     "text": "$Na^+$"
+    },
+    {
+     "text": "$Mg^{2+}$"
+    },
+    {
+     "text": "$N^{3-}$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q56",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2006,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about $N^{3-}$, $O^{2-}$ and $F^-$ is not true?",
+   "options": [
+    {
+     "text": "They have the same electronic configuration"
+    },
+    {
+     "text": "Nuclear charge follows $N^{3-}<O^{2-}<F^-$"
+    },
+    {
+     "text": "They have the same number of electrons as Ne"
+    },
+    {
+     "text": "Their radii follow $N^{3-}<O^{2-}<F^-$"
+    },
+    {
+     "text": "Their compounds form when Li reacts with $N_2$, $O_2$ and $F_2$"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q57",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2008,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which period contains the most non-metallic elements?",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q58",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2008,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Two elements that are liquids at room temperature are,",
+   "options": [
+    {
+     "text": "Li and Be"
+    },
+    {
+     "text": "Br and Be"
+    },
+    {
+     "text": "Hg and Br"
+    },
+    {
+     "text": "Hg and Xe"
+    },
+    {
+     "text": "Se and Br"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q59",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2008,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The correct decreasing order of radii of $S^{2-}$, $Cl^-$, $K^+$ and $Ca^{2+}$ is,",
+   "options": [
+    {
+     "text": "$S^{2-}>Cl^->K^+>Ca^{2+}$"
+    },
+    {
+     "text": "$Cl^->S^{2-}>K^+>Ca^{2+}$"
+    },
+    {
+     "text": "$S^{2-}>Cl^->Ca^{2+}>K^+$"
+    },
+    {
+     "text": "$Ca^{2+}>K^+>S^{2-}>Cl^-$"
+    },
+    {
+     "text": "$K^+>Ca^{2+}>Cl^->S^{2-}$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q60",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The number of elements that are gases at room temperature is,",
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u1-5-q61",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which configuration belongs to the atom with the largest radius?",
+   "options": [
+    {
+     "text": "$1s^22s^2$"
+    },
+    {
+     "text": "$1s^22s^22p^6$"
+    },
+    {
+     "text": "$1s^22s^22p^63s^2$"
+    },
+    {
+     "text": "$1s^22s^22p^63s^23p^2$"
+    },
+    {
+     "text": "$1s^22s^22p^63s^23p^5$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q62",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The correct decreasing order of ionic radii of $Al^{3+}$, $F^-$, $Mg^{2+}$, $Na^+$ and $O^{2-}$ is,",
+   "options": [
+    {
+     "text": "$Al^{3+}>F^->Na^+>Mg^{2+}>O^{2-}$"
+    },
+    {
+     "text": "$Al^{3+}>Mg^{2+}>O^{2-}>Na^+>F^-$"
+    },
+    {
+     "text": "$O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}$"
+    },
+    {
+     "text": "$Al^{3+}>Mg^{2+}>Na^+>F^->O^{2-}$"
+    },
+    {
+     "text": "$F^->O^{2-}>Na^+>Al^{3+}>Mg^{2+}$"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q63",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2009,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which is the strongest reducing agent in the gas phase?",
+   "options": [
+    {
+     "text": "Al"
+    },
+    {
+     "text": "Na"
+    },
+    {
+     "text": "Zn"
+    },
+    {
+     "text": "$H_2$"
+    },
+    {
+     "text": "$F_2$"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q64",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2010,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The periods containing elements in all three physical states at room temperature and pressure are,",
+   "options": [
+    {
+     "text": "2 and 4"
+    },
+    {
+     "text": "3 and 4"
+    },
+    {
+     "text": "3 and 6"
+    },
+    {
+     "text": "4 and 5"
+    },
+    {
+     "text": "4 and 6"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q65",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2010,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which are true regarding electronegativity?\n(a) It is the tendency of an atom to attract electrons to itself\n(b) It increases down a group\n(c) Atoms with nearly filled outer shells generally have higher values than those with sparsely filled ones\n(d) The ionic character of a covalent bond increases as the electronegativity difference increases",
+   "options": [
+    {
+     "text": "Only (a) and (b)"
+    },
+    {
+     "text": "Only (b) and (c)"
+    },
+    {
+     "text": "Only (c) and (d)"
+    },
+    {
+     "text": "Only (d) and (a)"
+    },
+    {
+     "text": "Any other number or combination"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q66",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": "2012N",
+   "subtopic": "Periodic patterns of elements",
+   "question": "The number of elements that are liquid at 25 °C and $1.0\\times10^5$ N m$^{-2}$ is,",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q67",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": "2012N",
+   "subtopic": "Periodic patterns of elements",
+   "question": "The correct increasing order of atomic radii of C, O, Al, P and Ca is,",
+   "options": [
+    {
+     "text": "O<C<Al<P<Ca"
+    },
+    {
+     "text": "O<C<P<Al<Ca"
+    },
+    {
+     "text": "C<O<P<Al<Ca"
+    },
+    {
+     "text": "C<O<Al<P<Ca"
+    },
+    {
+     "text": "C<O<Al<Ca<P"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u1-5-q68",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": "2012N",
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about second period elements Li to F is not true?",
+   "options": [
+    {
+     "text": "The highest negative electron affinity is shown by F"
+    },
+    {
+     "text": "The highest positive electron affinity is shown by Be"
+    },
+    {
+     "text": "The highest oxidation state is shown by C"
+    },
+    {
+     "text": "Atomic radii decrease from Li to F"
+    },
+    {
+     "text": "The ability to form cations and act as reducing agents decreases from Li to F"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u1-5-q69",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2013,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The increasing order of first ionization energy of N, Ne, Na, P, Ar and K is,",
+   "options": [
+    {
+     "text": "Na<K<P<N<Ar<Ne"
+    },
+    {
+     "text": "Na<K<Ar<N<P<Ne"
+    },
+    {
+     "text": "P<N<K<Na<Ne<Ar"
+    },
+    {
+     "text": "K<Na<N<P<Ne<Ar"
+    },
+    {
+     "text": "K<Na<P<N<Ar<Ne"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u1-5-q70",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2015,
+   "subtopic": "Periodic patterns of elements",
+   "question": "The increasing order of atomic/ionic radii of H, O, S, $S^{2-}$ and Cl is,",
+   "options": [
+    {
+     "text": "$H<O<Cl<S<S^{2-}$"
+    },
+    {
+     "text": "$S<S^{2-}<O<H<Cl$"
+    },
+    {
+     "text": "$O<H<Cl<S<S^{2-}$"
+    },
+    {
+     "text": "$O<H<S<S^{2-}<Cl$"
+    },
+    {
+     "text": "$H<O<S<S^{2-}<Cl$"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u1-5-q71",
+   "subject": "Chemistry",
+   "lesson": "Atomic Structure",
+   "year": 2015,
+   "subtopic": "Periodic patterns of elements",
+   "question": "Which statement about properties of atoms is false?",
+   "options": [
+    {
+     "text": "The covalent radius of iodine is smaller than its van der Waals radius"
+    },
+    {
+     "text": "The first electron affinity of O is greater than that of N"
+    },
+    {
+     "text": "The ionization energy of an atom is determined only by its nuclear charge and radius"
+    },
+    {
+     "text": "The nuclear charge felt by the valence electron of Li is less than 3"
+    },
+    {
+     "text": "The electronegativity of C is the same as that of S on the Pauling scale"
+    }
+   ],
+   "correctAnswer": 2
+  }
+ ]
+}
