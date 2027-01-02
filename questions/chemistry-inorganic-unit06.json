@@ -1,0 +1,7048 @@
+{
+ "questions": [
+  {
+   "id": "chem-u6-g1-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1981,
+   "subtopic": "Group 1",
+   "question": "The graph shows the variation of first ionization energy of five successive elements L, M, Q, R and T. Which shows a characteristic colour in the flame test?",
+   "options": [
+    {
+     "text": "L"
+    },
+    {
+     "text": "M"
+    },
+    {
+     "text": "Q"
+    },
+    {
+     "text": "R"
+    },
+    {
+     "text": "T"
+    }
+   ],
+   "correctAnswer": 2,
+   "image": "images/chem-u6-ionization-energy.png"
+  },
+  {
+   "id": "chem-u6-g1-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Group 1",
+   "question": "s-block elements have the following property / properties.<br>(a) They can be obtained by electrolytic methods.<br>(b) They give colours when subjected to the flame test.<br>(c) They have valence electrons only in the s-orbitals.<br>(d) They are more reactive than p-block elements.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g1-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Group 1",
+   "question": "<b>Statement I:</b> The reaction between LiH and D₂O gives pure HD.<br><b>Statement II:</b> LiH contains the hydride anion, and D⁺ is supplied for the reaction by D₂O.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g1-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Group 1",
+   "question": "Which one of the following is likely to give CO₂ readily when heated?",
+   "options": [
+    {
+     "text": "Li₂CO₃"
+    },
+    {
+     "text": "Na₂CO₃"
+    },
+    {
+     "text": "K₂CO₃"
+    },
+    {
+     "text": "Rb₂CO₃"
+    },
+    {
+     "text": "Cs₂CO₃"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g1-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "Group 1",
+   "question": "An ammonium salt undergoes complete thermal decomposition giving water and a gas as the only products. The gas is neither nitrogen nor ammonia. The anion in the salt is",
+   "options": [
+    {
+     "text": "SO₄²⁻"
+    },
+    {
+     "text": "NO₃⁻"
+    },
+    {
+     "text": "Cr₂O₇²⁻"
+    },
+    {
+     "text": "NO₂⁻"
+    },
+    {
+     "text": "CO₃²⁻"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g1-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "Group 1",
+   "question": "<b>Statement I:</b> Alkali metals react with water forming basic solutions.<br><b>Statement II:</b> Alkali metals replace hydrogen from water.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g1-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is true regarding the element lithium?",
+   "options": [
+    {
+     "text": "Lithium burns in air to form Li₂O and LiN₃."
+    },
+    {
+     "text": "Lithium forms a solid hydrogen carbonate, LiHCO₃."
+    },
+    {
+     "text": "Among Group I metals, lithium reacts less vigorously with water."
+    },
+    {
+     "text": "Lithium carbonate is stable to heat."
+    },
+    {
+     "text": "Lithium nitrate on heating gives O₂ as the only gas."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g1-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is correct with regard to the chemistry of the metallic elements of Groups 1 and 2?",
+   "options": [
+    {
+     "text": "Group 1 elements react less vigorously with water going down the group."
+    },
+    {
+     "text": "Group 2 carbonates become less stable to heat going down the group."
+    },
+    {
+     "text": "The hydroxides, sulphates and carbonates of Group 2 elements become more soluble in water going down the group."
+    },
+    {
+     "text": "All elements in Group 2 form covalent hydrides."
+    },
+    {
+     "text": "Except for Li₂CO₃, all carbonates of Group 1 are stable to heat."
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g1-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "Group 1",
+   "question": "<b>Statement I:</b> LiI has more covalent character than LiF.<br><b>Statement II:</b> When the cation is small and/or has a high charge, it has a high polarizing power.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g1-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2014,
+   "subtopic": "Group 1",
+   "question": "The principal products obtained when Li, Na, K and Mg react with excess oxygen at atmospheric pressure are respectively",
+   "options": [
+    {
+     "text": "Li₂O, Na₂O, K₂O₂ and MgO"
+    },
+    {
+     "text": "Li₂O, Na₂O₂, KO₂ and MgO"
+    },
+    {
+     "text": "Li₂O, Na₂O₂, KO₂ and Mg(O₂)₂"
+    },
+    {
+     "text": "Li₂O, Na₂O, KO₂ and MgO₂"
+    },
+    {
+     "text": "Li₂O, Na₂O₂, KO₂ and MgO₂"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g1-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is true with regard to s-block elements (Group I, Li to Cs, and Group II, Be to Ba)?",
+   "options": [
+    {
+     "text": "All elements in Groups I and II react with water and give H₂ gas."
+    },
+    {
+     "text": "All elements in Group I react with N₂ gas."
+    },
+    {
+     "text": "Mg reacts with both dilute and concentrated H₂SO₄ and gives H₂(g) and SO₂(g) respectively."
+    },
+    {
+     "text": "Li reacts with air and forms a mixture of Li₂O, LiO₂ and Li₃N."
+    },
+    {
+     "text": "All elements in Group I react with H₂ gas and form covalent hydrides."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g1-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is false with regard to the chemistry of lithium (Li) and its compounds?",
+   "options": [
+    {
+     "text": "Lithium reacts with oxygen gas to give Li₂O."
+    },
+    {
+     "text": "Lithium has the highest melting point among the Group I metals."
+    },
+    {
+     "text": "The basicity of LiOH is less than that of NaOH."
+    },
+    {
+     "text": "Li₂CO₃ has the lowest thermal stability among the Group I carbonates."
+    },
+    {
+     "text": "LiCl gives a blue colour when subjected to the flame test."
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g1-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "Group 1",
+   "question": "<b>Statement I:</b> Reactivity of alkali metals with water increases on going down the group.<br><b>Statement II:</b> Strong metallic bonds are formed when the size of the metal atom increases.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g1-q14",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2017,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is false with regard to alkali and alkaline earth metals?",
+   "options": [
+    {
+     "text": "All alkaline earth metals react with N₂ gas at high temperature."
+    },
+    {
+     "text": "The melting points of alkaline earth metals are higher than those of alkali metals in the same period."
+    },
+    {
+     "text": "Second ionization energies of alkali metals are much higher than those of alkaline earth metals in the same period."
+    },
+    {
+     "text": "All hydroxides formed by alkaline earth metals are strong bases."
+    },
+    {
+     "text": "The solubility of alkali metal hydroxides increases down the group."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g1-q15",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2018,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is false with regard to the s-block elements?",
+   "options": [
+    {
+     "text": "All elements in Group I react with water liberating H₂ gas."
+    },
+    {
+     "text": "All elements in Group I except Li react with N₂ gas."
+    },
+    {
+     "text": "All elements in Group II react with N₂ gas."
+    },
+    {
+     "text": "Na reacts with excess O₂ to give Na₂O₂ whereas K gives KO₂."
+    },
+    {
+     "text": "All elements in the s-block are good reducing agents."
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g1-q16",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2021,
+   "subtopic": "Group 1",
+   "question": "Which of the following statements is incorrect with regard to lithium (Li) and its compounds?",
+   "options": [
+    {
+     "text": "Among Group I elements from Li to Cs, lithium has the most negative electron gain energy."
+    },
+    {
+     "text": "Lithium forms two products when heated in air."
+    },
+    {
+     "text": "Heating LiNO₃(s) produces two gases whereas Li₂CO₃(s) gives only one gas."
+    },
+    {
+     "text": "Among Group I elements, lithium has the weakest metallic bonding."
+    },
+    {
+     "text": "Lithium gives a red flame in the flame test."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g2-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1983,
+   "subtopic": "Group 2",
+   "question": "Which of the following statements about the salts of Mg, Ca, Sr and Ba is not true?",
+   "options": [
+    {
+     "text": "The solubility of the chromates in water increases with atomic number of the metal."
+    },
+    {
+     "text": "The solubility of the sulphates in water decreases with atomic number of the metal."
+    },
+    {
+     "text": "The solubility of the hydroxides in water increases with atomic number of the metal."
+    },
+    {
+     "text": "The thermal stability of the carbonates increases with atomic number of the metal."
+    },
+    {
+     "text": "The solubility of the oxalates of Ca, Sr and Ba increases with atomic number of the metal."
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g2-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Group 2",
+   "question": "Which of the following statements is true about the flame test?",
+   "options": [
+    {
+     "text": "All s-block elements give colours in the flame test."
+    },
+    {
+     "text": "Platinum wire is absolutely essential to perform the flame test."
+    },
+    {
+     "text": "Concentrated HCl must be added to every compound to get the flame colour."
+    },
+    {
+     "text": "Cupric chloride gives a green colour in the flame test."
+    },
+    {
+     "text": "Barium chloride gives an orange colour in the flame test."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g2-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Group 2",
+   "question": "The following change/changes take place when steam is passed through magnesium powder.<br>(a) Liberation of hydrogen<br>(b) Formation of Mg(OH)₂ as the major product<br>(c) Liberation of oxygen<br>(d) Oxidation of magnesium",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g2-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Group 2",
+   "question": "Metals have a high electrical conductance",
+   "options": [
+    {
+     "text": "because of ionic bonds."
+    },
+    {
+     "text": "because of co-ordinate bonds."
+    },
+    {
+     "text": "because of delocalized electrons."
+    },
+    {
+     "text": "because of ions of high mobility."
+    },
+    {
+     "text": "not because of any of the above reasons."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g2-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Group 2",
+   "question": "It has become necessary to prepare Pb(NO₂)₂ starting from a sample of nitric acid. Which is the most suitable first step?",
+   "options": [
+    {
+     "text": "Reacting the nitric acid sample with PbCO₃"
+    },
+    {
+     "text": "Diluting the nitric acid and reacting with copper turnings"
+    },
+    {
+     "text": "Reacting a part of the nitric acid with aqueous NaOH"
+    },
+    {
+     "text": "Concentrating a part of the nitric acid and reacting with sulphur"
+    },
+    {
+     "text": "Reacting a part of the nitric acid with PbSO₄"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g2-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Group 2",
+   "question": "<b>Statement I:</b> Barium does not react rapidly with water.<br><b>Statement II:</b> Barium is not an alkali metal.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g2-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Group 2",
+   "question": "In respect of the hydroxides of the alkaline earth metals, which statement is true?",
+   "options": [
+    {
+     "text": "The alkaline nature increases with atomic number of the metal."
+    },
+    {
+     "text": "The solubility decreases with atomic number of the metal."
+    },
+    {
+     "text": "The alkaline nature first increases and then decreases with atomic number."
+    },
+    {
+     "text": "The solubility first increases and then decreases with atomic number."
+    },
+    {
+     "text": "None of the above concerning the alkaline nature or solubility is true."
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g2-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Group 2",
+   "question": "Which one of the following when heated will give CO₂ at the lowest temperature?",
+   "options": [
+    {
+     "text": "An aqueous solution saturated with BaCO₃"
+    },
+    {
+     "text": "An aqueous solution saturated with MgCO₃"
+    },
+    {
+     "text": "Aqueous K₂CO₃"
+    },
+    {
+     "text": "Aqueous NaHCO₃"
+    },
+    {
+     "text": "Aqueous Ca(HCO₃)₂"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g2-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "Group 2",
+   "question": "The oxide which is least stable to heat is",
+   "options": [
+    {
+     "text": "CaO"
+    },
+    {
+     "text": "Na₂O"
+    },
+    {
+     "text": "CuO"
+    },
+    {
+     "text": "Ag₂O"
+    },
+    {
+     "text": "ZnO"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g2-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2012,
+   "subtopic": "Group 2",
+   "question": "Which of the following statements is correct with regard to Group I and II elements and their compounds?",
+   "options": [
+    {
+     "text": "All Group I and II elements react with cold water to give H₂ and their metal hydroxides."
+    },
+    {
+     "text": "LiNO₃ decomposes on heating to give NO₂ and O₂ gases."
+    },
+    {
+     "text": "The solubility of Group II sulphates increases down the group."
+    },
+    {
+     "text": "The basic strength of Group II hydroxides decreases down the group."
+    },
+    {
+     "text": "The oxides of Group II elements can be obtained on heating their carbonates."
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g2-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "Group 2",
+   "question": "Which of the following statements is false with regard to s-block elements?",
+   "options": [
+    {
+     "text": "Group I elements are strong oxidizing agents."
+    },
+    {
+     "text": "Group I elements have the lowest first ionization energy values in a period."
+    },
+    {
+     "text": "Group II elements are smaller than the corresponding Group I elements."
+    },
+    {
+     "text": "In general, Group I and II elements form ionic compounds."
+    },
+    {
+     "text": "Group II elements are harder and have higher melting points than those of Group I."
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g2-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2017,
+   "subtopic": "Group 2",
+   "question": "<b>Statement I:</b> The solubility of Group II sulphates and carbonates decreases down the group whereas the opposite is observed for hydroxides.<br><b>Statement II:</b> Solubility of an ionic compound depends only on its hydration energy.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g2-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2018,
+   "subtopic": "Group 2",
+   "question": "<b>Statement I:</b> BaCO₃ is more thermally stable than MgCO₃.<br><b>Statement II:</b> The polarizing power of Group II cations decreases down the group.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g13-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1981,
+   "subtopic": "Group 13",
+   "question": "The graph shows the variation of first ionization energy of five successive elements L, M, Q, R and T. Which forms an amphoteric oxide?",
+   "options": [
+    {
+     "text": "L"
+    },
+    {
+     "text": "M"
+    },
+    {
+     "text": "Q"
+    },
+    {
+     "text": "R"
+    },
+    {
+     "text": "T"
+    }
+   ],
+   "correctAnswer": 4,
+   "image": "images/chem-u6-ionization-energy.png"
+  },
+  {
+   "id": "chem-u6-g13-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Group 13",
+   "question": "Which of the following is not used as a bleaching agent?",
+   "options": [
+    {
+     "text": "NaOCl"
+    },
+    {
+     "text": "KMnO₄"
+    },
+    {
+     "text": "Moist SO₂"
+    },
+    {
+     "text": "Ca(OCl)₂"
+    },
+    {
+     "text": "H₂O₂"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g13-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "Group 13",
+   "question": "Which of the following statements is false with regard to the chemistry of aluminium?",
+   "options": [
+    {
+     "text": "Aluminium compounds are used as catalysts."
+    },
+    {
+     "text": "Aluminium metal reacts with dilute HCl and forms H₂ gas."
+    },
+    {
+     "text": "The solution formed when solid aluminium chloride is dissolved in water is basic."
+    },
+    {
+     "text": "The shape around the Al atoms in solid aluminium chloride is tetrahedral."
+    },
+    {
+     "text": "Aluminium chloride exists as a dimer in the solid state."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g14-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Group 14",
+   "question": "Carbon and lead belong to Group IV. The tetrachlorides of these elements are",
+   "options": [
+    {
+     "text": "ionic"
+    },
+    {
+     "text": "covalent"
+    },
+    {
+     "text": "solids at room temperature"
+    },
+    {
+     "text": "completely soluble in water"
+    },
+    {
+     "text": "none of the above"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g14-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "Group 14",
+   "question": "<b>Statement I:</b> The melting point of diamond is very high.<br><b>Statement II:</b> The bonds in diamond are covalent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g14-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Group 14",
+   "question": "<b>Statement I:</b> The boiling point of graphite is very high.<br><b>Statement II:</b> Graphite contains covalent bonds.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g14-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Group 14",
+   "question": "Tin metal reacts with a concentrated solution of caesium hydroxide and gives",
+   "options": [
+    {
+     "text": "CsSnO₃ and H₂"
+    },
+    {
+     "text": "CsSnO₂ and H₂"
+    },
+    {
+     "text": "Cs₂SnO₃ and H₂"
+    },
+    {
+     "text": "Cs₂SnO₃ and O₂"
+    },
+    {
+     "text": "Cs₂SnO and O₂"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g14-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Group 14",
+   "question": "<b>Statement I:</b> The hardness of diamond is very much higher than the hardness of solid carbon dioxide.<br><b>Statement II:</b> The C–C bond strength is very much higher than the C=O bond strength.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g14-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Group 14",
+   "question": "<b>Statement I:</b> Carbon cannot act as an oxidizing agent.<br><b>Statement II:</b> The electronegativity of carbon is relatively low.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g14-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "Group 14",
+   "question": "Which compound reacts with H₂S in acidic solution and does not produce sulphur as one of the products?",
+   "options": [
+    {
+     "text": "FeCl₃"
+    },
+    {
+     "text": "Na₃AsO₄"
+    },
+    {
+     "text": "NaAsO₂"
+    },
+    {
+     "text": "K₂CrO₄"
+    },
+    {
+     "text": "Na₂SO₃"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The booklet key reads 'all'. This quiz accepts only one answer, so option 3 is used. The arsenite gives As₂S₃ without sulphur."
+  },
+  {
+   "id": "chem-u6-g14-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "Group 14",
+   "question": "Which of the following may be used to distinguish between SO₂ and CO₂?<br>(a) A solution of Ba(OH)₂<br>(b) A filter paper moistened with lead acetate<br>(c) A solution of K₂Cr₂O₇<br>(d) A piece of red flower petal",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g14-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Group 14",
+   "question": "Elements may exist in different forms called allotropes. White Sn and grey Sn are two allotropes of Sn. The two allotropes<br>(a) have different melting points<br>(b) have different numbers of reactions but the same number of protons in their nuclei<br>(c) have the same density<br>(d) have the same boiling point",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g14-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Group 14",
+   "question": "<b>Statement I:</b> Silica (SiO₂) has a very high melting point.<br><b>Statement II:</b> Si–O bonds are strong covalent bonds.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Check this: the booklet key gives option 2, which appears to be chemically wrong or doubtful. Both statements are true and the bonding explains the melting point, so option 1 is expected."
+  },
+  {
+   "id": "chem-u6-g14-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Group 14",
+   "question": "Which of the following statements is/are not true regarding graphite?<br>(a) All carbon atoms in graphite are sp³ hybridized.<br>(b) It has a high melting point.<br>(c) It is a conductor of electricity.<br>(d) It is used as a fuel in industry.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g14-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Group 14",
+   "question": "<b>Statement I:</b> Diamond is an allotrope of carbon which does not conduct electricity.<br><b>Statement II:</b> Diamond has a giant structure where each carbon atom is covalently bonded to four other carbon atoms.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g15-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1990,
+   "subtopic": "Group 15",
+   "question": "Which of the following statements concerning N₂O₄ is/are true?<br>(a) It can act as an oxidizing agent<br>(b) It is a neutral oxide<br>(c) It has a very dark colour<br>(d) It can act as a reducing agent",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g15-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "Group 15",
+   "question": "When NH₃ gas is passed over heated MgO",
+   "options": [
+    {
+     "text": "N₂ is obtained"
+    },
+    {
+     "text": "N₂O is obtained"
+    },
+    {
+     "text": "Mg₃N₂ is obtained"
+    },
+    {
+     "text": "Mg(NO₂)₂ is obtained"
+    },
+    {
+     "text": "none of the above is obtained"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g15-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Group 15",
+   "question": "Which statement concerning the nitrogen family of elements is false?",
+   "options": [
+    {
+     "text": "The acidic strength of the oxides in the highest oxidation state decreases from N to Bi."
+    },
+    {
+     "text": "The basic strength of the hydrides increases from N to Bi."
+    },
+    {
+     "text": "The non-metallic properties decrease from N to Bi."
+    },
+    {
+     "text": "The metallic properties increase from N to Bi."
+    },
+    {
+     "text": "The sulphides of As, Sb and Bi are insoluble in dilute HCl."
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "Group 15",
+   "question": "<b>Statement I:</b> N₂O₃ can act as an oxidizing agent.<br><b>Statement II:</b> N₂O₃ decomposes readily into NO and NO₂; adsorbed molecules are highly reactive.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Group 15",
+   "question": "Which one will show a clearly visible chemical reaction with water?",
+   "options": [
+    {
+     "text": "CsCl"
+    },
+    {
+     "text": "RbF"
+    },
+    {
+     "text": "BiCl₃"
+    },
+    {
+     "text": "SrCl₂"
+    },
+    {
+     "text": "BaI₂"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g15-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Group 15",
+   "question": "Which of the following reacts/react with NO₂?<br>(a) C<br>(b) Mg<br>(c) HI<br>(d) KMnO₄",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g15-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Group 15",
+   "question": "When ammonia gas is passed over heated manganese dioxide,",
+   "options": [
+    {
+     "text": "it is likely that MnN₃ is formed."
+    },
+    {
+     "text": "it is likely that N₂O₄ is formed."
+    },
+    {
+     "text": "it is likely that N₂ is formed."
+    },
+    {
+     "text": "it is likely that N₂O is formed."
+    },
+    {
+     "text": "it is unlikely that any of the above is formed."
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The booklet key reads '3/5'. This quiz accepts only one answer, so option 3 is used."
+  },
+  {
+   "id": "chem-u6-g15-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Group 15",
+   "question": "<b>Statement I:</b> NO₂ cannot act as an oxidizing agent.<br><b>Statement II:</b> NO₂ can be converted easily to HNO₃.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g15-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 15",
+   "question": "<b>Statement I:</b> Nitrogen cannot act as an oxidizing agent.<br><b>Statement II:</b> The nitrogen atom has a negligible tendency to act as an electrode towards the P atom.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g15-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Group 15",
+   "question": "The most suitable metal to demonstrate the catalytic oxidation of ammonia gas by air in the laboratory is",
+   "options": [
+    {
+     "text": "copper"
+    },
+    {
+     "text": "mercury"
+    },
+    {
+     "text": "gold"
+    },
+    {
+     "text": "platinum"
+    },
+    {
+     "text": "vanadium"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "The key gives copper (option 1). Platinum is the industrial catalyst, so confirm this with a teacher."
+  },
+  {
+   "id": "chem-u6-g15-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Group 15",
+   "question": "Which oxide reacts with water giving a mixture of two acids?",
+   "options": [
+    {
+     "text": "CO₂"
+    },
+    {
+     "text": "NO₂"
+    },
+    {
+     "text": "SO₂"
+    },
+    {
+     "text": "P₂O₅"
+    },
+    {
+     "text": "ClO₂"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Group 15",
+   "question": "Which does not occur when the atomic number of the elements increases in Group V?",
+   "options": [
+    {
+     "text": "Increase in metallic character"
+    },
+    {
+     "text": "Oxides becoming more acidic"
+    },
+    {
+     "text": "Hydrides becoming less basic"
+    },
+    {
+     "text": "Hydrides becoming more reducing"
+    },
+    {
+     "text": "Oxyacids becoming less acidic"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "Group 15",
+   "question": "Which of the compounds A, B, C and D evolve NH₃(g) on heating?<br>A. (NH₄)₂Cr₂O₇ &nbsp; B. NH₄Cl &nbsp; C. (NH₄)₂CO₃ &nbsp; D. NH₄NO₃",
+   "options": [
+    {
+     "text": "A and B"
+    },
+    {
+     "text": "B and C"
+    },
+    {
+     "text": "C and D"
+    },
+    {
+     "text": "A and D"
+    },
+    {
+     "text": "B and D"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q14",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "Group 15",
+   "question": "Which compound on heating will produce an oxide of nitrogen as one of the products?",
+   "options": [
+    {
+     "text": "(NH₄)₂CO₃"
+    },
+    {
+     "text": "NH₄NO₂"
+    },
+    {
+     "text": "NH₄NO₃"
+    },
+    {
+     "text": "(NH₄)₂Cr₂O₇"
+    },
+    {
+     "text": "(NH₄)₂SO₄"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g15-q15",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Group 15",
+   "question": "Salt X dissolves in dil. HCl forming a colourless solution. This solution (i) gives a white precipitate when diluted with water, (ii) gives a black precipitate when H₂S is passed. The cation in X is",
+   "options": [
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Bi³⁺"
+    },
+    {
+     "text": "Hg²⁺"
+    },
+    {
+     "text": "Sb³⁺"
+    },
+    {
+     "text": "As³⁺"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q16",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Group 15",
+   "question": "Which will not evolve ammonia gas when heated with aqueous NaOH?",
+   "options": [
+    {
+     "text": "Urea"
+    },
+    {
+     "text": "(NH₄)₂CO₃"
+    },
+    {
+     "text": "NaNO₃ + Zn powder"
+    },
+    {
+     "text": "[Cu(NH₃)₄]SO₄"
+    },
+    {
+     "text": "NaNO₃ + Fe powder"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g15-q17",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "Group 15",
+   "question": "A colourless solid X liberates a brown gas on heating with dil. HCl and a colourless alkaline gas on heating with NaOH. X is",
+   "options": [
+    {
+     "text": "NH₄NO₂"
+    },
+    {
+     "text": "NH₄NO₃"
+    },
+    {
+     "text": "NH₄Cl"
+    },
+    {
+     "text": "NaBr"
+    },
+    {
+     "text": "NaNO₃"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g15-q18",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2012,
+   "subtopic": "Group 15",
+   "question": "Which of the following compounds gives/give a basic gas on heating?<br>A) (NH₄)₂CO₃ &nbsp; B) NH₄Cl &nbsp; C) NH₄NO₂ &nbsp; D) NH₄NO₃ &nbsp; E) (NH₄)₂Cr₂O₇",
+   "options": [
+    {
+     "text": "A only"
+    },
+    {
+     "text": "B only"
+    },
+    {
+     "text": "E only"
+    },
+    {
+     "text": "A and B only"
+    },
+    {
+     "text": "C and D only"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g15-q19",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "Group 15",
+   "question": "Which statement regarding ammonia (NH₃) is false?",
+   "options": [
+    {
+     "text": "The oxidation state of N in NH₃ is −3."
+    },
+    {
+     "text": "NH₃ gives a pink colour with Nessler's reagent."
+    },
+    {
+     "text": "NH₃ is used as one of the raw materials in the manufacture of nitric acid."
+    },
+    {
+     "text": "NH₃ is used to remove the acidic constituents in crude oil."
+    },
+    {
+     "text": "NH₃ is produced on heating NaNO₃ with Al powder and aqueous NaOH."
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g15-q20",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2014,
+   "subtopic": "Group 15",
+   "question": "When PCl₅ reacts with an equimolar quantity of water, the products are",
+   "options": [
+    {
+     "text": "POCl₃ and HCl"
+    },
+    {
+     "text": "H₃PO₄ and HCl"
+    },
+    {
+     "text": "H₃PO₃ and HCl"
+    },
+    {
+     "text": "H₃PO₄ and POCl₃"
+    },
+    {
+     "text": "POCl₃ and H₂"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g15-q21",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2014,
+   "subtopic": "Group 15",
+   "question": "<b>Statement I:</b> The reaction of NH₃ with Na gives H₂ as a product, whereas the reaction of NH₃ with Cl₂ gives N₂ as a product.<br><b>Statement II:</b> NH₃ acts as an oxidizing as well as a reducing agent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g15-q22",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "Group 15",
+   "question": "<b>Statement I:</b> NCl₃ can act as a bleaching agent in the presence of water.<br><b>Statement II:</b> NCl₃ reacts with water and gives NH₃ and HOCl.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g15-q23",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "Group 15",
+   "question": "Which statement is false with regard to NH₃?",
+   "options": [
+    {
+     "text": "NH₃ can act only as a base."
+    },
+    {
+     "text": "NH₃ burns in oxygen to give N₂ gas."
+    },
+    {
+     "text": "NH₃ gives a brown colour with Nessler's reagent."
+    },
+    {
+     "text": "NH₃ reacts with Li to give Li₃N and H₂ gas."
+    },
+    {
+     "text": "NH₃ has a bond angle less than 109°28′ but greater than that in NF₃."
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g15-q24",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2018,
+   "subtopic": "Group 15",
+   "question": "When (NH₄)₂CO₃(s), (NH₄)₂Cr₂O₇(s) and NH₄NO₃(s) are heated, the nitrogen-containing compounds obtained are respectively",
+   "options": [
+    {
+     "text": "NH₃, N₂ and NO₂"
+    },
+    {
+     "text": "N₂O, N₂ and NH₃"
+    },
+    {
+     "text": "NH₃, N₂ and N₂O"
+    },
+    {
+     "text": "N₂, N₂O and NH₃"
+    },
+    {
+     "text": "N₂, NH₃ and N₂O"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g15-q25",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2022,
+   "subtopic": "Group 15",
+   "question": "Which of the following statements is/are correct with regard to nitric acid (HNO₃) and its salts?<br>(a) Both dilute and concentrated HNO₃ act as oxidizing agents.<br>(b) Thermal decomposition of NH₄NO₃ gives N₂O and water.<br>(c) The N–O bonds of HNO₃ are all equal in length.<br>(d) Carbon does not react with concentrated HNO₃ even when heated.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Group 16",
+   "question": "Which reagent can be used to distinguish between SO₂ and H₂S?",
+   "options": [
+    {
+     "text": "K₂Cr₂O₇/H⁺"
+    },
+    {
+     "text": "AgCl"
+    },
+    {
+     "text": "MgCl₂"
+    },
+    {
+     "text": "KMnO₄/H⁺"
+    },
+    {
+     "text": "CuCl₂"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "The booklet key reads '5/all'. This quiz accepts only one answer, so option 5 is used."
+  },
+  {
+   "id": "chem-u6-g16-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Group 16",
+   "question": "Which of the following can be oxidised with H₂SO₄?",
+   "options": [
+    {
+     "text": "NH₄⁺"
+    },
+    {
+     "text": "Cl⁻"
+    },
+    {
+     "text": "NH₃"
+    },
+    {
+     "text": "S"
+    },
+    {
+     "text": "F⁻"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Group 16",
+   "question": "When H₂S gas is passed over heated CuO,",
+   "options": [
+    {
+     "text": "Cu, H₂O and S are obtained."
+    },
+    {
+     "text": "CuS and H₂O are obtained."
+    },
+    {
+     "text": "Cu, SO₂ and H₂O are obtained."
+    },
+    {
+     "text": "CuS, H₂O and SO₂ are obtained."
+    },
+    {
+     "text": "none of the above mixtures is obtained."
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Group 16",
+   "question": "H₂S and Br₂ react in aqueous solution and give",
+   "options": [
+    {
+     "text": "HOBr and S"
+    },
+    {
+     "text": "HOBr and SO₂"
+    },
+    {
+     "text": "H₂SO₃ and HBr"
+    },
+    {
+     "text": "HBr and S"
+    },
+    {
+     "text": "H₂SO₄ and HBr"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Group 16",
+   "question": "Which of the following statements concerning H₂O is/are true?<br>(a) It can act as an acid<br>(b) It can act as a base<br>(c) It can act as a reducing agent<br>(d) All of the above statements are true",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g16-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Group 16",
+   "question": "Which statement concerning the reaction between sulphur and concentrated nitric acid is true?",
+   "options": [
+    {
+     "text": "SO₂, NO and H₂O are obtained"
+    },
+    {
+     "text": "SO₂, NO₂ and H₂O are obtained"
+    },
+    {
+     "text": "H₂SO₄, NO₂ and H₂O are obtained"
+    },
+    {
+     "text": "H₂SO₄, N₂O and H₂O are obtained"
+    },
+    {
+     "text": "SO₂, HNO₃ and H₂O are obtained"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g16-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Group 16",
+   "question": "Which of the following react/reacts with SO₂?<br>(a) Aqueous hydrogen iodide<br>(b) Aqueous iodine<br>(c) Aqueous potassium carbonate<br>(d) Dilute sulphuric acid",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "Group 16",
+   "question": "Sulphur reacts with concentrated nitric acid and gives",
+   "options": [
+    {
+     "text": "SO₂ + N₂O + H₂O"
+    },
+    {
+     "text": "H₂SO₄ + NO₂ + H₂O"
+    },
+    {
+     "text": "SO₂ + H₂SO₄ + N₂O₅ + H₂O"
+    },
+    {
+     "text": "H₂SO₄ + N₂O + H₂O"
+    },
+    {
+     "text": "SO₂ + NO₂ + N₂O + H₂O"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "Group 16",
+   "question": "Which one will react with aqueous H₂S?",
+   "options": [
+    {
+     "text": "Aqueous HBr"
+    },
+    {
+     "text": "Aqueous HI"
+    },
+    {
+     "text": "Aqueous CH₃COOH"
+    },
+    {
+     "text": "Aqueous SO₂"
+    },
+    {
+     "text": "None of the above will react with aqueous H₂S"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Group 16",
+   "question": "Which statement about rhombic sulphur is most appropriate?",
+   "options": [
+    {
+     "text": "It consists of long chains of sulphur atoms."
+    },
+    {
+     "text": "It consists of S₈ chains."
+    },
+    {
+     "text": "It consists of ring-like S₈ molecules."
+    },
+    {
+     "text": "It consists of tetrahedral S₄ molecules."
+    },
+    {
+     "text": "It consists of alternating S₈ rings and S₈ chains."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g16-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Group 16",
+   "question": "Which statement concerning SO₂ is not true?",
+   "options": [
+    {
+     "text": "SO₂ reacts with acidified KMnO₄"
+    },
+    {
+     "text": "SO₂ reacts with acidified CrO₃"
+    },
+    {
+     "text": "SO₂ reacts with concentrated HNO₃"
+    },
+    {
+     "text": "SO₂ reacts with aqueous H₂S"
+    },
+    {
+     "text": "SO₂ reacts with aqueous HF"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g16-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Group 16",
+   "question": "Which statement concerning an aqueous solution of hydrogen sulphide is most likely to be false?",
+   "options": [
+    {
+     "text": "It reacts with hydrofluoric acid"
+    },
+    {
+     "text": "It reacts with iodic acid"
+    },
+    {
+     "text": "It reacts with HIO₄"
+    },
+    {
+     "text": "It reacts with H₃AsO₄"
+    },
+    {
+     "text": "It reacts with HMnO₄"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Group 16",
+   "question": "NO₂, SO₂ and water react together and form",
+   "options": [
+    {
+     "text": "H₂SO₄ and NO"
+    },
+    {
+     "text": "H₂SO₄ and N₂O"
+    },
+    {
+     "text": "H₂SO₃ and H₂SO₄"
+    },
+    {
+     "text": "H₂SO₃ and HNO₃"
+    },
+    {
+     "text": "H₂SO₄ and N₂"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q14",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Group 16",
+   "question": "Which one will not undergo a chemical change in the presence of aqueous H₂O₂?",
+   "options": [
+    {
+     "text": "NH₄MnO₄ / dilute HCl"
+    },
+    {
+     "text": "NaMnO₄ / dilute HNO₃"
+    },
+    {
+     "text": "MnO₂ / dilute H₂SO₄"
+    },
+    {
+     "text": "MnO₂"
+    },
+    {
+     "text": "HI"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q15",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Group 16",
+   "question": "Consider: (A) K₂CrO₄, (B) ZnSO₄, (C) CuCl₂, (D) FeCl₃, (E) NiSO₄. Which is/are likely to give a precipitate with dilute HCl saturated with H₂S?",
+   "options": [
+    {
+     "text": "A only"
+    },
+    {
+     "text": "A and B only"
+    },
+    {
+     "text": "C only"
+    },
+    {
+     "text": "A, C and D only"
+    },
+    {
+     "text": "B and E only"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q16",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 16",
+   "question": "Which statement concerning hot concentrated sulphuric acid is most appropriate?",
+   "options": [
+    {
+     "text": "It reacts with carbon and gives CO₂ and SO₃"
+    },
+    {
+     "text": "It reacts with carbon and gives CO₂ and SO₂"
+    },
+    {
+     "text": "It reacts with copper and gives SO₂ and SO₃"
+    },
+    {
+     "text": "It does not react with copper"
+    },
+    {
+     "text": "It does not react with carbon"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q17",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> The H₂O₂ molecule is planar.<br><b>Statement II:</b> In the H₂O₂ molecule, the O–O bond and the two O–H bonds are in the same plane.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g16-q18",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 16",
+   "question": "Which set of oxidation numbers exhibited by oxygen is most appropriate?",
+   "options": [
+    {
+     "text": "−2, −1, 0, +2 and +3"
+    },
+    {
+     "text": "−2, −1 and +2"
+    },
+    {
+     "text": "−2, −1, 0 and +2"
+    },
+    {
+     "text": "−2, −1 and 0"
+    },
+    {
+     "text": "−2, 0 and +2"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g16-q19",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Group 16",
+   "question": "Which aqueous solution does not give sulphur as one of the products when reacted with H₂S?",
+   "options": [
+    {
+     "text": "FeCl₃"
+    },
+    {
+     "text": "Br₂ water"
+    },
+    {
+     "text": "Pb(CH₃COO)₂"
+    },
+    {
+     "text": "HNO₃"
+    },
+    {
+     "text": "H₂SO₃"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g16-q20",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Group 16",
+   "question": "Which two of these ions, present separately in aqueous solutions, cannot be distinguished by passing H₂S through the solutions acidified with dilute HCl?<br>(a) Sb³⁺<br>(b) AsO₄³⁻<br>(c) AsO₃³⁻<br>(d) Cd²⁺",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g16-q21",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Group 16",
+   "question": "With which compound does H₂O₂ react as a reducing agent?",
+   "options": [
+    {
+     "text": "H₂S"
+    },
+    {
+     "text": "KI"
+    },
+    {
+     "text": "FeSO₄"
+    },
+    {
+     "text": "SO₂"
+    },
+    {
+     "text": "Ag₂O"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g16-q22",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Group 16",
+   "question": "Which of the following undergoes disproportionation in water?",
+   "options": [
+    {
+     "text": "PCl₃"
+    },
+    {
+     "text": "NO₂"
+    },
+    {
+     "text": "SO₃"
+    },
+    {
+     "text": "SO₂"
+    },
+    {
+     "text": "NCl₃"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q23",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> SO₂, when used as a bleaching agent, acts as an oxidizing agent.<br><b>Statement II:</b> Bleaching action is generally an oxidation process.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g16-q24",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Group 16",
+   "question": "Which statement is not true regarding H₂O₂?",
+   "options": [
+    {
+     "text": "H₂O₂ disproportionates when heated."
+    },
+    {
+     "text": "In acid medium, Fe²⁺ ions reduce H₂O₂ to H₂O."
+    },
+    {
+     "text": "Ag₂O oxidises H₂O₂ to O₂."
+    },
+    {
+     "text": "H₂O₂ is used as an antiseptic."
+    },
+    {
+     "text": "The dipole moment of H₂O₂ is zero."
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g16-q25",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Group 16",
+   "question": "Which of the following statements regarding water is/are true?<br>(a) Water reacts more readily with ethanoyl chloride than with chloroethane.<br>(b) Water reacts readily with CH₃MgBr to produce methanol.<br>(c) The dipole moment of a water molecule is zero.<br>(d) In ice, four hydrogen atoms are arranged tetrahedrally around each oxygen atom.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q26",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> A wet litmus paper cannot be used to distinguish between CO₂ and SO₂.<br><b>Statement II:</b> Both CO₂ and SO₂ are acidic gases.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q27",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Group 16",
+   "question": "A salt containing only one type of anion gives a colourless gas with dil. HCl. This gas decolourizes filter paper dipped in acidified KMnO₄. The anion could not be",
+   "options": [
+    {
+     "text": "SO₃²⁻"
+    },
+    {
+     "text": "SO₄²⁻"
+    },
+    {
+     "text": "HSO₃⁻"
+    },
+    {
+     "text": "S²⁻"
+    },
+    {
+     "text": "S₂O₃²⁻"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q28",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "Group 16",
+   "question": "The products obtained when sulphur reacts with conc. HNO₃ are",
+   "options": [
+    {
+     "text": "H₂SO₄, NO and H₂O"
+    },
+    {
+     "text": "SO₂, NO₂ and H₂O"
+    },
+    {
+     "text": "H₂S, NO₂ and H₂O"
+    },
+    {
+     "text": "SO₂, NO and H₂O"
+    },
+    {
+     "text": "SO₂, SO₃, NO₂ and H₂O"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q29",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "Group 16",
+   "question": "Which of the following statements is/are false with regard to H₂O₂?<br>(a) In the H₂O₂ molecule, the two hydroxyl groups lie in the same plane.<br>(b) H₂O₂ can act as both an oxidizing and a reducing agent in acidic and basic media.<br>(c) Pure H₂O₂ is a colourless, strongly hydrogen-bonded liquid.<br>(d) The oxygen atoms in H₂O₂ are sp hybridized.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The booklet key reads '4/5'. This quiz accepts only one answer, so option 4 is used. Statements (a) and (d) are false."
+  },
+  {
+   "id": "chem-u6-g16-q30",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2014,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> Solid sulphur reacts with hot concentrated H₂SO₄ to give SO₃ and H₂O.<br><b>Statement II:</b> Hot concentrated H₂SO₄ acts as a dehydrating agent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g16-q31",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> The reaction of sulphur and NaOH is an example of a disproportionation reaction.<br><b>Statement II:</b> When an element is simultaneously oxidized and reduced, it is called disproportionation.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q32",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> Sucrose when treated with concentrated H₂SO₄ gives a black mass.<br><b>Statement II:</b> Concentrated H₂SO₄ is a strong oxidizing agent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q33",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2017,
+   "subtopic": "Group 16",
+   "question": "Which statement is false with regard to sulphur and its compounds?",
+   "options": [
+    {
+     "text": "S is a non-metal with oxidation states in the range −2 to +6."
+    },
+    {
+     "text": "S reacts with conc. H₂SO₄ giving SO₃ as one of the products."
+    },
+    {
+     "text": "SO₂ can act as both an oxidizing and a reducing agent."
+    },
+    {
+     "text": "Burning large quantities of S contributes to acid rain."
+    },
+    {
+     "text": "Concentrated H₂SO₄ can act as a strong acid, an oxidizing agent and a dehydrating agent."
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g16-q34",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2019,
+   "subtopic": "Group 16",
+   "question": "Which of the following statements is/are correct with regard to simple covalent molecules containing oxygen and sulphur atoms?<br>(a) H₂O shows amphoteric properties.<br>(b) The boiling point of H₂O₂ is higher than that of H₂O.<br>(c) H₂O₂ can act as an oxidizing agent only in acidic medium.<br>(d) Both H₂S and SO₂ can act only as reducing agents.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q35",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2021,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> When an acidic solution of MnO₄⁻ is treated with H₂O₂, it turns colourless with evolution of O₂, whereas an acidic solution of Fe²⁺ turns yellow-brown with H₂O₂.<br><b>Statement II:</b> H₂O₂ can act as an oxidizing agent as well as a reducing agent in acidic medium.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g16-q36",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2022,
+   "subtopic": "Group 16",
+   "question": "<b>Statement I:</b> When H₂S gas reacts with an acidic solution of K₂Cr₂O₇, elemental sulphur is formed.<br><b>Statement II:</b> H₂S gas can act as a reducing agent in acidic medium.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g17-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Group 17",
+   "question": "Cl₂ and concentrated KOH react and give",
+   "options": [
+    {
+     "text": "KCl and KOCl"
+    },
+    {
+     "text": "KOCl and KClO₄"
+    },
+    {
+     "text": "KClO₃ and KClO₄"
+    },
+    {
+     "text": "KClO and KClO₃"
+    },
+    {
+     "text": "none of the above mixtures"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g17-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "Group 17",
+   "question": "Cl₂ reacts with aqueous NaOH and gives",
+   "options": [
+    {
+     "text": "a mixture of NaClO₃ and NaClO₄"
+    },
+    {
+     "text": "a mixture of NaClO and NaClO₃"
+    },
+    {
+     "text": "a mixture of NaClO and NaClO₄"
+    },
+    {
+     "text": "a mixture of NaClO and NaCl"
+    },
+    {
+     "text": "none of the above mixtures"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Group 17",
+   "question": "Which one when added to bromine water will enhance its colour?",
+   "options": [
+    {
+     "text": "Aqueous SO₂"
+    },
+    {
+     "text": "Aqueous HI"
+    },
+    {
+     "text": "Aqueous NH₃"
+    },
+    {
+     "text": "Aqueous H₂S"
+    },
+    {
+     "text": "Solid BaO"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Group 17",
+   "question": "Which of the following statements concerning halogens is/are true?<br>(a) All the halogens can exist in positive oxidation states.<br>(b) All the halogens are electronegative.<br>(c) All the halogens are diatomic.<br>(d) All the halogens react with hydrogen gas explosively.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Group 17",
+   "question": "Which one cannot be used to distinguish between KBr and KI?",
+   "options": [
+    {
+     "text": "Aqueous AgNO₃ / dilute HNO₃"
+    },
+    {
+     "text": "Aqueous Pb(NO₃)₂"
+    },
+    {
+     "text": "Concentrated H₂SO₄"
+    },
+    {
+     "text": "Concentrated HNO₃"
+    },
+    {
+     "text": "CCl₄"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g17-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "Group 17",
+   "question": "Chlorine reacts with hot concentrated potassium hydroxide and gives",
+   "options": [
+    {
+     "text": "KCl + KClO + KClO₄ + H₂O"
+    },
+    {
+     "text": "KCl + KClO + H₂O"
+    },
+    {
+     "text": "KCl + KClO₃ + H₂O"
+    },
+    {
+     "text": "KCl + KClO₄ + H₂O"
+    },
+    {
+     "text": "KClO₃ + KClO₄ + H₂O"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "Group 17",
+   "question": "Which oxide is most strongly acidic in aqueous solution?",
+   "options": [
+    {
+     "text": "N₂O₃"
+    },
+    {
+     "text": "P₂O₃"
+    },
+    {
+     "text": "P₂O₅"
+    },
+    {
+     "text": "Cl₂O₇"
+    },
+    {
+     "text": "Cl₂O"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Group 17",
+   "question": "Which solution will be most strongly acidic?",
+   "options": [
+    {
+     "text": "Water in which SO₂ is dissolved"
+    },
+    {
+     "text": "Water in which NO₂ is dissolved"
+    },
+    {
+     "text": "Water in which SO₂ and NO₂ are dissolved"
+    },
+    {
+     "text": "Water in which H₂S is dissolved"
+    },
+    {
+     "text": "Water in which Cl₂O is dissolved"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Group 17",
+   "question": "The colour of iodine dissolved in CCl₄ is discharged by aqueous NaOH. In this reaction,",
+   "options": [
+    {
+     "text": "I₂ acts as a strong acid."
+    },
+    {
+     "text": "I₂ undergoes reduction."
+    },
+    {
+     "text": "I₂ undergoes oxidation."
+    },
+    {
+     "text": "I₂ undergoes both oxidation and reduction."
+    },
+    {
+     "text": "none of the above takes place."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Group 17",
+   "question": "Which statement concerning distinguishing between aqueous HBr and aqueous HI is not true?",
+   "options": [
+    {
+     "text": "Aqueous HClO₄ / CCl₄ can be used"
+    },
+    {
+     "text": "Aqueous HClO₃ / CCl₄ can be used"
+    },
+    {
+     "text": "Acidified KMnO₄ / CHCl₃ can be used"
+    },
+    {
+     "text": "Aqueous Br₂ / C₆H₆ can be used"
+    },
+    {
+     "text": "None of the above can be used"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g17-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Group 17",
+   "question": "Which could be used to distinguish chemically between AgBr and AgI?",
+   "options": [
+    {
+     "text": "Dilute HNO₃"
+    },
+    {
+     "text": "Concentrated HNO₃"
+    },
+    {
+     "text": "Dilute HCl"
+    },
+    {
+     "text": "Concentrated Cl₃CCOOH"
+    },
+    {
+     "text": "Dilute H₂SO₄"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Group 17",
+   "question": "For equimolar aqueous solutions, which will be most acidic?",
+   "options": [
+    {
+     "text": "Cl₂"
+    },
+    {
+     "text": "SO₃"
+    },
+    {
+     "text": "Cl₂O₇"
+    },
+    {
+     "text": "Br₂"
+    },
+    {
+     "text": "Br₂O"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Group 17",
+   "question": "Which reaction concerning halogens is most likely to be false?",
+   "options": [
+    {
+     "text": "3Cl₂ + 8NH₃ → N₂ + 6NH₄Cl"
+    },
+    {
+     "text": "3Cl₂ + 2NH₃ → N₂ + 6HCl"
+    },
+    {
+     "text": "I₂ + 2H₂O → H₃O⁺ + I⁻ + HOI"
+    },
+    {
+     "text": "Cl₂ + 2HF → 2HCl + F₂"
+    },
+    {
+     "text": "Br₂ + 2HI → 2HBr + I₂"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q14",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Group 17",
+   "question": "Element Q is a non-metal forming stable diatomic molecules. The reaction between Q and hot concentrated caesium hydroxide",
+   "options": [
+    {
+     "text": "is likely to give CsQ and CsQO"
+    },
+    {
+     "text": "is likely to give CsQO₄ and CsQO₂"
+    },
+    {
+     "text": "is likely to give CsQO₃ and CsQO"
+    },
+    {
+     "text": "is likely to give CsQ and CsQO₃"
+    },
+    {
+     "text": "is likely to give CsQO₃ and CsQO₄"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "The booklet key reads 'all'. This quiz accepts only one answer, so option 4 is used."
+  },
+  {
+   "id": "chem-u6-g17-q15",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 17",
+   "question": "Which statement concerning bromine is most appropriate?",
+   "options": [
+    {
+     "text": "Bromine gas reacts with aqueous KOH and gives KBrO"
+    },
+    {
+     "text": "Bromine water reacts with KOH and gives KBrO₃"
+    },
+    {
+     "text": "Bromine gas reacts with aqueous KOH and gives KBrO and KBrO₃"
+    },
+    {
+     "text": "Bromine gas reacts with aqueous KOH and gives KBrO and KBr"
+    },
+    {
+     "text": "Bromine water reacts with KOH and gives KBr"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q16",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 17",
+   "question": "Which is most likely not to react with chlorine?",
+   "options": [
+    {
+     "text": "Ag metal"
+    },
+    {
+     "text": "P solid"
+    },
+    {
+     "text": "N₂ gas"
+    },
+    {
+     "text": "Ga liquid"
+    },
+    {
+     "text": "Aqueous Fe²⁺"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q17",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Group 17",
+   "question": "Which statement is false?",
+   "options": [
+    {
+     "text": "I₂ can act as an oxidizing agent"
+    },
+    {
+     "text": "I₂ can act as a reducing agent"
+    },
+    {
+     "text": "HI can act as an oxidizing agent"
+    },
+    {
+     "text": "The iodine in HI can be reduced by NaH"
+    },
+    {
+     "text": "The iodine in HOI can be oxidized"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q18",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Group 17",
+   "question": "Which statement concerning the reaction between Cl₂ and hot concentrated KOH is most appropriate?",
+   "options": [
+    {
+     "text": "Chlorine undergoes oxidation"
+    },
+    {
+     "text": "Chlorine undergoes reduction"
+    },
+    {
+     "text": "Chlorine undergoes neither oxidation nor reduction"
+    },
+    {
+     "text": "Chlorine undergoes both oxidation and reduction"
+    },
+    {
+     "text": "None of the above is true"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q19",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> Hot concentrated H₂SO₄ could be used to distinguish between AgCl and AgBr.<br><b>Statement II:</b> Hot concentrated H₂SO₄ can act as a strong acid.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q20",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2000,
+   "subtopic": "Group 17",
+   "question": "The best method to detect chloride ions in water is to",
+   "options": [
+    {
+     "text": "add AgNO₃ solution"
+    },
+    {
+     "text": "add dilute HNO₃ and AgNO₃ solution"
+    },
+    {
+     "text": "add NH₄OH and AgNO₃ solutions"
+    },
+    {
+     "text": "add dilute HCl and AgNO₃ solutions"
+    },
+    {
+     "text": "add dilute H₂SO₄ and AgNO₃ solutions"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q21",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2000,
+   "subtopic": "Group 17",
+   "question": "Which is the correct order of H⁺(aq) concentrations of 0.1 mol dm⁻³ aqueous solutions of the halogen acids?",
+   "options": [
+    {
+     "text": "HF < HCl < HBr < HI"
+    },
+    {
+     "text": "HF < HCl < HBr = HI"
+    },
+    {
+     "text": "HF < HCl = HBr = HI"
+    },
+    {
+     "text": "HF = HCl = HBr = HI"
+    },
+    {
+     "text": "HF = HCl < HBr < HI"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q22",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "Group 17",
+   "question": "The products of dissociation of HOBr are most unlikely to be",
+   "options": [
+    {
+     "text": "H⁺ and OBr⁻"
+    },
+    {
+     "text": "OH⁻ and Br⁺"
+    },
+    {
+     "text": "HO⁺ and Br⁻"
+    },
+    {
+     "text": "HO and Br"
+    },
+    {
+     "text": "H and OBr"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q23",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "Group 17",
+   "question": "Which of the following statements are true regarding the halogen acids?<br>(a) HF has the highest boiling point.<br>(b) HF is the strongest acid in aqueous solution.<br>(c) HCl has the lowest boiling point.<br>(d) Passing F₂ into HCl, HBr and HI solutions will convert them to HF solutions.",
+   "options": [
+    {
+     "text": "(a) and (b)"
+    },
+    {
+     "text": "(b) and (c)"
+    },
+    {
+     "text": "(b) and (d)"
+    },
+    {
+     "text": "(a), (c) and (d)"
+    },
+    {
+     "text": "(b), (c) and (d)"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q24",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> Certain salts are insoluble in cold water but dissolve on warming.<br><b>Statement II:</b> The enthalpy of solution increases with increasing temperature.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q25",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> The solubility of PbCl₂ in conc. HCl is less than the solubility in cold water.<br><b>Statement II:</b> The presence of a common ion generally changes the solubility of a salt.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q26",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "Group 17",
+   "question": "Which will not colour the CCl₄ layer violet when shaken with CCl₄ and an acidified solution of KI?",
+   "options": [
+    {
+     "text": "CrO₄²⁻"
+    },
+    {
+     "text": "MnO₂"
+    },
+    {
+     "text": "HBr"
+    },
+    {
+     "text": "KO₂"
+    },
+    {
+     "text": "Ca(OCl)₂"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q27",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Group 17",
+   "question": "An element shows the stable oxidation states +3, +5 and +7. The other stable oxidation state/states shown by this element is/are<br>(a) +1<br>(b) +2<br>(c) +6<br>(d) −1",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q28",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Group 17",
+   "question": "Which statement is not true about HF, HCl, HBr and HI?",
+   "options": [
+    {
+     "text": "HF has the highest boiling point"
+    },
+    {
+     "text": "HI has the lowest bond energy"
+    },
+    {
+     "text": "HI is the strongest acid in aqueous solution"
+    },
+    {
+     "text": "HF is the most covalent"
+    },
+    {
+     "text": "HCl has the lowest boiling point"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-g17-q29",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> HF(aq) is a stronger acid than the other hydrogen halides.<br><b>Statement II:</b> The H–F bond is weaker than the other hydrogen–halogen bonds.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g17-q30",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> Ca(OCl)₂ is an oxidizing agent present in bleaching powder and is used as a disinfectant.<br><b>Statement II:</b> All bleaching agents possess oxidizing properties.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q31",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> When NaCl is heated with conc. H₂SO₄ in the presence of MnO₂, Cl₂ is produced.<br><b>Statement II:</b> MnO₂ is a stronger oxidizing agent than conc. H₂SO₄.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g17-q32",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "Group 17",
+   "question": "The reagent/reagents which cannot be used to distinguish between KBr and KI is/are",
+   "options": [
+    {
+     "text": "aqueous Pb(NO₃)₂"
+    },
+    {
+     "text": "conc. H₂SO₄"
+    },
+    {
+     "text": "I₂ / CCl₄"
+    },
+    {
+     "text": "Br₂ / CCl₄"
+    },
+    {
+     "text": "aqueous AgNO₃ and conc. NH₃"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-g17-q33",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "Group 17",
+   "question": "Which statement is false with regard to hypochlorous acid (HOCl)?",
+   "options": [
+    {
+     "text": "HOCl is a weak acid"
+    },
+    {
+     "text": "The oxidation state of chlorine in HOCl is −1"
+    },
+    {
+     "text": "I₂ is produced when KI is added to an aqueous solution of HOCl"
+    },
+    {
+     "text": "In basic solution HOCl disproportionates on heating"
+    },
+    {
+     "text": "HOCl reacts with alkali to form salts called hypochlorites"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q34",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2018,
+   "subtopic": "Group 17",
+   "question": "Which of the following statements is/are true with regard to halogens?<br>(a) The boiling points of halogens increase down the group.<br>(b) Unlike other halogens, fluorine always has an oxidation state of −1 except in F₂.<br>(c) All halogens are good reducing agents.<br>(d) Although fluorine is the most reactive of all elements, it does not react with inert gases.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g17-q35",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2019,
+   "subtopic": "Group 17",
+   "question": "Which of the following statements is/are true with regard to halogens?<br>(a) The boiling points of halogens increase down the group.<br>(b) Unlike other halogens, fluorine always has an oxidation state of −1 except in F₂.<br>(c) All halogens are good reducing agents.<br>(d) Although fluorine is the most reactive of all elements, it does not react with inert gases.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "The booklet key reads '4/all'. This quiz accepts only one answer, so option 5 is used. Statements (a), (b) and (d) are true."
+  },
+  {
+   "id": "chem-u6-g17-q36",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2019,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> Among the halogens, I₂ is a solid whereas Br₂ is a liquid.<br><b>Statement II:</b> London forces become stronger with increase in molecular surface area.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-g17-q37",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2020,
+   "subtopic": "Group 17",
+   "question": "Which of the following statements is/are correct with regard to halogens, noble gases and their compounds?<br>(a) Hypochlorite ion disproportionates rapidly in acidic solutions.<br>(b) Xe forms a series of compounds with F₂ gas, among which XeF₄ has a square planar geometry.<br>(c) Among the hydrogen halides, HF has the highest bond dissociation energy per mole.<br>(d) Boiling points of halogens increase down the group as a result of increasing strength of London forces.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-g17-q38",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2021,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> Cl₂ gas undergoes disproportionation on reaction with water giving HOCl(aq) and HCl(aq).<br><b>Statement II:</b> HOCl has the highest oxidizing ability among the oxoacids of chlorine.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-g17-q39",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2022,
+   "subtopic": "Group 17",
+   "question": "<b>Statement I:</b> The decreasing order of acid strengths of the oxoacids of chlorine is HClO₄ > HClO₃ > HClO₂ > HOCl.<br><b>Statement II:</b> When the oxidation number of the chlorine atom in the oxoacids increases, the acidity of the oxoacid increases.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-sp-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "NO₂ and Br₂ gases can be distinguished by using the following reagents: (a) aq NaOH, (b) H₂O, (c) aq NaI, (d) aq Ca(OH)₂",
+   "options": [
+    {
+     "text": "(a) and (b) only"
+    },
+    {
+     "text": "(b) and (c) only"
+    },
+    {
+     "text": "(c) and (d) only"
+    },
+    {
+     "text": "(a) and (d) only"
+    },
+    {
+     "text": "(b) and (d) only"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-sp-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which would give oxygen easily when heated?",
+   "options": [
+    {
+     "text": "NiO"
+    },
+    {
+     "text": "PbO"
+    },
+    {
+     "text": "BaO"
+    },
+    {
+     "text": "SnO₂"
+    },
+    {
+     "text": "SiO₂"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "The scan shows PbO. The original probably said PbO₂, which releases O₂ on heating."
+  },
+  {
+   "id": "chem-u6-sp-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which compound will give the highest concentration of H⁺ ions in its saturated aqueous solution at room temperature?",
+   "options": [
+    {
+     "text": "H₂S"
+    },
+    {
+     "text": "NaH"
+    },
+    {
+     "text": "CaH₂"
+    },
+    {
+     "text": "PH₃"
+    },
+    {
+     "text": "HI"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-sp-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which one will not give NO₂ on heating?",
+   "options": [
+    {
+     "text": "Ca(NO₃)₂"
+    },
+    {
+     "text": "CsNO₃"
+    },
+    {
+     "text": "Cd(NO₃)₂"
+    },
+    {
+     "text": "Al(NO₃)₃"
+    },
+    {
+     "text": "Pb(NO₃)₂"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-sp-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2000,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which compound(s) give an acidic gas when warmed with dilute H₂SO₄ and a basic gas when warmed with dilute NaOH?<br>(a) Pb(NO₃)₂<br>(b) (NH₄)₂CO₃<br>(c) NH₄NO₂<br>(d) (NH₄)₂SO₄",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-sp-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "The order of molar solubility in water of the hydroxides of Mg, Al, Ca and Ba is",
+   "options": [
+    {
+     "text": "Ca(OH)₂ > Ba(OH)₂ > Al(OH)₃ > Mg(OH)₂"
+    },
+    {
+     "text": "Ba(OH)₂ > Ca(OH)₂ > Mg(OH)₂ > Al(OH)₃"
+    },
+    {
+     "text": "Al(OH)₃ > Mg(OH)₂ > Ca(OH)₂ > Ba(OH)₂"
+    },
+    {
+     "text": "Mg(OH)₂ > Ca(OH)₂ > Ba(OH)₂ > Al(OH)₃"
+    },
+    {
+     "text": "Ba(OH)₂ > Mg(OH)₂ > Al(OH)₃ > Ca(OH)₂"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-sp-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which pair of gases can be dried using conc. H₂SO₄ as well as anhydrous CaCl₂?",
+   "options": [
+    {
+     "text": "NH₃ and SO₂"
+    },
+    {
+     "text": "SO₂ and F₂"
+    },
+    {
+     "text": "Cl₂ and HCl"
+    },
+    {
+     "text": "Cl₂ and F₂"
+    },
+    {
+     "text": "HCl and SO₂"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-sp-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which is true with regard to the order of acid strength of H₂S, H₂Se and HBr?",
+   "options": [
+    {
+     "text": "H₂Se < H₂S < HBr"
+    },
+    {
+     "text": "H₂S < H₂Se < HBr"
+    },
+    {
+     "text": "HBr < H₂S < H₂Se"
+    },
+    {
+     "text": "H₂S < HBr < H₂Se"
+    },
+    {
+     "text": "HBr < H₂Se < H₂S"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-sp-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which of the following solutions cannot be used to distinguish between SO₂ and CO₂?<br>(a) K₂Cr₂O₇/H⁺<br>(b) KMnO₄<br>(c) litmus solution<br>(d) FeCl₃/H⁺",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-sp-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which of the following statements is/are correct regarding the s and p block elements?<br>(a) The acidic character of oxides in a period increases from left to right.<br>(b) The covalent character of oxides in a period increases from left to right.<br>(c) The basic character of oxides decreases down a group.<br>(d) The ionic character of oxides decreases down a group.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-sp-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which statement is true regarding patterns shown in the s and p block elements?",
+   "options": [
+    {
+     "text": "Atomic size decreases down a group"
+    },
+    {
+     "text": "Atomic size increases across a period from left to right"
+    },
+    {
+     "text": "Ionic radius decreases down a group"
+    },
+    {
+     "text": "Metallic nature increases across a period from left to right"
+    },
+    {
+     "text": "The basic nature of oxides and hydroxides decreases across a period from left to right"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-sp-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2019,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Identify the correct statement.",
+   "options": [
+    {
+     "text": "The bond angle of NF₃ is larger than that of NH₃"
+    },
+    {
+     "text": "Elements in Group 17 (7A) exhibit oxidation states from −1 to +7"
+    },
+    {
+     "text": "Monoclinic sulphur is the most stable allotrope of sulphur at room temperature"
+    },
+    {
+     "text": "The density of graphite is higher than that of diamond"
+    },
+    {
+     "text": "Aluminium chloride satisfies the octet rule in the gaseous state"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-sp-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2020,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Identify the incorrect statement.",
+   "options": [
+    {
+     "text": "Electron gain energy of nitrogen [N(g)] is positive."
+    },
+    {
+     "text": "Dilution of BiCl₃(aq) with water gives a white precipitate."
+    },
+    {
+     "text": "H₂S gas can act as both an oxidizing and a reducing agent."
+    },
+    {
+     "text": "The effective nuclear charge (Z*) felt by a valence electron in He is less than 2."
+    },
+    {
+     "text": "Aluminium is inert towards N₂ gas even when heated to a high temperature."
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "The booklet key reads '4/5'. This quiz accepts only one answer, so option 5 is used. Aluminium forms AlN on strong heating in N₂."
+  },
+  {
+   "id": "chem-u6-sp-q14",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2022,
+   "subtopic": "Chemical reactions of s and p block",
+   "question": "Which statement is false with regard to the elements in the s and p blocks?",
+   "options": [
+    {
+     "text": "Although xenon is an inert gas, it forms compounds with oxidation numbers +2, +4 and +6."
+    },
+    {
+     "text": "Among the hydrogen halides, HF has the highest bond dissociation energy."
+    },
+    {
+     "text": "The solubility of Group II hydroxides in water decreases down the group, while that of their sulphates increases."
+    },
+    {
+     "text": "Among the Group I metals (Li to Cs), caesium has the lowest melting point."
+    },
+    {
+     "text": "The oxidation number of nitrogen in NH₂OH is −1."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1981,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "When dilute HNO₃ is added to a solution of Ag(NH₃)₂Cl,",
+   "options": [
+    {
+     "text": "ammonia gas is evolved."
+    },
+    {
+     "text": "no visible change takes place."
+    },
+    {
+     "text": "brown fumes are evolved."
+    },
+    {
+     "text": "a white precipitate is formed."
+    },
+    {
+     "text": "a gas which turns blue litmus red is evolved."
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Check this: the booklet key gives option 1, which appears to be chemically wrong or doubtful. HNO₃ destroys the ammine complex and AgCl precipitates, so option 4 is expected."
+  },
+  {
+   "id": "chem-u6-d-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1983,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which of the following statements about copper and its salts is/are true?<br>(a) Pure copper gauze gives a green colour when held in a Bunsen flame.<br>(b) Anhydrous CuSO₄ is white.<br>(c) Addition of aqueous NaOH to CuSO₄ solution gives a blue precipitate.<br>(d) Addition of Cu to ZnSO₄ solution results in precipitation of Zn.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1983,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> Although AgCl dissolves in aqueous ammonia, Ag₂O does not dissolve in aqueous ammonia.<br><b>Statement II:</b> Oxygen is more electronegative than chlorine.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which mineral has the highest percentage of titanium?",
+   "options": [
+    {
+     "text": "Feldspar"
+    },
+    {
+     "text": "Monazite"
+    },
+    {
+     "text": "Rutile"
+    },
+    {
+     "text": "Magnetite"
+    },
+    {
+     "text": "Ilmenite"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> Zinc reacts with aqueous HCl and with aqueous NaOH and gives hydrogen gas.<br><b>Statement II:</b> Zinc is an electropositive element.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "For the purpose of showing the presence of sulphur in Seruwila iron ore",
+   "options": [
+    {
+     "text": "a solution of sodium hydroxide could be used"
+    },
+    {
+     "text": "a solution of ammonia could be used"
+    },
+    {
+     "text": "a solution of hydrochloric acid could be used"
+    },
+    {
+     "text": "all of the above could be used"
+    },
+    {
+     "text": "none of the above could be used"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement concerning distinguishing between aqueous Fe²⁺ and aqueous Fe³⁺ is true?",
+   "options": [
+    {
+     "text": "Aqueous NaOH cannot be used"
+    },
+    {
+     "text": "Aqueous NH₃ cannot be used"
+    },
+    {
+     "text": "Bromine water cannot be used"
+    },
+    {
+     "text": "Br₂ / CCl₄ can be used"
+    },
+    {
+     "text": "Aqueous (NH₄)₂S can be used"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which set of products is likely from the reaction between silver and hot concentrated nitric acid?",
+   "options": [
+    {
+     "text": "AgNO₂, NO₂ and H₂O"
+    },
+    {
+     "text": "AgNO₂, N₂O₅ and H₂O"
+    },
+    {
+     "text": "AgNO₃, N₂O and H₂O"
+    },
+    {
+     "text": "AgNO₃, NH₄NO₃ and H₂O"
+    },
+    {
+     "text": "AgNO₃, NO₂ and H₂O"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Dilute HCl added to compound Q gave a gas and a light blue solution. The gas did not change the colour of acidified KMnO₄. Excess aqueous ammonia gave a dark blue solution, and H₂S gave no precipitate with the light blue solution. Q could be",
+   "options": [
+    {
+     "text": "CuSO₃"
+    },
+    {
+     "text": "NiCO₃"
+    },
+    {
+     "text": "Ni(NO₂)₂"
+    },
+    {
+     "text": "NiSO₃"
+    },
+    {
+     "text": "CuCO₃"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "NH₄OH and NH₄CNS were added to an aqueous solution of compound Z and the mixture was kept for a few minutes. It was then acidified with dilute H₂SO₄ and a red solution was produced. Z is most likely",
+   "options": [
+    {
+     "text": "NiSO₄"
+    },
+    {
+     "text": "Cr₂(SO₄)₃"
+    },
+    {
+     "text": "Mn(NO₃)₂"
+    },
+    {
+     "text": "K₄Fe(CN)₆"
+    },
+    {
+     "text": "FeSO₄"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "SrCrO₄ is dissolved in dilute nitric acid. The colour of this solution is",
+   "options": [
+    {
+     "text": "purple"
+    },
+    {
+     "text": "green"
+    },
+    {
+     "text": "yellow"
+    },
+    {
+     "text": "orange"
+    },
+    {
+     "text": "red"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "KCNS added to a solution of a cation gave no red colour. Aqueous ammonia was added to another portion and set aside. The product was acidified with dilute HCl, and KCNS then gave a red colour. The cation could be",
+   "options": [
+    {
+     "text": "Cr³⁺"
+    },
+    {
+     "text": "Mn²⁺"
+    },
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Fe²⁺"
+    },
+    {
+     "text": "Fe³⁺"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q13",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Compound D with dilute H₂SO₄ gave a brown gas and a coloured solution. Excess ammonia gave a blue solution with a portion of this. H₂S gave no black precipitate with another portion. D is most likely",
+   "options": [
+    {
+     "text": "Cu(NO₃)₂"
+    },
+    {
+     "text": "Cu(NO₂)₂"
+    },
+    {
+     "text": "Cd(NO₂)₂"
+    },
+    {
+     "text": "Ni(NO₃)₂"
+    },
+    {
+     "text": "Ni(NO₂)₂"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q14",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> CuS dissolves in hot dilute HNO₃.<br><b>Statement II:</b> In the presence of heat and dilute HNO₃, the Ksp of CuS increases.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q15",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "A piece of material is supplied to you as dry rust. Which is most appropriate to show that it could be rust?",
+   "options": [
+    {
+     "text": "Adding aqueous K₃[Fe(CN)₆] to the material"
+    },
+    {
+     "text": "Adding aqueous ammonia to the material"
+    },
+    {
+     "text": "Adding aqueous NH₄CNS to the material"
+    },
+    {
+     "text": "Adding hydrochloric acid and crystals of KCNS to the material"
+    },
+    {
+     "text": "Adding dilute H₂SO₄ to the material"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q16",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "When aqueous NH₄Cl and aqueous KOH are added to an aqueous solution of CrI₃,",
+   "options": [
+    {
+     "text": "a light green precipitate is obtained."
+    },
+    {
+     "text": "a blue precipitate is obtained."
+    },
+    {
+     "text": "a pink solution is obtained."
+    },
+    {
+     "text": "a brown solution is obtained."
+    },
+    {
+     "text": "a brown precipitate is obtained."
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q17",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is true?",
+   "options": [
+    {
+     "text": "K₂Cr₂O₇ undergoes oxidation by aqueous HI"
+    },
+    {
+     "text": "K₂Cr₂O₇ undergoes reduction by aqueous HI"
+    },
+    {
+     "text": "K₂Cr₂O₇ undergoes neither oxidation nor reduction by aqueous HI"
+    },
+    {
+     "text": "K₂CrO₄ undergoes oxidation by aqueous KOH"
+    },
+    {
+     "text": "K₂CrO₄ undergoes reduction by aqueous KOH"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q18",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement concerning the compound K₄[Fe(CN)₆] is most appropriate?",
+   "options": [
+    {
+     "text": "The IUPAC name is potassium ferrocyanide(II)"
+    },
+    {
+     "text": "The IUPAC name is potassium ferrocyanide(III)"
+    },
+    {
+     "text": "The IUPAC name is potassium hexacyanoferrate(IV)"
+    },
+    {
+     "text": "The IUPAC name is potassium hexacyanoferrate(III)"
+    },
+    {
+     "text": "The IUPAC name is none of the above"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q19",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2000,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which gives a solution with a colour nearest to that produced when excess NH₄OH is added to aqueous CuSO₄?",
+   "options": [
+    {
+     "text": "Excess dilute HCl added to NiCl₂ solution"
+    },
+    {
+     "text": "NH₄CNS added to FeCl₃ solution"
+    },
+    {
+     "text": "Concentrated HCl added to concentrated CuSO₄ solution"
+    },
+    {
+     "text": "Excess NaOH added to K₂Cr₂O₇ solution"
+    },
+    {
+     "text": "Excess concentrated HCl added to concentrated CoCl₂ solution"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q20",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "A mole of a Co³⁺ complex contains five moles of ammonia and one mole of cobalt. Chlorine is the other element present. The formula of the complex is",
+   "options": [
+    {
+     "text": "[Co(NH₃)₅Cl]Cl₂"
+    },
+    {
+     "text": "[Co(NH₃)₅Cl]"
+    },
+    {
+     "text": "[Co(NH₃)₅Cl₃]"
+    },
+    {
+     "text": "[Co(NH₃)₅Cl₂]Cl"
+    },
+    {
+     "text": "[Co(NH₃)₅Cl]Cl"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q21",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The IUPAC name for [Fe(CN)₃(NH₃)₃] is",
+   "options": [
+    {
+     "text": "tricyanotriammineiron(III)"
+    },
+    {
+     "text": "tricyanotriammineiron(II)"
+    },
+    {
+     "text": "triamminetricyanoiron(III)"
+    },
+    {
+     "text": "triamminetricyanoferrate(III)"
+    },
+    {
+     "text": "triamminetricyanoferrate(II)"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q22",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The cation which gives (i) a blue solution with excess NH₄OH, (ii) no precipitate with H₂S in dilute HCl and (iii) a yellow-brown solution with concentrated HCl is",
+   "options": [
+    {
+     "text": "Cr³⁺"
+    },
+    {
+     "text": "Ni²⁺"
+    },
+    {
+     "text": "Co²⁺"
+    },
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Mn²⁺"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q23",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> Cu(II) is more stable than Cu(I) in aqueous solution.<br><b>Statement II:</b> The electronic configuration of Cu(I) is of the form …3d¹⁰4s⁰ while that of Cu(II) is of the form …3d⁹4s⁰.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Check this: the booklet key gives option 4, which appears to be chemically wrong or doubtful. Both statements are true but the configurations do not explain the stability, so option 2 is expected."
+  },
+  {
+   "id": "chem-u6-d-q24",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> Aqueous solutions of compounds containing a d-block element are always coloured.<br><b>Statement II:</b> Ions formed by a d-block element always have a partially filled d level.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q25",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "A, B and C are three cations which form precipitates with NH₄OH that are soluble in excess NH₄OH. A, B, C are",
+   "options": [
+    {
+     "text": "Cu²⁺, Ni²⁺, Cr³⁺"
+    },
+    {
+     "text": "Cu²⁺, Ni²⁺, Al³⁺"
+    },
+    {
+     "text": "Zn²⁺, Cu²⁺, Ni²⁺"
+    },
+    {
+     "text": "Zn²⁺, Cu²⁺, Cr³⁺"
+    },
+    {
+     "text": "Ag⁺, Zn²⁺, Al³⁺"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q26",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is correct regarding [Co(NH₃)₅Cl]Cl₂?",
+   "options": [
+    {
+     "text": "It has only co-ordinate and covalent bonds"
+    },
+    {
+     "text": "Its IUPAC name is pentaamminechlorocobalt(II) chloride"
+    },
+    {
+     "text": "It has co-ordinate, covalent and ionic bonds"
+    },
+    {
+     "text": "Its IUPAC name is pentaamminechlorocobalt(III) dichloride"
+    },
+    {
+     "text": "It does not give a precipitate with aqueous AgNO₃"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q27",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "In which of the following groups of compounds/ions do all members have nearly the same colour?<br>(a) CdS, AgI, K₂CrO₄<br>(b) [Co(NH₃)₆]²⁺, [Ni(NH₃)₆]²⁺, [CoCl₄]²⁻<br>(c) CuS, NiS, ZnS<br>(d) CuCl₂, NiCl₂, MnCl₂",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0,
+   "explanation": "Check this: the booklet key gives option 1, which appears to be chemically wrong or doubtful. Only group (a) is all one colour, so option 5 is expected."
+  },
+  {
+   "id": "chem-u6-d-q28",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which d-block element is likely to have the lowest melting point?",
+   "options": [
+    {
+     "text": "Ti"
+    },
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "Mn"
+    },
+    {
+     "text": "V"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q29",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "A water sample contains metal ions. NaOH gives a light green gelatinous precipitate which forms a dark blue solution when ammonia is added. H₂S gives no precipitate with the acidified sample. The metal ion is",
+   "options": [
+    {
+     "text": "Ni²⁺"
+    },
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Hg²⁺"
+    },
+    {
+     "text": "Cr³⁺"
+    },
+    {
+     "text": "Sn²⁺"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q30",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statements apply to all three elements Zn, Co and Ni?<br>(a) They are all transition metals.<br>(b) Their ions form complexes with aqueous ammonia.<br>(c) Their oxides are highly coloured.<br>(d) The most stable ion in aqueous solution is the dipositive ion.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q31",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which cation gives a yellow-brown solution in conc. HCl, turns the CCl₄ layer purple when shaken with CCl₄ and KI solution, and gives no precipitate when H₂S is passed into an acidified solution?",
+   "options": [
+    {
+     "text": "Cr³⁺"
+    },
+    {
+     "text": "Ni²⁺"
+    },
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Fe³⁺"
+    },
+    {
+     "text": "Mn²⁺"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q32",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "A finely ground mixture of Cu and a metal X is placed in 0.01 mol dm⁻³ HCl, and the pH increases with time. When the mixture is placed in 0.01 mol dm⁻³ NaOH, the pH decreases with time. X is most likely",
+   "options": [
+    {
+     "text": "Hg"
+    },
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Zn"
+    },
+    {
+     "text": "Mg"
+    },
+    {
+     "text": "Ag"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q33",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is not true regarding CrO₄²⁻ and Cr₂O₇²⁻ ions?",
+   "options": [
+    {
+     "text": "Both contain Cr in its highest oxidation state"
+    },
+    {
+     "text": "Both oxidise I⁻ to I₂"
+    },
+    {
+     "text": "They are in equilibrium with each other in aqueous solution"
+    },
+    {
+     "text": "Both give precipitates with NH₄OH"
+    },
+    {
+     "text": "Both are reduced to Cr³⁺ by SO₂"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q34",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The structural formula of ammonium aquapentafluoroferrate(III) is",
+   "options": [
+    {
+     "text": "(NH₄)[Fe(H₂O)F₅]"
+    },
+    {
+     "text": "(NH₄)[Fe(H₂O)₅F]"
+    },
+    {
+     "text": "(NH₄)₂[Fe(H₂O)F₅]"
+    },
+    {
+     "text": "(NH₄)₂[Fe(H₂O)₅F]"
+    },
+    {
+     "text": "[Fe(NH₃)(H₂O)F₅]"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q35",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> CuSO₄·5H₂O becomes colourless on heating.<br><b>Statement II:</b> Cu²⁺ ion is reduced to Cu⁺ ion on dehydration.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The booklet key reads '5/3'. This quiz accepts only one answer, so option 3 is used."
+  },
+  {
+   "id": "chem-u6-d-q36",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which cation (i) gives a precipitate with NH₄OH, insoluble in excess, and (ii) gives a precipitate with dilute NaOH, insoluble in excess?",
+   "options": [
+    {
+     "text": "Fe³⁺"
+    },
+    {
+     "text": "Zn²⁺"
+    },
+    {
+     "text": "Al³⁺"
+    },
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Ni²⁺"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q37",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statements apply to all three elements Zn, Cu and Ni?<br>(a) They are d-block elements.<br>(b) Solutions of their ions form precipitates with (NH₄)₂S.<br>(c) They liberate H₂ from dilute acids.<br>(d) Their oxides dissolve in NH₄OH.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q38",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> Fe₃O₄ can not only be reduced to FeO, but can also be oxidised to Fe₂O₃.<br><b>Statement II:</b> Fe₃O₄ contains both Fe²⁺ and Fe³⁺.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q39",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Salt X dissolves in conc. HCl forming a yellow-brown solution. When this is diluted and reacted with Zn, a light green solution is formed. The cation in X is",
+   "options": [
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Ni²⁺"
+    },
+    {
+     "text": "Fe³⁺"
+    },
+    {
+     "text": "Cr³⁺"
+    },
+    {
+     "text": "Fe²⁺"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q40",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The IUPAC name of K₃[Fe(CN)₅Br] is",
+   "options": [
+    {
+     "text": "tripotassium pentacyanobromoferrate(III)"
+    },
+    {
+     "text": "potassium pentacyanobromoferrate(III)"
+    },
+    {
+     "text": "potassium pentacyanobromoferrate(II)"
+    },
+    {
+     "text": "potassium bromopentacyanoferrate(III)"
+    },
+    {
+     "text": "potassium bromopentacyanoferratelll"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q41",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> An aqueous solution of Ag⁺ and an aqueous solution of Zn²⁺ can be distinguished using NH₄OH solution.<br><b>Statement II:</b> Both Ag⁺ and Zn²⁺ form precipitates with NH₄OH which dissolve in excess of the reagent.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q42",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The IUPAC name of [Fe(H₂O)₅OH]²⁺ is",
+   "options": [
+    {
+     "text": "hydroxopentaaquairon(III) ion"
+    },
+    {
+     "text": "pentaaquahydroxyliron(III) ion"
+    },
+    {
+     "text": "pentaaquahydroxoferrous(II) ion"
+    },
+    {
+     "text": "hydroxopentaaquairon(II) ion"
+    },
+    {
+     "text": "pentaaquahydroxoiron(III) ion"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q43",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is not true regarding transition elements in general?",
+   "options": [
+    {
+     "text": "They are all metals"
+    },
+    {
+     "text": "They form complex cations"
+    },
+    {
+     "text": "They do not form oxy-anions"
+    },
+    {
+     "text": "They show variable oxidation states"
+    },
+    {
+     "text": "They have catalytic properties"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q44",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which gases will react with an aqueous solution of FeBr₃?<br>(A) SO₂ &nbsp; (B) CO₂ &nbsp; (C) H₂S &nbsp; (D) Cl₂",
+   "options": [
+    {
+     "text": "A and B"
+    },
+    {
+     "text": "A, B and C"
+    },
+    {
+     "text": "A, C and D"
+    },
+    {
+     "text": "C and D"
+    },
+    {
+     "text": "A, B and D"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q45",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "A salt gives a coloured solution in water. Dil. NaOH gives a pale green precipitate, which dissolves in NH₄OH forming a blue solution. The cation is",
+   "options": [
+    {
+     "text": "Co²⁺"
+    },
+    {
+     "text": "Ni²⁺"
+    },
+    {
+     "text": "Fe²⁺"
+    },
+    {
+     "text": "Fe³⁺"
+    },
+    {
+     "text": "Cr³⁺"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q46",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The correct formula of pentaamminehydroxocobalt(III) nitrate is",
+   "options": [
+    {
+     "text": "[Co(OH)(NH₃)₅]NO₃"
+    },
+    {
+     "text": "[Co(NH₃)₅(OH)(NO₃)]"
+    },
+    {
+     "text": "[Co(OH)(NH₃)₅](NO₃)₂"
+    },
+    {
+     "text": "[Co(NH₃)₅(OH)]₂(NO₃)"
+    },
+    {
+     "text": "[Co(OH)(NH₃)₅](NO₃)₃"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q47",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2010,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statements are correct regarding FeSO₄·7H₂O?<br>(a) It is used as a primary standard in volumetric analysis.<br>(b) Crystals of FeSO₄·7H₂O turn brown on exposure to air.<br>(c) It gives a blue precipitate with K₃[Fe(CN)₆].<br>(d) Its aqueous solution reacts with KI to give iodine.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q48",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The 3d block element with the highest electrical conductivity is",
+   "options": [
+    {
+     "text": "Mn"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "Ni"
+    },
+    {
+     "text": "Cu"
+    },
+    {
+     "text": "Ti"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q49",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is not true with regard to 3d block elements?",
+   "options": [
+    {
+     "text": "The highest oxidation state of each of Sc, Ti, V, Cr and Mn equals its group number."
+    },
+    {
+     "text": "The highest oxidation state of each of Fe, Co, Ni, Cu and Zn is less than its group number."
+    },
+    {
+     "text": "All cations of the elements have vacant 4s orbitals and all valence electrons occupy 3d orbitals."
+    },
+    {
+     "text": "Ions such as MnO₄⁻, Cr₂O₇²⁻ and CrO₄²⁻ in their highest oxidation states tend to be good reducing agents, whereas Ni²⁺ and Zn²⁺ are good oxidizing agents."
+    },
+    {
+     "text": "Zn has the lowest melting point of the 3d block elements."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q50",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Element X forms the stable X³⁺(aq) ion with five unpaired electrons. An atom of X has four unpaired electrons in its ground state. X is",
+   "options": [
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Sc"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "Al"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q51",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The IUPAC name of [Co(OH)(NH₃)₄(H₂O)]²⁺ is",
+   "options": [
+    {
+     "text": "tetraamminehydroxoaquacobalt(III) ion"
+    },
+    {
+     "text": "hydroxoaquatetraamminecobalt(III) ion"
+    },
+    {
+     "text": "tetraammineaquahydroxocobalt(II) ion"
+    },
+    {
+     "text": "tetraammineaquahydroxocobalt(III) ion"
+    },
+    {
+     "text": "hydroxotetraammineaquacobalt(III) ion"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q52",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "V₂O₅ dissolves in conc. H₂SO₄ to form a yellow oxocation which turns blue with a mild reducing agent such as Na₂SO₃. With Zn the yellow solution finally becomes light purple. The species responsible for the yellow, blue and light purple colours are respectively",
+   "options": [
+    {
+     "text": "VO₂⁺, V³⁺ and V²⁺"
+    },
+    {
+     "text": "VO²⁺, V³⁺ and V²⁺"
+    },
+    {
+     "text": "VO₂⁺, VO²⁺ and V²⁺"
+    },
+    {
+     "text": "VO₂⁺, VO²⁺ and V³⁺"
+    },
+    {
+     "text": "VO²⁺, V²⁺ and VO"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q53",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2011,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> The concentration of Fe(III) in an aqueous solution can be determined using salicylic acid.<br><b>Statement II:</b> The intensity of the colour of the complex formed by Fe(III) with salicylic acid depends on the concentration of the complex.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q54",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2012,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The IUPAC name of [Cr(NH₃)₆][Fe(CN)₆] is",
+   "options": [
+    {
+     "text": "hexaamminechromium(III) ion hexacyanoferrate(II) ion"
+    },
+    {
+     "text": "hexaamminechromium(III) hexacyanoferrate(II)"
+    },
+    {
+     "text": "hexaamminechromium(III) hexacyanatoferrate(III)"
+    },
+    {
+     "text": "hexaamminechromium(III) hexacyanoferrate(III)"
+    },
+    {
+     "text": "hexaamminechromium(III) hexacyanidoferrate(II)"
+    }
+   ],
+   "correctAnswer": 3,
+   "explanation": "Some options were unclear in the scan and have been reconstructed. Verify them against the book."
+  },
+  {
+   "id": "chem-u6-d-q55",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2012,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is correct with regard to the elements from Sc to Zn and their compounds?",
+   "options": [
+    {
+     "text": "They have lower densities than K and Ca."
+    },
+    {
+     "text": "Some of them exhibit non-metallic properties."
+    },
+    {
+     "text": "Cr₂O₇²⁻(aq) is converted to Cr₂O₄²⁻(aq) and Cr³⁺(aq) upon addition of dilute NaOH."
+    },
+    {
+     "text": "They have electronegativities lower than s-block elements in the same period."
+    },
+    {
+     "text": "Mn forms acidic, amphoteric and basic oxides."
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q56",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The IUPAC name of [Co(CN)₂(NH₃)₄]⁺ is",
+   "options": [
+    {
+     "text": "tetraammoniadicyanocobalt(III) ion"
+    },
+    {
+     "text": "tetraamminedicyanocobalt(III) ion"
+    },
+    {
+     "text": "dicyanotetraamminecobalt(III) ion"
+    },
+    {
+     "text": "tetraamminedicyanodecobalt(III) ion"
+    },
+    {
+     "text": "tetraamminedicyanocobalt(III) ion"
+    }
+   ],
+   "correctAnswer": 1,
+   "explanation": "Options 2 and 5 look identical in the scan. Verify them against the book."
+  },
+  {
+   "id": "chem-u6-d-q57",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false with regard to 3d block transition elements?",
+   "options": [
+    {
+     "text": "Variable oxidation states result because of the comparable energies of 3d and 4s atomic orbitals"
+    },
+    {
+     "text": "The electronegativity gradually decreases across the period from left to right"
+    },
+    {
+     "text": "They have stronger metallic characteristics than the s-block elements of the same period"
+    },
+    {
+     "text": "Many ionic and covalent compounds of transition metals are coloured"
+    },
+    {
+     "text": "Their densities are higher than those of s-block elements of the same period"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q58",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2014,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement regarding 3d elements is false?",
+   "options": [
+    {
+     "text": "The electronegativity of 3d elements generally increases across the period from left to right."
+    },
+    {
+     "text": "The first ionization energy of a 3d element involves removal of a 4s electron."
+    },
+    {
+     "text": "The melting points of 3d elements are not as high as those of the 3s elements."
+    },
+    {
+     "text": "The highest oxidation number for the first five 3d elements equals the total number of 4s and 3d electrons."
+    },
+    {
+     "text": "The densities of 3d elements are much higher than those of the 3s elements."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q59",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2014,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false with regard to scandium (Sc)?",
+   "options": [
+    {
+     "text": "The most stable positive oxidation state of Sc is +3."
+    },
+    {
+     "text": "Sc³⁺ does not have d electrons."
+    },
+    {
+     "text": "In general, compounds of Sc are white."
+    },
+    {
+     "text": "Sc is the first of the 3d elements."
+    },
+    {
+     "text": "Sc is a transition element."
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q60",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false regarding the colours of complexes formed by 3d transition elements?",
+   "options": [
+    {
+     "text": "[Ni(NH₃)₆]²⁺ is deep blue"
+    },
+    {
+     "text": "[CuCl₄]²⁻ is pale blue"
+    },
+    {
+     "text": "[NiCl₄]²⁻ is yellow"
+    },
+    {
+     "text": "[Co(NH₃)₆]²⁺ is yellow-brown"
+    },
+    {
+     "text": "[CrCl₄]⁻ is blue-violet"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q61",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false with regard to the chemistry of zinc (Zn)?",
+   "options": [
+    {
+     "text": "Zn is a non-transition element with +2 as its most abundant and stable positive oxidation state."
+    },
+    {
+     "text": "In general, solutions of Zn complexes are colourless."
+    },
+    {
+     "text": "The melting point of Zn is considerably high compared with other 3d-block elements."
+    },
+    {
+     "text": "The radius of Zn²⁺ is smaller than that of Ca²⁺."
+    },
+    {
+     "text": "ZnS cannot be precipitated by H₂S from acidic solutions."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q62",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2015,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "X is a 3d-block element which (I) shows the highest positive oxidation state among the 3d elements and (II) forms acidic, amphoteric and basic oxides. X is",
+   "options": [
+    {
+     "text": "Cr"
+    },
+    {
+     "text": "Mn"
+    },
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Co"
+    },
+    {
+     "text": "Zn"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-d-q63",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The formula of diamminebromidodicarbonylhydridocobalt(III) chloride according to IUPAC rules is",
+   "options": [
+    {
+     "text": "[Co(CO)₂BrH(NH₃)₂]Cl"
+    },
+    {
+     "text": "[CoBr(CO)₂(NH₃)₂H]Cl"
+    },
+    {
+     "text": "[Co(NH₃)₂Br(CO)₂H]Cl"
+    },
+    {
+     "text": "[CoBr(CO)₂H(NH₃)₂]Cl"
+    },
+    {
+     "text": "[CoHBr(CO)₂(NH₃)₂]Cl"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q64",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is true with regard to transition metals and their compounds?",
+   "options": [
+    {
+     "text": "The electronic configuration of copper is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰."
+    },
+    {
+     "text": "All elements that have d-electrons are transition elements."
+    },
+    {
+     "text": "The electronic configuration of Ti in TiO₂ is the same as that of Sc in ScCl₃."
+    },
+    {
+     "text": "Acidity of the oxides of a given transition metal decreases with increase in oxidation state."
+    },
+    {
+     "text": "Transition metals in the 3d series can have the quantum number mₗ = ±3."
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-d-q65",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2016,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false regarding 3d transition metals and their compounds?",
+   "options": [
+    {
+     "text": "Oxides of some metals are amphoteric."
+    },
+    {
+     "text": "Some metals and metal oxides are used in industry as catalysts."
+    },
+    {
+     "text": "Electronegativity of 3d transition metals is higher than that of 4s metals."
+    },
+    {
+     "text": "Only one element shows the oxidation state of +7."
+    },
+    {
+     "text": "Oxoions such as MnO₄⁻ and Cr₂O₇²⁻ are resistant to reduction."
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q66",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2017,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false with regard to 3d-block elements?",
+   "options": [
+    {
+     "text": "Sc, Ti and Zn do not exhibit variable valency."
+    },
+    {
+     "text": "3d-block elements are good industrial catalysts."
+    },
+    {
+     "text": "Mn forms acidic, amphoteric and basic oxides."
+    },
+    {
+     "text": "Zn has the lowest melting point among all 3d-block elements."
+    },
+    {
+     "text": "Positive oxidation states of V range from +2 to +5."
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q67",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2017,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "<b>Statement I:</b> The melting points of d-block elements are higher than those of s-block elements.<br><b>Statement II:</b> d and s electrons are available to take part in delocalization in forming metallic bonds in d-block elements.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-d-q68",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2018,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "The number of unpaired electrons in a gaseous Co³⁺ ion in its ground state is",
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q69",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2018,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statement is false with regard to 3d-elements?",
+   "options": [
+    {
+     "text": "Atomic radii are smaller than those of the s-block elements in the same period."
+    },
+    {
+     "text": "Densities are higher than those of the s-block elements in the same period."
+    },
+    {
+     "text": "V₂O₅, CrO₃ and Mn₂O₇ are acidic oxides."
+    },
+    {
+     "text": "First ionization energies are less than those of the s-block elements in the same period."
+    },
+    {
+     "text": "The most common oxidation states of cobalt in its compounds are +2 and +3."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-d-q70",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2019,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statements are correct with regard to 3d-block elements?<br>(a) Zn has the highest first ionization energy among the 3d-block elements.<br>(b) In contrast to the ions of most main group elements, 3d-block metal ions rarely attain the noble gas configuration.<br>(c) Although the electronegativities of 3d-block elements are higher than those of the corresponding s-block elements, their atomic radii are smaller.<br>(d) The 3d-block elements that form colourless compounds are Ti and Zn.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-d-q71",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2020,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statements are correct with regard to 3d-block elements and their compounds?<br>(a) Among the 3d-block elements, Sc is not considered a transition element.<br>(b) The atomic radii (Sc to Cu) decrease from left to right.<br>(c) [Ni(NH₃)₆]²⁺ is blue whereas [Zn(NH₃)₄]²⁺ is colourless.<br>(d) The IUPAC name of K₂NiCl₄ is dipotassium tetrachloronickelate(II).",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "The booklet key reads '2/5'. This quiz accepts only one answer, so option 5 is used. Statements (a), (b) and (c) are correct."
+  },
+  {
+   "id": "chem-u6-d-q72",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2021,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Select the correct statement with regard to chromium (Cr) and its compounds.",
+   "options": [
+    {
+     "text": "When aqueous K₂CrO₄ is treated with dilute H₂SO₄, no colour change is observed."
+    },
+    {
+     "text": "The electronegativity of Cr is greater than that of Co."
+    },
+    {
+     "text": "An aqueous solution of Cr(H₂O)₆²⁺ treated with excess NaOH followed by H₂O₂ gives a yellow solution."
+    },
+    {
+     "text": "Cr₂O₃ shows basic properties."
+    },
+    {
+     "text": "When H₂S is passed into acidic K₂Cr₂O₇, a clear green solution is observed."
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "The booklet key reads '3/4'. This quiz accepts only one answer, so option 3 is used."
+  },
+  {
+   "id": "chem-u6-d-q73",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2022,
+   "subtopic": "d-block elements and complex compounds",
+   "question": "Which statements are correct with regard to compounds/ions of fourth period d-block elements?<br>(a) Cr₂O₃ is expected to react with strong acids and strong bases.<br>(b) When NaOH(aq) is added to solutions containing Fe²⁺, Fe³⁺, Mn²⁺ and Ni²⁺, precipitates insoluble in excess NaOH are formed.<br>(c) Both KMnO₄ and K₂Cr₂O₇ can convert H₂O₂ to O₂ under acidic conditions.<br>(d) The IUPAC name of [CuCl₄]²⁻ is tetrachlorocuprate(II) ion.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-sd-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "Relationship between s and d block",
+   "question": "The reaction between CaH₂ and D₂O gives",
+   "options": [
+    {
+     "text": "H₂"
+    },
+    {
+     "text": "D₂"
+    },
+    {
+     "text": "H₂ and D₂"
+    },
+    {
+     "text": "Ca(OD)₂"
+    },
+    {
+     "text": "Ca(OH)₂ and Ca(OD)₂"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-sd-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Relationship between s and d block",
+   "question": "Which can be used to distinguish between Mg(NO₃)₂ and Ba(NO₃)₂?",
+   "options": [
+    {
+     "text": "Aqueous Na₂CO₃"
+    },
+    {
+     "text": "Aqueous NaHCO₃"
+    },
+    {
+     "text": "Aqueous NH₃"
+    },
+    {
+     "text": "Aqueous KI"
+    },
+    {
+     "text": "None of the above"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-sd-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1993,
+   "subtopic": "Relationship between s and d block",
+   "question": "Compound A dissolved readily in water and in dilute H₂SO₄ without any chemical reaction. A gave a green colour to the Bunsen flame. When heated with concentrated HNO₃, A gave a dark coloured gas. A could be",
+   "options": [
+    {
+     "text": "BaBr₂"
+    },
+    {
+     "text": "Ba(NO₂)₂"
+    },
+    {
+     "text": "CrI₃"
+    },
+    {
+     "text": "Cu(NO₂)₂"
+    },
+    {
+     "text": "CuBr₂"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-sd-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Relationship between s and d block",
+   "question": "Compound A dissolves in dilute HCl giving gas B. With dilute H₂SO₄, A gives the same gas B but not a clear solution. B changes the colour of acidified K₂Cr₂O₇ and gives a black precipitate with AgNO₃. A imparts a green colour to the Bunsen flame. A could be",
+   "options": [
+    {
+     "text": "BaS"
+    },
+    {
+     "text": "CuSO₄"
+    },
+    {
+     "text": "CuS₂O₃"
+    },
+    {
+     "text": "SrS"
+    },
+    {
+     "text": "SrSO₃"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-pd-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Relationship between p and d block",
+   "question": "Which one will not react with aqueous NaOH?",
+   "options": [
+    {
+     "text": "Br₂"
+    },
+    {
+     "text": "Zn"
+    },
+    {
+     "text": "F₂"
+    },
+    {
+     "text": "Fe"
+    },
+    {
+     "text": "Sn"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-pd-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Relationship between p and d block",
+   "question": "Compound P gives gas Q and solution R on heating with conc. HCl. Q decolourizes filter paper dipped in acidified KMnO₄. Aqueous ammonia added to R gives a greenish precipitate which turns brown in air. P could be",
+   "options": [
+    {
+     "text": "HgSO₃"
+    },
+    {
+     "text": "Bi₂S₃"
+    },
+    {
+     "text": "CoSO₃"
+    },
+    {
+     "text": "FeS"
+    },
+    {
+     "text": "NiS"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-pd-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1995,
+   "subtopic": "Relationship between p and d block",
+   "question": "Which of the following react with aqueous KOH?<br>(a) Zn<br>(b) Sn<br>(c) Fe<br>(d) C",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-pd-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1997,
+   "subtopic": "Relationship between p and d block",
+   "question": "Compound X with dilute HCl gave a colourless gas and a coloured solution. The gas gave a precipitate with aqueous H₂S. Excess ammonia gave a coloured precipitate with the solution. X could be",
+   "options": [
+    {
+     "text": "Fe(NO₂)₃"
+    },
+    {
+     "text": "Cr₂(SO₃)₃"
+    },
+    {
+     "text": "Cr₂(CO₃)₃"
+    },
+    {
+     "text": "CuSO₃"
+    },
+    {
+     "text": "Cu(NO₂)₂"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Check this: the booklet key gives option 3, which appears to be chemically wrong or doubtful. The gas must give a precipitate with H₂S (SO₂), so Cr₂(SO₃)₃, option 2, is expected."
+  },
+  {
+   "id": "chem-u6-pd-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "Relationship between p and d block",
+   "question": "The pair of elements forming dioxides which are solids at room temperature is",
+   "options": [
+    {
+     "text": "Mn, Cu"
+    },
+    {
+     "text": "Mn, S"
+    },
+    {
+     "text": "Cu, Ni"
+    },
+    {
+     "text": "Ti, Si"
+    },
+    {
+     "text": "S, N"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-pd-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Relationship between p and d block",
+   "question": "Which statements are true regarding Al(OH)₃ and Zn(OH)₂? Both of them are<br>(a) soluble in excess aqueous NH₄OH<br>(b) insoluble in excess aqueous NH₄OH<br>(c) precipitated by adding NH₄Cl and NH₄OH to a solution containing Al³⁺ and Zn²⁺<br>(d) amphoteric",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-spd-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Which compound does not dissolve in aqueous NaOH?",
+   "options": [
+    {
+     "text": "SnO"
+    },
+    {
+     "text": "Pb(OH)₂"
+    },
+    {
+     "text": "Ag₂O"
+    },
+    {
+     "text": "ZnO"
+    },
+    {
+     "text": "As₂O₃"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-spd-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Compound P gave a colourless gas and a colourless solution with dilute HCl. The gas turned acidified K₂CrO₄ green. The solution gave a precipitate with dilute H₂SO₄. P could be",
+   "options": [
+    {
+     "text": "Sr(NO₂)₂"
+    },
+    {
+     "text": "MgS₂O₃"
+    },
+    {
+     "text": "SrS"
+    },
+    {
+     "text": "Ba(NO₂)₂"
+    },
+    {
+     "text": "NH₄HS"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-spd-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Compound X is insoluble in water. It dissolves in dilute HNO₃ giving an orange solution which gives a green flame colour. H₂S turns the solution green. X could be",
+   "options": [
+    {
+     "text": "CuCrO₄"
+    },
+    {
+     "text": "PbCrO₄"
+    },
+    {
+     "text": "Ba(MnO₄)₂"
+    },
+    {
+     "text": "BaCrO₄"
+    },
+    {
+     "text": "BaI₂"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-spd-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1992,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Which react with aqueous KOH?<br>(a) Fe<br>(b) Mg<br>(c) Al<br>(d) Si",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-spd-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Which give NO₂ on heating?<br>(a) CsNO₃<br>(b) Ba(NO₃)₂<br>(c) Ni(NO₃)₂<br>(d) NH₄NO₃",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-spd-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Which statements concerning the Periodic Table are true?<br>(a) Certain elements of group 4 form divalent compounds.<br>(b) Certain non-transition elements of group 3 exhibit the +4 oxidation state.<br>(c) Certain elements of group 4 exhibit the +7 oxidation state.<br>(d) Certain non-transition elements of group 7 exhibit the +1 oxidation state.",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-spd-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2001,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "<b>Statement I:</b> MgCl₂(aq) gives a precipitate of Mg(OH)₂ with excess NH₄OH but NiCl₂(aq) does not give a permanent precipitate of Ni(OH)₂ with excess NH₄OH.<br><b>Statement II:</b> Ni²⁺ forms a water-soluble ammine complex with excess NH₄OH but Mg²⁺ does not.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-spd-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2002,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "A white salt was dissolved in dilute HCl. Basified with excess NH₄OH it gave a clear colourless solution. One part gave a white precipitate with H₂S and the other a white precipitate with Ba(OH)₂. The salt is",
+   "options": [
+    {
+     "text": "ZnCl₂"
+    },
+    {
+     "text": "AlCl₃"
+    },
+    {
+     "text": "MgSO₄"
+    },
+    {
+     "text": "ZnSO₄"
+    },
+    {
+     "text": "NaAlO₂"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-spd-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2003,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Which elements react separately with both aqueous HCl and aqueous NaOH giving H₂ as a product?<br>(a) Fe<br>(b) Al<br>(c) Na<br>(d) Cu",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-spd-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2013,
+   "subtopic": "Relationship between s, p and d block",
+   "question": "Solid X with dil. HCl gave a colourless solution and a gas that turned lead acetate paper black. The solution gave an apple green flame. X is",
+   "options": [
+    {
+     "text": "BaS"
+    },
+    {
+     "text": "CuSO₃"
+    },
+    {
+     "text": "BaSO₃"
+    },
+    {
+     "text": "NiS"
+    },
+    {
+     "text": "CuCO₃"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-cat-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": "1990 S",
+   "subtopic": "Cation analysis",
+   "question": "Compound Y gave a colourless gas with concentrated HNO₃. The resulting solution gave a precipitate with dilute H₂SO₄. Identify Y.",
+   "options": [
+    {
+     "text": "BaBr₂"
+    },
+    {
+     "text": "PbCO₃"
+    },
+    {
+     "text": "CoCO₃"
+    },
+    {
+     "text": "PbBr₂"
+    },
+    {
+     "text": "NiS"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-cat-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1994,
+   "subtopic": "Cation analysis",
+   "question": "<b>Statement I:</b> Cu²⁺ and Al³⁺ cations can be separated using aqueous ammonia.<br><b>Statement II:</b> Al(OH)₃ shows amphoteric properties.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 1
+  },
+  {
+   "id": "chem-u6-cat-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1999,
+   "subtopic": "Cation analysis",
+   "question": "An acidic solution contains Fe²⁺ and Ni²⁺. Which statement about demonstrating the presence of Ni²⁺ is most appropriate?",
+   "options": [
+    {
+     "text": "Passing H₂S through the solution and filtering is suitable."
+    },
+    {
+     "text": "Passing excess H₂S through the solution and filtering is suitable."
+    },
+    {
+     "text": "Adding excess ammonium sulphide and filtering is suitable."
+    },
+    {
+     "text": "Adding excess aqueous ammonia and filtering is suitable."
+    },
+    {
+     "text": "None of the above is suitable."
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-cat-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2004,
+   "subtopic": "Cation analysis",
+   "question": "Which test can be used to distinguish between aqueous NiCl₂ and CuSO₄?",
+   "options": [
+    {
+     "text": "Addition of excess NH₄OH"
+    },
+    {
+     "text": "Addition of conc. HCl"
+    },
+    {
+     "text": "Passing SO₂ through the solution"
+    },
+    {
+     "text": "Passing H₂S after addition of excess NH₄OH"
+    },
+    {
+     "text": "Adding AgNO₃ dropwise"
+    }
+   ],
+   "correctAnswer": 2,
+   "explanation": "Check this: the booklet key gives option 3, which appears to be chemically wrong or doubtful. AgNO₃ gives a white precipitate with NiCl₂ only (dilute solutions), so option 5 is expected."
+  },
+  {
+   "id": "chem-u6-cat-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Cation analysis",
+   "question": "The coloured salt that gives a colourless solution in hot water is",
+   "options": [
+    {
+     "text": "KMnO₄"
+    },
+    {
+     "text": "FeCl₃"
+    },
+    {
+     "text": "KI"
+    },
+    {
+     "text": "PbI₂"
+    },
+    {
+     "text": "CuSO₄"
+    }
+   ],
+   "correctAnswer": 3
+  },
+  {
+   "id": "chem-u6-ppt-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1983,
+   "subtopic": "Precipitations",
+   "question": "A water-soluble salt gives precipitates with HCl, H₂SO₄ and NaOH separately. Heating the salt evolves a gas among other products. It can be",
+   "options": [
+    {
+     "text": "Mg(NO₃)₂"
+    },
+    {
+     "text": "Ba(NO₃)₂"
+    },
+    {
+     "text": "Pb(NO₃)₂"
+    },
+    {
+     "text": "Hg(NO₃)₂"
+    },
+    {
+     "text": "Al(NO₃)₃"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-ppt-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1984,
+   "subtopic": "Precipitations",
+   "question": "Which will not give a precipitate with AgNO₃?",
+   "options": [
+    {
+     "text": "BaCl₂"
+    },
+    {
+     "text": "K₂SO₄"
+    },
+    {
+     "text": "NaOH"
+    },
+    {
+     "text": "KBr"
+    },
+    {
+     "text": "Excess NH₃"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-ppt-q03",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1991,
+   "subtopic": "Precipitations",
+   "question": "Which one will give a precipitate with aqueous BaCl₂?",
+   "options": [
+    {
+     "text": "Aqueous NH₄I"
+    },
+    {
+     "text": "CO₂ dissolved in water"
+    },
+    {
+     "text": "Aqueous (NH₄)₂CrO₄"
+    },
+    {
+     "text": "Bromine water"
+    },
+    {
+     "text": "None of the above will give a precipitate"
+    }
+   ],
+   "correctAnswer": 2
+  },
+  {
+   "id": "chem-u6-ppt-q04",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1996,
+   "subtopic": "Precipitations",
+   "question": "Which one will give a precipitate with aqueous BaCl₂?",
+   "options": [
+    {
+     "text": "Aqueous NH₄I"
+    },
+    {
+     "text": "Aqueous ammonia"
+    },
+    {
+     "text": "Aqueous SO₂"
+    },
+    {
+     "text": "Aqueous CO₂"
+    },
+    {
+     "text": "Aqueous K₂Cr₂O₇"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-ppt-q05",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Precipitations",
+   "question": "Which cation (i) gives a precipitate with NaOH insoluble in excess NaOH, and (ii) gives a precipitate with NH₄OH soluble in excess NH₄OH?",
+   "options": [
+    {
+     "text": "Al³⁺"
+    },
+    {
+     "text": "Cr³⁺"
+    },
+    {
+     "text": "Zn²⁺"
+    },
+    {
+     "text": "Fe²⁺"
+    },
+    {
+     "text": "Cu²⁺"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "Check this: the booklet key gives option 4, which appears to be chemically wrong or doubtful. Fe(OH)₂ does not readily dissolve in excess NH₄OH, but Cu(OH)₂ does. Option 5 is expected."
+  },
+  {
+   "id": "chem-u6-ppt-q06",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2005,
+   "subtopic": "Precipitations",
+   "question": "Which option gives the correct observations for both tests, A (addition of dil. HCl) and B (passing H₂S through the solution from test A), on the aqueous salt?",
+   "options": [
+    {
+     "text": "AgNO₃: A white ppt, B white ppt"
+    },
+    {
+     "text": "Ba(NO₃)₂: A no ppt, B white ppt"
+    },
+    {
+     "text": "CdSO₄: A no ppt, B black ppt"
+    },
+    {
+     "text": "MgSO₄: A white ppt, B no ppt"
+    },
+    {
+     "text": "FeCl₃: A no ppt, B ppt"
+    }
+   ],
+   "correctAnswer": 4,
+   "explanation": "The booklet key reads '5/all'. This quiz accepts only one answer, so option 5 is used."
+  },
+  {
+   "id": "chem-u6-ppt-q07",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "Precipitations",
+   "question": "Which two aqueous solutions will not form a precipitate when mixed?<br>A) BaCl₂ &nbsp; B) MgSO₄ &nbsp; C) Pb(NO₃)₂ &nbsp; D) NH₄OH",
+   "options": [
+    {
+     "text": "A and B"
+    },
+    {
+     "text": "A and C"
+    },
+    {
+     "text": "B and C"
+    },
+    {
+     "text": "C and D"
+    },
+    {
+     "text": "A and D"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-ppt-q08",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "Precipitations",
+   "question": "The most convenient method to prepare a reasonably pure solution of NaOH at home is",
+   "options": [
+    {
+     "text": "heating a solution of common salt with slaked lime"
+    },
+    {
+     "text": "heating a solution of baking soda with slaked lime"
+    },
+    {
+     "text": "heating a solution of washing soda with limestone"
+    },
+    {
+     "text": "electrolysing a solution of common salt using Fe electrodes"
+    },
+    {
+     "text": "heating a solution of washing soda with slaked lime"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-ppt-q09",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2006,
+   "subtopic": "Precipitations",
+   "question": "<b>Statement I:</b> No chloride is more soluble in conc. HCl than in water.<br><b>Statement II:</b> Due to the common ion effect exerted by the large Cl⁻ concentration in conc. HCl, the solubilities of all chlorides decrease in this acid.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-ppt-q10",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2007,
+   "subtopic": "Precipitations",
+   "question": "Which will give a precipitate when added to a saturated aqueous solution of CsCl?<br>(a) Pb(NO₃)₂ solution<br>(b) Ethanol<br>(c) Na₂CO₃ solution<br>(d) KI solution",
+   "options": [
+    {
+     "text": "Only (a) and (b) are correct"
+    },
+    {
+     "text": "Only (b) and (c) are correct"
+    },
+    {
+     "text": "Only (c) and (d) are correct"
+    },
+    {
+     "text": "Only (d) and (a) are correct"
+    },
+    {
+     "text": "Any other number or combination of responses is correct"
+    }
+   ],
+   "correctAnswer": 0
+  },
+  {
+   "id": "chem-u6-ppt-q11",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2009,
+   "subtopic": "Precipitations",
+   "question": "Salt X heated with dil. H₂SO₄ evolved a gas that gives a white precipitate with lead acetate. Heated with dil. H₂SO₄ and Zn it evolved a gas that gives a black precipitate with lead acetate. The anion in X is",
+   "options": [
+    {
+     "text": "S²⁻"
+    },
+    {
+     "text": "Cl⁻"
+    },
+    {
+     "text": "NO₃⁻"
+    },
+    {
+     "text": "CO₃²⁻"
+    },
+    {
+     "text": "SO₃²⁻"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-ppt-q12",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2012,
+   "subtopic": "Precipitations",
+   "question": "<b>Statement I:</b> If a yellow precipitate forms when Pb(NO₃)₂ solution is added to an aqueous solution, the only possible conclusion is that I⁻ ions are present.<br><b>Statement II:</b> The only water-insoluble yellowish compound that Pb forms is PbI₂.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-an-q01",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 1998,
+   "subtopic": "Anion analysis",
+   "question": "<b>Statement I:</b> Lime water cannot be used to distinguish between NH₄Cl and (NH₄)₂SO₄.<br><b>Statement II:</b> Both NH₄Cl and (NH₄)₂SO₄ give ammonia with lime water.",
+   "options": [
+    {
+     "text": "Both statements are true, and the second correctly explains the first"
+    },
+    {
+     "text": "Both statements are true, but the second does not correctly explain the first"
+    },
+    {
+     "text": "The first statement is true and the second is false"
+    },
+    {
+     "text": "The first statement is false and the second is true"
+    },
+    {
+     "text": "Both statements are false"
+    }
+   ],
+   "correctAnswer": 4
+  },
+  {
+   "id": "chem-u6-an-q02",
+   "subject": "Chemistry",
+   "lesson": "Inorganic Chemistry",
+   "year": 2008,
+   "subtopic": "Anion analysis",
+   "question": "Salt X evolves a gas when warmed with dil. H₂SO₄. Aqueous X gives a white precipitate with Ba(NO₃)₂ which is soluble in dil. HNO₃. When X is treated with H₂O₂ and then Ba(NO₃)₂, a white precipitate insoluble in dil. HNO₃ forms. The anion in X is",
+   "options": [
+    {
+     "text": "SO₄²⁻"
+    },
+    {
+     "text": "PO₄³⁻"
+    },
+    {
+     "text": "SO₃²⁻"
+    },
+    {
+     "text": "S²⁻"
+    },
+    {
+     "text": "C₂O₄²⁻"
+    }
+   ],
+   "correctAnswer": 2
+  }
+ ]
+}
