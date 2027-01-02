@@ -433,11 +433,6 @@ function render(timedOut = false) {
       <button id="skip" class="secondary">Skip</button>
       <button id="next" class="secondary">${index === active.length - 1 ? 'Finish & review' : 'Next question'}</button>
     </div>
-    <div class="actions">
-  <button id="check">${isWritten ? 'Mark with Gemini' : 'Check answer'}</button>
-  <button id="skip" class="secondary">Skip for now</button>
-  <button id="next" class="secondary">${index === active.length - 1 ? 'Finish' : 'Next'}</button>
-</div>
     <div id="feedback"></div>
   `;
 
